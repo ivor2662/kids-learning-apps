@@ -10,7 +10,8 @@ App 沒有任何修改，不需要重新發布四個 App。
 - 新增 Fixture F-01～F-07、F-13、F-14；F-02 由 commit 9dcf568 實際操作產生（固定亂數種子與時間，兩次產生結果相同）。
 - 新增測試：探針單元測試（T-ENV-03、T-ENV-04）、Fixture 格式與載入、T-REG-01～05 回歸比對（與 9dcf568 在同一次執行中比較）。
 - 新增 `scripts/validate_content.py`：題目 ID 重新計算（T-ID-05）、Schema 範例與正反例（T-SCHEMA-01～03）、跨文件一致性。審查可以自行重跑。
-- 新增 `scripts/run_tests.py` 與 GitHub Actions（Chromium、WebKit）。
+- 新增 `scripts/run_tests.py` 與 GitHub Actions（Chromium、WebKit）。本機結果：50 通過、0 失敗（WebKit 只在 CI 執行）。
+- 環境探針已發布為兩個 Claude 頁面，並宣告 `downloads` 能力（docs/ENV_FINDINGS.md）。
 - 發現：現行寫字練習一定要先按「看答案」才能自評，見 docs/FINDINGS.md F-1。
 
 ## 2026-12-14
