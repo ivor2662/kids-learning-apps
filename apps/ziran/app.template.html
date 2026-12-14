@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>自然練習｜康軒三上</title>
+<style>
+/*__FONT_FACE__*/
+:root{
+  --bg:#EEF5EF; --surface:#FFFFFF; --ink:#1E3A2F; --muted:#5B7266; --line:#C8DCCD;
+  --accent:#2F7D5B; --accent-soft:#D6EDE0; --warn:#C9506B;
+  --ok:#2B8556; --ok-bg:#DFF3E8; --bad-bg:#FBE4E8; --star:#D49A00;
+  --leaf:#4E9A5B; --leaf2:#7CBF6E; --stem:#5E8A3A; --soil:#B08B62; --soil2:#8A6A46; --petal:#F09AB0; --pollen:#F2C230;
+  --fruit:#E0603E; --water:#7FC4E8; --nPole:#E05A5A; --sPole:#4A7FD0; --glass:#9DB3BF;
+  --acid:#E45C8A; --neutral:#8A5BC4; --base:#3FA68A;
+  color-scheme:light; box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#111D18; --surface:#1A2A23; --ink:#E4F0E8; --muted:#97B0A2; --line:#2D4639;
+    --accent:#7FD1A6; --accent-soft:#1F3D2F; --warn:#F2A7B5;
+    --ok:#6BCB98; --ok-bg:#1E3A2D; --bad-bg:#3D2229; --star:#F5C542;
+    --leaf:#6DBA79; --leaf2:#93D486; --stem:#86B35C; --soil:#8C6C4A; --soil2:#B08B62; --petal:#F2A7BF; --pollen:#F5D04A;
+    --fruit:#F07A55; --water:#5FA8CC; --nPole:#F07070; --sPole:#6E9BE6; --glass:#6F8794;
+    --acid:#F07AA0; --neutral:#A47BDA; --base:#52C2A2;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#111D18; --surface:#1A2A23; --ink:#E4F0E8; --muted:#97B0A2; --line:#2D4639;
+  --accent:#7FD1A6; --accent-soft:#1F3D2F; --warn:#F2A7B5;
+  --ok:#6BCB98; --ok-bg:#1E3A2D; --bad-bg:#3D2229; --star:#F5C542;
+  --leaf:#6DBA79; --leaf2:#93D486; --stem:#86B35C; --soil:#8C6C4A; --soil2:#B08B62; --petal:#F2A7BF; --pollen:#F5D04A;
+  --fruit:#F07A55; --water:#5FA8CC; --nPole:#F07070; --sPole:#6E9BE6; --glass:#6F8794;
+  --acid:#F07AA0; --neutral:#A47BDA; --base:#52C2A2;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{height:100%;margin:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);
+  font-family:"KaiSub","TW-Kai","BiauKai","DFKai-SB","Kaiti TC","PingFang TC","Noto Sans TC",serif;
+  font-size:19px;line-height:1.6;-webkit-tap-highlight-color:transparent}
+main{max-width:640px;margin:0 auto;padding:16px 16px 32px;min-height:100%;display:flex;flex-direction:column}
+button,select{font:inherit;color:inherit}
+button{cursor:pointer;border:none;background:none;touch-action:manipulation}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.screen{display:none;flex:1;flex-direction:column}
+.screen.on{display:flex}
+.iconBtn{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:var(--surface);font-size:20px;display:grid;place-items:center;flex:none}
+.btn{border-radius:14px;padding:11px 18px;font-size:19px;border:2px solid var(--line);background:var(--surface)}
+.btn.main{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.btn.ok{background:var(--ok);color:#fff;border-color:var(--ok)}
+.btn.warn{border-color:var(--warn);color:var(--warn)}
+.chip{border:1.5px solid var(--line);border-radius:999px;padding:5px 14px;background:var(--surface);font-size:17px}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.muted{color:var(--muted)}
+h1,h2,h3{margin:0;font-weight:700}
+
+.pickWrap{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;text-align:center}
+.pickWrap h1{font-size:34px}
+.kids{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.kid{background:var(--surface);border:2.5px solid var(--line);border-radius:22px;padding:26px 10px}
+.kid .face{font-size:54px;line-height:1.1;display:block}
+.kid b{display:block;font-size:28px;margin-top:8px}
+.kid small{color:var(--muted);font-size:15px}
+.note{font-size:14px;color:var(--muted);margin:8px 0 0}
+
+.bar{display:flex;align-items:center;gap:8px}
+.who{display:flex;align-items:center;gap:8px;border:2px solid var(--line);background:var(--surface);border-radius:999px;padding:4px 14px 4px 6px;font-size:18px}
+.who .face{font-size:26px}
+.stars{margin-left:auto;font-size:18px;color:var(--star);font-weight:700}
+.stars span{color:var(--ink)}
+.parentBtn{position:relative;overflow:hidden;font-size:15px;border:2px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;color:var(--muted);user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.parentBtn i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--accent-soft);z-index:0}
+.parentBtn span{position:relative;z-index:1}
+.parentBtn.holding i{width:100%;transition:width 2s linear}
+.homeHead{margin:18px 0 6px}
+.homeHead p{margin:0;color:var(--muted);font-size:16px}
+.homeHead h1{font-size:32px;line-height:1.25}
+.units{display:flex;gap:8px;overflow-x:auto;padding:8px 2px 10px;margin:0 -2px}
+.units .chip{flex:none}
+.unitInfo{font-size:15px;color:var(--muted);min-height:1.5em;margin-bottom:10px}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.act{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;background:var(--surface);border:2px solid var(--line);border-radius:18px;padding:16px 14px 18px}
+.act .ico{font-size:34px}
+.act b{font-size:22px}
+.act small{color:var(--muted);font-size:14px;line-height:1.45}
+.onlyWeak{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:16px;color:var(--muted)}
+.onlyWeak input{width:22px;height:22px;accent-color:var(--accent)}
+.settings{margin-top:20px;background:var(--surface);border:2px solid var(--line);border-radius:18px;padding:14px 16px}
+.settings summary{font-size:19px;font-weight:700;cursor:pointer;list-style:none}
+.settings summary::-webkit-details-marker{display:none}
+.settings label{display:block;font-size:15px;color:var(--muted);margin:12px 0 4px}
+.settings select{width:100%;padding:8px 10px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg)}
+.rateRow{display:flex;align-items:center;gap:12px}
+.rateRow input{flex:1;accent-color:var(--accent)}
+.rateRow output{min-width:3em;text-align:right}
+.foot{margin-top:auto;padding-top:22px;color:var(--muted);font-size:13px;line-height:1.7}
+.foot p{margin:0 0 4px}
+
+.top{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.top .back{font-size:16px;color:var(--muted);padding:6px 2px;flex:none}
+.prog{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--accent);width:0;transition:width .3s}
+.num{font-size:16px;color:var(--muted);min-width:3.2em;text-align:right}
+.tag{display:inline-block;font-size:14px;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:2px 10px;margin-bottom:8px}
+
+/* 閃卡 */
+.card{position:relative;min-height:min(60vh,420px);background:var(--surface);border:2.5px solid var(--line);border-radius:22px;padding:22px 20px;display:flex;flex-direction:column;justify-content:center;text-align:center;cursor:pointer;user-select:none;-webkit-user-select:none}
+.card .side{font-size:15px;color:var(--muted);position:absolute;top:12px;left:16px}
+.card .q{font-size:28px;line-height:1.5;font-weight:700}
+.card .a{font-size:24px;line-height:1.7;text-align:left;display:none}
+.card .hint{font-size:15px;color:var(--muted);margin-top:16px}
+.card.flipped{border-color:var(--accent);background:var(--accent-soft)}
+.card.flipped .q{font-size:18px;color:var(--muted);font-weight:400;margin-bottom:12px}
+.card.flipped .a{display:block}
+.card.flipped .hint{display:none}
+.card.flipAnim{animation:flip .28s ease-out}
+@keyframes flip{0%{transform:rotateY(70deg);opacity:.4}100%{transform:none;opacity:1}}
+.say{display:flex;gap:8px;justify-content:center;margin:12px 0 0;flex-wrap:wrap}
+.say button{font-size:16px;border:1.5px solid var(--line);border-radius:999px;padding:5px 14px;background:var(--surface)}
+.rate2{display:none;gap:10px;justify-content:center;margin-top:14px}
+.rate2.on{display:flex}
+
+/* 配對 */
+.picBox{background:var(--surface);border:2px solid var(--line);border-radius:18px;padding:10px;display:flex;justify-content:center;align-items:center;min-height:200px}
+.picBox svg{width:100%;max-width:340px;height:auto;display:block}
+.picBox .emo{font-size:110px;line-height:1.2}
+.picBox .emo small{display:block;font-size:20px;color:var(--muted);text-align:center}
+.mq{font-size:23px;line-height:1.6;margin:14px 2px 0;font-weight:700}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.opt{font-size:22px;line-height:1.35;padding:16px 8px;border-radius:16px;background:var(--surface);border:2.5px solid var(--line)}
+.opt:disabled{opacity:.5}
+.opt.right,.opt.wrong{opacity:1!important}
+.opt.right{background:var(--ok-bg);border-color:var(--ok);color:var(--ok)}
+.opt.wrong{background:var(--bad-bg);border-color:var(--warn);color:var(--warn)}
+.feedback{min-height:2em;text-align:center;margin-top:12px;font-size:20px}
+.explain{display:none;background:var(--accent-soft);border-radius:14px;padding:10px 14px;font-size:18px;margin-top:6px}
+.explain.on{display:block}
+.peekBtn{display:block;margin:8px auto 0;font-size:16px;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+.next{display:none;margin:8px auto 0}
+.next.on{display:block}
+
+/* SVG 共用樣式 */
+.s-ink{stroke:var(--ink);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.s-thin{stroke:var(--ink);fill:none;stroke-width:1.6;stroke-linecap:round}
+.s-soil{fill:var(--soil);opacity:.35}
+.s-ground{stroke:var(--soil2);stroke-width:3}
+.s-root{stroke:var(--soil2);fill:none;stroke-width:3;stroke-linecap:round}
+.s-root2{stroke:var(--soil2);fill:none;stroke-width:1.6;stroke-linecap:round}
+.s-stem{stroke:var(--stem);fill:none;stroke-width:5;stroke-linecap:round}
+.s-stemT{stroke:var(--stem);fill:none;stroke-width:2.5;stroke-linecap:round}
+.s-leaf{fill:var(--leaf);stroke:var(--stem);stroke-width:1.2}
+.s-leaf2{fill:var(--leaf2);stroke:var(--stem);stroke-width:1.2}
+.s-trunk{fill:var(--soil2)}
+.s-petal{fill:var(--petal);stroke:var(--ink);stroke-width:1}
+.s-sepal{fill:var(--leaf);stroke:var(--stem);stroke-width:1}
+.s-pollen{fill:var(--pollen)}
+.s-fruit{fill:var(--fruit);stroke:var(--ink);stroke-width:1}
+.s-seed{fill:var(--soil2)}
+.s-water{fill:var(--water);opacity:.55}
+.s-glass{fill:none;stroke:var(--glass);stroke-width:3;stroke-linejoin:round}
+.s-n{fill:var(--nPole)}
+.s-s{fill:var(--sPole)}
+.s-lbl{fill:#fff;font-size:22px;font-weight:700;font-family:inherit}
+.s-txt{fill:var(--ink);font-size:16px;font-family:inherit}
+.s-mk circle{fill:var(--surface);stroke:var(--muted);stroke-width:2}
+.s-mk text{fill:var(--muted);font-size:15px;font-weight:700;font-family:inherit}
+.s-mk line{stroke:var(--muted);stroke-width:1.5;stroke-dasharray:3 3}
+.s-mk.hl circle{fill:var(--warn);stroke:var(--warn)}
+.s-mk.hl text{fill:#fff}
+.s-mk.hl line{stroke:var(--warn);stroke-dasharray:none;stroke-width:2.2}
+.s-arrow{stroke:var(--warn);stroke-width:5;fill:none;stroke-linecap:round}
+.s-arrowH{fill:var(--warn)}
+
+/* 結果 */
+.result{text-align:center;padding-top:24px}
+.score{font-size:84px;line-height:1;font-weight:700;margin:10px 0 0}
+.score small{font-size:30px;color:var(--muted)}
+.msg{font-size:23px;margin:12px 0 22px}
+.weakList{display:grid;gap:8px;margin:0 0 24px;text-align:left}
+.weakList div{background:var(--surface);border:2px solid var(--line);border-radius:12px;padding:8px 12px;font-size:17px}
+.result .btns{display:grid;gap:12px;max-width:320px;margin:0 auto}
+
+/* 家長 */
+.pcard{background:var(--surface);border:2px solid var(--line);border-radius:18px;padding:14px 16px;margin-top:14px}
+.pcard h2{font-size:22px;display:flex;align-items:center;gap:8px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.kpis div{background:var(--bg);border-radius:12px;padding:8px;text-align:center}
+.kpis b{display:block;font-size:26px;line-height:1.2}
+.kpis small{font-size:13px;color:var(--muted)}
+.pcard h3{font-size:16px;color:var(--muted);margin:12px 0 6px;font-weight:400}
+.plist{margin:0;padding-left:1.2em;font-size:16px}
+.plist li{margin:3px 0}
+.plist b{color:var(--warn)}
+.plist .pk{color:var(--star)}
+.empty{font-size:15px;color:var(--muted)}
+
+/* 一年級提示：注音標在字右邊直排 */
+.zy{display:inline-flex;align-items:center;vertical-align:middle;margin-right:.08em}
+.zb{display:inline-flex;align-items:center;font-size:.42em;line-height:1.02;margin-left:.06em;font-weight:400;letter-spacing:0}
+.zs{display:flex;flex-direction:column;align-items:center}
+.zs i{font-style:normal}
+.zt{display:inline-block;min-width:.6em;margin-left:.04em}
+.g1note h1{font-size:34px;line-height:1.9}
+.g1sub{font-size:24px;line-height:2;margin:0;color:var(--muted)}
+.g1btns{display:grid;gap:14px;max-width:340px;margin:8px auto 0;width:100%}
+.g1btns .btn{font-size:26px;padding:14px 18px}
+/* 手機窄螢幕：頂列不換行 */
+.who,.parentBtn,.stars{white-space:nowrap}
+@media (max-width:440px){
+  .bar{gap:6px}
+  .who{font-size:16px;padding:3px 10px 3px 4px;gap:5px}
+  .who .face{font-size:22px}
+  .stars{font-size:16px}
+  .parentBtn{font-size:13px;padding:6px 9px}
+  .iconBtn{width:40px;height:40px;font-size:18px}
+}
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<section class="screen on" id="scrPick">
+  <div class="pickWrap">
+    <h1>今天誰要練習？</h1>
+    <div class="kids">
+      <button class="kid" type="button" data-kid="g1"><span class="face">🐣</span><b>一年級</b><small>點我開始</small></button>
+      <button class="kid" type="button" data-kid="g3"><span class="face">🦊</span><b>三年級</b><small>點我開始</small></button>
+    </div>
+    <p class="note">進度、星星和常錯題目會分開記錄，隨時可以換人。</p>
+  </div>
+</section>
+
+<section class="screen" id="scrG1Note">
+  <div class="pickWrap g1note">
+    <div style="font-size:72px;line-height:1">🐣🌱</div>
+    <h1 id="g1NoteTitle"></h1>
+    <p id="g1NoteSub" class="g1sub"></p>
+    <div class="g1btns">
+      <button class="btn main" type="button" id="g1GoBtn"></button>
+      <button class="btn" type="button" id="g1BackBtn"></button>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="scrHome">
+  <div class="bar">
+    <button class="who" type="button" id="switchKidBtn"><span class="face" id="whoFace"></span><span id="whoName"></span><span class="muted">換人</span></button>
+    <div class="stars">⭐ <span id="starCount">0</span></div>
+    <button class="parentBtn" type="button" id="parentBtn" aria-label="家長檢視，長按兩秒進入"><i></i><span>家長（長按）</span></button>
+    <button class="iconBtn themeBtn" type="button"></button>
+  </div>
+  <div class="homeHead">
+    <p id="bookLabel"></p>
+    <h1>自然練習</h1>
+  </div>
+  <div class="units" id="unitChips" role="group" aria-label="選單元"></div>
+  <div class="unitInfo" id="unitInfo"></div>
+  <div class="acts">
+    <button class="act" type="button" data-act="flash"><span class="ico">🃏</span><b>重點閃卡</b><small>看題目想答案，翻卡對答</small></button>
+    <button class="act" type="button" data-act="match"><span class="ico">🖼️</span><b>看圖配對</b><small>看圖片，選出正確的名稱</small></button>
+  </div>
+  <label class="onlyWeak"><input type="checkbox" id="onlyWeak"> 只練還不熟或答錯過的</label>
+
+  <details class="settings" id="voiceBox">
+    <summary>🔊 語音設定</summary>
+    <label for="voiceSel">聲音</label>
+    <select id="voiceSel"></select>
+    <label for="rate">速度</label>
+    <div class="rateRow"><input type="range" id="rate" min="0.5" max="1.3" step="0.1" value="0.9"><output id="rateOut">0.9×</output></div>
+    <button class="btn" type="button" id="voiceTestBtn" style="margin-top:12px">試聽</button>
+    <p class="note" id="voiceNote"></p>
+  </details>
+
+  <div class="foot">
+    <p id="srcNote"></p>
+    <p>重點內容依課程計畫用自己的話整理；圖片為自繪 SVG 與 emoji。</p>
+    <p>字型：全字庫正楷體，國家發展委員會提供，依政府資料開放授權條款第 1 版使用。</p>
+  </div>
+</section>
+
+<section class="screen" id="scrFlash">
+  <div class="top">
+    <button class="back" type="button" data-home>‹ 首頁</button>
+    <div class="prog"><i id="flashProg"></i></div>
+    <span class="num" id="flashNum"></span>
+    <button class="iconBtn themeBtn" type="button"></button>
+  </div>
+  <span class="tag" id="flashTag"></span>
+  <div class="card" id="card" role="button" tabindex="0" aria-label="點一下翻卡">
+    <span class="side" id="cardSide">題目</span>
+    <div class="q" id="cardQ"></div>
+    <div class="a" id="cardA"></div>
+    <div class="hint">想好答案後，點一下翻卡</div>
+  </div>
+  <div class="say"><button type="button" id="flashSayBtn">🔊 唸出來</button></div>
+  <div class="rate2" id="flashRate">
+    <button class="btn" type="button" id="weakBtn">還不熟 🤔</button>
+    <button class="btn ok" type="button" id="knowBtn">記住了 ✓</button>
+  </div>
+</section>
+
+<section class="screen" id="scrMatch">
+  <div class="top">
+    <button class="back" type="button" data-home>‹ 首頁</button>
+    <div class="prog"><i id="matchProg"></i></div>
+    <span class="num" id="matchNum"></span>
+    <button class="iconBtn themeBtn" type="button"></button>
+  </div>
+  <span class="tag" id="matchTag"></span>
+  <div class="picBox" id="matchPic"></div>
+  <p class="mq" id="matchQ"></p>
+  <div class="say"><button type="button" id="matchSayBtn">🔊 唸題目</button></div>
+  <div class="opts" id="matchOpts"></div>
+  <button class="peekBtn" type="button" id="matchPeekBtn">看答案</button>
+  <div class="feedback" id="matchFb" aria-live="polite"></div>
+  <div class="explain" id="matchExplain"></div>
+  <button class="btn main next" type="button" id="matchNextBtn">下一題</button>
+</section>
+
+<section class="screen" id="scrDone">
+  <div class="result">
+    <p class="muted" style="margin:0" id="doneLead"></p>
+    <p class="score" id="doneScore"></p>
+    <p class="msg" id="doneMsg"></p>
+    <div class="weakList" id="doneWeak"></div>
+    <div class="btns">
+      <button class="btn main" type="button" id="retryWeakBtn">不熟的再練一次</button>
+      <button class="btn" type="button" id="againBtn">再練一回</button>
+      <button class="btn" type="button" data-home>回首頁</button>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="scrParent">
+  <div class="top">
+    <button class="back" type="button" data-home>‹ 首頁</button>
+    <h1 style="font-size:24px;flex:1">家長檢視</h1>
+    <button class="iconBtn themeBtn" type="button"></button>
+  </div>
+  <label class="muted" for="semSel" style="font-size:15px">學期</label>
+  <select id="semSel" style="padding:8px 10px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface)"></select>
+  <div id="parentBody"></div>
+</section>
+
+</main>
+<script>
+(function(){
+  "use strict";
+  // =====================================================================
+  // 教材資料（依學期分開）。閃卡：[題目, 答案]；配對：{p:圖, q:題目, a:答案, o:[干擾選項], e:補充說明}
+  // 單元與活動依「115 學年度康軒自然三上」學校課程計畫；文字為自編整理
+  // =====================================================================
+  var DATA = {
+    "115-1": {
+      label: "115 學年度上學期",
+      book: "康軒自然三上（115 學年度）",
+      src: "單元與重點依 115 學年度康軒自然三上的學校課程計畫整理（非課本原文）。",
+      units: [
+        { n: 1, title: "多采多姿的植物",
+          cards: [
+            ["生物和非生物怎麼分？", "生物有生命，會長大、會繁殖後代，也會死亡；石頭、水這類非生物沒有生命。"],
+            ["植物和動物有什麼不一樣？", "動物大多會移動、要吃東西；植物大多不會移動，但一樣需要水、空氣和陽光，也會長大、繁殖。"],
+            ["大部分植物的身體可以分成哪幾個部位？", "根、莖、葉、花、果實、種子。"],
+            ["觀察葉子時，可以比較哪些特徵？", "大小、形狀、葉緣（葉子的邊）和葉脈（葉子上的紋路）。"],
+            ["什麼是「葉序」？", "葉子在莖上排列生長的方式，有對生、互生、輪生。"],
+            ["葉子為什麼要交錯著長？", "讓每一片葉子都能晒到更多陽光。"],
+            ["莖對植物有什麼幫助？", "撐住植物的身體，讓植物朝著陽光生長。"],
+            ["木本莖有什麼特色？", "粗壯堅硬，可以一直長高，例如榕樹、樟樹。"],
+            ["草本莖有什麼特色？", "比較細、比較軟，能撐住植物，會往四面八方長出枝條。"],
+            ["藤本莖有什麼特色？", "很柔軟，撐不起自己，要攀著其他東西往上爬，例如牽牛花。"],
+            ["根對植物有什麼幫助？", "抓住土壤、固定植物，還會吸收水分。"],
+            ["軸根長什麼樣子？", "有一條比較粗的主根，可以伸到土壤深處，例如莧菜、小白菜、菠菜。"],
+            ["鬚根長什麼樣子？", "很多細細的根，像鬍鬚一樣，長在土壤淺層，例如蔥和蒜。"],
+            ["怎麼證明植物的根會吸水？", "把根泡在水裡，用膠泥封住瓶口並在水位做記號，過一段時間水位會變低。"],
+            ["花的基本構造有哪些？", "花瓣、花萼、雄蕊、雌蕊。"],
+            ["花為什麼常常顏色鮮豔、有花蜜或香味？", "可以吸引動物來採食，幫助植物繁衍後代。"],
+            ["果實和種子有什麼關係？", "花授粉後慢慢長成果實，果實裡面有種子。"],
+            ["果實有什麼功用？", "保護種子，也幫忙把種子傳播出去，讓種子在適合的地方長成新植物。"],
+            ["植物和我們的生活有什麼關係？", "食、衣、住、行、育、樂都用得到植物；植物也是動物的食物和家，例如鳥在樹上築巢。"]
+          ],
+          match: [
+            { p: "plant:1", q: "標示 1 號 的部位是什麼？", a: "花", o: ["葉", "果實", "根"] },
+            { p: "plant:2", q: "標示 2 號 的部位是什麼？", a: "葉", o: ["花", "莖", "根"] },
+            { p: "plant:3", q: "標示 3 號 的部位是什麼？", a: "莖", o: ["根", "葉", "種子"] },
+            { p: "plant:4", q: "標示 4 號 的部位是什麼？", a: "根", o: ["莖", "葉", "花"] },
+            { p: "plant:5", q: "標示 5 號 的部位是什麼？", a: "果實", o: ["花", "種子", "葉"] },
+            { p: "plant:6", q: "標示 6 號（果實裡面）是什麼？", a: "種子", o: ["根", "果實", "花瓣"] },
+            { p: "flower:1", q: "標示 1 號 的花的構造是什麼？", a: "花瓣", o: ["花萼", "雄蕊", "雌蕊"] },
+            { p: "flower:2", q: "標示 2 號 的花的構造是什麼？", a: "花萼", o: ["花瓣", "雄蕊", "雌蕊"] },
+            { p: "flower:3", q: "標示 3 號 的花的構造是什麼？", a: "雄蕊", o: ["花瓣", "花萼", "雌蕊"] },
+            { p: "flower:4", q: "標示 4 號（正中間）的花的構造是什麼？", a: "雌蕊", o: ["花瓣", "花萼", "雄蕊"] },
+            { p: "leaf:opp", q: "這株植物的葉序是哪一種？", a: "對生", o: ["互生", "輪生"], e: "同一個位置左右各長一片葉子。" },
+            { p: "leaf:alt", q: "這株植物的葉序是哪一種？", a: "互生", o: ["對生", "輪生"], e: "葉子一片一片左右交錯著長。" },
+            { p: "leaf:whorl", q: "這株植物的葉序是哪一種？", a: "輪生", o: ["對生", "互生"], e: "同一個位置長出三片以上的葉子，圍成一圈。" },
+            { p: "root:tap", q: "這是哪一種根？", a: "軸根", o: ["鬚根"], e: "有一條粗粗的主根往下長。" },
+            { p: "root:fib", q: "這是哪一種根？", a: "鬚根", o: ["軸根"], e: "很多細根像鬍鬚一樣。" },
+            { p: "stem:wood", q: "這是哪一種莖？", a: "木本莖", o: ["草本莖", "藤本莖"] },
+            { p: "stem:herb", q: "這是哪一種莖？", a: "草本莖", o: ["木本莖", "藤本莖"] },
+            { p: "stem:vine", q: "這是哪一種莖？", a: "藤本莖", o: ["木本莖", "草本莖"] },
+            { p: "emo:🧅|蔥", q: "蔥的根屬於哪一種？", a: "鬚根", o: ["軸根"] },
+            { p: "emo:🥬|小白菜", q: "小白菜的根屬於哪一種？", a: "軸根", o: ["鬚根"] }
+          ]
+        },
+        { n: 2, title: "生活中的力",
+          cards: [
+            ["物體受到力的作用，可能會有哪些改變？", "形狀可能改變；運動情形也可能改變，例如變快、變慢、停下來或改變方向。"],
+            ["物體受力變形後，都能恢復原狀嗎？", "不一定。拉橡皮筋放開後會恢復，膠泥壓扁後就不會恢復。"],
+            ["力有哪三個要素？", "大小、方向、作用點。"],
+            ["怎麼用符號表示力？", "用箭頭：箭頭的起點是作用點，箭頭指的是方向，箭頭越長代表力越大。"],
+            ["磁鐵可以吸住哪些物品？", "鐵做的物品；木頭、紙、塑膠就吸不住。"],
+            ["磁鐵哪裡的磁力最強？", "兩端最強，叫做「磁極」；中間比較弱。"],
+            ["怎麼比較磁力的強弱？", "看磁鐵能吸住幾根迴紋針，吸得越多，磁力越強。"],
+            ["磁鐵的兩個磁極叫什麼？", "N 極和 S 極。"],
+            ["兩個磁鐵互相靠近會怎樣？", "同極互相推開（相斥），不同極互相吸引（相吸）。"],
+            ["生活中哪裡用到磁鐵？", "門擋、鉛筆盒的盒蓋、前端有磁鐵的螺絲起子、白板上的磁鐵；也可以隔著塑膠袋用磁鐵收集鐵粉。"],
+            ["生活中哪裡用到彈力？", "原子筆裡的彈簧讓筆心伸縮，橡皮筋可以綁住東西。"],
+            ["生活中哪裡用到風力？", "讓風車轉動、讓風箏飛上天空。"],
+            ["什麼是浮力？", "物體在水中受到向上的力。沉到水底的東西也有受到浮力。"],
+            ["怎樣讓會沉的膠泥浮起來？", "把膠泥捏成碗或小船這種容器的形狀；物體浮或沉和材質、形狀都有關。"],
+            ["水除了浮力，還能做什麼？", "推動物品、傳送動力，例如讓水車轉動。"]
+          ],
+          match: [
+            { p: "magnet:attract", q: "兩個磁鐵這樣靠近，會怎樣？", a: "互相吸引", o: ["互相推開", "沒有變化"], e: "N 極對 S 極，異極相吸。" },
+            { p: "magnet:repelN", q: "兩個磁鐵這樣靠近，會怎樣？", a: "互相推開", o: ["互相吸引", "沒有變化"], e: "N 極對 N 極，同極相斥。" },
+            { p: "magnet:repelS", q: "兩個磁鐵這樣靠近，會怎樣？", a: "互相推開", o: ["互相吸引", "沒有變化"], e: "S 極對 S 極，同極相斥。" },
+            { p: "bar:ends", q: "磁鐵標示 1 號 和 2 號 的兩端，叫做什麼？", a: "磁極", o: ["作用點", "浮力", "葉序"], e: "兩端的磁力最強。" },
+            { p: "bar:mid", q: "磁鐵的哪個位置磁力最弱？", a: "中間", o: ["兩端", "到處都一樣"] },
+            { p: "arrow:tail", q: "箭頭標示 1 號 的起點，代表力的什麼？", a: "作用點", o: ["方向", "大小"] },
+            { p: "arrow:head", q: "箭頭標示 2 號 指的方向，代表力的什麼？", a: "方向", o: ["作用點", "大小"] },
+            { p: "arrow:two", q: "哪一個箭頭代表的力比較大？", a: "上面比較長的", o: ["下面比較短的", "一樣大"] },
+            { p: "emo:🪁|風箏", q: "讓風箏飛上天的是什麼力？", a: "風力", o: ["彈力", "浮力", "磁力"] },
+            { p: "spring", q: "原子筆裡的彈簧讓筆心伸縮，用到什麼力？", a: "彈力", o: ["風力", "浮力", "磁力"] },
+            { p: "emo:🛟|游泳圈", q: "游泳圈讓人浮在水上，用到什麼力？", a: "浮力", o: ["彈力", "風力", "磁力"] },
+            { p: "emo:🧲|磁鐵", q: "門擋吸住門板，用到什麼力？", a: "磁力", o: ["彈力", "風力", "浮力"] },
+            { p: "wheel", q: "水流讓水車轉動，說明水可以怎樣？", a: "傳送動力", o: ["被磁鐵吸住", "變成空氣"] },
+            { p: "clay", q: "會沉的膠泥捏成哪種形狀比較容易浮起來？", a: "碗或小船的形狀", o: ["揉成圓球", "搓成長條"] },
+            { p: "emo:🔩|鐵釘", q: "磁鐵吸得住鐵釘嗎？", a: "吸得住", o: ["吸不住"] },
+            { p: "emo:🪵|木頭", q: "磁鐵吸得住木頭嗎？", a: "吸不住", o: ["吸得住"] }
+          ]
+        },
+        { n: 3, title: "奇妙的空氣",
+          cards: [
+            ["空氣看得到、摸得到嗎？", "看不到也摸不著，但空氣充滿在我們四周。"],
+            ["怎麼知道塑膠袋裡裝了空氣？", "袋子鼓鼓的；鬆開袋口擠壓會有風吹出來；在水裡擠壓會冒出泡泡。"],
+            ["海綿、粉筆放進水裡會冒泡，代表什麼？", "有縫隙的地方就有空氣，空氣無所不在。"],
+            ["杯底塞紙團、倒扣壓進水裡，紙團為什麼不會溼？", "因為杯子裡有空氣，空氣占有空間，水進不去。"],
+            ["空氣有固定的形狀嗎？", "沒有，裝在什麼容器裡就是什麼形狀，例如氣球可以捏成不同形狀。"],
+            ["哪些物品利用了空氣占有空間的特性？", "游泳圈、氣泡袋、充氣的餅乾包裝。"],
+            ["風是怎麼形成的？", "空氣流動就形成風。"],
+            ["怎麼看出風的大小？", "風車轉得越快、旗子和頭髮飄得越高，風就越大；空氣流動越快，風越大。"],
+            ["空氣可以被壓縮嗎？", "可以。堵住注射筒口往下壓，活塞壓得下去；放開後活塞會彈回接近原來的位置。"],
+            ["空氣槍玩具為什麼能把胡蘿蔔片射出去？", "壓縮筒裡的空氣，讓空氣快速流動推出胡蘿蔔片，表示空氣可以傳送動力。"],
+            ["空氣在生活中有哪些用途？", "讓生物呼吸、幫輪胎打氣、推動風帆和風箏、轉動風車、讓游泳圈浮起來。"],
+            ["空氣被汙染會有什麼影響？", "會生病、咳嗽、打噴嚏、過敏或氣喘，聞起來也不舒服。"],
+            ["怎麼減少空氣汙染？", "多搭捷運、公車等大眾運輸，短距離騎腳踏車，多種樹，用風力、太陽能等低汙染方式發電。"],
+            ["空氣品質指標是什麼？", "用數字和顏色分級，告訴我們空氣好不好；空氣差的時候要減少到戶外活動。"]
+          ],
+          match: [
+            { p: "emo:🎈|氣球捏成不同形狀", q: "這說明空氣有什麼特性？", a: "沒有固定形狀", o: ["可以被壓縮", "流動形成風", "占有空間"] },
+            { p: "syringe", q: "堵住注射筒口還能把活塞壓下去，說明空氣有什麼特性？", a: "可以被壓縮", o: ["沒有固定形狀", "流動形成風", "占有空間"] },
+            { p: "cup", q: "杯子倒扣壓進水裡，杯底紙團沒有溼，說明空氣有什麼特性？", a: "占有空間", o: ["可以被壓縮", "流動形成風", "沒有固定形狀"] },
+            { p: "emo:🌬️|吹動風車", q: "風車被吹得轉動，說明空氣有什麼特性？", a: "流動形成風", o: ["可以被壓縮", "占有空間", "沒有固定形狀"] },
+            { p: "emo:🛟|游泳圈充氣", q: "游泳圈充氣後變得鼓鼓的，是利用空氣的什麼特性？", a: "占有空間", o: ["流動形成風", "可以被壓縮", "會溶解"] },
+            { p: "emo:🫧|水裡冒泡泡", q: "把塑膠袋放進水裡擠壓會冒泡泡，表示袋子裡有什麼？", a: "空氣", o: ["水", "沙子"] },
+            { p: "emo:🚌|搭公車", q: "這個行為對空氣品質有什麼影響？", a: "可以減少汙染", o: ["會造成汙染"] },
+            { p: "emo:🚲|騎腳踏車", q: "這個行為對空氣品質有什麼影響？", a: "可以減少汙染", o: ["會造成汙染"] },
+            { p: "emo:🌳|多種樹", q: "這個行為對空氣品質有什麼影響？", a: "可以減少汙染", o: ["會造成汙染"] },
+            { p: "emo:🏭|工廠排黑煙", q: "這個情形對空氣品質有什麼影響？", a: "會造成汙染", o: ["可以減少汙染"] },
+            { p: "emo:🔥|露天燒垃圾", q: "這個行為對空氣品質有什麼影響？", a: "會造成汙染", o: ["可以減少汙染"] },
+            { p: "emo:☀️|太陽能發電", q: "這種發電方式對空氣品質有什麼影響？", a: "可以減少汙染", o: ["會造成汙染"] }
+          ]
+        },
+        { n: 4, title: "廚房裡的科學",
+          cards: [
+            ["怎麼用感官觀察調味品和粉末？", "用眼睛看顏色和形狀、用手摸、用鼻子聞；實驗的東西不能放進嘴巴嘗。"],
+            ["什麼是「溶解」？", "物質放進水裡後變得看不見，和水均勻的混合在一起。"],
+            ["砂糖溶解在水裡就消失了嗎？", "沒有消失，只是看不見；喝起來水會變甜。"],
+            ["哪些材料可以完全溶解在水中？", "砂糖、食鹽、小蘇打粉、檸檬酸可以；黑胡椒粒不能完全溶解，杯底會有沉澱。"],
+            ["食鹽和沙子混在一起，怎麼分開？", "加水讓食鹽溶解，再用過濾把沙子留下來。"],
+            ["食鹽可以無限的溶解在水裡嗎？", "不行，溶解的量是有限的；加到一定的量，就會出現溶不掉的顆粒。"],
+            ["水溫會影響食鹽溶解的量嗎？", "會。水溫越高，食鹽溶解的量越多。"],
+            ["攪拌越久，可以溶解越多食鹽嗎？", "不行。攪拌只會讓溶解變快，不會增加溶解的量。"],
+            ["水溶液可以分成哪三種？", "酸性、中性、鹼性。"],
+            ["可以用嘴巴嘗來判斷酸鹼嗎？", "不可以。不準確（嘗不出中性和鹼性的差別），又可能誤食危險的東西。"],
+            ["紫色高麗菜汁怎麼做？", "把紫色高麗菜切絲，用熱水泡一段時間，冷卻後過濾出汁液。"],
+            ["紫色高麗菜汁可以用來做什麼？", "判斷酸鹼：遇到醋、檸檬酸水、小蘇打水會變色；遇到食鹽水、砂糖水還是紫色。"],
+            ["生活中有哪些應用溶解的例子？", "煮湯加食鹽、紅茶加砂糖、洗碗時在水裡加小蘇打粉。"],
+            ["氣泡水是怎麼來的？", "二氧化碳溶解在水中，就成了氣泡水。"]
+          ],
+          match: [
+            { p: "cupSol:clear|砂糖", q: "砂糖加進水裡攪拌後會怎樣？", a: "完全溶解", o: ["不能完全溶解"] },
+            { p: "cupSol:clear|食鹽", q: "食鹽加進水裡攪拌後會怎樣？", a: "完全溶解", o: ["不能完全溶解"] },
+            { p: "cupSol:sed|黑胡椒粒", q: "黑胡椒粒加進水裡攪拌後，杯底還有顆粒，代表什麼？", a: "不能完全溶解", o: ["完全溶解"] },
+            { p: "cupSol:clear|小蘇打粉", q: "小蘇打粉加進水裡攪拌後會怎樣？", a: "完全溶解", o: ["不能完全溶解"] },
+            { p: "twoCups", q: "加入一樣多的食鹽，哪一杯溶解的量比較多？", a: "熱水那一杯", o: ["常溫水那一杯", "一樣多"], e: "水溫越高，食鹽溶解的量越多。" },
+            { p: "cabbage:acid|醋", q: "醋屬於哪一種水溶液？", a: "酸性", o: ["中性", "鹼性"] },
+            { p: "cabbage:acid|檸檬酸水", q: "檸檬酸水屬於哪一種水溶液？", a: "酸性", o: ["中性", "鹼性"] },
+            { p: "cabbage:base|小蘇打水", q: "小蘇打水屬於哪一種水溶液？", a: "鹼性", o: ["酸性", "中性"] },
+            { p: "cabbage:neutral|食鹽水", q: "滴入紫色高麗菜汁還是紫色，食鹽水屬於哪一種？", a: "中性", o: ["酸性", "鹼性"] },
+            { p: "cabbage:neutral|砂糖水", q: "滴入紫色高麗菜汁還是紫色，砂糖水屬於哪一種？", a: "中性", o: ["酸性", "鹼性"] },
+            { p: "filter", q: "食鹽和沙子混在一起，加水攪拌後要用什麼方法把沙子分出來？", a: "過濾", o: ["加熱", "用磁鐵吸"] },
+            { p: "emo:👃|用鼻子聞", q: "實驗時，哪一種觀察方法不可以用？", a: "用嘴巴嘗", o: ["用鼻子聞", "用眼睛看"] }
+          ]
+        }
+      ]
+    }
+  };
+  var APP_ID = "ziran-kh3";
+  var KIDS = { g1: { name: "一年級", face: "🐣" }, g3: { name: "三年級", face: "🦊" } };
+  var MATCH_ROUND = 10;
+
+  var $ = function(id){ return document.getElementById(id); };
+  function ls(k, v){ try{ if(v === undefined) return localStorage.getItem(k); if(v === null){ localStorage.removeItem(k); return; } localStorage.setItem(k, v); }catch(e){ return null; } }
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+  function shuffle(a){ for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
+  function show(id){ document.querySelectorAll(".screen").forEach(function(s){ s.classList.toggle("on", s.id === id); }); window.scrollTo(0,0); }
+
+  // 題目編號（進度以 id 記錄）
+  Object.keys(DATA).forEach(function(sk){
+    DATA[sk].units.forEach(function(U){
+      U.cardItems = U.cards.map(function(c, i){ return { id: "c" + U.n + "-" + i, unit: U.n, q: c[0], a: c[1] }; });
+      U.matchItems = U.match.map(function(m, i){ return { id: "m" + U.n + "-" + i, unit: U.n, p: m.p, q: m.q, a: m.a, o: m.o, e: m.e || "" }; });
+    });
+  });
+  var semKey = ls(APP_ID + ":sem") || Object.keys(DATA)[Object.keys(DATA).length - 1];
+  if(!DATA[semKey]) semKey = Object.keys(DATA)[0];
+  function SEM(){ return DATA[semKey]; }
+  function unitOf(n){ return SEM().units.filter(function(U){ return U.n === n; })[0]; }
+  function findItem(id){ var out = null; SEM().units.forEach(function(U){ U.cardItems.concat(U.matchItems).forEach(function(it){ if(it.id === id) out = it; }); }); return out; }
+
+  // ===== 進度 =====
+  var kid = null;
+  function progKey(sk, k){ return APP_ID + ":" + sk + ":" + k; }
+  function blankProg(){ return { stars: 0, rounds: 0, answered: 0, correct: 0, items: {} }; }
+  function loadProg(sk, k){ try{ var s = ls(progKey(sk, k)); if(s){ var o = JSON.parse(s); if(o && typeof o === "object") return Object.assign(blankProg(), o); } }catch(e){} return blankProg(); }
+  var prog = blankProg();
+  function saveProg(){ ls(progKey(semKey, kid), JSON.stringify(prog)); }
+  function stat(id){ if(!prog.items[id]) prog.items[id] = { r: 0, w: 0, peek: 0 }; return prog.items[id]; }
+  function record(id, ok, peeked){ var s = stat(id); prog.answered++; if(ok){ s.r++; prog.correct++; if(!peeked) prog.stars++; } else s.w++; saveProg(); paintStars(); }
+  function recordPeek(id){ stat(id).peek++; saveProg(); }
+  function isWeak(id){ var s = prog.items[id]; return !!s && s.w > 0 && s.w >= s.r; }
+  function paintStars(){ $("starCount").textContent = prog.stars; }
+
+  // ===== 淺色／深色 =====
+  var root = document.documentElement, mq = window.matchMedia("(prefers-color-scheme: dark)");
+  var savedTheme = ls("kz:theme"); if(savedTheme === "light" || savedTheme === "dark") root.dataset.theme = savedTheme;
+  function curTheme(){ return root.dataset.theme || (mq.matches ? "dark" : "light"); }
+  function paintThemeBtns(){ var dark = curTheme() === "dark"; document.querySelectorAll(".themeBtn").forEach(function(b){ b.textContent = dark ? "☀️" : "🌙"; b.setAttribute("aria-label", dark ? "切換成淺色" : "切換成深色"); b.title = b.getAttribute("aria-label"); }); }
+  document.querySelectorAll(".themeBtn").forEach(function(b){ b.addEventListener("click", function(){ var t = curTheme() === "dark" ? "light" : "dark"; root.dataset.theme = t; ls("kz:theme", t); paintThemeBtns(); }); });
+  if(mq.addEventListener) mq.addEventListener("change", paintThemeBtns);
+  paintThemeBtns();
+
+  // ===== 選孩子 =====
+  function enterKid(k){ kid = k; ls("kz:lastKid", k); prog = loadProg(semKey, kid); $("whoFace").textContent = KIDS[k].face; $("whoName").textContent = KIDS[k].name; paintStars(); renderHome(); show("scrHome"); }
+  // 一年級沒有自然課：先提示，再讓孩子決定要不要玩（進度一樣分開記錄）
+  function zyOne(c, z){
+    var neutral = z.charAt(0) === "˙", body = neutral ? z.slice(1) : z, tone = "";
+    if(/[ˊˇˋ]$/.test(body)){ tone = body.slice(-1); body = body.slice(0, -1); }
+    var col = (neutral ? "<i>˙</i>" : "") + Array.from(body).map(function(x){ return "<i>" + x + "</i>"; }).join("");
+    return '<span class="zy"><span class="zc">' + esc(c) + '</span><span class="zb" aria-hidden="true"><span class="zs">' + col + '</span><span class="zt">' + tone + '</span></span></span>';
+  }
+  function rb(t, z){ var cs = Array.from(t), zs = z.split(" "); return cs.map(function(c, i){ var k = zs[i]; return (!k || k === "-") ? esc(c) : zyOne(c, k); }).join(""); }
+  $("g1NoteTitle").innerHTML = rb("這是三年級的自然課", "ㄓㄜˋ ㄕˋ ㄙㄢ ㄋㄧㄢˊ ㄐㄧˊ ˙ㄉㄜ ㄗˋ ㄖㄢˊ ㄎㄜˋ");
+  $("g1NoteSub").innerHTML = rb("可以請家人陪你一起玩。", "ㄎㄜˇ ㄧˇ ㄑㄧㄥˇ ㄐㄧㄚ ㄖㄣˊ ㄆㄟˊ ㄋㄧˇ ㄧ ㄑㄧˇ ㄨㄢˊ -");
+  $("g1GoBtn").innerHTML = rb("我還是要玩", "ㄨㄛˇ ㄏㄞˊ ㄕˋ ㄧㄠˋ ㄨㄢˊ");
+  $("g1BackBtn").innerHTML = rb("換人", "ㄏㄨㄢˋ ㄖㄣˊ");
+  $("g1GoBtn").addEventListener("click", function(){ enterKid("g1"); });
+  $("g1BackBtn").addEventListener("click", function(){ show("scrPick"); });
+  document.querySelectorAll("[data-kid]").forEach(function(b){ b.addEventListener("click", function(){ if(b.dataset.kid === "g1") show("scrG1Note"); else enterKid(b.dataset.kid); }); });
+  $("switchKidBtn").addEventListener("click", function(){ stopSpeech(); show("scrPick"); });
+  var lastKid = ls("kz:lastKid"); if(lastKid && KIDS[lastKid]){ var lb = document.querySelector('[data-kid="' + lastKid + '"] small'); if(lb) lb.textContent = "上次練習的是我"; }
+
+  // ===== 首頁 =====
+  var unitSel = ls(APP_ID + ":unit") || "all";
+  function unitsSelected(){ return unitSel === "all" ? SEM().units : SEM().units.filter(function(U){ return String(U.n) === unitSel; }); }
+  function renderHome(){
+    var s = SEM(); $("bookLabel").textContent = s.book; $("srcNote").textContent = s.src;
+    if(unitSel !== "all" && !unitOf(+unitSel)) unitSel = "all";
+    var box = $("unitChips"); box.innerHTML = "";
+    [{ v: "all", t: "全部單元" }].concat(s.units.map(function(U){ return { v: String(U.n), t: "第" + "一二三四五六"[U.n - 1] + "單元" }; })).forEach(function(o){
+      var b = document.createElement("button"); b.type = "button"; b.className = "chip"; b.textContent = o.t;
+      b.setAttribute("aria-pressed", o.v === unitSel ? "true" : "false");
+      b.addEventListener("click", function(){ unitSel = o.v; ls(APP_ID + ":unit", o.v); renderHome(); });
+      box.appendChild(b);
+    });
+    var us = unitsSelected(), nc = 0, nm = 0; us.forEach(function(U){ nc += U.cardItems.length; nm += U.matchItems.length; });
+    $("unitInfo").textContent = (unitSel === "all" ? "" : "〈" + us[0].title + "〉") + "閃卡 " + nc + " 張、配對 " + nm + " 題";
+  }
+  document.querySelectorAll("[data-home]").forEach(function(b){ b.addEventListener("click", function(){ stopSpeech(); renderHome(); show("scrHome"); }); });
+  document.querySelectorAll("[data-act]").forEach(function(b){ b.addEventListener("click", function(){ startActivity(b.dataset.act); }); });
+
+  // ===== 家長門檻 =====
+  var holdTimer = null, pb = $("parentBtn");
+  function holdStart(e){ e.preventDefault(); pb.classList.add("holding"); holdTimer = setTimeout(function(){ holdEnd(); renderParent(); show("scrParent"); }, 2000); }
+  function holdEnd(){ pb.classList.remove("holding"); if(holdTimer){ clearTimeout(holdTimer); holdTimer = null; } }
+  pb.addEventListener("pointerdown", holdStart);
+  ["pointerup", "pointerleave", "pointercancel"].forEach(function(ev){ pb.addEventListener(ev, holdEnd); });
+  pb.addEventListener("contextmenu", function(e){ e.preventDefault(); });
+
+  // ===== 活動 =====
+  var act = null, queue = [], pos = 0, right = 0, weakOut = [], answered = false, peeked = false;
+  function pool(kind){ var out = []; unitsSelected().forEach(function(U){ out = out.concat(kind === "flash" ? U.cardItems : U.matchItems); }); if($("onlyWeak").checked){ var w = out.filter(function(it){ return isWeak(it.id); }); return w; } return out; }
+  function startActivity(a){
+    act = a; stopSpeech();
+    var items = pool(a);
+    if(!items.length){ alert($("onlyWeak").checked ? "目前沒有還不熟或答錯的題目，太棒了！" : "這個範圍沒有題目。"); return; }
+    items = shuffle(items.slice());
+    if(a === "match") items = items.slice(0, MATCH_ROUND);
+    startRound(items);
+  }
+  function startRound(q){ queue = q; pos = 0; right = 0; weakOut = []; if(act === "flash"){ show("scrFlash"); renderFlash(); } else { show("scrMatch"); renderMatch(); } }
+  function setProg(barId, numId){ $(barId).style.width = (pos / queue.length * 100) + "%"; $(numId).textContent = (pos + 1) + " / " + queue.length; }
+  function unitTag(n){ var U = unitOf(n); return "第" + "一二三四五六"[n - 1] + "單元　" + U.title; }
+
+  // --- 閃卡 ---
+  function renderFlash(){
+    var it = queue[pos];
+    setProg("flashProg", "flashNum");
+    $("flashTag").textContent = unitTag(it.unit);
+    var c = $("card"); c.classList.remove("flipped");
+    $("cardSide").textContent = "題目"; $("cardQ").textContent = it.q; $("cardA").textContent = it.a;
+    $("flashRate").classList.remove("on");
+  }
+  function flipCard(){
+    var c = $("card"); if(c.classList.contains("flipped")) return;
+    c.classList.add("flipped"); $("cardSide").textContent = "答案";
+    c.classList.remove("flipAnim"); void c.offsetWidth; c.classList.add("flipAnim");
+    $("flashRate").classList.add("on");
+  }
+  $("card").addEventListener("click", flipCard);
+  $("card").addEventListener("keydown", function(e){ if(e.key === "Enter" || e.key === " "){ e.preventDefault(); flipCard(); } });
+  $("knowBtn").addEventListener("click", function(){ record(queue[pos].id, true, false); right++; goNext(); });
+  $("weakBtn").addEventListener("click", function(){ record(queue[pos].id, false, false); weakOut.push(queue[pos]); goNext(); });
+  $("flashSayBtn").addEventListener("click", function(){ var it = queue[pos]; speakText($("card").classList.contains("flipped") ? it.q + "。" + it.a : it.q); });
+
+  // --- 看圖配對 ---
+  function renderMatch(){
+    var it = queue[pos]; answered = false; peeked = false;
+    setProg("matchProg", "matchNum");
+    $("matchTag").textContent = unitTag(it.unit);
+    $("matchPic").innerHTML = picHTML(it.p);
+    $("matchQ").textContent = it.q;
+    var box = $("matchOpts"); box.innerHTML = "";
+    shuffle([it.a].concat(it.o)).forEach(function(o){
+      var b = document.createElement("button"); b.type = "button"; b.className = "opt"; b.textContent = o;
+      b.addEventListener("click", function(){ answerMatch(b, o); }); box.appendChild(b);
+    });
+    $("matchFb").textContent = ""; $("matchExplain").classList.remove("on"); $("matchExplain").textContent = "";
+    $("matchNextBtn").classList.remove("on"); $("matchPeekBtn").style.display = "";
+  }
+  function answerMatch(btn, o){
+    if(answered) return; answered = true;
+    var it = queue[pos], ok = o === it.a;
+    document.querySelectorAll("#matchOpts .opt").forEach(function(b){ if(b.textContent === it.a) b.classList.add("right"); else if(b === btn) b.classList.add("wrong"); b.disabled = true; });
+    record(it.id, ok, peeked);
+    if(ok){ right++; $("matchFb").textContent = peeked ? "答對了（有看答案）" : "答對了！⭐"; } else { weakOut.push(it); $("matchFb").textContent = "正確答案是「" + it.a + "」"; }
+    if(it.e){ $("matchExplain").textContent = it.e; $("matchExplain").classList.add("on"); }
+    $("matchPeekBtn").style.display = "none"; $("matchNextBtn").classList.add("on"); $("matchNextBtn").focus();
+  }
+  $("matchPeekBtn").addEventListener("click", function(){
+    var it = queue[pos]; peeked = true; recordPeek(it.id);
+    document.querySelectorAll("#matchOpts .opt").forEach(function(b){ if(b.textContent === it.a) b.classList.add("right"); });
+    $("matchFb").textContent = "答案是「" + it.a + "」，點它繼續"; $("matchPeekBtn").style.display = "none";
+  });
+  $("matchNextBtn").addEventListener("click", goNext);
+  $("matchSayBtn").addEventListener("click", function(){ speakText(queue[pos].q); });
+
+  function goNext(){ pos++; if(pos >= queue.length) finishRound(); else if(act === "flash") renderFlash(); else renderMatch(); }
+  function finishRound(){
+    stopSpeech(); prog.rounds++; saveProg();
+    $("doneLead").textContent = act === "flash" ? "這一回記住了" : "這一回答對";
+    $("doneScore").innerHTML = right + '<small> / ' + queue.length + '</small>';
+    var r = right / queue.length;
+    $("doneMsg").textContent = r === 1 ? "全部都會了！太厲害了 🎉" : r >= .8 ? "很棒，再加油一點點！" : r >= .5 ? "不錯喔，不熟的再練練。" : "多練幾次就會越來越熟！";
+    $("doneWeak").innerHTML = weakOut.map(function(it){ return "<div>" + esc(it.q) + "<br><span class='muted'>→ " + esc(it.a) + "</span></div>"; }).join("");
+    $("retryWeakBtn").style.display = weakOut.length ? "" : "none";
+    show("scrDone");
+  }
+  $("retryWeakBtn").addEventListener("click", function(){ startRound(shuffle(weakOut.slice())); });
+  $("againBtn").addEventListener("click", function(){ startActivity(act); });
+
+  // ===== 家長檢視 =====
+  var semSel = $("semSel");
+  Object.keys(DATA).forEach(function(k){ var o = document.createElement("option"); o.value = k; o.textContent = DATA[k].label; semSel.appendChild(o); });
+  semSel.value = semKey;
+  semSel.addEventListener("change", function(){ semKey = semSel.value; ls(APP_ID + ":sem", semKey); prog = loadProg(semKey, kid); paintStars(); unitSel = "all"; renderParent(); });
+  function itemLabel(id){ var it = findItem(id); if(!it) return id; var pic = it.p && it.p.indexOf("emo:") === 0 ? it.p.split("|")[1] + "：" : ""; return pic + it.q + "（" + it.a + "）"; }
+  function renderParent(){
+    var body = $("parentBody"); body.innerHTML = "";
+    Object.keys(KIDS).forEach(function(k){
+      var p = loadProg(semKey, k), K = KIDS[k];
+      var rate = p.answered ? Math.round(p.correct / p.answered * 100) + "%" : "—";
+      var arr = Object.keys(p.items).map(function(id){ return { id: id, s: p.items[id] }; });
+      var weak = arr.filter(function(x){ return x.s.w > 0; }).sort(function(a, b){ return b.s.w - a.s.w; }).slice(0, 10);
+      var peek = arr.filter(function(x){ return x.s.peek > 0; }).sort(function(a, b){ return b.s.peek - a.s.peek; }).slice(0, 10);
+      var h = '<h2><span>' + K.face + '</span>' + K.name + '</h2>';
+      h += '<div class="kpis"><div><b>' + p.rounds + '</b><small>練習次數</small></div><div><b>' + p.answered + '</b><small>作答題數</small></div><div><b>' + rate + '</b><small>答對率</small></div></div>';
+      h += '<h3>常錯或還不熟的題目（次數）</h3>' + (weak.length ? '<ol class="plist">' + weak.map(function(x){ return '<li>' + esc(itemLabel(x.id)) + ' <b>×' + x.s.w + '</b></li>'; }).join("") + '</ol>' : '<p class="empty">目前沒有</p>');
+      h += '<h3>看過答案（次數）</h3>' + (peek.length ? '<ol class="plist">' + peek.map(function(x){ return '<li>' + esc(itemLabel(x.id)) + ' <span class="pk">×' + x.s.peek + '</span></li>'; }).join("") + '</ol>' : '<p class="empty">沒有看過答案</p>');
+      h += '<div style="margin-top:12px"><button class="btn warn" type="button" data-reset="' + k + '">重設' + K.name + '的進度</button></div>';
+      var card = document.createElement("div"); card.className = "pcard"; card.innerHTML = h; body.appendChild(card);
+    });
+    body.querySelectorAll("[data-reset]").forEach(function(b){
+      b.addEventListener("click", function(){
+        var k = b.dataset.reset;
+        if(!window.confirm("確定要清除" + KIDS[k].name + "在「" + SEM().label + "」的所有進度和星星嗎？")) return;
+        ls(progKey(semKey, k), null); if(k === kid){ prog = blankProg(); paintStars(); } renderParent();
+      });
+    });
+  }
+
+  // ===== 語音 =====
+  var synth = window.speechSynthesis || null, voiceList = [];
+  var ENH = /enhanced|premium|加強|增強|進階|高品質|neural|natural/i;
+  function isTW(v){ return /zh[-_]TW|cmn[-_]Hant[-_]TW/i.test(v.lang); }
+  function scoreVoice(v){ return (isTW(v) ? 100 : 0) + (ENH.test(v.name) ? 50 : 0) + (v.localService ? 5 : 0); }
+  function loadVoices(){
+    if(!synth) return;
+    voiceList = synth.getVoices().filter(function(v){ return /^(zh|cmn)/i.test(v.lang); }).sort(function(a, b){ return scoreVoice(b) - scoreVoice(a); });
+    var sel = $("voiceSel"), want = ls("kz:voice") || ""; sel.innerHTML = "";
+    var o = document.createElement("option"); o.value = ""; o.textContent = "自動（優先台灣加強版）"; sel.appendChild(o);
+    voiceList.forEach(function(v){ var op = document.createElement("option"); op.value = v.voiceURI; op.textContent = v.name + "（" + v.lang + "）"; sel.appendChild(op); });
+    sel.value = voiceList.some(function(v){ return v.voiceURI === want; }) ? want : "";
+    var best = voiceList[0];
+    $("voiceNote").textContent = !voiceList.length ? "這台裝置沒有中文語音，可到系統設定下載「中文（台灣）」語音。" : (isTW(best) && ENH.test(best.name) ? "" : "沒有找到台灣加強版語音；iPad 可到「設定 → 輔助使用 → 朗讀內容 → 聲音 → 中文（台灣）」下載加強版。");
+  }
+  function pickVoice(){ var uri = $("voiceSel").value; if(uri){ var v = voiceList.filter(function(x){ return x.voiceURI === uri; })[0]; if(v) return v; } return voiceList[0] || null; }
+  // 唸題目時把符號換成好唸的字，避免語音念錯
+  function speakable(t){ return t.replace(/①/g, "一號").replace(/②/g, "二號").replace(/③/g, "三號").replace(/④/g, "四號").replace(/⑤/g, "五號").replace(/⑥/g, "六號").replace(/\bN\s*極/g, "N極").replace(/[（）()]/g, "，"); }
+  function speakText(text){ if(!synth || !text) return; synth.cancel(); var u = new SpeechSynthesisUtterance(speakable(text)), v = pickVoice(); u.lang = v ? v.lang : "zh-TW"; if(v) u.voice = v; u.rate = parseFloat($("rate").value) || 0.9; synth.speak(u); }
+  function stopSpeech(){ if(synth) synth.cancel(); }
+  if(synth){
+    loadVoices();
+    if(typeof synth.addEventListener === "function") synth.addEventListener("voiceschanged", loadVoices); else synth.onvoiceschanged = loadVoices;
+    var r0 = ls("kz:rate"); if(r0) $("rate").value = r0;
+    $("rateOut").textContent = parseFloat($("rate").value).toFixed(1) + "×";
+    $("rate").addEventListener("input", function(){ $("rateOut").textContent = parseFloat(this.value).toFixed(1) + "×"; ls("kz:rate", this.value); });
+    $("voiceSel").addEventListener("change", function(){ ls("kz:voice", this.value); });
+    $("voiceTestBtn").addEventListener("click", function(){ speakText("植物的身體可以分成根、莖、葉、花、果實和種子。"); });
+  }else{
+    $("voiceBox").style.display = "none"; document.querySelectorAll(".say").forEach(function(s){ s.style.display = "none"; });
+  }
+
+  // =====================================================================
+  // 自繪圖片（SVG 顏色全用 CSS 變數，深色模式自動切換）
+  // =====================================================================
+  function mk(num, x, y, tx, ty, hl){
+    return '<g class="s-mk' + (hl ? ' hl' : '') + '"><line x1="' + x + '" y1="' + y + '" x2="' + tx + '" y2="' + ty + '"/><circle cx="' + x + '" cy="' + y + '" r="14"/><text x="' + x + '" y="' + (y + 5.5) + '" text-anchor="middle">' + num + '</text></g>';
+  }
+  function svg(vb, body, label){ return '<svg viewBox="' + vb + '" role="img" aria-label="' + esc(label || "示意圖") + '" xmlns="http://www.w3.org/2000/svg">' + body + '</svg>'; }
+  function leaf(cx, cy, rx, ry, rot, cls){ return '<ellipse class="' + (cls || "s-leaf") + '" cx="' + cx + '" cy="' + cy + '" rx="' + rx + '" ry="' + ry + '" transform="rotate(' + rot + ' ' + cx + ' ' + cy + ')"/>'; }
+  var PICS = {
+    plant: function(h){
+      var b = '<rect class="s-soil" x="0" y="190" width="300" height="80"/><line class="s-ground" x1="0" y1="190" x2="300" y2="190"/>';
+      b += '<path class="s-root" d="M150 190 L150 245 M150 205 L128 230 M150 210 L172 236 M150 225 L136 250 M150 228 L166 252"/>';
+      b += '<path class="s-stem" d="M150 190 L150 70"/><path class="s-stemT" d="M150 130 Q185 120 205 140"/>';
+      b += leaf(120, 150, 26, 10, -25) + leaf(180, 160, 26, 10, 25, "s-leaf2") + leaf(122, 105, 22, 9, -30, "s-leaf2") + leaf(176, 98, 20, 8, 25);
+      for(var i = 0; i < 6; i++){ var a = i * 60 * Math.PI / 180; b += '<circle class="s-petal" cx="' + (150 + Math.cos(a) * 15).toFixed(1) + '" cy="' + (52 + Math.sin(a) * 15).toFixed(1) + '" r="11"/>'; }
+      b += '<circle class="s-pollen" cx="150" cy="52" r="8"/>';
+      b += '<circle class="s-fruit" cx="208" cy="158" r="16"/>';
+      b += '<circle class="s-fruit" cx="258" cy="210" r="18" opacity=".95"/><ellipse cx="258" cy="210" rx="12" ry="12" fill="#FFF3D6"/><ellipse class="s-seed" cx="253" cy="206" rx="3" ry="4.5"/><ellipse class="s-seed" cx="263" cy="208" rx="3" ry="4.5"/><ellipse class="s-seed" cx="258" cy="216" rx="3" ry="4.5"/>';
+      b += '<text class="s-txt" x="258" y="244" text-anchor="middle" font-size="12">切開的果實</text>';
+      var M = [[1, 70, 40, 138, 50], [2, 60, 120, 104, 146], [3, 230, 85, 152, 92], [4, 70, 240, 140, 232], [5, 250, 135, 222, 152], [6, 284, 180, 262, 206]];
+      M.forEach(function(m){ b += mk(m[0], m[1], m[2], m[3], m[4], m[0] === h); });
+      return svg("0 0 300 260", b, "植物身體示意圖");
+    },
+    flower: function(h){
+      var b = '<path class="s-stem" d="M150 250 L150 170"/>';
+      b += '<path class="s-sepal" d="M150 172 Q118 168 104 140 Q132 150 150 162 Q168 150 196 140 Q182 168 150 172Z"/>';
+      b += '<path class="s-petal" d="M150 160 Q96 150 82 82 Q120 100 150 150Z"/><path class="s-petal" d="M150 160 Q204 150 218 82 Q180 100 150 150Z"/><path class="s-petal" d="M150 156 Q122 110 134 62 Q150 92 150 150Z" opacity=".9"/><path class="s-petal" d="M150 156 Q178 110 166 62 Q150 92 150 150Z" opacity=".9"/>';
+      b += '<path class="s-thin" d="M150 150 L124 88 M150 150 L136 80 M150 150 L164 80 M150 150 L176 88"/>';
+      b += '<circle class="s-pollen" cx="124" cy="86" r="5"/><circle class="s-pollen" cx="136" cy="78" r="5"/><circle class="s-pollen" cx="164" cy="78" r="5"/><circle class="s-pollen" cx="176" cy="86" r="5"/>';
+      b += '<path d="M150 152 L150 72" stroke="var(--stem)" stroke-width="5" stroke-linecap="round"/><circle cx="150" cy="68" r="7" fill="var(--stem)"/>';
+      var M = [[1, 52, 96, 92, 100], [2, 62, 178, 112, 156], [3, 240, 60, 178, 84], [4, 150, 22, 150, 60]];
+      M.forEach(function(m){ b += mk(m[0], m[1], m[2], m[3], m[4], m[0] === h); });
+      return svg("0 0 300 260", b, "花的構造示意圖");
+    },
+    leaf: function(kind){
+      var b = '<path class="s-stem" d="M120 230 L120 30"/>';
+      if(kind === "opp"){ [60, 115, 170].forEach(function(y){ b += leaf(92, y, 26, 10, -20) + leaf(148, y, 26, 10, 20); }); }
+      else if(kind === "alt"){ [50, 92, 134, 176].forEach(function(y, i){ b += i % 2 ? leaf(148, y, 26, 10, 20) : leaf(92, y, 26, 10, -20); }); }
+      else { [70, 160].forEach(function(y){ b += leaf(92, y, 26, 10, -15) + leaf(148, y, 26, 10, 15) + leaf(120, y + 6, 10, 22, 0, "s-leaf2"); }); }
+      return svg("0 0 240 250", b, "葉子排列示意圖");
+    },
+    root: function(kind){
+      var b = '<rect class="s-soil" x="0" y="70" width="240" height="160"/><line class="s-ground" x1="0" y1="70" x2="240" y2="70"/><path class="s-stem" d="M120 70 L120 20"/>' + leaf(100, 34, 18, 7, -25) + leaf(140, 30, 18, 7, 25);
+      if(kind === "tap") b += '<path class="s-root" d="M120 70 Q122 140 118 215" stroke-width="7"/><path class="s-root2" d="M120 100 L96 116 M121 120 L146 134 M120 145 L98 160 M119 170 L140 184 M119 192 L104 204"/>';
+      else { for(var i = 0; i < 11; i++){ var dx = (i - 5) * 13; b += '<path class="s-root2" d="M120 72 Q' + (120 + dx * .6) + ' 110 ' + (120 + dx) + ' ' + (150 + (i % 3) * 10) + '"/>'; } }
+      return svg("0 0 240 230", b, "根的示意圖");
+    },
+    stem: function(kind){
+      var b = '<line class="s-ground" x1="10" y1="220" x2="230" y2="220"/>';
+      if(kind === "wood") b += '<path class="s-trunk" d="M108 220 L112 120 L128 120 L132 220Z"/><circle class="s-leaf" cx="120" cy="90" r="52"/><circle class="s-leaf2" cx="90" cy="105" r="30"/><circle class="s-leaf2" cx="152" cy="100" r="32"/>';
+      else if(kind === "herb") b += '<path class="s-stemT" d="M120 220 L120 120 M120 175 Q100 160 92 140 M120 160 Q142 146 150 126"/>' + leaf(108, 150, 14, 6, -30) + leaf(134, 140, 14, 6, 30) + leaf(112, 120, 12, 5, -20, "s-leaf2") + leaf(90, 136, 10, 5, -40, "s-leaf2") + leaf(150, 122, 10, 5, 40, "s-leaf2") + '<circle class="s-petal" cx="120" cy="112" r="8"/>';
+      else { b += '<rect x="116" y="30" width="8" height="190" fill="var(--glass)"/>'; var d = "M120 220"; for(var y = 210; y > 40; y -= 20){ d += " Q" + ((y / 20) % 2 ? 144 : 96) + " " + (y - 10) + " 120 " + (y - 20); } b += '<path class="s-stemT" d="' + d + '"/>'; [190, 150, 110, 70].forEach(function(y, i){ b += leaf(i % 2 ? 150 : 90, y, 13, 6, i % 2 ? 25 : -25); }); b += '<circle class="s-petal" cx="132" cy="46" r="9"/>'; }
+      return svg("0 0 240 230", b, "莖的示意圖");
+    },
+    magnet: function(kind){
+      function bar(x, left, right){ return '<rect class="' + (left === "N" ? "s-n" : "s-s") + '" x="' + x + '" y="40" width="50" height="40" rx="4"/><rect class="' + (right === "N" ? "s-n" : "s-s") + '" x="' + (x + 50) + '" y="40" width="50" height="40" rx="4"/><text class="s-lbl" x="' + (x + 25) + '" y="68" text-anchor="middle">' + left + '</text><text class="s-lbl" x="' + (x + 75) + '" y="68" text-anchor="middle">' + right + '</text>'; }
+      var b = kind === "attract" ? bar(14, "S", "N") + bar(146, "S", "N") : kind === "repelN" ? bar(14, "S", "N") + bar(146, "N", "S") : bar(14, "N", "S") + bar(146, "S", "N");
+      return svg("0 0 260 110", b, "兩個磁鐵靠近");
+    },
+    bar: function(kind){
+      var b = '<rect class="s-n" x="30" y="50" width="100" height="44" rx="4"/><rect class="s-s" x="130" y="50" width="100" height="44" rx="4"/><text class="s-lbl" x="60" y="80" text-anchor="middle">N</text><text class="s-lbl" x="200" y="80" text-anchor="middle">S</text>';
+      if(kind === "ends"){ b += mk(1, 30, 24, 34, 50, true) + mk(2, 230, 24, 226, 50, true); }
+      else { b += mk(1, 130, 128, 130, 94, false); b += '<text class="s-txt" x="130" y="160" text-anchor="middle" font-size="13">比較：兩端和中間</text>'; }
+      return svg("0 0 260 170", b, "長條磁鐵");
+    },
+    arrow: function(kind){
+      var b = '';
+      if(kind === "two"){ b += '<circle cx="40" cy="45" r="18" fill="var(--soil)"/><line class="s-arrow" x1="58" y1="45" x2="220" y2="45"/><path class="s-arrowH" d="M232 45 L214 34 L214 56Z"/><circle cx="40" cy="115" r="18" fill="var(--soil)"/><line class="s-arrow" x1="58" y1="115" x2="120" y2="115"/><path class="s-arrowH" d="M132 115 L114 104 L114 126Z"/>'; return svg("0 0 260 150", b, "兩個力的箭頭"); }
+      b += '<circle cx="70" cy="80" r="34" fill="var(--soil)"/><line class="s-arrow" x1="104" y1="80" x2="214" y2="80"/><path class="s-arrowH" d="M228 80 L208 67 L208 93Z"/>';
+      b += mk(1, 104, 30, 104, 76, kind === "tail") + mk(2, 228, 30, 226, 74, kind === "head");
+      return svg("0 0 260 130", b, "力的箭頭");
+    },
+    spring: function(){ var d = "M30 60"; for(var i = 0; i < 10; i++) d += " L" + (40 + i * 18) + " " + (i % 2 ? 80 : 40); d += " L230 60"; return svg("0 0 260 120", '<path class="s-ink" d="' + d + '"/><text class="s-txt" x="130" y="110" text-anchor="middle">彈簧</text>', "彈簧"); },
+    wheel: function(){
+      var b = '<path class="s-water" d="M0 150 Q60 140 120 150 T260 150 L260 200 L0 200Z"/><circle class="s-ink" cx="130" cy="100" r="60"/><circle cx="130" cy="100" r="8" fill="var(--ink)"/>';
+      for(var i = 0; i < 8; i++){ var a = i * 45 * Math.PI / 180; b += '<line class="s-ink" x1="130" y1="100" x2="' + (130 + Math.cos(a) * 60).toFixed(1) + '" y2="' + (100 + Math.sin(a) * 60).toFixed(1) + '"/><rect x="' + (130 + Math.cos(a) * 60 - 8).toFixed(1) + '" y="' + (100 + Math.sin(a) * 60 - 8).toFixed(1) + '" width="16" height="16" fill="var(--soil)" transform="rotate(' + (i * 45) + ' ' + (130 + Math.cos(a) * 60).toFixed(1) + ' ' + (100 + Math.sin(a) * 60).toFixed(1) + ')"/>'; }
+      b += '<path class="s-ink" d="M10 120 Q40 112 70 120" stroke="var(--water)"/><path class="s-arrowH" d="M78 121 L66 113 L66 128Z" fill="var(--water)"/>';
+      return svg("0 0 260 200", b, "水車");
+    },
+    clay: function(){ var b = '<path class="s-water" d="M0 70 L260 70 L260 180 L0 180Z"/><line class="s-ground" x1="0" y1="70" x2="260" y2="70" style="stroke:var(--water)"/><circle cx="70" cy="160" r="16" fill="var(--soil)"/><text class="s-txt" x="70" y="132" text-anchor="middle" font-size="13">揉成球</text><path d="M160 66 Q190 92 220 66Z" fill="var(--soil)"/><text class="s-txt" x="190" y="50" text-anchor="middle" font-size="13">？</text>'; return svg("0 0 260 190", b, "膠泥在水中"); },
+    syringe: function(){ var b = '<rect class="s-glass" x="40" y="50" width="160" height="50" rx="4"/><rect x="130" y="54" width="10" height="42" fill="var(--ink)"/><rect x="140" y="70" width="90" height="10" fill="var(--ink)"/><rect x="226" y="54" width="10" height="42" fill="var(--ink)"/><rect x="18" y="64" width="22" height="22" fill="var(--warn)" rx="3"/><text class="s-txt" x="85" y="82" text-anchor="middle" font-size="13">空氣</text><text class="s-txt" x="29" y="120" text-anchor="middle" font-size="12">橡皮擦</text><line class="s-arrow" x1="250" y1="30" x2="200" y2="30"/><path class="s-arrowH" d="M190 30 L204 21 L204 39Z"/>'; return svg("0 0 260 140", b, "注射筒壓縮空氣"); },
+    cup: function(){ var b = '<rect class="s-water" x="20" y="60" width="220" height="130"/><path d="M98 30 L162 30 L170 150 L90 150Z" fill="var(--surface)"/><path class="s-water" d="M92 138 L168 138 L170 150 L90 150Z"/><path class="s-glass" d="M98 30 L162 30 L170 150 L90 150"/><text class="s-txt" x="130" y="112" text-anchor="middle" font-size="13">空氣</text><path d="M104 46 Q130 34 156 46 L154 66 Q130 72 106 66Z" fill="#FFF" stroke="var(--glass)" stroke-width="1.5"/><text class="s-txt" x="130" y="22" text-anchor="middle" font-size="13">杯底的紙團</text>'; return svg("0 0 260 200", b, "杯子倒扣壓入水中"); },
+    cupSol: function(kind, name){
+      var b = '<path class="s-glass" d="M70 40 L190 40 L178 190 L82 190Z"/><path class="s-water" d="M75 80 L185 80 L178 188 L82 188Z"/>';
+      if(kind === "sed"){ b = '<path class="s-glass" d="M70 40 L190 40 L178 190 L82 190Z"/><path d="M75 80 L185 80 L178 188 L82 188Z" fill="var(--soil)" opacity=".35"/>'; for(var i = 0; i < 18; i++) b += '<circle cx="' + (92 + (i * 37) % 76) + '" cy="' + (176 + (i % 3) * 4) + '" r="3.5" fill="#3A2A20" stroke="var(--ink)" stroke-width=".8"/>'; }
+      b += '<text class="s-txt" x="130" y="24" text-anchor="middle">' + esc(name) + ' ＋ 水</text>';
+      return svg("0 0 260 200", b, name + "加水");
+    },
+    twoCups: function(){
+      function c(x, label, red){ var s = '<path class="s-glass" d="M' + x + ' 50 L' + (x + 90) + ' 50 L' + (x + 82) + ' 180 L' + (x + 8) + ' 180Z"/><path class="s-water" d="M' + (x + 4) + ' 80 L' + (x + 86) + ' 80 L' + (x + 82) + ' 178 L' + (x + 8) + ' 178Z"/>'; for(var i = 0; i < (red ? 4 : 12); i++) s += '<rect x="' + (x + 16 + (i * 13) % 58) + '" y="' + (168 - Math.floor(i / 5) * 6) + '" width="6" height="6" fill="#FFFFFF" stroke="var(--ink)" stroke-width="1"/>'; s += '<text class="s-txt" x="' + (x + 45) + '" y="36" text-anchor="middle">' + label + '</text>'; return s; }
+      return svg("0 0 260 200", c(20, "熱水", true) + c(150, "常溫水", false), "熱水和常溫水溶解食鹽");
+    },
+    cabbage: function(kind, name){
+      var col = kind === "acid" ? "var(--acid)" : kind === "base" ? "var(--base)" : "var(--neutral)";
+      var b = '<path class="s-glass" d="M70 40 L190 40 L178 190 L82 190Z"/><path d="M75 80 L185 80 L178 188 L82 188Z" fill="' + col + '" opacity=".75"/><text class="s-txt" x="130" y="24" text-anchor="middle">' + esc(name) + ' ＋ 紫色高麗菜汁</text>';
+      return svg("0 0 260 200", b, name + "加紫色高麗菜汁");
+    },
+    filter: function(){ var b = '<path class="s-glass" d="M80 30 L180 30 L130 100Z"/><path d="M92 40 L168 40 L130 92Z" fill="var(--soil)" opacity=".5"/><line class="s-glass" x1="130" y1="100" x2="130" y2="130"/><path class="s-glass" d="M85 130 L175 130 L168 210 L92 210Z"/><path class="s-water" d="M88 160 L172 160 L168 208 L92 208Z"/><text class="s-txt" x="200" y="70" font-size="13">沙子</text><text class="s-txt" x="182" y="190" font-size="13">食鹽水</text>'; return svg("0 0 260 220", b, "分離食鹽和沙子"); }
+  };
+  function picHTML(spec){
+    if(spec.indexOf("emo:") === 0){ var p = spec.slice(4).split("|"); return '<div class="emo" role="img" aria-label="' + esc(p[1] || "") + '">' + p[0] + (p[1] ? '<small>' + esc(p[1]) + '</small>' : '') + '</div>'; }
+    var parts = spec.split("|"), head = parts[0].split(":"), fn = PICS[head[0]];
+    if(!fn) return "";
+    var arg = head[1]; if(/^\d+$/.test(arg)) arg = +arg;
+    return fn(arg, parts[1]);
+  }
+})();
+</script>
+</body>
+</html>

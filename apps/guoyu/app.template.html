@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>國語練習｜一上、三上</title>
+<style>
+/*__FONT_FACE__*/
+:root{
+  --bg:#EEF3F7; --surface:#FFFFFF; --ink:#1F3A5F; --muted:#5E7389; --line:#CCDBE6;
+  --accent:#C9506B; --accent-soft:#F6D3DB; --blank:#F2A7B5; --blank-ink:#3A1C24;
+  --grid:#E07A7A; --ok:#2B8556; --ok-bg:#DFF3E8; --bad-bg:#FBE4E8; --star:#E0A100; --pen:#1F3A5F;
+  color-scheme:light; box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#12202D; --surface:#1B2B3B; --ink:#E6EEF5; --muted:#9AB0C4; --line:#2E4459;
+    --accent:#F2A7B5; --accent-soft:#4A2A33; --blank:#B85F75; --blank-ink:#FFFFFF;
+    --grid:#C26363; --ok:#6BCB98; --ok-bg:#1E3A2D; --bad-bg:#3D2229; --star:#F5C542; --pen:#F4F8FB;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#12202D; --surface:#1B2B3B; --ink:#E6EEF5; --muted:#9AB0C4; --line:#2E4459;
+  --accent:#F2A7B5; --accent-soft:#4A2A33; --blank:#B85F75; --blank-ink:#FFFFFF;
+  --grid:#C26363; --ok:#6BCB98; --ok-bg:#1E3A2D; --bad-bg:#3D2229; --star:#F5C542; --pen:#F4F8FB;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{height:100%;margin:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);
+  font-family:"KaiSub","TW-Kai","BiauKai","DFKai-SB","Kaiti TC","PingFang TC","Noto Sans TC",serif;
+  font-size:19px;line-height:1.6;-webkit-tap-highlight-color:transparent}
+main{max-width:640px;margin:0 auto;padding:16px 16px 32px;min-height:100%;display:flex;flex-direction:column}
+button,select,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:none;background:none;touch-action:manipulation}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.screen{display:none;flex:1;flex-direction:column}
+.screen.on{display:flex}
+.iconBtn{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:var(--surface);font-size:20px;display:grid;place-items:center;flex:none}
+.btn{border-radius:14px;padding:11px 18px;font-size:19px;border:2px solid var(--line);background:var(--surface)}
+.btn.main{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.btn.ok{background:var(--ok);color:#fff;border-color:var(--ok)}
+.btn.warn{border-color:var(--accent);color:var(--accent)}
+.chip{border:1.5px solid var(--line);border-radius:999px;padding:5px 14px;background:var(--surface);font-size:17px}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.muted{color:var(--muted)}
+h1,h2,h3{margin:0;font-weight:700}
+
+/* 選孩子 */
+.pickWrap{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;text-align:center}
+.pickWrap h1{font-size:34px}
+.kids{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.kid{background:var(--surface);border:2.5px solid var(--line);border-radius:22px;padding:26px 10px}
+.kid .face{font-size:54px;line-height:1.1;display:block}
+.kid b{display:block;font-size:28px;margin-top:8px}
+.kid small{color:var(--muted);font-size:15px}
+
+/* 首頁 */
+.bar{display:flex;align-items:center;gap:8px}
+.who{display:flex;align-items:center;gap:8px;border:2px solid var(--line);background:var(--surface);border-radius:999px;padding:4px 14px 4px 6px;font-size:18px}
+.who .face{font-size:26px}
+.stars{margin-left:auto;font-size:18px;color:var(--star);font-weight:700}
+.stars span{color:var(--ink)}
+.parentBtn{position:relative;overflow:hidden;font-size:15px;border:2px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;color:var(--muted);user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.parentBtn i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--accent-soft);z-index:0}
+.parentBtn span{position:relative;z-index:1}
+.parentBtn.holding i{width:100%;transition:width 2s linear}
+.homeHead{margin:18px 0 6px}
+.homeHead p{margin:0;color:var(--muted);font-size:16px}
+.homeHead h1{font-size:32px;line-height:1.25}
+.lessons{display:flex;gap:8px;overflow-x:auto;padding:8px 2px 10px;margin:0 -2px}
+.lessons .chip{flex:none}
+.lessonInfo{font-size:15px;color:var(--muted);min-height:1.5em;margin-bottom:8px}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.act{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;background:var(--surface);border:2px solid var(--line);border-radius:18px;padding:14px 14px 16px}
+.act .ico{font-size:30px}
+.act b{font-size:21px}
+.act small{color:var(--muted);font-size:14px;line-height:1.45}
+.settings{margin-top:20px;background:var(--surface);border:2px solid var(--line);border-radius:18px;padding:14px 16px}
+.settings summary{font-size:19px;font-weight:700;cursor:pointer;list-style:none}
+.settings summary::-webkit-details-marker{display:none}
+.settings label{display:block;font-size:15px;color:var(--muted);margin:12px 0 4px}
+.settings select{width:100%;padding:8px 10px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg)}
+.rateRow{display:flex;align-items:center;gap:12px}
+.rateRow input{flex:1;accent-color:var(--accent)}
+.rateRow output{min-width:3em;text-align:right}
+.note{font-size:14px;color:var(--muted);margin:8px 0 0}
+.foot{margin-top:auto;padding-top:22px;color:var(--muted);font-size:13px;line-height:1.7}
+.foot p{margin:0 0 4px}
+
+/* 練習共用 */
+.top{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.top .back{font-size:16px;color:var(--muted);padding:6px 2px;flex:none}
+.prog{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--accent);width:0;transition:width .3s}
+.num{font-size:16px;color:var(--muted);min-width:3.2em;text-align:right}
+.actTitle{font-size:15px;color:var(--muted);margin:0 0 6px}
+.prompt{background:var(--surface);border-radius:18px;padding:16px;font-size:24px;line-height:2;border:2px solid var(--line)}
+.prompt.big{text-align:center;font-size:42px;line-height:1.5}
+.blank{display:inline-block;background:var(--blank);color:var(--blank-ink);border-radius:8px;padding:0 8px;margin:0 2px;line-height:1.5;font-weight:700;min-width:1.6em;text-align:center}
+.blank.filled{background:var(--ok-bg);color:var(--ok)}
+.say{display:flex;gap:8px;justify-content:center;margin:10px 0 0;flex-wrap:wrap}
+.say button{font-size:16px;border:1.5px solid var(--line);border-radius:999px;padding:5px 14px;background:var(--surface)}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.opt{font-size:48px;line-height:1.1;padding:20px 4px;border-radius:18px;background:var(--surface);border:2.5px solid var(--line)}
+.opt.wordOpt{font-size:28px;padding:18px 4px}
+.opt:disabled{opacity:.5}
+.opt.right,.opt.wrong{opacity:1!important}
+.opt.right{background:var(--ok-bg);border-color:var(--ok);color:var(--ok)}
+.opt.wrong{background:var(--bad-bg);border-color:var(--accent);color:var(--accent)}
+.feedback{min-height:2em;text-align:center;margin-top:12px;font-size:20px}
+.peekBtn{display:block;margin:8px auto 0;font-size:16px;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+.next{display:none;margin:6px auto 0}
+.next.on{display:block}
+
+/* 認識生字 */
+.cardBox{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:4px}
+.bigChar{position:relative;width:min(70vw,260px);height:min(70vw,260px);background:var(--surface);border:3px solid var(--grid);border-radius:6px;display:grid;place-items:center;font-size:min(56vw,208px);line-height:1}
+.bigChar::before,.bigChar::after{content:"";position:absolute;pointer-events:none}
+.bigChar::before{left:0;right:0;top:50%;border-top:2px dashed var(--grid);opacity:.45}
+.bigChar::after{top:0;bottom:0;left:50%;border-left:2px dashed var(--grid);opacity:.45}
+.bigChar span{position:relative;z-index:1}
+.cardZhuyin{font-size:30px;letter-spacing:.08em}
+.cardWords{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.cardWords span{background:var(--surface);border:2px solid var(--line);border-radius:12px;padding:4px 14px;font-size:24px}
+.cardNav{display:flex;gap:10px;justify-content:center;margin-top:8px}
+
+/* 寫字 */
+.toolbar{display:flex;gap:8px;justify-content:center;margin:12px 0 10px;flex-wrap:wrap}
+.pad{display:flex;justify-content:center;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.cell{position:relative;width:min(92vw,62vh,520px);height:min(92vw,62vh,520px);background:var(--surface);border:3px solid var(--grid);border-radius:6px}
+.cell::before,.cell::after{content:"";position:absolute;pointer-events:none;z-index:0}
+.cell::before{left:0;right:0;top:50%;border-top:2px dashed var(--grid);opacity:.55}
+.cell::after{top:0;bottom:0;left:50%;border-left:2px dashed var(--grid);opacity:.55}
+.cell .ghost{position:absolute;inset:0;display:none;place-items:center;font-size:calc(min(92vw,62vh,520px) * .8);line-height:1;color:var(--ok);opacity:.3;z-index:0;pointer-events:none}
+.cell .ghost.on{display:grid}
+.cell canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;z-index:1}
+.stylusNote{font-size:14px;color:var(--muted);text-align:center;margin:8px 0 0;min-height:1.4em}
+.tools{display:flex;gap:8px;justify-content:center;margin:12px 0 4px;flex-wrap:wrap}
+.judge{display:none;gap:10px;justify-content:center;margin-top:10px}
+.judge.on{display:flex}
+
+/* 造句 */
+.wordBig{text-align:center;font-size:48px;font-weight:700;margin:6px 0 4px}
+textarea{width:100%;min-height:140px;border-radius:14px;border:2px solid var(--line);background:var(--surface);padding:12px;font-size:24px;line-height:1.6;resize:vertical}
+.example{display:none;background:var(--ok-bg);color:var(--ok);border-radius:14px;padding:10px 14px;margin-top:10px;font-size:20px}
+.example.on{display:block}
+
+/* 結果 */
+.result{text-align:center;padding-top:24px}
+.score{font-size:84px;line-height:1;font-weight:700;margin:10px 0 0}
+.score small{font-size:30px;color:var(--muted)}
+.msg{font-size:23px;margin:12px 0 22px}
+.wrongs{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0 0 24px}
+.wrongs div{background:var(--surface);border:2px solid var(--line);border-radius:12px;padding:6px 12px;font-size:18px}
+.wrongs b{font-size:28px;color:var(--accent);margin-right:4px}
+.result .btns{display:grid;gap:12px;max-width:320px;margin:0 auto}
+
+/* 家長 */
+.pcard{background:var(--surface);border:2px solid var(--line);border-radius:18px;padding:14px 16px;margin-top:14px}
+.pcard h2{font-size:22px;display:flex;align-items:center;gap:8px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.kpis div{background:var(--bg);border-radius:12px;padding:8px;text-align:center}
+.kpis b{display:block;font-size:26px;line-height:1.2}
+.kpis small{font-size:13px;color:var(--muted)}
+.pcard h3{font-size:16px;color:var(--muted);margin:12px 0 6px;font-weight:400}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{border:1.5px solid var(--line);border-radius:10px;padding:2px 10px;font-size:17px}
+.tags span b{color:var(--accent);font-weight:700}
+.tags span.peek{border-color:var(--star)}
+.sentList{margin:0;padding-left:1.2em;font-size:17px}
+.sentList li{margin:4px 0}
+.sentList small{color:var(--muted)}
+.empty{font-size:15px;color:var(--muted)}
+
+/* 一年級：大字、注音 */
+.zy{display:inline-flex;align-items:center;vertical-align:middle;margin-right:.08em}
+.zb{display:inline-flex;align-items:center;font-size:.42em;line-height:1.02;margin-left:.06em;font-weight:400;letter-spacing:0}
+.zs{display:flex;flex-direction:column;align-items:center}
+.zs i{font-style:normal}
+.zt{display:inline-block;min-width:.6em;margin-left:.04em}
+body.g1{font-size:22px}
+.g1 .act small,.g1 [data-act="vocab"],.g1 [data-act="compose"]{display:none}
+.g1 .act b{font-size:27px;line-height:1.9}
+.g1 .homeHead h1{font-size:36px;line-height:1.9}
+.g1 .btn{font-size:22px}
+.g1 .opt{font-size:64px}
+.g1 .actTitle{font-size:20px;line-height:2}
+.g1 .feedback{font-size:24px;line-height:2}
+.g1 .msg{font-size:28px;line-height:2}
+.g1 .chip{line-height:1.9;font-size:21px}
+.g1 .lessonInfo{font-size:18px;line-height:2}
+.zyBig{font-size:64px;line-height:1.4;text-align:center;letter-spacing:.08em}
+.zyBig .zb{font-size:.3em}
+/* 手機窄螢幕：頂列不換行 */
+.who,.parentBtn,.stars{white-space:nowrap}
+@media (max-width:440px){
+  .bar{gap:6px}
+  .who{font-size:16px;padding:3px 10px 3px 4px;gap:5px}
+  .who .face{font-size:22px}
+  .stars{font-size:16px}
+  .parentBtn{font-size:13px;padding:6px 9px}
+  .iconBtn{width:40px;height:40px;font-size:18px}
+}
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<!-- 選孩子 -->
+<section class="screen on" id="scrPick">
+  <div class="pickWrap">
+    <h1>今天誰要練習？</h1>
+    <div class="kids">
+      <button class="kid" type="button" data-kid="g1"><span class="face">🐣</span><b>一年級</b><small>點我開始</small></button>
+      <button class="kid" type="button" data-kid="g3"><span class="face">🦊</span><b>三年級</b><small>點我開始</small></button>
+    </div>
+    <p class="note" id="pickNote">進度、星星和錯字本會分開記錄，隨時可以換人。</p>
+  </div>
+</section>
+
+<!-- 首頁 -->
+<section class="screen" id="scrHome">
+  <div class="bar">
+    <button class="who" type="button" id="switchKidBtn"><span class="face" id="whoFace"></span><span id="whoName"></span><span class="muted">換人</span></button>
+    <div class="stars">⭐ <span id="starCount">0</span></div>
+    <button class="parentBtn" type="button" id="parentBtn" aria-label="家長檢視，長按兩秒進入"><i></i><span>家長（長按）</span></button>
+    <button class="iconBtn themeBtn" type="button"></button>
+  </div>
+  <div class="homeHead">
+    <p id="bookLabel"></p>
+    <h1>國語練習</h1>
+  </div>
+  <div class="lessons" id="lessonChips" role="group" aria-label="選課"></div>
+  <div class="lessonInfo" id="lessonInfo"></div>
+  <div class="acts">
+    <button class="act" type="button" data-act="cards"><span class="ico">📖</span><b>認識生字</b><small>看字、注音和語詞</small></button>
+    <button class="act" type="button" data-act="zhuyin"><span class="ico">🔤</span><b>看注音選字</b><small>看注音，選出對的字</small></button>
+    <button class="act" type="button" data-act="listen"><span class="ico">👂</span><b>聽音找字</b><small>聽語詞，找出缺的字</small></button>
+    <button class="act" type="button" data-act="handwrite"><span class="ico">✍️</span><b>寫字練習</b><small>句子挖空，看注音寫字</small></button>
+    <button class="act" type="button" data-act="vocab"><span class="ico">🧩</span><b>語詞練習</b><small>選出放進句子的語詞</small></button>
+    <button class="act" type="button" data-act="compose"><span class="ico">💬</span><b>造句練習</b><small>用語詞寫一句話</small></button>
+  </div>
+
+  <details class="settings" id="voiceBox">
+    <summary>🔊 語音設定</summary>
+    <label for="voiceSel">聲音</label>
+    <select id="voiceSel"></select>
+    <label for="rate">速度</label>
+    <div class="rateRow"><input type="range" id="rate" min="0.5" max="1.3" step="0.1" value="0.8"><output id="rateOut">0.8×</output></div>
+    <button class="btn" type="button" id="voiceTestBtn" style="margin-top:12px">試聽</button>
+    <p class="note" id="voiceNote"></p>
+  </details>
+
+  <div class="foot">
+    <p id="srcNote"></p>
+    <p>字型：全字庫正楷體，國家發展委員會提供，依政府資料開放授權條款第 1 版使用。</p>
+  </div>
+</section>
+
+<!-- 選擇題（看注音選字、聽音找字、語詞練習） -->
+<section class="screen" id="scrQuiz">
+  <div class="top">
+    <button class="back" type="button" data-home>‹ 首頁</button>
+    <div class="prog"><i id="quizProg"></i></div>
+    <span class="num" id="quizNum"></span>
+    <button class="iconBtn themeBtn" type="button"></button>
+  </div>
+  <p class="actTitle" id="quizTitle"></p>
+  <div class="prompt" id="quizPrompt"></div>
+  <div class="say" id="quizSay"><button type="button" id="quizSpeakBtn">🔊 再聽一次</button></div>
+  <div class="opts" id="quizOpts"></div>
+  <button class="peekBtn" type="button" id="quizPeekBtn">看答案</button>
+  <div class="feedback" id="quizFb" aria-live="polite"></div>
+  <button class="btn main next" type="button" id="quizNextBtn">下一題</button>
+</section>
+
+<!-- 認識生字 -->
+<section class="screen" id="scrCards">
+  <div class="top">
+    <button class="back" type="button" data-home>‹ 首頁</button>
+    <div class="prog"><i id="cardProg"></i></div>
+    <span class="num" id="cardNum"></span>
+    <button class="iconBtn themeBtn" type="button"></button>
+  </div>
+  <p class="actTitle" id="cardLesson"></p>
+  <div class="cardBox">
+    <div class="bigChar"><span id="cardChar"></span></div>
+    <div class="cardZhuyin" id="cardZhuyin"></div>
+    <div class="cardWords" id="cardWords"></div>
+    <div class="say"><button type="button" id="cardSayChar">🔊 唸這個字</button><button type="button" id="cardSayWord">🔊 唸語詞</button></div>
+    <div class="cardNav">
+      <button class="btn" type="button" id="cardPrevBtn">‹ 上一個</button>
+      <button class="btn main" type="button" id="cardNextBtn">下一個 ›</button>
+    </div>
+  </div>
+</section>
+
+<!-- 寫字練習 -->
+<section class="screen" id="scrWrite">
+  <div class="top">
+    <button class="back" type="button" data-home>‹ 首頁</button>
+    <div class="prog"><i id="writeProg"></i></div>
+    <span class="num" id="writeNum"></span>
+    <button class="iconBtn themeBtn" type="button"></button>
+  </div>
+  <div class="prompt" id="writePrompt"></div>
+  <div class="say"><button type="button" id="writeSayChar">🔊 唸這個字</button><button type="button" id="writeSayAll">🔊 唸整句</button></div>
+  <div class="toolbar" role="group" aria-label="工具">
+    <button class="chip" type="button" id="toolPen" aria-pressed="true">✏️ 筆</button>
+    <button class="chip" type="button" id="toolEraser" aria-pressed="false">🧽 橡皮擦</button>
+    <button class="chip" type="button" id="stylusBtn" aria-pressed="false">🖊️ 觸控筆模式</button>
+  </div>
+  <div class="pad"><div class="cell" id="cell"><span class="ghost" id="ghost" aria-hidden="true"></span><canvas id="cv"></canvas></div></div>
+  <p class="stylusNote" id="stylusNote"></p>
+  <div class="tools" id="writeTools">
+    <button class="btn" type="button" id="undoBtn">復原一筆</button>
+    <button class="btn" type="button" id="wipeAllBtn">全部擦掉</button>
+    <button class="btn main" type="button" id="writePeekBtn">看答案</button>
+  </div>
+  <div class="judge" id="writeJudge">
+    <button class="btn ok" type="button" id="gotItBtn">我寫對了 ✓</button>
+    <button class="btn" type="button" id="missedBtn">寫錯了</button>
+  </div>
+</section>
+
+<!-- 造句 -->
+<section class="screen" id="scrCompose">
+  <div class="top">
+    <button class="back" type="button" data-home>‹ 首頁</button>
+    <div class="prog"><i id="compProg"></i></div>
+    <span class="num" id="compNum"></span>
+    <button class="iconBtn themeBtn" type="button"></button>
+  </div>
+  <p class="actTitle">用這個語詞寫一句完整的話</p>
+  <div class="wordBig" id="compWord"></div>
+  <div class="say"><button type="button" id="compSayBtn">🔊 唸語詞</button></div>
+  <label class="actTitle" for="compText" style="margin-top:12px">寫在這裡（可以用 Apple Pencil 直接寫）</label>
+  <textarea id="compText" lang="zh-Hant-TW" autocomplete="off"></textarea>
+  <div class="example" id="compExample"></div>
+  <div class="tools">
+    <button class="btn" type="button" id="compPeekBtn">看範例</button>
+    <button class="btn" type="button" id="compSkipBtn">換一個</button>
+    <button class="btn main" type="button" id="compSaveBtn">寫好了</button>
+  </div>
+  <div class="feedback" id="compFb" aria-live="polite"></div>
+</section>
+
+<!-- 結果 -->
+<section class="screen" id="scrDone">
+  <div class="result">
+    <p class="muted" style="margin:0" id="doneLead">這一回答對</p>
+    <p class="score" id="doneScore"></p>
+    <p class="msg" id="doneMsg"></p>
+    <div class="wrongs" id="doneWrongs"></div>
+    <div class="btns">
+      <button class="btn main" type="button" id="retryWrongBtn">錯的再練一次</button>
+      <button class="btn" type="button" id="againBtn">再練一回</button>
+      <button class="btn" type="button" data-home>回首頁</button>
+    </div>
+  </div>
+</section>
+
+<!-- 家長檢視 -->
+<section class="screen" id="scrParent">
+  <div class="top">
+    <button class="back" type="button" data-home>‹ 首頁</button>
+    <h1 style="font-size:24px;flex:1">家長檢視</h1>
+    <button class="iconBtn themeBtn" type="button"></button>
+  </div>
+  <label class="actTitle" for="semSel">學期</label>
+  <select id="semSel" style="padding:8px 10px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface)"></select>
+  <div id="parentBody"></div>
+</section>
+
+</main>
+<script>
+(function(){
+  "use strict";
+  // =====================================================================
+  // 教材資料（依學期分開；下學期新增一個 key 即可切換）
+  // 每個生字："字|注音|語詞1,語詞2|例句（＿為該字）|三個干擾字"
+  // 例句、干擾字為自編；生字與課名依課文核對，來源見 srcNote
+  // =====================================================================
+  var DATA = {
+    "115-1": {
+      label: "115 學年度上學期",
+      g1: {
+        book: "康軒國語一上（115 學年度）",
+        src: "一年級：第 2–4 課生字依家長確認的清單；語詞為自編。第 1 課和第 5 課以後【待確認】，尚未加入。",
+        lessons: [
+          { n: 2, title: "這是誰的？", tz: "ㄓㄜˋ ㄕˋ ㄕㄟˊ ˙ㄉㄜ -", chars: [
+            "這|ㄓㄜˋ|這是,這裡||是誰個",
+            "是|ㄕˋ|這是,不是||這多好",
+            "誰|ㄕㄟˊ|是誰,誰的||這的個",
+            "的|˙ㄉㄜ|我的,好的||好了啊",
+            "我|ㄨㄛˇ|我的,我們||分多誰",
+            "分|ㄈㄣ|分好,分一分||多我好",
+            "好|ㄏㄠˇ|你好,好的||了分多",
+            "了|˙ㄌㄜ|好了,分好了||的啊多",
+            "啊|˙ㄚ|好啊||了的多",
+            "多|ㄉㄨㄛ|好多,多少||分好我",
+            "個|ㄍㄜˋ|一個,個子||這誰是"
+          ]},
+          { n: 3, title: "秋千", tz: "ㄑㄧㄡ ㄑㄧㄢ", chars: [
+            "秋|ㄑㄧㄡ|秋千,秋天||千和起",
+            "千|ㄑㄧㄢ|秋千||秋玩們",
+            "和|ㄏㄜˊ|我和你||玩到起",
+            "玩|ㄨㄢˊ|好玩,玩具||和陪大",
+            "陪|ㄆㄟˊ|陪我||高到海",
+            "高|ㄍㄠ|高山,好高||到山大",
+            "山|ㄕㄢ|高山,山上||大千友",
+            "到|ㄉㄠˋ|來到,到了||和起高",
+            "大|ㄉㄚˋ|大海,大人||山友千",
+            "海|ㄏㄞˇ|大海,海水||陪們和",
+            "朋|ㄆㄥˊ|朋友||們陪友",
+            "友|ㄧㄡˇ|朋友||大和秋",
+            "們|˙ㄇㄣ|我們,朋友們||朋玩海",
+            "起|ㄑㄧˇ|一起,起來||到秋和"
+          ]},
+          { n: 4, title: "大個子，小個子", tz: "ㄉㄚˋ ㄍㄜˋ ˙ㄗ - ㄒㄧㄠˇ ㄍㄜˋ ˙ㄗ", chars: [
+            "子|ㄗˇ|個子,桌子||小人心",
+            "小|ㄒㄧㄠˇ|大小,小心||子人心",
+            "課|ㄎㄜˋ|上課,下課||開看找",
+            "兩|ㄌㄧㄤˇ|兩個,兩隻||人拉隻",
+            "人|ㄖㄣˊ|大人,人們||小子心",
+            "拉|ㄌㄚ|拉手,拉開||找看開",
+            "看|ㄎㄢˋ|好看,看看||青找拉",
+            "找|ㄓㄠˇ|找到,找人||拉看開",
+            "隻|ㄓ|一隻,兩隻||兩青心",
+            "青|ㄑㄧㄥ|青蛙||看課心",
+            "蛙|ㄨㄚ|青蛙||拉隻開",
+            "開|ㄎㄞ|開心,打開||看課找",
+            "心|ㄒㄧㄣ|開心,小心||小子人"
+          ]}
+        ]
+      },
+      book: "南一國語三上（115 學年度）",
+      src: "生字表【待確認】：第 8–12 課生字依課文與公開教材資料整理，非南一官方資料，請以課本生字表為準。第 8 課目前確認 14 字，另 1 字【待確認】。",
+      lessons: [
+        { n: 8, title: "魔「髮」哥哥", note: "本課應有 15 個生字，目前確認 14 個，另 1 個【待確認】。", chars: [
+          "魔|ㄇㄛˊ|魔法,魔術|理髮師剪頭髮好像有＿法一樣。|摩磨麼",
+          "圍|ㄨㄟˊ|圍巾,包圍|天氣變冷了，出門要記得帶＿巾。|偉違衛",
+          "巾|ㄐㄧㄣ|毛巾,圍巾|洗完臉，用毛＿把臉擦乾。|斤今市",
+          "視|ㄕˋ|近視,電視|看書太近，眼睛容易近＿。|是示祝",
+          "框|ㄎㄨㄤ|籃框,眼鏡框|他用力一投，球進了籃＿。|匡眶狂",
+          "哦|ㄛˊ|哦|「＿！原來是這樣。」小飛點點頭。|俄餓娥",
+          "愉|ㄩˊ|愉快,不愉快|和好朋友一起出去玩，心情很＿快。|偷輸喻",
+          "桶|ㄊㄨㄥˇ|垃圾桶,水桶|吃完的果皮要丟進垃圾＿。|捅通痛",
+          "刀|ㄉㄠ|剪刀,菜刀|美勞課要用剪＿剪紙。|刁到叨",
+          "密|ㄇㄧˋ|祕密,密碼|這是我們兩個人的祕＿，不能告訴別人。|蜜必宜",
+          "曾|ㄘㄥˊ|曾經,不曾|我＿經在海邊看過一隻大海龜。|層增會",
+          "機|ㄐㄧ|機會,飛機|下次還有＿會，再努力就好。|幾基雞",
+          "鏡|ㄐㄧㄥˋ|鏡子,眼鏡|我看著＿子裡的自己，笑了出來。|境竟靜",
+          "齊|ㄑㄧˊ|整齊,一齊|剪完頭髮，看起來好整＿。|其奇齋"
+        ]},
+        { n: 9, title: "穿白袍的醫生伯伯", chars: [
+          "醫|ㄧ|醫生,醫院|身體不舒服，要去看＿生。|衣依醬",
+          "穿|ㄔㄨㄢ|穿著,穿上|醫生伯伯＿著一件白色的袍子。|川船串",
+          "袍|ㄆㄠˊ|白袍,長袍|醫生伯伯穿著白＿，看起來好親切。|抱炮泡",
+          "戴|ㄉㄞˋ|戴上,戴帽子|醫生伯伯＿上聽筒，仔細聽我的心跳。|代載貸",
+          "筒|ㄊㄨㄥˇ|筆筒,聽筒|我把鉛筆放進筆＿裡。|桶洞同",
+          "啄|ㄓㄨㄛˊ|啄木鳥|＿木鳥用嘴巴在樹上找蟲吃。|琢豚逐",
+          "備|ㄅㄟˋ|準備,設備|上學前，我會先準＿好書包。|被背倍",
+          "幹|ㄍㄢˋ|樹幹,能幹|小松鼠沿著樹＿爬上去。|乾干趕",
+          "敲|ㄑㄧㄠ|敲門,輕敲|有人在＿門，快去看看是誰。|高橋巧",
+          "毒|ㄉㄨˊ|病毒,中毒|洗手可以把手上的病＿洗掉。|讀獨每",
+          "體|ㄊㄧˇ|身體,體重|多運動，身＿才會健康。|禮題提",
+          "淘|ㄊㄠˊ|淘氣|弟弟很＿氣，常常躲起來嚇人。|陶掏逃",
+          "蘋|ㄆㄧㄥˊ|蘋果|我的臉紅得像＿果。|頻平蘇",
+          "般|ㄅㄢ|陽光般,一般|醫生伯伯露出陽光＿溫暖的微笑。|搬盤舟",
+          "藥|ㄧㄠˋ|吃藥,藥水|生病了要乖乖吃＿。|樂要約"
+        ]},
+        { n: 10, title: "唉呀！誤會大了", chars: [
+          "極|ㄐㄧˊ|北極,極好|北＿熊住在很冷的地方。|及級急",
+          "熊|ㄒㄩㄥˊ|北極熊,小熊|北極＿的毛其實是透明的。|雄胸熱",
+          "雪|ㄒㄩㄝˇ|雪白,雪花|北極熊的毛看起來＿白。|雷需雲",
+          "腦|ㄋㄠˇ|腦海,電腦|一想到北極熊，＿海中就出現白色的畫面。|惱老膽",
+          "實|ㄕˊ|事實,其實|事＿上，豬是很聰明的動物。|時石寶",
+          "根|ㄍㄣ|根本,樹根|北極熊的毛＿本不是白色的。|跟很恨",
+          "反|ㄈㄢˇ|反射,相反|因為光線＿射，北極熊的毛看起來才是白色。|返版板",
+          "射|ㄕㄜˋ|反射,發射|鏡子會反＿光線。|設謝身",
+          "膚|ㄈㄨ|皮膚|北極熊的皮＿是黑色的。|夫慮府",
+          "豬|ㄓㄨ|小豬|小＿在泥巴裡打滾，是為了防止被蟲咬。|諸煮著",
+          "呆|ㄉㄞ|發呆,呆頭呆腦|上課不要一直發＿。|保果待",
+          "印|ㄧㄣˋ|印象,腳印|我對這本書的＿象很深。|引飲即",
+          "象|ㄒㄧㄤˋ|印象,大象|你對豬的第一印＿是什麼？|像相向",
+          "憶|ㄧˋ|記憶,回憶|豬有很好的記＿力。|億意義",
+          "滾|ㄍㄨㄣˇ|打滾,滾動|小豬在泥巴裡打＿。|棍混衰"
+        ]},
+        { n: 11, title: "石虎的告白", chars: [
+          "額|ㄜˊ|額頭|石虎的＿頭上有兩條白紋。|客俄頓",
+          "虎|ㄏㄨˇ|石虎,老虎|石＿是臺灣的原生貓科動物。|唬處號",
+          "貓|ㄇㄠ|小貓,貓科|石虎長得像一隻小＿。|錨描茅",
+          "臺|ㄊㄞˊ|臺灣|石虎住在＿灣的山林裡。|抬檯苔",
+          "灣|ㄨㄢ|臺灣|臺＿有很多美麗的山。|彎玩碗",
+          "獨|ㄉㄨˊ|單獨,獨一無二|石虎總是單＿行動。|燭讀毒",
+          "萬|ㄨㄢˋ|一萬年,萬一|石虎的祖先在一＿年前就來到這裡。|慢漫禺",
+          "祖|ㄗㄨˇ|祖先|我們的＿先很久以前就住在這裡。|組阻租",
+          "蛙|ㄨㄚ|青蛙|石虎會抓青＿來吃。|娃哇窪",
+          "捉|ㄓㄨㄛ|捉迷藏,捕捉|我們在公園玩＿迷藏。|促足提",
+          "類|ㄌㄟˋ|人類,種類|人＿占用了石虎的家園。|淚雷顆",
+          "占|ㄓㄢˋ|占為己有,占地|不可以把別人的東西＿為己有。|站戰沾",
+          "雞|ㄐㄧ|雞肉,小雞|有毒的＿肉害死了石虎。|機基難",
+          "肉|ㄖㄡˋ|雞肉,肉片|晚餐有香噴噴的雞＿。|內柔丙",
+          "威|ㄨㄟ|威風|石虎的樣子好＿風。|微危咸"
+        ]},
+        { n: 12, title: "昆蟲的保命妙招", chars: [
+          "昆|ㄎㄨㄣ|昆蟲|＿蟲的種類很多。|混棍坤",
+          "攻|ㄍㄨㄥ|攻擊|昆蟲常受到敵人的＿擊。|功工公",
+          "擊|ㄐㄧ|攻擊,擊退|小灰蝶趁敵人攻＿時逃走。|激繫擎",
+          "演|ㄧㄢˇ|演戲,表演|竹節蟲很會＿戲，假裝是樹枝。|眼寅淚",
+          "保|ㄅㄠˇ|保命,保護|昆蟲有各種＿命的妙招。|寶堡呆",
+          "命|ㄇㄧㄥˋ|生命,保命|我們要愛惜每一個生＿。|明名令",
+          "翅|ㄔˋ|後翅,翅膀|小灰蝶的後＿上有像眼睛的斑點。|刺赤技",
+          "敵|ㄉㄧˊ|敵人|昆蟲要小心躲開＿人。|笛滴摘",
+          "周|ㄓㄡ|四周|竹節蟲的樣子和四＿的樹枝很像。|舟州稠",
+          "竹|ㄓㄨˊ|竹節蟲,竹子|＿節蟲常假裝自己是樹枝。|築燭竿",
+          "節|ㄐㄧㄝˊ|竹節蟲,節日|竹＿蟲是玩捉迷藏的高手。|結潔即",
+          "逼|ㄅㄧ|逼真|昆蟲裝死裝得很＿真。|鼻必福",
+          "技|ㄐㄧˋ|演技,技巧|昆蟲有很高明的演＿。|枝支記",
+          "退|ㄊㄨㄟˋ|擊退,後退|椿象會放出臭氣，擊＿敵人。|腿褪推",
+          "屁|ㄆㄧˋ|放屁蟲|椿象又叫做放＿蟲。|皮屈庇"
+        ]}
+      ]
+    }
+  };
+  var APP_ID = "guoyu-nanyi3";
+  var KIDS = { g1: { name: "一年級", face: "🐣" }, g3: { name: "三年級", face: "🦊" } };
+  var ROUND = 10;
+
+  var $ = function(id){ return document.getElementById(id); };
+  function ls(k, v){ try{ if(v === undefined) return localStorage.getItem(k); if(v === null){ localStorage.removeItem(k); return; } localStorage.setItem(k, v); }catch(e){ return null; } }
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+  function shuffle(a){ for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
+  function show(id){ document.querySelectorAll(".screen").forEach(function(s){ s.classList.toggle("on", s.id === id); }); window.scrollTo(0,0); }
+
+  // ===== 解析教材 =====
+  function parseSem(sem){
+    sem.lessons.forEach(function(L){
+      L.items = L.chars.map(function(row){
+        var p = row.split("|");
+        var words = p[2].split(",");
+        var full = p[3].replace("＿", p[0]);
+        return { c: p[0], z: p[1], words: words, sent: p[3], full: full, dist: p[4].split(""), lesson: L.n };
+      });
+    });
+  }
+  Object.keys(DATA).forEach(function(k){ parseSem(DATA[k]); if(DATA[k].g1) parseSem(DATA[k].g1); });
+  var semKey = ls(APP_ID + ":sem") || Object.keys(DATA)[Object.keys(DATA).length - 1];
+  if(!DATA[semKey]) semKey = Object.keys(DATA)[0];
+  // 依孩子取教材：一年級用 g1，三年級用學期最上層
+  function SEM(){ return (kid === "g1" && DATA[semKey].g1) ? DATA[semKey].g1 : DATA[semKey]; }
+  function G1(){ return kid === "g1"; }
+  // 注音標在字的右邊、直排（課本的排法）：聲調在右側，輕聲點在上方
+  function zyOne(c, z){
+    var neutral = z.charAt(0) === "˙", body = neutral ? z.slice(1) : z, tone = "";
+    if(/[ˊˇˋ]$/.test(body)){ tone = body.slice(-1); body = body.slice(0, -1); }
+    var col = (neutral ? "<i>˙</i>" : "") + Array.from(body).map(function(x){ return "<i>" + x + "</i>"; }).join("");
+    return '<span class="zy"><span class="zc">' + esc(c) + '</span><span class="zb" aria-hidden="true"><span class="zs">' + col + '</span><span class="zt">' + tone + '</span></span></span>';
+  }
+  function rb(t, z){
+    var cs = Array.from(t), zs = (z || "").split(" ");
+    return cs.map(function(c, i){ var k = zs[i]; return (!k || k === "-") ? esc(c) : zyOne(c, k); }).join("");
+  }
+  function rbChar(it){ return zyOne(it.c, it.z); }
+  // 一年級介面加注音：[選擇器, 前綴, 文字, 注音, 後綴]
+  var G1_LABELS = [
+    ['[data-act="cards"] b', "", "認識生字", "ㄖㄣˋ ㄕˋ ㄕㄥ ㄗˋ", ""],
+    ['[data-act="zhuyin"] b', "", "看注音選字", "ㄎㄢˋ ㄓㄨˋ ㄧㄣ ㄒㄩㄢˇ ㄗˋ", ""],
+    ['[data-act="listen"] b', "", "聽音找字", "ㄊㄧㄥ ㄧㄣ ㄓㄠˇ ㄗˋ", ""],
+    ['[data-act="handwrite"] b', "", "寫字練習", "ㄒㄧㄝˇ ㄗˋ ㄌㄧㄢˋ ㄒㄧˊ", ""],
+    ["#scrHome h1", "", "國語練習", "ㄍㄨㄛˊ ㄩˇ ㄌㄧㄢˋ ㄒㄧˊ", ""],
+    [".back", "‹ ", "首頁", "ㄕㄡˇ ㄧㄝˋ", ""],
+    ["#scrDone [data-home]", "", "回首頁", "ㄏㄨㄟˊ ㄕㄡˇ ㄧㄝˋ", ""],
+    ["#quizSpeakBtn", "🔊 ", "再聽一次", "ㄗㄞˋ ㄊㄧㄥ ㄧ ㄘˋ", ""],
+    ["#quizPeekBtn", "", "看答案", "ㄎㄢˋ ㄉㄚˊ ㄢˋ", ""],
+    ["#writePeekBtn", "", "看答案", "ㄎㄢˋ ㄉㄚˊ ㄢˋ", ""],
+    ["#quizNextBtn", "", "下一題", "ㄒㄧㄚˋ ㄧ ㄊㄧˊ", ""],
+    ["#cardSayChar", "🔊 ", "唸這個字", "ㄋㄧㄢˋ ㄓㄜˋ ˙ㄍㄜ ㄗˋ", ""],
+    ["#writeSayChar", "🔊 ", "唸這個字", "ㄋㄧㄢˋ ㄓㄜˋ ˙ㄍㄜ ㄗˋ", ""],
+    ["#cardSayWord", "🔊 ", "唸語詞", "ㄋㄧㄢˋ ㄩˇ ㄘˊ", ""],
+    ["#cardPrevBtn", "‹ ", "上一個", "ㄕㄤˋ ㄧ ˙ㄍㄜ", ""],
+    ["#toolPen", "✏️ ", "筆", "ㄅㄧˇ", ""],
+    ["#toolEraser", "🧽 ", "橡皮擦", "ㄒㄧㄤˋ ㄆㄧˊ ㄘㄚ", ""],
+    ["#undoBtn", "", "擦掉一筆", "ㄘㄚ ㄉㄧㄠˋ ㄧ ㄅㄧˇ", ""],
+    ["#wipeAllBtn", "", "全部擦掉", "ㄑㄩㄢˊ ㄅㄨˋ ㄘㄚ ㄉㄧㄠˋ", ""],
+    ["#gotItBtn", "", "我寫對了", "ㄨㄛˇ ㄒㄧㄝˇ ㄉㄨㄟˋ ˙ㄌㄜ", " ✓"],
+    ["#missedBtn", "", "寫錯了", "ㄒㄧㄝˇ ㄘㄨㄛˋ ˙ㄌㄜ", ""],
+    ["#doneLead", "", "這一回答對", "ㄓㄜˋ ㄧ ㄏㄨㄟˊ ㄉㄚˊ ㄉㄨㄟˋ", ""],
+    ["#retryWrongBtn", "", "錯的再練一次", "ㄘㄨㄛˋ ˙ㄉㄜ ㄗㄞˋ ㄌㄧㄢˋ ㄧ ㄘˋ", ""],
+    ["#againBtn", "", "再練一回", "ㄗㄞˋ ㄌㄧㄢˋ ㄧ ㄏㄨㄟˊ", ""]
+  ];
+  var G1_TXT = {
+    right: ["答對了，好棒！", "ㄉㄚˊ ㄉㄨㄟˋ ˙ㄌㄜ - ㄏㄠˇ ㄅㄤˋ -"],
+    rightPeek: ["答對了！", "ㄉㄚˊ ㄉㄨㄟˋ ˙ㄌㄜ -"],
+    ans: ["答案是", "ㄉㄚˊ ㄢˋ ㄕˋ"],
+    zhuyinT: ["看注音，選出對的字", "ㄎㄢˋ ㄓㄨˋ ㄧㄣ - ㄒㄩㄢˇ ㄔㄨ ㄉㄨㄟˋ ˙ㄉㄜ ㄗˋ"],
+    listenT: ["聽一聽，選出對的字", "ㄊㄧㄥ ㄧ ㄊㄧㄥ - ㄒㄩㄢˇ ㄔㄨ ㄉㄨㄟˋ ˙ㄉㄜ ㄗˋ"],
+    writeT: ["寫出這個字", "ㄒㄧㄝˇ ㄔㄨ ㄓㄜˋ ˙ㄍㄜ ㄗˋ"],
+    done1: ["你好棒！", "ㄋㄧˇ ㄏㄠˇ ㄅㄤˋ -"],
+    done2: ["很棒喔！", "ㄏㄣˇ ㄅㄤˋ ㄛ -"],
+    done3: ["慢慢來，你可以的！", "ㄇㄢˋ ㄇㄢˋ ㄌㄞˊ - ㄋㄧˇ ㄎㄜˇ ㄧˇ ˙ㄉㄜ -"],
+    all: ["全部", "ㄑㄩㄢˊ ㄅㄨˋ"],
+    zi: ["個字", "ㄍㄜˋ ㄗˋ"],
+    next: ["下一個", "ㄒㄧㄚˋ ㄧ ˙ㄍㄜ"],
+    finish: ["完成", "ㄨㄢˊ ㄔㄥˊ"]
+  };
+  function g1t(k){ return rb(G1_TXT[k][0], G1_TXT[k][1]); }
+  function applyGradeUI(){
+    document.body.classList.toggle("g1", G1());
+    G1_LABELS.forEach(function(L){
+      document.querySelectorAll(L[0]).forEach(function(el){
+        if(el.dataset.orig === undefined) el.dataset.orig = el.innerHTML;
+        el.innerHTML = G1() ? esc(L[1]) + rb(L[2], L[3]) + esc(L[4]) : el.dataset.orig;
+      });
+    });
+  }
+
+  // ===== 進度（依學期、孩子分開） =====
+  var kid = null;
+  function progKey(sk, k){ return APP_ID + ":" + sk + ":" + k; }
+  function blankProg(){ return { stars: 0, rounds: 0, answered: 0, correct: 0, chars: {}, sentences: [] }; }
+  function loadProg(sk, k){
+    try{ var s = ls(progKey(sk, k)); if(s){ var o = JSON.parse(s); if(o && typeof o === "object") return Object.assign(blankProg(), o); } }catch(e){}
+    return blankProg();
+  }
+  var prog = blankProg();
+  function saveProg(){ ls(progKey(semKey, kid), JSON.stringify(prog)); }
+  function charStat(c){ if(!prog.chars[c]) prog.chars[c] = { r: 0, w: 0, peek: 0 }; return prog.chars[c]; }
+  function record(c, ok, peeked){
+    var s = charStat(c);
+    prog.answered++;
+    if(ok){ s.r++; prog.correct++; if(!peeked) prog.stars++; } else s.w++;
+    saveProg(); paintStars();
+  }
+  function recordPeek(c){ charStat(c).peek++; saveProg(); }
+  function paintStars(){ $("starCount").textContent = prog.stars; }
+
+  // ===== (1) 淺色／深色 =====
+  var root = document.documentElement, mq = window.matchMedia("(prefers-color-scheme: dark)");
+  var savedTheme = ls("kz:theme"); if(savedTheme === "light" || savedTheme === "dark") root.dataset.theme = savedTheme;
+  function curTheme(){ return root.dataset.theme || (mq.matches ? "dark" : "light"); }
+  function paintThemeBtns(){
+    var dark = curTheme() === "dark";
+    document.querySelectorAll(".themeBtn").forEach(function(b){ b.textContent = dark ? "☀️" : "🌙"; b.setAttribute("aria-label", dark ? "切換成淺色" : "切換成深色"); b.title = b.getAttribute("aria-label"); });
+  }
+  document.querySelectorAll(".themeBtn").forEach(function(b){
+    b.addEventListener("click", function(){ var t = curTheme() === "dark" ? "light" : "dark"; root.dataset.theme = t; ls("kz:theme", t); paintThemeBtns(); redraw(); });
+  });
+  if(mq.addEventListener) mq.addEventListener("change", function(){ paintThemeBtns(); redraw(); });
+  paintThemeBtns();
+
+  // ===== 選孩子 =====
+  function enterKid(k){
+    kid = k; ls("kz:lastKid", k);
+    prog = loadProg(semKey, kid);
+    lessonSel = ls(APP_ID + ":lesson:" + kid) || "all";
+    applyGradeUI();
+    $("whoFace").textContent = KIDS[k].face; $("whoName").textContent = KIDS[k].name;
+    paintStars(); renderHome(); show("scrHome");
+  }
+  document.querySelectorAll("[data-kid]").forEach(function(b){ b.addEventListener("click", function(){ enterKid(b.dataset.kid); }); });
+  $("switchKidBtn").addEventListener("click", function(){ stopSpeech(); show("scrPick"); });
+  var lastKid = ls("kz:lastKid");
+  if(lastKid && KIDS[lastKid]){ var lb = document.querySelector('[data-kid="' + lastKid + '"] small'); if(lb) lb.textContent = "上次練習的是我"; }
+
+  // ===== 首頁 =====
+  var lessonSel = "all";
+  function lessonsSelected(){ var s = SEM(); return lessonSel === "all" ? s.lessons : s.lessons.filter(function(L){ return String(L.n) === lessonSel; }); }
+  function itemsSelected(){ var out = []; lessonsSelected().forEach(function(L){ out = out.concat(L.items); }); return out; }
+  function lessonOf(n){ return SEM().lessons.filter(function(L){ return L.n === n; })[0]; }
+  function renderHome(){
+    var s = SEM();
+    $("bookLabel").textContent = s.book;
+    $("srcNote").textContent = s.src;
+    if(lessonSel !== "all" && !lessonOf(+lessonSel)) lessonSel = "all";
+    var box = $("lessonChips"); box.innerHTML = "";
+    var opts = [{ v: "all", t: "全部（第" + s.lessons[0].n + "–" + s.lessons[s.lessons.length-1].n + "課）" }].concat(s.lessons.map(function(L){ return { v: String(L.n), t: "第" + L.n + "課" }; }));
+    opts.forEach(function(o){
+      var b = document.createElement("button"); b.type = "button"; b.className = "chip";
+      if(G1()) b.innerHTML = o.v === "all" ? g1t("all") : rb("第" + o.v + "課", "ㄉㄧˋ " + o.v.split("").map(function(){ return "-"; }).join(" ") + " ㄎㄜˋ");
+      else b.textContent = o.t;
+      b.setAttribute("aria-pressed", o.v === lessonSel ? "true" : "false");
+      b.addEventListener("click", function(){ lessonSel = o.v; ls(APP_ID + ":lesson:" + kid, o.v); renderHome(); });
+      box.appendChild(b);
+    });
+    var info = "";
+    if(lessonSel === "all") info = "共 " + itemsSelected().length + " 個生字";
+    else { var L = lessonOf(+lessonSel); info = "〈" + L.title + "〉" + L.items.length + " 個生字" + (L.note ? "　" + L.note : ""); }
+    if(G1()){
+      var n = itemsSelected().length, L1 = lessonSel === "all" ? null : lessonOf(+lessonSel);
+      $("lessonInfo").innerHTML = (L1 ? "〈" + rb(L1.title, L1.tz) + "〉" : "") + n + " " + g1t("zi");
+    } else $("lessonInfo").textContent = info;
+  }
+  document.querySelectorAll("[data-home]").forEach(function(b){ b.addEventListener("click", function(){ stopSpeech(); renderHome(); show("scrHome"); }); });
+  document.querySelectorAll("[data-act]").forEach(function(b){ b.addEventListener("click", function(){ startActivity(b.dataset.act); }); });
+
+  // ===== 家長門檻：長按 2 秒 =====
+  var holdTimer = null, pb = $("parentBtn");
+  function holdStart(e){ e.preventDefault(); pb.classList.add("holding"); holdTimer = setTimeout(function(){ holdEnd(); renderParent(); show("scrParent"); }, 2000); }
+  function holdEnd(){ pb.classList.remove("holding"); if(holdTimer){ clearTimeout(holdTimer); holdTimer = null; } }
+  pb.addEventListener("pointerdown", holdStart);
+  ["pointerup", "pointerleave", "pointercancel"].forEach(function(ev){ pb.addEventListener(ev, holdEnd); });
+  pb.addEventListener("contextmenu", function(e){ e.preventDefault(); });
+  pb.addEventListener("click", function(e){ e.preventDefault(); });
+
+  // ===== 題目工具 =====
+  function blankHTML(it, filled){ return filled ? '<span class="blank filled">' + it.c + '</span>' : '<span class="blank">' + it.z + '</span>'; }
+  function wordWithBlank(it, filled, showZ){
+    var w = it.words[0], i = w.indexOf(it.c);
+    var mid = filled ? '<span class="blank filled">' + it.c + '</span>' : (showZ ? '<span class="blank">' + it.z + '</span>' : '<span class="blank">　</span>');
+    return esc(w.slice(0, i)) + mid + esc(w.slice(i + 1));
+  }
+  function sentWithBlank(it, filled){ var i = it.sent.indexOf("＿"); return esc(it.sent.slice(0, i)) + blankHTML(it, filled) + esc(it.sent.slice(i + 1)); }
+  function sentWithWordBlank(it, filled){
+    var w = it.words[0], i = it.full.indexOf(w);
+    var mid = filled ? '<span class="blank filled">' + esc(w) + '</span>' : '<span class="blank">' + "　".repeat(w.length) + '</span>';
+    return esc(it.full.slice(0, i)) + mid + esc(it.full.slice(i + w.length));
+  }
+
+  // ===== 選擇題活動 =====
+  var act = null, queue = [], pos = 0, right = 0, wrongs = [], answered = false, peeked = false;
+  var TITLES = { zhuyin: "看注音選字：選出粉紅色注音的字", listen: "聽音找字：聽語詞，選出缺的字", vocab: "語詞練習：選出放進句子裡的語詞", handwrite: "寫字練習" };
+  function startActivity(a){
+    act = a; stopSpeech();
+    var items = itemsSelected();
+    if(a === "cards"){ startCards(items); return; }
+    if(a === "compose"){ startCompose(items); return; }
+    startRound(shuffle(items.slice()).slice(0, ROUND));
+  }
+  function startRound(q){
+    queue = q; pos = 0; right = 0; wrongs = [];
+    if(act === "handwrite"){ show("scrWrite"); sizeCanvas(); renderWrite(); }
+    else { show("scrQuiz"); renderQuiz(); }
+  }
+  function setProg(barId, numId){ $(barId).style.width = (pos / queue.length * 100) + "%"; $(numId).textContent = (pos + 1) + " / " + queue.length; }
+
+  function renderQuiz(){
+    var it = queue[pos]; answered = false; peeked = false;
+    setProg("quizProg", "quizNum");
+    if(G1()) $("quizTitle").innerHTML = g1t(act === "listen" ? "listenT" : "zhuyinT"); else $("quizTitle").textContent = TITLES[act];
+    var p = $("quizPrompt"), opts;
+    $("quizSay").style.display = (act === "listen" && synth) ? "" : "none";
+    if(act === "vocab"){
+      p.className = "prompt";
+      p.innerHTML = sentWithWordBlank(it, false);
+      var pool = itemsOfLesson(it.lesson).filter(function(x){ return x.words[0] !== it.words[0]; });
+      opts = [it.words[0]].concat(shuffle(pool).slice(0, 3).map(function(x){ return x.words[0]; }));
+    }else{
+      p.className = "prompt big";
+      if(G1()) p.innerHTML = act === "zhuyin" ? '<div class="zyBig">' + it.z + '</div>' : '<div class="zyBig">👂</div>';
+      else p.innerHTML = wordWithBlank(it, false, act === "zhuyin");
+      opts = [it.c].concat(it.dist);
+    }
+    var box = $("quizOpts"); box.innerHTML = "";
+    shuffle(opts).forEach(function(o){
+      var b = document.createElement("button"); b.type = "button"; b.className = "opt" + (act === "vocab" ? " wordOpt" : ""); b.textContent = o;
+      b.addEventListener("click", function(){ answerQuiz(b, o); }); box.appendChild(b);
+    });
+    $("quizFb").textContent = ""; $("quizNextBtn").classList.remove("on"); $("quizPeekBtn").style.display = "";
+    if(act === "listen") setTimeout(function(){ listenSpeak(it); }, 250);
+  }
+  // 一年級聽單字（輕聲字改唸詞語）；三年級聽語詞
+  function listenSpeak(it){ if(G1()) speakChar(it); else speakText(it.words[0]); }
+  function itemsOfLesson(n){ var L = lessonOf(n); return L ? L.items : []; }
+  function quizAnswer(it){ return act === "vocab" ? it.words[0] : it.c; }
+  function revealQuiz(it){
+    if(G1() && act !== "vocab"){ $("quizPrompt").innerHTML = '<div class="zyBig">' + rbChar(it) + '</div>'; return; }
+    $("quizPrompt").innerHTML = act === "vocab" ? sentWithWordBlank(it, true) : wordWithBlank(it, true, true);
+  }
+  function answerQuiz(btn, o){
+    if(answered) return; answered = true;
+    var it = queue[pos], ans = quizAnswer(it), ok = o === ans;
+    document.querySelectorAll("#quizOpts .opt").forEach(function(b){ if(b.textContent === ans) b.classList.add("right"); else if(b === btn) b.classList.add("wrong"); b.disabled = true; });
+    revealQuiz(it);
+    record(it.c, ok, peeked);
+    if(G1()){
+      if(ok){ right++; $("quizFb").innerHTML = peeked ? g1t("rightPeek") : g1t("right") + " ⭐"; }
+      else { wrongs.push(it); $("quizFb").innerHTML = g1t("ans") + "「" + rbChar(it) + "」"; }
+    } else {
+      if(ok){ right++; $("quizFb").textContent = peeked ? "答對了（有看答案）" : "答對了！⭐"; }
+      else { wrongs.push(it); $("quizFb").textContent = "正確答案是「" + ans + "」"; }
+    }
+    $("quizPeekBtn").style.display = "none";
+    $("quizNextBtn").classList.add("on"); $("quizNextBtn").focus();
+  }
+  $("quizPeekBtn").addEventListener("click", function(){
+    var it = queue[pos], ans = quizAnswer(it);
+    peeked = true; recordPeek(it.c);
+    document.querySelectorAll("#quizOpts .opt").forEach(function(b){ if(b.textContent === ans) b.classList.add("right"); });
+    if(G1()) $("quizFb").innerHTML = g1t("ans") + "「" + rbChar(it) + "」";
+    else $("quizFb").textContent = "答案是「" + ans + "」，點它繼續";
+    $("quizPeekBtn").style.display = "none";
+  });
+  $("quizNextBtn").addEventListener("click", goNext);
+  $("quizSpeakBtn").addEventListener("click", function(){ listenSpeak(queue[pos]); });
+
+  function goNext(){ pos++; if(pos >= queue.length) finishRound(); else if(act === "handwrite") renderWrite(); else renderQuiz(); }
+  function finishRound(){
+    stopSpeech(); prog.rounds++; saveProg();
+    $("doneScore").innerHTML = right + '<small> / ' + queue.length + '</small>';
+    var r = right / queue.length;
+    if(G1()) $("doneMsg").innerHTML = (r === 1 ? g1t("done1") + " 🎉" : r >= .6 ? g1t("done2") : g1t("done3"));
+    else $("doneMsg").textContent = r === 1 ? "全對！太厲害了 🎉" : r >= .8 ? "很棒，再加油一點點！" : r >= .5 ? "不錯喔，錯的再練練。" : "多練幾次就會越來越熟！";
+    var box = $("doneWrongs"), seen = {}; box.innerHTML = "";
+    wrongs.forEach(function(it){ if(seen[it.c]) return; seen[it.c] = 1; var d = document.createElement("div"); d.innerHTML = "<b>" + it.c + "</b>" + esc(it.words[0]); box.appendChild(d); });
+    $("retryWrongBtn").style.display = wrongs.length ? "" : "none";
+    show("scrDone");
+  }
+  $("retryWrongBtn").addEventListener("click", function(){ startRound(shuffle(wrongs.slice())); });
+  $("againBtn").addEventListener("click", function(){ startActivity(act); });
+
+  // ===== 認識生字 =====
+  var cards = [], cardPos = 0;
+  function startCards(items){ cards = items; cardPos = 0; prog.rounds++; saveProg(); show("scrCards"); renderCard(); }
+  function renderCard(){
+    var it = cards[cardPos], L = lessonOf(it.lesson);
+    $("cardProg").style.width = ((cardPos + 1) / cards.length * 100) + "%";
+    $("cardNum").textContent = (cardPos + 1) + " / " + cards.length;
+    if(G1()) $("cardLesson").innerHTML = rb("第" + L.n + "課", "ㄉㄧˋ - ㄎㄜˋ") + "〈" + rb(L.title, L.tz) + "〉";
+    else $("cardLesson").textContent = "第" + L.n + "課〈" + L.title + "〉";
+    $("cardChar").textContent = it.c; $("cardZhuyin").textContent = it.z;
+    $("cardWords").innerHTML = it.words.map(function(w){ return "<span>" + esc(w) + "</span>"; }).join("");
+    $("cardPrevBtn").disabled = cardPos === 0;
+    if(G1()) $("cardNextBtn").innerHTML = cardPos === cards.length - 1 ? g1t("finish") + " ✓" : g1t("next") + " ›";
+    else $("cardNextBtn").textContent = cardPos === cards.length - 1 ? "完成 ✓" : "下一個 ›";
+  }
+  $("cardPrevBtn").addEventListener("click", function(){ if(cardPos > 0){ cardPos--; renderCard(); } });
+  $("cardNextBtn").addEventListener("click", function(){ if(cardPos < cards.length - 1){ cardPos++; renderCard(); } else { stopSpeech(); renderHome(); show("scrHome"); } });
+  $("cardSayChar").addEventListener("click", function(){ speakChar(cards[cardPos]); });
+  $("cardSayWord").addEventListener("click", function(){ speakText(cards[cardPos].words.join("，")); });
+
+  // ===== 寫字練習 =====
+  function renderWrite(){
+    var it = queue[pos]; peeked = false;
+    setProg("writeProg", "writeNum");
+    // 一年級：只給注音和發音鈕；三年級：句子挖空
+    $("writePrompt").innerHTML = G1() ? '<p class="actTitle" style="text-align:center;margin:0">' + g1t("writeT") + '</p><div class="zyBig">' + it.z + '</div>' : sentWithBlank(it, false);
+    $("writeSayAll").style.display = G1() ? "none" : "";
+    clearStrokes(); $("ghost").classList.remove("on");
+    $("writeJudge").classList.remove("on"); $("writeTools").style.display = "";
+    selectTool("pen");
+  }
+  $("writePeekBtn").addEventListener("click", function(){
+    var it = queue[pos]; peeked = true; recordPeek(it.c);
+    $("ghost").textContent = it.c; $("ghost").classList.add("on");
+    $("writePrompt").innerHTML = G1() ? '<div class="zyBig">' + rbChar(it) + '</div>' : sentWithBlank(it, true);
+    $("writeTools").style.display = "none"; $("writeJudge").classList.add("on");
+  });
+  $("gotItBtn").addEventListener("click", function(){ var it = queue[pos]; record(it.c, true, peeked); right++; goNext(); });
+  $("missedBtn").addEventListener("click", function(){ var it = queue[pos]; record(it.c, false, peeked); wrongs.push(it); goNext(); });
+  $("writeSayChar").addEventListener("click", function(){ speakChar(queue[pos]); });
+  $("writeSayAll").addEventListener("click", function(){ speakText(queue[pos].full); });
+
+  // ===== 造句練習 =====
+  var compList = [], compPos = 0, compPeeked = false;
+  function startCompose(items){ compList = shuffle(items.slice()).slice(0, 5); compPos = 0; prog.rounds++; saveProg(); show("scrCompose"); renderCompose(); }
+  function renderCompose(){
+    var it = compList[compPos]; compPeeked = false;
+    $("compProg").style.width = (compPos / compList.length * 100) + "%";
+    $("compNum").textContent = (compPos + 1) + " / " + compList.length;
+    $("compWord").textContent = it.words[0];
+    $("compText").value = ""; $("compExample").classList.remove("on"); $("compFb").textContent = "";
+  }
+  $("compPeekBtn").addEventListener("click", function(){ var it = compList[compPos]; if(!compPeeked){ compPeeked = true; recordPeek(it.c); } $("compExample").textContent = "範例：" + it.full; $("compExample").classList.add("on"); });
+  $("compSkipBtn").addEventListener("click", compNext);
+  $("compSaveBtn").addEventListener("click", function(){
+    var it = compList[compPos], t = $("compText").value.trim();
+    if(!t){ $("compFb").textContent = "先寫一句話喔！"; return; }
+    if(t.indexOf(it.words[0]) < 0){ $("compFb").textContent = "句子裡要用到「" + it.words[0] + "」喔！"; return; }
+    prog.sentences.unshift({ w: it.words[0], c: it.c, t: t, peek: compPeeked, d: new Date().toISOString().slice(0, 10) });
+    prog.sentences = prog.sentences.slice(0, 60);
+    if(!compPeeked) prog.stars++;
+    saveProg(); paintStars();
+    $("compFb").textContent = compPeeked ? "寫好了！" : "寫好了！⭐";
+    setTimeout(compNext, 700);
+  });
+  function compNext(){ compPos++; if(compPos >= compList.length){ renderHome(); show("scrHome"); } else renderCompose(); }
+  $("compSayBtn").addEventListener("click", function(){ speakText(compList[compPos].words[0]); });
+
+  // ===== 家長檢視 =====
+  var semSel = $("semSel");
+  Object.keys(DATA).forEach(function(k){ var o = document.createElement("option"); o.value = k; o.textContent = DATA[k].label; semSel.appendChild(o); });
+  semSel.value = semKey;
+  semSel.addEventListener("change", function(){ semKey = semSel.value; ls(APP_ID + ":sem", semKey); prog = loadProg(semKey, kid); paintStars(); lessonSel = "all"; renderParent(); });
+  function renderParent(){
+    var body = $("parentBody"); body.innerHTML = "";
+    Object.keys(KIDS).forEach(function(k){
+      var p = loadProg(semKey, k), K = KIDS[k];
+      var rate = p.answered ? Math.round(p.correct / p.answered * 100) + "%" : "—";
+      var arr = Object.keys(p.chars).map(function(c){ return { c: c, s: p.chars[c] }; });
+      var wrongTop = arr.filter(function(x){ return x.s.w > 0; }).sort(function(a, b){ return b.s.w - a.s.w; }).slice(0, 12);
+      var peekList = arr.filter(function(x){ return x.s.peek > 0; }).sort(function(a, b){ return b.s.peek - a.s.peek; });
+      var card = document.createElement("div"); card.className = "pcard";
+      var h = '<h2><span>' + K.face + '</span>' + K.name + '</h2>';
+      h += '<div class="kpis"><div><b>' + p.rounds + '</b><small>練習次數</small></div><div><b>' + p.answered + '</b><small>作答題數</small></div><div><b>' + rate + '</b><small>答對率</small></div></div>';
+      h += '<h3>常錯的字（錯幾次）</h3>' + (wrongTop.length ? '<div class="tags">' + wrongTop.map(function(x){ return '<span>' + x.c + ' <b>' + x.s.w + '</b></span>'; }).join("") + '</div>' : '<p class="empty">目前沒有錯字</p>');
+      h += '<h3>看過答案（幾次）</h3>' + (peekList.length ? '<div class="tags">' + peekList.map(function(x){ return '<span class="peek">' + x.c + ' ' + x.s.peek + '</span>'; }).join("") + '</div>' : '<p class="empty">沒有看過答案</p>');
+      h += '<h3>造句紀錄</h3>' + (p.sentences.length ? '<ol class="sentList">' + p.sentences.slice(0, 10).map(function(s){ return '<li>' + esc(s.t) + ' <small>（' + esc(s.w) + '，' + s.d + (s.peek ? '，看過範例' : '') + '）</small></li>'; }).join("") + '</ol>' : '<p class="empty">還沒有造句</p>');
+      h += '<div style="margin-top:12px"><button class="btn warn" type="button" data-reset="' + k + '">重設' + K.name + '的進度</button></div>';
+      card.innerHTML = h; body.appendChild(card);
+    });
+    body.querySelectorAll("[data-reset]").forEach(function(b){
+      b.addEventListener("click", function(){
+        var k = b.dataset.reset;
+        if(!window.confirm("確定要清除" + KIDS[k].name + "在「" + DATA[semKey].label + "」的所有進度、星星和造句紀錄嗎？")) return;
+        ls(progKey(semKey, k), null);
+        if(k === kid){ prog = blankProg(); paintStars(); }
+        renderParent();
+      });
+    });
+  }
+
+  // ===== (6) 語音 =====
+  var synth = window.speechSynthesis || null, voiceList = [];
+  var ENH = /enhanced|premium|加強|增強|進階|高品質|neural|natural/i;
+  var NEUTRAL = { "的": "我的", "了": "好了", "個": "一個", "們": "我們", "啊": "好啊", "子": "桌子", "呢": "你呢", "嗎": "好嗎", "吧": "好吧" };
+  function isTW(v){ return /zh[-_]TW|cmn[-_]Hant[-_]TW/i.test(v.lang); }
+  function scoreVoice(v){ return (isTW(v) ? 100 : 0) + (ENH.test(v.name) ? 50 : 0) + (v.localService ? 5 : 0); }
+  function loadVoices(){
+    if(!synth) return;
+    voiceList = synth.getVoices().filter(function(v){ return /^(zh|cmn)/i.test(v.lang); }).sort(function(a, b){ return scoreVoice(b) - scoreVoice(a); });
+    var sel = $("voiceSel"), want = ls("kz:voice") || ""; sel.innerHTML = "";
+    var o = document.createElement("option"); o.value = ""; o.textContent = "自動（優先台灣加強版）"; sel.appendChild(o);
+    voiceList.forEach(function(v){ var op = document.createElement("option"); op.value = v.voiceURI; op.textContent = v.name + "（" + v.lang + "）"; sel.appendChild(op); });
+    sel.value = voiceList.some(function(v){ return v.voiceURI === want; }) ? want : "";
+    var best = voiceList[0];
+    $("voiceNote").textContent = !voiceList.length ? "這台裝置沒有中文語音，可到系統設定下載「中文（台灣）」語音。" :
+      (isTW(best) && ENH.test(best.name) ? "" : "沒有找到台灣加強版語音；iPad 可到「設定 → 輔助使用 → 朗讀內容 → 聲音 → 中文（台灣）」下載加強版。");
+  }
+  function pickVoice(){ var uri = $("voiceSel").value; if(uri){ var v = voiceList.filter(function(x){ return x.voiceURI === uri; })[0]; if(v) return v; } return voiceList[0] || null; }
+  function speakText(text){
+    if(!synth || !text) return;
+    synth.cancel();
+    var u = new SpeechSynthesisUtterance(text), v = pickVoice();
+    u.lang = v ? v.lang : "zh-TW"; if(v) u.voice = v;
+    u.rate = parseFloat($("rate").value) || 0.8;
+    synth.speak(u);
+  }
+  function stopSpeech(){ if(synth) synth.cancel(); }
+  // 輕聲字單獨唸會唸錯：注音帶 ˙ 或屬常見輕聲字時，改唸詞語
+  function speakChar(it){
+    if(it.z.indexOf("˙") >= 0 || NEUTRAL[it.c]) speakText(it.words[0] || NEUTRAL[it.c]);
+    else speakText(it.c);
+  }
+  if(synth){
+    loadVoices();
+    if(typeof synth.addEventListener === "function") synth.addEventListener("voiceschanged", loadVoices); else synth.onvoiceschanged = loadVoices;
+    var r0 = ls("kz:rate"); if(r0) $("rate").value = r0;
+    $("rateOut").textContent = parseFloat($("rate").value).toFixed(1) + "×";
+    $("rate").addEventListener("input", function(){ $("rateOut").textContent = parseFloat(this.value).toFixed(1) + "×"; ls("kz:rate", this.value); });
+    $("voiceSel").addEventListener("change", function(){ ls("kz:voice", this.value); });
+    $("voiceTestBtn").addEventListener("click", function(){ speakText("北極熊的毛其實是透明的。"); });
+  }else{
+    $("voiceBox").style.display = "none";
+    document.querySelectorAll(".say").forEach(function(s){ s.style.display = "none"; });
+    document.querySelector('[data-act="listen"] small').textContent = "這台裝置不支援語音";
+    document.querySelector('[data-act="listen"]').disabled = true;
+  }
+
+  // ===== (3)(7) 寫字畫布 =====
+  var cv = $("cv"), ctx = cv.getContext("2d"), strokes = [], cur = null, activeId = null, activeTouch = null;
+  var tool = "pen", stylusMode = ls("kz:stylus") === "1";
+  function penColor(){ return getComputedStyle(root).getPropertyValue("--pen").trim() || "#1F3A5F"; }
+  function W(){ return cv.getBoundingClientRect().width || 1; }
+  function sizeCanvas(){ var r = cv.getBoundingClientRect(), d = window.devicePixelRatio || 1; if(!r.width) return; cv.width = Math.round(r.width * d); cv.height = Math.round(r.height * d); ctx.setTransform(d, 0, 0, d, 0, 0); redraw(); }
+  function wipeCanvas(){ ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, cv.width, cv.height); ctx.restore(); }
+  function clearStrokes(){ strokes = []; cur = null; activeId = null; activeTouch = null; wipeCanvas(); }
+  function baseWidth(t){ return t === "eraser" ? W() / 9 : W() / 30; }
+  function mkPt(x, y, wPx){ var r = cv.getBoundingClientRect(); return { x: (x - r.left) / r.width, y: (y - r.top) / r.width, w: wPx / r.width }; }
+  function mid(a, b){ return { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2, w: (a.w + b.w) / 2 }; }
+  function withTool(st, fn){
+    ctx.save(); ctx.lineCap = "round"; ctx.lineJoin = "round";
+    if(st.tool === "eraser"){ ctx.globalCompositeOperation = "destination-out"; ctx.strokeStyle = "#000"; ctx.fillStyle = "#000"; }
+    else { ctx.globalCompositeOperation = "source-over"; var c = penColor(); ctx.strokeStyle = c; ctx.fillStyle = c; }
+    fn(); ctx.restore();
+  }
+  function dot(st, p){ var s = W(); withTool(st, function(){ ctx.beginPath(); ctx.arc(p.x * s, p.y * s, p.w * s / 2, 0, Math.PI * 2); ctx.fill(); }); }
+  function seg(st, i){ var P = st.pts, s = W(), a = i === 1 ? P[0] : mid(P[i-2], P[i-1]), c = P[i-1], b = mid(P[i-1], P[i]); withTool(st, function(){ ctx.lineWidth = ((a.w + b.w) / 2) * s; ctx.beginPath(); ctx.moveTo(a.x * s, a.y * s); ctx.quadraticCurveTo(c.x * s, c.y * s, b.x * s, b.y * s); ctx.stroke(); }); }
+  function tail(st){ var P = st.pts, n = P.length; if(n < 2) return; var s = W(), a = mid(P[n-2], P[n-1]), b = P[n-1]; withTool(st, function(){ ctx.lineWidth = b.w * s; ctx.beginPath(); ctx.moveTo(a.x * s, a.y * s); ctx.lineTo(b.x * s, b.y * s); ctx.stroke(); }); }
+  function drawStroke(st){ dot(st, st.pts[0]); for(var i = 1; i < st.pts.length; i++) seg(st, i); if(st.done) tail(st); }
+  function redraw(){ if(!ctx) return; wipeCanvas(); strokes.forEach(drawStroke); }
+  function beginStroke(p){ cur = { tool: tool, pts: [p], done: false }; strokes.push(cur); dot(cur, p); }
+  function extendStroke(p){ var l = cur.pts[cur.pts.length - 1]; if(Math.abs(p.x - l.x) + Math.abs(p.y - l.y) < 0.002) return; cur.pts.push(p); seg(cur, cur.pts.length - 1); }
+  function endStroke(){ if(cur){ cur.done = true; tail(cur); } cur = null; }
+  // 一般模式：Pointer Events，單一觸點
+  cv.addEventListener("pointerdown", function(e){ if(stylusMode || activeId !== null) return; e.preventDefault(); activeId = e.pointerId; try{ cv.setPointerCapture(e.pointerId); }catch(_){} beginStroke(mkPt(e.clientX, e.clientY, baseWidth(tool))); });
+  cv.addEventListener("pointermove", function(e){ if(stylusMode || e.pointerId !== activeId || !cur) return; e.preventDefault(); var evs = e.getCoalescedEvents ? e.getCoalescedEvents() : []; if(!evs.length) evs = [e]; evs.forEach(function(ce){ extendStroke(mkPt(ce.clientX, ce.clientY, baseWidth(tool))); }); });
+  function pointerEnd(e){ if(stylusMode || e.pointerId !== activeId) return; endStroke(); activeId = null; }
+  cv.addEventListener("pointerup", pointerEnd); cv.addEventListener("pointercancel", pointerEnd);
+  // 觸控筆模式：Touch Events，只認 touchType === "stylus"，單一觸點，force 控制線寬
+  function forceWidth(t){ if(tool === "eraser") return baseWidth("eraser"); var f = typeof t.force === "number" && t.force > 0 ? Math.min(t.force, 1) : 0.5; return W() / 46 * (0.45 + f * 1.35); }
+  function findTouch(list, id){ for(var i = 0; i < list.length; i++) if(list[i].identifier === id) return list[i]; return null; }
+  cv.addEventListener("touchstart", function(e){ if(!stylusMode) return; e.preventDefault(); if(activeTouch !== null) return; for(var i = 0; i < e.changedTouches.length; i++){ var t = e.changedTouches[i]; if(t.touchType !== "stylus") continue; activeTouch = t.identifier; beginStroke(mkPt(t.clientX, t.clientY, forceWidth(t))); break; } }, { passive: false });
+  cv.addEventListener("touchmove", function(e){ if(!stylusMode) return; e.preventDefault(); if(activeTouch === null || !cur) return; var t = findTouch(e.changedTouches, activeTouch); if(!t) return; extendStroke(mkPt(t.clientX, t.clientY, forceWidth(t))); }, { passive: false });
+  function touchEnd(e){ if(!stylusMode || activeTouch === null) return; if(findTouch(e.changedTouches, activeTouch)){ endStroke(); activeTouch = null; } }
+  cv.addEventListener("touchend", touchEnd); cv.addEventListener("touchcancel", touchEnd);
+  cv.addEventListener("contextmenu", function(e){ e.preventDefault(); });
+  function selectTool(t){ tool = t; $("toolPen").setAttribute("aria-pressed", t === "pen" ? "true" : "false"); $("toolEraser").setAttribute("aria-pressed", t === "eraser" ? "true" : "false"); }
+  function applyStylus(){ $("stylusBtn").setAttribute("aria-pressed", stylusMode ? "true" : "false"); $("stylusNote").textContent = stylusMode ? "只認觸控筆（Apple Pencil），手指和手掌碰到不會畫線" : ""; endStroke(); activeId = null; activeTouch = null; }
+  $("toolPen").addEventListener("click", function(){ selectTool("pen"); });
+  $("toolEraser").addEventListener("click", function(){ selectTool("eraser"); });
+  $("stylusBtn").addEventListener("click", function(){ stylusMode = !stylusMode; ls("kz:stylus", stylusMode ? "1" : "0"); applyStylus(); });
+  $("undoBtn").addEventListener("click", function(){ if(cur) return; strokes.pop(); redraw(); });
+  $("wipeAllBtn").addEventListener("click", clearStrokes);
+  window.addEventListener("resize", function(){ if($("scrWrite").classList.contains("on")) sizeCanvas(); });
+  applyStylus();
+})();
+</script>
+</body>
+</html>

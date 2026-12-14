@@ -1,0 +1,8 @@
+# 字型原檔太大，用 scripts/fetch-font.sh 下載
+fonts/*.ttf
+# 建置產物，用 scripts/build.py 產生
+dist/
+# 測試截圖
+test-output/
+__pycache__/
+.DS_Store
