@@ -92,7 +92,10 @@ def test_probe_in_sandboxed_iframe_without_modals(page_factory):
     assert frame.locator("[data-out=confirm]").inner_text() == "被封鎖"
     frame.locator("#btnReport").click()
     assert "在最上層視窗：否（在 iframe 中）" in frame.locator("#report").inner_text()
-    assert page._kla_errors == []
+    # WebKit（iPad 的瀏覽器核心）不丟例外，而是回傳 false 並在主控台警告。
+    # 這正是探針不能只看例外或時間、必須問家長的原因；只允許這一則已知警告。
+    known = "Use of window.confirm is not allowed in a sandboxed frame"
+    assert [e for e in page._kla_errors if known not in e] == []
 
 def test_probe_capability_download_absent_outside_claude(page_factory):
     """不在 Claude 頁面中時，沒有 claude.use：探針要明確記錄，不能當掉"""

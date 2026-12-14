@@ -50,17 +50,21 @@ def main():
     ]
     if not fast:
         steps.append(run(f"L3（{ENGINE}）：Fixture 載入現行 App", [sys.executable, "-m", "pytest", "-q", "tests/integration/test_fixtures_load.py"], {"KLA_ENGINE": ENGINE}))
-        steps.append(run(f"L3（{ENGINE}）：T-REG 回歸（vs 9dcf568）", [sys.executable, "-m", "pytest", "-q", "-s", "tests/integration/test_regression.py"], {"KLA_ENGINE": ENGINE}))
+        steps.append(run(f"L3（{ENGINE}）：T-REG 回歸（vs 9dcf568）", [sys.executable, "-m", "pytest", "-q", "-rs", "-s", "tests/integration/test_regression.py"], {"KLA_ENGINE": ENGINE}))
     total_ok = total_bad = 0
     lines = [f"# 測試報告", "", f"- 時間：{datetime.datetime.now().astimezone().isoformat(timespec='seconds')}",
              f"- commit：{git('rev-parse', '--short', 'HEAD')}{'（工作目錄有未提交的變更）' if git('status', '--porcelain') else ''}",
-             f"- 引擎：{ENGINE}{'（--fast）' if fast else ''}", "", "| 步驟 | 結果 | 通過 | 失敗 | 秒 |", "| --- | --- | --- | --- | --- |"]
+             f"- 引擎：{ENGINE}{'（--fast）' if fast else ''}", "", "| 步驟 | 結果 | 通過 | 失敗 | 略過 | 秒 |", "| --- | --- | --- | --- | --- | --- |"]
     for s in steps:
         ok, bad = counts(s)
         if s["name"].startswith("build"): ok, bad = (1, 0) if s["ok"] else (0, 1)
         total_ok += ok; total_bad += bad
-        lines.append(f"| {s['name']} | {'✓' if s['ok'] else '✗'} | {ok} | {bad} | {s['sec']} |")
-        print(("✓ " if s["ok"] else "✗ ") + s["name"] + f"（{ok} 通過，{bad} 失敗，{s['sec']} 秒）")
+        sk = re.search(r"(\d+) skipped", s["out"]); sk = int(sk.group(1)) if sk else 0
+        lines.append(f"| {s['name']} | {'✓' if s['ok'] else '✗'} | {ok} | {bad} | {sk} | {s['sec']} |")
+        print(("✓ " if s["ok"] else "✗ ") + s["name"] + f"（{ok} 通過，{bad} 失敗" + (f"，{sk} 略過" if sk else "") + f"，{s['sec']} 秒）")
+        if sk:
+            for m in re.findall(r"SKIPPED \[\d+\] [^:]+:\d+: (.+)", s["out"]):
+                print("    略過原因：" + m)
     lines += ["", f"**合計：{total_ok} 通過，{total_bad} 失敗**", ""]
     for s in steps:
         if not s["ok"]:

@@ -38,7 +38,10 @@ def test_T_REG_04_dom_text(captured):
 
 def test_T_REG_04_matches_committed_snapshot(captured):
     """確認 9dcf568 現場擷取的 DOM 與提交在 repo 的快照相同（基準本身沒有漂移）"""
-    snap = json.loads((ROOT / "tests" / "baseline" / ENGINE / f"reg-{BASE_COMMIT}.json").read_text(encoding="utf-8"))["screens"]
+    f = ROOT / "tests" / "baseline" / ENGINE / f"reg-{BASE_COMMIT}.json"
+    if not f.exists():
+        pytest.skip(f"沒有 {ENGINE} 的 DOM 快照（本機無法安裝 {ENGINE}）；9dcf568 與新版的現場比對仍由 T-REG-02、04 執行")
+    snap = json.loads(f.read_text(encoding="utf-8"))["screens"]
     base, _ = captured
     bad = [k for k in snap if base[k]["dom"] != snap[k]["dom"]]
     assert not bad, f"與 repo 中的快照不同：{bad}"
