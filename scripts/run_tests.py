@@ -69,6 +69,9 @@ def main():
     if reg.exists() and any(reg.rglob("*.png")):
         lines += ["## 畫面差異三聯圖（基準｜新版｜差異）", ""] + [f"- {p.relative_to(ROOT)}" for p in sorted(reg.rglob("*.png"))]
     (OUT / "report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    for st in steps:                     # 失敗時把細節印到標準輸出，CI 的執行紀錄就看得到
+        if not st["ok"]:
+            print(f"\n===== 失敗：{st['name']} =====\n" + st["out"][-6000:])
     print(f"\n合計：{total_ok} 通過，{total_bad} 失敗 → test-output/report.md")
     return 0 if all(s["ok"] for s in steps) else 1
 
