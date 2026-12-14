@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>環境探針 __PROBE_ID__</title>
+<style>
+:root{--bg:#f4f6f8;--card:#fff;--fg:#1d2630;--muted:#4f6377;--line:#d5dde5;--accent:#2f6fb3;--ok:#1f7a3f;--bad:#b3261e;--warn:#8a5a00}
+@media (prefers-color-scheme:dark){:root{--bg:#14181c;--card:#1d2329;--fg:#e8edf2;--muted:#a9b6c3;--line:#33404c;--accent:#7fb2ea;--ok:#6fcf8f;--bad:#ff8a80;--warn:#f0c060}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,"PingFang TC","Heiti TC",sans-serif;padding:16px 16px 80px}
+h1{font-size:24px;margin:0 0 4px}
+h2{font-size:19px;margin:0 0 8px}
+.lead{color:var(--muted);margin:0 0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:0 0 14px}
+button{font:inherit;min-height:48px;padding:8px 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg);margin:4px 6px 4px 0}
+button.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+input[type=text]{font:inherit;min-height:44px;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--fg);width:100%;max-width:320px}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.st{font-weight:600}
+.ok{color:var(--ok)}.bad{color:var(--bad)}.warn{color:var(--warn)}
+.ask{display:none;margin-top:8px;padding:10px;border:1px dashed var(--line);border-radius:10px}
+.ask.on{display:block}
+pre{white-space:pre-wrap;word-break:break-all;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px;font-size:14px;max-height:50vh;overflow:auto}
+#pad{display:block;width:100%;height:220px;border:2px dashed var(--line);border-radius:12px;background:var(--bg);touch-action:none}
+small{color:var(--muted)}
+</style>
+</head>
+<body>
+<h1>環境探針 <span id="pid">__PROBE_ID__</span></h1>
+<p class="lead">這個頁面只檢查瀏覽環境，<b>不讀取任何學習紀錄的內容</b>，也不連網路。只會寫入自己的 <code>kla:probe:__PROBE_ID__</code> 標記。</p>
+
+<div class="card">
+  <h2>1. 填寫環境</h2>
+  <div class="row"><button type="button" data-env="Claude App">我在 Claude App</button><button type="button" data-env="Safari">我在 Safari</button><span id="envShow" class="st"></span></div>
+  <p><small>Claude App 版本：設定 → 關於；iPadOS：設定 → 一般 → 關於本機</small></p>
+  <div class="row"><input type="text" id="appVer" placeholder="Claude App 版本（例如 1.2412.1）"></div>
+  <div class="row" style="margin-top:6px"><input type="text" id="osVer" placeholder="iPadOS 版本（例如 26.1）"></div>
+</div>
+
+<div class="card">
+  <h2>2. 自動檢查結果</h2>
+  <div id="auto"></div>
+</div>
+
+<div class="card">
+  <h2>3. 彈窗（confirm、prompt、alert）</h2>
+  <p><small>請依照畫面指示操作。判斷依據是視窗的回傳值，不是時間。</small></p>
+  <div id="dlg-confirm">
+    <p><b>confirm</b>：按下按鈕後，如果出現視窗，請按「<b>確定</b>」。</p>
+    <button type="button" class="primary" data-dlg="confirm">測試 confirm</button> <span class="st" data-out="confirm"></span>
+    <div class="ask" data-ask="confirm">剛才有看到視窗嗎？
+      <div class="row"><button type="button" data-ans="confirm:notSeen">沒有看到</button><button type="button" data-ans="confirm:seenOther">有，但我按了取消</button><button type="button" data-ans="confirm:unsure">不確定</button></div>
+    </div>
+  </div>
+  <hr style="border:0;border-top:1px solid var(--line)">
+  <div id="dlg-prompt">
+    <p><b>prompt</b>：如果出現輸入框，請輸入 <b>ok7</b> 再按確定。</p>
+    <button type="button" class="primary" data-dlg="prompt">測試 prompt</button> <span class="st" data-out="prompt"></span>
+    <div class="ask" data-ask="prompt">剛才有看到輸入框嗎？
+      <div class="row"><button type="button" data-ans="prompt:notSeen">沒有看到</button><button type="button" data-ans="prompt:seenOther">有，但輸入了別的或按了取消</button><button type="button" data-ans="prompt:unsure">不確定</button></div>
+    </div>
+  </div>
+  <hr style="border:0;border-top:1px solid var(--line)">
+  <div id="dlg-alert">
+    <p><b>alert</b>：按下按鈕後，如果出現視窗，請按「好」。</p>
+    <button type="button" class="primary" data-dlg="alert">測試 alert</button> <span class="st" data-out="alert"></span>
+    <div class="ask" data-ask="alert">剛才有看到視窗嗎？
+      <div class="row"><button type="button" data-ans="alert:seen">有看到</button><button type="button" data-ans="alert:notSeen">沒有看到</button><button type="button" data-ans="alert:unsure">不確定</button></div>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <h2>4. 檔案與剪貼簿</h2>
+  <p><b>下載</b>：按下後，觀察有沒有出現存檔畫面。</p>
+  <button type="button" id="btnDownload">下載測試檔</button>
+  <div class="row"><button type="button" data-file="download:出現存檔畫面">出現存檔畫面</button><button type="button" data-file="download:開了新頁顯示文字">開了新頁顯示文字</button><button type="button" data-file="download:沒有反應">沒有反應</button></div>
+  <p><b>分享</b>：<span id="canShare"></span></p>
+  <button type="button" id="btnShare">分享測試檔</button> <span class="st" id="shareOut"></span>
+  <p><b>選檔</b>：選任何一個檔案（只記錄副檔名與大小）。</p>
+  <input type="file" id="filePick"> <span class="st" id="pickOut"></span>
+  <p><b>剪貼簿</b></p>
+  <button type="button" id="btnClipW">複製測試文字</button><button type="button" id="btnClipR">讀回剪貼簿</button> <span class="st" id="clipOut"></span>
+</div>
+
+<div class="card">
+  <h2>5. 語音</h2>
+  <div id="voices"></div>
+  <button type="button" id="btnSpeak">試聽「台灣的國語」</button>
+  <div class="row"><button type="button" data-voice="有聲音，像加強版">有聲音，聽起來自然</button><button type="button" data-voice="有聲音，比較機械">有聲音，比較機械</button><button type="button" data-voice="沒有聲音">沒有聲音</button></div>
+</div>
+
+<div class="card">
+  <h2>6. Apple Pencil</h2>
+  <p><small>用 Pencil 在下面畫幾筆，輕重都試；再用手指畫一筆。</small></p>
+  <canvas id="pad"></canvas>
+  <p class="st" id="pencilOut"></p>
+</div>
+
+<div class="card">
+  <h2>7. 視窗尺寸</h2>
+  <p><small>直向、橫向各轉一次，會自動記錄。</small></p>
+  <p class="st" id="vpOut"></p>
+</div>
+
+<div class="card">
+  <h2>8. 報告</h2>
+  <button type="button" class="primary" id="btnReport">產生並複製報告</button> <span class="st" id="copyOut"></span>
+  <pre id="report"></pre>
+</div>
+
+<script>
+/*__PROBE_LOGIC__*/
+</script>
+<script>
+(function(){
+  "use strict";
+  var PROBE_ID = "__PROBE_ID__", OTHER = PROBE_ID === "A" ? "B" : "A", VERSION = "__PROBE_VERSION__";
+  var L = window.ProbeLogic, $ = function(id){ return document.getElementById(id); };
+  var S = { probeId: PROBE_ID, probeVersion: VERSION, dialogs: {}, files: {}, pencil: { touchTypes: [], pointerTypes: [], maxForce: 0, maxPressure: 0 }, viewport: {} };
+  var LS = null; try { LS = window.localStorage; } catch(e) { S.storageError = String(e && e.name || e); }
+
+  function nowIso(){ var d = new Date(), o = -d.getTimezoneOffset(), p = function(n){ return (n < 10 ? "0" : "") + n; };
+    return d.getFullYear()+"-"+p(d.getMonth()+1)+"-"+p(d.getDate())+"T"+p(d.getHours())+":"+p(d.getMinutes())+":"+p(d.getSeconds())+(o>=0?"+":"-")+p(Math.floor(Math.abs(o)/60))+":"+p(Math.abs(o)%60); }
+
+  // ---- 持久化：只讀寫自己的 key ----
+  var MARK = "kla:probe:" + PROBE_ID, VISITS = MARK + ":visits";
+  if (LS) {
+    try {
+      var first = LS.getItem(MARK); if (!first) { first = nowIso(); LS.setItem(MARK, first); }
+      S.firstSeen = first;
+      var v = []; try { v = JSON.parse(LS.getItem(VISITS) || "[]"); if (!Array.isArray(v)) v = []; } catch(e){ v = []; }
+      v.push(nowIso()); v = v.slice(-50); LS.setItem(VISITS, JSON.stringify(v)); S.visits = v;
+    } catch(e) { S.storageError = "寫入失敗：" + (e && e.name || e); }
+  }
+  function refreshKeys(){
+    if (!LS) return;
+    var r = L.listKeyNames(LS);
+    if (!r.ok) { S.storageError = r.error; return; }
+    S.categories = L.classifyKeys(r.names);
+    S.otherProbeSeen = r.names.indexOf("kla:probe:" + OTHER) >= 0;
+  }
+  refreshKeys();
+
+  // ---- 環境 ----
+  S.origin = location.origin;
+  try { S.isTop = window.top === window; } catch(e) { S.isTop = false; }
+  try { S.ancestorOrigins = location.ancestorOrigins ? Array.prototype.slice.call(location.ancestorOrigins) : []; } catch(e) { S.ancestorOrigins = []; }
+  S.referrerOrigin = L.originOf(document.referrer);
+  S.ua = navigator.userAgent;
+  S.cryptoSubtle = !!(window.crypto && window.crypto.subtle);
+  function est(){
+    if (navigator.storage && navigator.storage.estimate) navigator.storage.estimate().then(function(e){ S.estimate = Math.round((e.usage||0)/1024) + " KB / " + Math.round((e.quota||0)/1048576) + " MB"; renderAuto(); }, function(){ S.estimate = "失敗"; });
+    else S.estimate = "不支援";
+    if (navigator.storage && navigator.storage.persisted) navigator.storage.persisted().then(function(p){ S.persisted = p; renderAuto(); }, function(){});
+  }
+  est();
+
+  function esc(t){ return String(t).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]; }); }
+  function renderAuto(){
+    var h = "";
+    h += "<p>origin：<b>" + esc(S.origin) + "</b>；在最上層視窗：" + (S.isTop ? "是" : "<b>否（iframe）</b>") + "</p>";
+    if (S.ancestorOrigins && S.ancestorOrigins.length) h += "<p>上層 origin：" + esc(S.ancestorOrigins.join(" > ")) + "</p>";
+    if (S.storageError) h += "<p class='bad'>localStorage：" + esc(S.storageError) + "</p>";
+    var c = S.categories || {};
+    h += "<p>看得到的 key（只計數，不讀內容）：</p><ul>";
+    Object.keys(c).forEach(function(id){ h += "<li>" + esc(c[id].label) + "：<b>" + c[id].count + "</b></li>"; });
+    h += "</ul>";
+    h += "<p>看得到探針 " + OTHER + " 的標記：<b class='" + (S.otherProbeSeen ? "warn" : "ok") + "'>" + (S.otherProbeSeen ? "是" : "否") + "</b></p>";
+    h += "<p>本探針第一次開啟：" + esc(S.firstSeen || "?") + "；這是第 <b>" + ((S.visits||[]).length) + "</b> 次</p>";
+    h += "<p>儲存：" + esc(S.estimate || "…") + "；persisted：" + esc(String(S.persisted)) + "；crypto.subtle：" + (S.cryptoSubtle ? "有" : "沒有") + "</p>";
+    $("auto").innerHTML = h;
+  }
+  renderAuto();
+
+  // ---- 環境填寫 ----
+  document.querySelectorAll("[data-env]").forEach(function(b){ b.addEventListener("click", function(){ S.envName = b.dataset.env; $("envShow").textContent = "已選：" + S.envName; }); });
+  $("appVer").addEventListener("input", function(){ S.appVersion = this.value.trim(); });
+  $("osVer").addEventListener("input", function(){ S.osVersion = this.value.trim(); });
+
+  // ---- 彈窗 ----
+  var dlgState = { confirm: { attempt: 0 }, prompt: { attempt: 0 }, alert: { attempt: 0 } };
+  function valueDesc(r){ if (r.threw) return "例外 " + r.error; return r.value === undefined ? "undefined" : JSON.stringify(r.value); }
+  function showDlg(kind, verdict){
+    var st = dlgState[kind], out = document.querySelector("[data-out='" + kind + "']"), ask = document.querySelector("[data-ask='" + kind + "']");
+    S.dialogs[kind] = { verdict: verdict.verdict, reason: verdict.reason, valueDesc: valueDesc(st.result), answer: st.answer, ms: st.ms };
+    var label = { available: "可用", blocked: "被封鎖", inconclusive: "無法判定", ask: "請回答下方問題", retry: "請再按一次測試" }[verdict.verdict];
+    out.textContent = label; out.className = "st " + (verdict.verdict === "available" ? "ok" : verdict.verdict === "blocked" ? "bad" : "warn");
+    ask.classList.toggle("on", verdict.verdict === "ask");
+  }
+  document.querySelectorAll("[data-dlg]").forEach(function(b){
+    b.addEventListener("click", function(){
+      var kind = b.dataset.dlg, st = dlgState[kind]; st.attempt++; st.answer = undefined;
+      var t0 = Date.now(), r = { threw: false };
+      try {
+        if (kind === "confirm") r.value = window.confirm("請按「確定」");
+        else if (kind === "prompt") r.value = window.prompt("請輸入 ok7", "");
+        else r.value = window.alert("看到這個視窗請按「好」");
+      } catch(e) { r.threw = true; r.error = String(e && e.name || e); }
+      st.ms = Date.now() - t0; st.result = r;
+      showDlg(kind, L.classifyDialog(kind, r, undefined, st.attempt));
+    });
+  });
+  document.querySelectorAll("[data-ans]").forEach(function(b){
+    b.addEventListener("click", function(){
+      var p = b.dataset.ans.split(":"), kind = p[0], st = dlgState[kind]; st.answer = p[1];
+      showDlg(kind, L.classifyDialog(kind, st.result, st.answer, st.attempt));
+    });
+  });
+
+  // ---- 檔案 ----
+  var testText = "環境探針 " + PROBE_ID + " 測試檔\n" + nowIso() + "\n";
+  $("btnDownload").addEventListener("click", function(){
+    try { var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([testText], { type: "text/plain" })); a.download = "probe-download-test.txt"; document.body.appendChild(a); a.click(); a.remove(); }
+    catch(e) { S.files.download = "例外 " + (e && e.name || e); }
+  });
+  document.querySelectorAll("[data-file]").forEach(function(b){ b.addEventListener("click", function(){ var p = b.dataset.file.split(":"); S.files[p[0]] = p[1]; b.parentNode.querySelectorAll("button").forEach(function(x){ x.classList.remove("primary"); }); b.classList.add("primary"); }); });
+  var shareFile = null;
+  try { shareFile = new File([testText], "probe-share-test.txt", { type: "text/plain" }); } catch(e) {}
+  try { S.files.canShare = !!(navigator.canShare && shareFile && navigator.canShare({ files: [shareFile] })); } catch(e) { S.files.canShare = "例外 " + (e && e.name || e); }
+  $("canShare").textContent = "canShare(files) = " + S.files.canShare;
+  $("btnShare").addEventListener("click", function(){
+    if (!navigator.share) { S.files.share = "不支援 navigator.share"; $("shareOut").textContent = S.files.share; return; }
+    navigator.share({ files: [shareFile], title: "探針測試檔" }).then(function(){ S.files.share = "完成"; $("shareOut").textContent = "完成"; }, function(e){ S.files.share = "失敗 " + (e && e.name || e); $("shareOut").textContent = S.files.share; });
+  });
+  $("filePick").addEventListener("change", function(){
+    var f = this.files && this.files[0]; if (!f) { S.files.pick = "取消"; return; }
+    var ext = (f.name.match(/\.[^.]{1,8}$/) || ["（無副檔名）"])[0];
+    S.files.pick = "可以選檔：" + ext + "，" + f.size + " bytes"; $("pickOut").textContent = S.files.pick;
+  });
+  var CLIP = "probe-clip-" + PROBE_ID;
+  $("btnClipW").addEventListener("click", function(){
+    if (!navigator.clipboard || !navigator.clipboard.writeText) { S.files.clipWrite = "不支援"; $("clipOut").textContent = "寫入：不支援"; return; }
+    navigator.clipboard.writeText(CLIP).then(function(){ S.files.clipWrite = "成功"; $("clipOut").textContent = "寫入成功"; }, function(e){ S.files.clipWrite = "失敗 " + (e && e.name || e); $("clipOut").textContent = S.files.clipWrite; });
+  });
+  $("btnClipR").addEventListener("click", function(){
+    if (!navigator.clipboard || !navigator.clipboard.readText) { S.files.clipRead = "不支援"; $("clipOut").textContent = "讀回：不支援"; return; }
+    navigator.clipboard.readText().then(function(t){ S.files.clipRead = t === CLIP ? "成功，內容一致" : "讀得到，但內容不同"; $("clipOut").textContent = S.files.clipRead; }, function(e){ S.files.clipRead = "失敗 " + (e && e.name || e); $("clipOut").textContent = S.files.clipRead; });
+  });
+
+  // ---- 語音 ----
+  function loadVoices(){
+    if (!window.speechSynthesis) { S.voices = ["不支援 speechSynthesis"]; $("voices").textContent = S.voices[0]; return; }
+    var vs = speechSynthesis.getVoices().filter(function(v){ return /^zh[-_]TW/i.test(v.lang); });
+    S.voices = vs.map(function(v){ return v.name + "（" + v.lang + (v.localService ? "，本機" : "") + (v.default ? "，預設" : "") + "）"; });
+    $("voices").innerHTML = vs.length ? "<ul>" + S.voices.map(function(x){ return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" : "<p class='warn'>目前沒有 zh-TW 語音（可能還在載入）</p>";
+  }
+  loadVoices(); if (window.speechSynthesis) speechSynthesis.onvoiceschanged = loadVoices;
+  $("btnSpeak").addEventListener("click", function(){
+    if (!window.speechSynthesis) return;
+    var u = new SpeechSynthesisUtterance("台灣的國語"); u.lang = "zh-TW";
+    var vs = speechSynthesis.getVoices().filter(function(v){ return /^zh[-_]TW/i.test(v.lang); }); if (vs[0]) u.voice = vs[0];
+    speechSynthesis.cancel(); speechSynthesis.speak(u);
+  });
+  document.querySelectorAll("[data-voice]").forEach(function(b){ b.addEventListener("click", function(){ S.voiceTest = b.dataset.voice; b.parentNode.querySelectorAll("button").forEach(function(x){ x.classList.remove("primary"); }); b.classList.add("primary"); }); });
+
+  // ---- Pencil ----
+  var pad = $("pad"), ctx = pad.getContext("2d"), last = null;
+  function fit(){ var r = pad.getBoundingClientRect(), d = window.devicePixelRatio || 1; pad.width = r.width * d; pad.height = r.height * d; ctx.setTransform(d,0,0,d,0,0); ctx.lineCap = "round"; ctx.strokeStyle = getComputedStyle(document.body).color; }
+  fit();
+  function addU(arr, v){ if (v && arr.indexOf(v) < 0) arr.push(v); }
+  function showPencil(){ var p = S.pencil; $("pencilOut").textContent = "touchType：" + (p.touchTypes.join("、") || "—") + "；最大 force " + p.maxForce.toFixed(2) + "；pointerType：" + (p.pointerTypes.join("、") || "—") + "；最大 pressure " + p.maxPressure.toFixed(2); }
+  function pos(x, y){ var r = pad.getBoundingClientRect(); return { x: x - r.left, y: y - r.top }; }
+  pad.addEventListener("touchstart", function(e){ e.preventDefault(); var t = e.changedTouches[0]; addU(S.pencil.touchTypes, t.touchType || "（無 touchType）"); last = pos(t.clientX, t.clientY); showPencil(); }, { passive: false });
+  pad.addEventListener("touchmove", function(e){ e.preventDefault(); var t = e.changedTouches[0], p = pos(t.clientX, t.clientY), f = t.force || 0; if (f > S.pencil.maxForce) S.pencil.maxForce = f; if (last) { ctx.lineWidth = 2 + f * 8; ctx.beginPath(); ctx.moveTo(last.x, last.y); ctx.lineTo(p.x, p.y); ctx.stroke(); } last = p; showPencil(); }, { passive: false });
+  pad.addEventListener("touchend", function(){ last = null; }, { passive: false });
+  pad.addEventListener("pointerdown", function(e){ addU(S.pencil.pointerTypes, e.pointerType); showPencil(); });
+  pad.addEventListener("pointermove", function(e){ if (e.pressure > S.pencil.maxPressure) S.pencil.maxPressure = e.pressure; });
+
+  // ---- 視窗 ----
+  function measure(){
+    var o = window.innerWidth > window.innerHeight ? "landscape" : "portrait", vv = window.visualViewport;
+    S.viewport[o] = { iw: window.innerWidth, ih: window.innerHeight, vw: vv ? Math.round(vv.width) : "?", vh: vv ? Math.round(vv.height) : "?" };
+    var t = []; ["portrait","landscape"].forEach(function(k){ var x = S.viewport[k]; t.push((k === "portrait" ? "直向" : "橫向") + "：" + (x ? x.iw + "×" + x.ih + "（visualViewport " + x.vw + "×" + x.vh + "）" : "尚未量到")); });
+    $("vpOut").textContent = t.join("；");
+  }
+  measure(); window.addEventListener("resize", function(){ measure(); fit(); }); if (window.visualViewport) visualViewport.addEventListener("resize", measure);
+
+  // ---- 報告 ----
+  $("btnReport").addEventListener("click", function(){
+    refreshKeys(); S.now = nowIso();
+    var text = L.buildReport(S);
+    $("report").textContent = text;
+    function fallback(){ var r = document.createRange(); r.selectNodeContents($("report")); var sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); $("copyOut").textContent = "已選取報告，請手動按「拷貝」"; }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function(){ $("copyOut").textContent = "已複製，請貼回對話"; }, fallback);
+    else fallback();
+  });
+})();
+</script>
+</body>
+</html>

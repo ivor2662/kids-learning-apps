@@ -1,0 +1,26 @@
+{
+ "_meta": {
+  "id": "F-05",
+  "name": "corrupt",
+  "source": "handmade",
+  "generator": "tests/fixtures/scripts/handmade.py",
+  "description": "壞掉的 JSON、null、缺少 items 欄位"
+ },
+ "keys": {
+  "guoyu-nanyi3:115-1:g3": "{\"stars\":1,\"rounds\":1,\"answered\":1,\"correct\":1,\"chars\":{\"魔\":{\"r\":1,\"w\":0,\"peek\":0}},\"sentences\":[]}",
+  "shehui-kh3:115-1:g3": "null",
+  "ziran-kh3:115-1:g1": "{\"stars\":0,\"rounds\":0,\"answered\":0,\"correct\":0}",
+  "ziran-kh3:115-1:g3": "{\"stars\":3,\"rounds\":1,\"answered\":"
+ },
+ "decisions": {
+  "enrollmentConfirmed": {
+   "115-1": true
+  },
+  "assign": {
+   "ziran-kh3:115-1:g3": "kid_c9ucty",
+   "shehui-kh3:115-1:g3": "kid_c9ucty",
+   "ziran-kh3:115-1:g1": "kid_p857a5",
+   "guoyu-nanyi3:115-1:g3": "kid_c9ucty"
+  }
+ }
+}

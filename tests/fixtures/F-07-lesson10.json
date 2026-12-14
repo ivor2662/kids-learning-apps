@@ -1,0 +1,19 @@
+{
+ "_meta": {
+  "id": "F-07",
+  "name": "lesson10",
+  "source": "handmade-from-code-format",
+  "generator": "tests/fixtures/scripts/handmade.py",
+  "description": "第十課試作版的所有 key（含第一版的 l10-best-*）；值的格式依 apps/lesson10 程式"
+ },
+ "keys": {
+  "l10-best-pick": "10/10",
+  "l10-best-write": "8/10",
+  "l10-rate": "0.8",
+  "l10-stylus": "1",
+  "l10-theme": "dark",
+  "l10-voice": "",
+  "l10v2-best-choose": "7/10",
+  "l10v2-best-handwrite": "9/10"
+ }
+}

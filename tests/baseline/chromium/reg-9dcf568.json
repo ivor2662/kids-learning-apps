@@ -1,0 +1,6272 @@
+{
+ "_meta": {
+  "commit": "9dcf568",
+  "engine": "chromium",
+  "screens": 49
+ },
+ "screens": {
+  "guoyu-nanyi3/l/g1-cards": {
+   "dom": {
+    "screen": "scrCards",
+    "text": "‹ \n首\nㄕ\nㄡ\nˇ\n頁\nㄧ\nㄝ\nˋ\n1 / 38\n🌙\n第\nㄉ\nㄧ\nˋ\n2\n課\nㄎ\nㄜ\nˋ\n〈\n這\nㄓ\nㄜ\nˋ\n是\nㄕ\nˋ\n誰\nㄕ\nㄟ\nˊ\n的\n˙\nㄉ\nㄜ\n？〉\n這\nㄓㄜˋ\n這是\n這裡\n🔊 \n唸\nㄋ\nㄧ\nㄢ\nˋ\n這\nㄓ\nㄜ\nˋ\n個\n˙\nㄍ\nㄜ\n字\nㄗ\nˋ\n🔊 \n唸\nㄋ\nㄧ\nㄢ\nˋ\n語\nㄩ\nˇ\n詞\nㄘ\nˊ\n‹ \n上\nㄕ\nㄤ\nˋ\n一\nㄧ\n個\n˙\nㄍ\nㄜ\n下\nㄒ\nㄧ\nㄚ\nˋ\n一\nㄧ\n個\n˙\nㄍ\nㄜ\n ›",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首 ㄕ ㄡ ˇ 頁 ㄧ ㄝ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "cardSayChar",
+      "text": "🔊 唸 ㄋ ㄧ ㄢ ˋ 這 ㄓ ㄜ ˋ 個 ˙ ㄍ ㄜ 字 ㄗ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "cardSayWord",
+      "text": "🔊 唸 ㄋ ㄧ ㄢ ˋ 語 ㄩ ˇ 詞 ㄘ ˊ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "cardPrevBtn",
+      "text": "‹ 上 ㄕ ㄤ ˋ 一 ㄧ 個 ˙ ㄍ ㄜ",
+      "aria": null,
+      "pressed": null,
+      "disabled": true
+     },
+     {
+      "tag": "button",
+      "id": "cardNextBtn",
+      "text": "下 ㄒ ㄧ ㄚ ˋ 一 ㄧ 個 ˙ ㄍ ㄜ ›",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": []
+   },
+   "metrics": {
+    "screen": "scrCards",
+    "vw": 1180,
+    "vh": 820,
+    "targets": [
+     {
+      "id": "‹ \n首\nㄕ\nㄡ\nˇ\n頁",
+      "w": 91,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "cardSayChar",
+      "w": 181,
+      "h": 38
+     },
+     {
+      "id": "cardSayWord",
+      "w": 152,
+      "h": 38
+     },
+     {
+      "id": "cardPrevBtn",
+      "w": 195,
+      "h": 62
+     },
+     {
+      "id": "cardNextBtn",
+      "w": 195,
+      "h": 62
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-p#cardLesson.actTitle",
+    "02-div.cardBox"
+   ]
+  },
+  "guoyu-nanyi3/l/g1-handwrite": {
+   "dom": {
+    "screen": "scrWrite",
+    "text": "‹ \n首\nㄕ\nㄡ\nˇ\n頁\nㄧ\nㄝ\nˋ\n1 / 10\n🌙\n寫\nㄒ\nㄧ\nㄝ\nˇ\n出\nㄔ\nㄨ\n這\nㄓ\nㄜ\nˋ\n個\n˙\nㄍ\nㄜ\n字\nㄗ\nˋ\nㄍㄠ\n🔊 \n唸\nㄋ\nㄧ\nㄢ\nˋ\n這\nㄓ\nㄜ\nˋ\n個\n˙\nㄍ\nㄜ\n字\nㄗ\nˋ\n✏️ \n筆\nㄅ\nㄧ\nˇ\n🧽 \n橡\nㄒ\nㄧ\nㄤ\nˋ\n皮\nㄆ\nㄧ\nˊ\n擦\nㄘ\nㄚ\n🖊️ 觸控筆模式\n擦\nㄘ\nㄚ\n掉\nㄉ\nㄧ\nㄠ\nˋ\n一\nㄧ\n筆\nㄅ\nㄧ\nˇ\n全\nㄑ\nㄩ\nㄢ\nˊ\n部\nㄅ\nㄨ\nˋ\n擦\nㄘ\nㄚ\n掉\nㄉ\nㄧ\nㄠ\nˋ\n看\nㄎ\nㄢ\nˋ\n答\nㄉ\nㄚ\nˊ\n案\nㄢ\nˋ",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首 ㄕ ㄡ ˇ 頁 ㄧ ㄝ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "writeSayChar",
+      "text": "🔊 唸 ㄋ ㄧ ㄢ ˋ 這 ㄓ ㄜ ˋ 個 ˙ ㄍ ㄜ 字 ㄗ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "toolPen",
+      "text": "✏️ 筆 ㄅ ㄧ ˇ",
+      "aria": null,
+      "pressed": "true",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "toolEraser",
+      "text": "🧽 橡 ㄒ ㄧ ㄤ ˋ 皮 ㄆ ㄧ ˊ 擦 ㄘ ㄚ",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "stylusBtn",
+      "text": "🖊️ 觸控筆模式",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "undoBtn",
+      "text": "擦 ㄘ ㄚ 掉 ㄉ ㄧ ㄠ ˋ 一 ㄧ 筆 ㄅ ㄧ ˇ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "wipeAllBtn",
+      "text": "全 ㄑ ㄩ ㄢ ˊ 部 ㄅ ㄨ ˋ 擦 ㄘ ㄚ 掉 ㄉ ㄧ ㄠ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "writePeekBtn",
+      "text": "看 ㄎ ㄢ ˋ 答 ㄉ ㄚ ˊ 案 ㄢ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": []
+   },
+   "metrics": {
+    "screen": "scrWrite",
+    "vw": 1180,
+    "vh": 820,
+    "cell": {
+     "w": 508,
+     "h": 508,
+     "expected": 508
+    },
+    "targets": [
+     {
+      "id": "‹ \n首\nㄕ\nㄡ\nˇ\n頁",
+      "w": 91,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "writeSayChar",
+      "w": 181,
+      "h": 38
+     },
+     {
+      "id": "toolPen",
+      "w": 108,
+      "h": 53
+     },
+     {
+      "id": "toolEraser",
+      "w": 187,
+      "h": 53
+     },
+     {
+      "id": "stylusBtn",
+      "w": 172,
+      "h": 53
+     },
+     {
+      "id": "undoBtn",
+      "w": 205,
+      "h": 62
+     },
+     {
+      "id": "wipeAllBtn",
+      "w": 209,
+      "h": 62
+     },
+     {
+      "id": "writePeekBtn",
+      "w": 169,
+      "h": 62
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-div#writePrompt.prompt",
+    "02-div.say",
+    "03-div.toolbar",
+    "04-div.pad",
+    "05-p#stylusNote.stylusNote",
+    "06-div#writeTools.tools"
+   ]
+  },
+  "guoyu-nanyi3/l/g1-home": {
+   "dom": {
+    "screen": "scrHome",
+    "text": "🐣\n一年級\n換人\n⭐ 0\n家長（長按）\n🌙\n康軒國語一上（115 學年度）\n國\nㄍ\nㄨ\nㄛ\nˊ\n語\nㄩ\nˇ\n練\nㄌ\nㄧ\nㄢ\nˋ\n習\nㄒ\nㄧ\nˊ\n全\nㄑ\nㄩ\nㄢ\nˊ\n部\nㄅ\nㄨ\nˋ\n第\nㄉ\nㄧ\nˋ\n2\n課\nㄎ\nㄜ\nˋ\n第\nㄉ\nㄧ\nˋ\n3\n課\nㄎ\nㄜ\nˋ\n第\nㄉ\nㄧ\nˋ\n4\n課\nㄎ\nㄜ\nˋ\n38 \n個\nㄍ\nㄜ\nˋ\n字\nㄗ\nˋ\n📖\n認\nㄖ\nㄣ\nˋ\n識\nㄕ\nˋ\n生\nㄕ\nㄥ\n字\nㄗ\nˋ\n🔤\n看\nㄎ\nㄢ\nˋ\n注\nㄓ\nㄨ\nˋ\n音\nㄧ\nㄣ\n選\nㄒ\nㄩ\nㄢ\nˇ\n字\nㄗ\nˋ\n👂\n聽\nㄊ\nㄧ\nㄥ\n音\nㄧ\nㄣ\n找\nㄓ\nㄠ\nˇ\n字\nㄗ\nˋ\n✍️\n寫\nㄒ\nㄧ\nㄝ\nˇ\n字\nㄗ\nˋ\n練\nㄌ\nㄧ\nㄢ\nˋ\n習\nㄒ\nㄧ\nˊ\n🔊 語音設定\n一年級：第 2–4 課生字依家長確認的清單；語詞為自編。第 1 課和第 5 課以後【待確認】，尚未加入。\n字型：全字庫正楷體，國家發展委員會提供，依政府資料開放授權條款第 1 版使用。",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": "switchKidBtn",
+      "text": "🐣 一年級 換人",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "parentBtn",
+      "text": "家長（長按）",
+      "aria": "家長檢視，長按兩秒進入",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "全 ㄑ ㄩ ㄢ ˊ 部 ㄅ ㄨ ˋ",
+      "aria": null,
+      "pressed": "true",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第 ㄉ ㄧ ˋ 2 課 ㄎ ㄜ ˋ",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第 ㄉ ㄧ ˋ 3 課 ㄎ ㄜ ˋ",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第 ㄉ ㄧ ˋ 4 課 ㄎ ㄜ ˋ",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "📖 認 ㄖ ㄣ ˋ 識 ㄕ ˋ 生 ㄕ ㄥ 字 ㄗ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🔤 看 ㄎ ㄢ ˋ 注 ㄓ ㄨ ˋ 音 ㄧ ㄣ 選 ㄒ ㄩ ㄢ ˇ 字 ㄗ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "👂 聽 ㄊ ㄧ ㄥ 音 ㄧ ㄣ 找 ㄓ ㄠ ˇ 字 ㄗ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "✍️ 寫 ㄒ ㄧ ㄝ ˇ 字 ㄗ ˋ 練 ㄌ ㄧ ㄢ ˋ 習 ㄒ ㄧ ˊ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": [
+     "H1:國 ㄍ ㄨ ㄛ ˊ 語 ㄩ ˇ 練 ㄌ ㄧ ㄢ ˋ 習 ㄒ ㄧ ˊ"
+    ]
+   },
+   "metrics": {
+    "screen": "scrHome",
+    "vw": 1180,
+    "vh": 820,
+    "targets": [
+     {
+      "id": "switchKidBtn",
+      "w": 162,
+      "h": 54
+     },
+     {
+      "id": "parentBtn",
+      "w": 118,
+      "h": 40
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "全\nㄑ\nㄩ\nㄢ\nˊ\n部\n",
+      "w": 112,
+      "h": 53
+     },
+     {
+      "id": "第\nㄉ\nㄧ\nˋ\n2\n課\n",
+      "w": 123,
+      "h": 53
+     },
+     {
+      "id": "第\nㄉ\nㄧ\nˋ\n3\n課\n",
+      "w": 123,
+      "h": 53
+     },
+     {
+      "id": "第\nㄉ\nㄧ\nˋ\n4\n課\n",
+      "w": 123,
+      "h": 53
+     },
+     {
+      "id": "📖\n認\nㄖ\nㄣ\nˋ\n識",
+      "w": 298,
+      "h": 139
+     },
+     {
+      "id": "🔤\n看\nㄎ\nㄢ\nˋ\n注",
+      "w": 298,
+      "h": 139
+     },
+     {
+      "id": "👂\n聽\nㄊ\nㄧ\nㄥ\n音",
+      "w": 298,
+      "h": 139
+     },
+     {
+      "id": "✍️\n寫\nㄒ\nㄧ\nㄝ\nˇ",
+      "w": 298,
+      "h": 139
+     },
+     {
+      "id": "voiceTestBtn",
+      "w": 84,
+      "h": 61
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.bar",
+    "01-div.homeHead",
+    "02-div#lessonChips.lessons",
+    "03-div#lessonInfo.lessonInfo",
+    "04-div.acts",
+    "05-details#voiceBox.settings",
+    "06-div.foot"
+   ]
+  },
+  "guoyu-nanyi3/l/g1-listen": {
+   "dom": {
+    "screen": "scrQuiz",
+    "text": "‹ \n首\nㄕ\nㄡ\nˇ\n頁\nㄧ\nㄝ\nˋ\n1 / 10\n🌙\n聽\nㄊ\nㄧ\nㄥ\n一\nㄧ\n聽\nㄊ\nㄧ\nㄥ\n，\n選\nㄒ\nㄩ\nㄢ\nˇ\n出\nㄔ\nㄨ\n對\nㄉ\nㄨ\nㄟ\nˋ\n的\n˙\nㄉ\nㄜ\n字\nㄗ\nˋ\n👂\n🔊 \n再\nㄗ\nㄞ\nˋ\n聽\nㄊ\nㄧ\nㄥ\n一\nㄧ\n次\nㄘ\nˋ\n友\n和\n大\n秋\n看\nㄎ\nㄢ\nˋ\n答\nㄉ\nㄚ\nˊ\n案\nㄢ\nˋ",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首 ㄕ ㄡ ˇ 頁 ㄧ ㄝ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "quizSpeakBtn",
+      "text": "🔊 再 ㄗ ㄞ ˋ 聽 ㄊ ㄧ ㄥ 一 ㄧ 次 ㄘ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "友",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "和",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "大",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "秋",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "quizPeekBtn",
+      "text": "看 ㄎ ㄢ ˋ 答 ㄉ ㄚ ˊ 案 ㄢ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": []
+   },
+   "metrics": {
+    "screen": "scrQuiz",
+    "vw": 1180,
+    "vh": 820,
+    "targets": [
+     {
+      "id": "‹ \n首\nㄕ\nㄡ\nˇ\n頁",
+      "w": 91,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "quizSpeakBtn",
+      "w": 178,
+      "h": 38
+     },
+     {
+      "id": "友",
+      "w": 298,
+      "h": 114
+     },
+     {
+      "id": "和",
+      "w": 298,
+      "h": 114
+     },
+     {
+      "id": "大",
+      "w": 298,
+      "h": 114
+     },
+     {
+      "id": "秋",
+      "w": 298,
+      "h": 114
+     },
+     {
+      "id": "quizPeekBtn",
+      "w": 106,
+      "h": 28
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-p#quizTitle.actTitle",
+    "02-div#quizPrompt.prompt.big",
+    "03-div#quizSay.say",
+    "04-div#quizOpts.opts",
+    "05-button#quizPeekBtn.peekBtn",
+    "06-div#quizFb.feedback"
+   ]
+  },
+  "guoyu-nanyi3/l/g1-zhuyin": {
+   "dom": {
+    "screen": "scrQuiz",
+    "text": "‹ \n首\nㄕ\nㄡ\nˇ\n頁\nㄧ\nㄝ\nˋ\n1 / 10\n🌙\n看\nㄎ\nㄢ\nˋ\n注\nㄓ\nㄨ\nˋ\n音\nㄧ\nㄣ\n，\n選\nㄒ\nㄩ\nㄢ\nˇ\n出\nㄔ\nㄨ\n對\nㄉ\nㄨ\nㄟ\nˋ\n的\n˙\nㄉ\nㄜ\n字\nㄗ\nˋ\nㄎㄢˋ\n找\n拉\n青\n看\n看\nㄎ\nㄢ\nˋ\n答\nㄉ\nㄚ\nˊ\n案\nㄢ\nˋ",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首 ㄕ ㄡ ˇ 頁 ㄧ ㄝ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "找",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "拉",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "青",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "看",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "quizPeekBtn",
+      "text": "看 ㄎ ㄢ ˋ 答 ㄉ ㄚ ˊ 案 ㄢ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": []
+   },
+   "metrics": {
+    "screen": "scrQuiz",
+    "vw": 1180,
+    "vh": 820,
+    "targets": [
+     {
+      "id": "‹ \n首\nㄕ\nㄡ\nˇ\n頁",
+      "w": 91,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "找",
+      "w": 298,
+      "h": 114
+     },
+     {
+      "id": "拉",
+      "w": 298,
+      "h": 114
+     },
+     {
+      "id": "青",
+      "w": 298,
+      "h": 114
+     },
+     {
+      "id": "看",
+      "w": 298,
+      "h": 114
+     },
+     {
+      "id": "quizPeekBtn",
+      "w": 106,
+      "h": 28
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-p#quizTitle.actTitle",
+    "02-div#quizPrompt.prompt.big",
+    "04-div#quizOpts.opts",
+    "05-button#quizPeekBtn.peekBtn",
+    "06-div#quizFb.feedback"
+   ]
+  },
+  "guoyu-nanyi3/l/g3-cards": {
+   "dom": {
+    "screen": "scrCards",
+    "text": "‹ 首頁\n1 / 74\n🌙\n第8課〈魔「髮」哥哥〉\n魔\nㄇㄛˊ\n魔法\n魔術\n🔊 唸這個字\n🔊 唸語詞\n‹ 上一個\n下一個 ›",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首頁",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "cardSayChar",
+      "text": "🔊 唸這個字",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "cardSayWord",
+      "text": "🔊 唸語詞",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "cardPrevBtn",
+      "text": "‹ 上一個",
+      "aria": null,
+      "pressed": null,
+      "disabled": true
+     },
+     {
+      "tag": "button",
+      "id": "cardNextBtn",
+      "text": "下一個 ›",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": []
+   },
+   "metrics": {
+    "screen": "scrCards",
+    "vw": 1180,
+    "vh": 820,
+    "targets": [
+     {
+      "id": "‹ 首頁",
+      "w": 60,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "cardSayChar",
+      "w": 122,
+      "h": 38
+     },
+     {
+      "id": "cardSayWord",
+      "w": 106,
+      "h": 38
+     },
+     {
+      "id": "cardPrevBtn",
+      "w": 126,
+      "h": 56
+     },
+     {
+      "id": "cardNextBtn",
+      "w": 126,
+      "h": 56
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-p#cardLesson.actTitle",
+    "02-div.cardBox"
+   ]
+  },
+  "guoyu-nanyi3/l/g3-compose": {
+   "dom": {
+    "screen": "scrCompose",
+    "text": "‹ 首頁\n1 / 5\n🌙\n用這個語詞寫一句完整的話\n竹節蟲\n🔊 唸語詞\n寫在這裡（可以用 Apple Pencil 直接寫）\n看範例\n換一個\n寫好了",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首頁",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "compSayBtn",
+      "text": "🔊 唸語詞",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "textarea",
+      "id": "compText",
+      "text": "",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "compPeekBtn",
+      "text": "看範例",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "compSkipBtn",
+      "text": "換一個",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "compSaveBtn",
+      "text": "寫好了",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": []
+   },
+   "metrics": {
+    "screen": "scrCompose",
+    "vw": 1180,
+    "vh": 820,
+    "targets": [
+     {
+      "id": "‹ 首頁",
+      "w": 60,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "compSayBtn",
+      "w": 106,
+      "h": 38
+     },
+     {
+      "id": "compPeekBtn",
+      "w": 97,
+      "h": 56
+     },
+     {
+      "id": "compSkipBtn",
+      "w": 97,
+      "h": 56
+     },
+     {
+      "id": "compSaveBtn",
+      "w": 97,
+      "h": 56
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-p.actTitle",
+    "02-div#compWord.wordBig",
+    "03-div.say",
+    "04-label.actTitle",
+    "05-textarea#compText",
+    "07-div.tools",
+    "08-div#compFb.feedback"
+   ]
+  },
+  "guoyu-nanyi3/l/g3-handwrite": {
+   "dom": {
+    "screen": "scrWrite",
+    "text": "‹ 首頁\n1 / 10\n🌙\n石虎長得像一隻小ㄇㄠ。\n🔊 唸這個字\n🔊 唸整句\n✏️ 筆\n🧽 橡皮擦\n🖊️ 觸控筆模式\n復原一筆\n全部擦掉\n看答案",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首頁",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "writeSayChar",
+      "text": "🔊 唸這個字",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "writeSayAll",
+      "text": "🔊 唸整句",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "toolPen",
+      "text": "✏️ 筆",
+      "aria": null,
+      "pressed": "true",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "toolEraser",
+      "text": "🧽 橡皮擦",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "stylusBtn",
+      "text": "🖊️ 觸控筆模式",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "undoBtn",
+      "text": "復原一筆",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "wipeAllBtn",
+      "text": "全部擦掉",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "writePeekBtn",
+      "text": "看答案",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": []
+   },
+   "metrics": {
+    "screen": "scrWrite",
+    "vw": 1180,
+    "vh": 820,
+    "cell": {
+     "w": 508,
+     "h": 508,
+     "expected": 508
+    },
+    "targets": [
+     {
+      "id": "‹ 首頁",
+      "w": 60,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "writeSayChar",
+      "w": 122,
+      "h": 38
+     },
+     {
+      "id": "writeSayAll",
+      "w": 106,
+      "h": 38
+     },
+     {
+      "id": "toolPen",
+      "w": 77,
+      "h": 39
+     },
+     {
+      "id": "toolEraser",
+      "w": 111,
+      "h": 39
+     },
+     {
+      "id": "stylusBtn",
+      "w": 145,
+      "h": 39
+     },
+     {
+      "id": "undoBtn",
+      "w": 116,
+      "h": 56
+     },
+     {
+      "id": "wipeAllBtn",
+      "w": 116,
+      "h": 56
+     },
+     {
+      "id": "writePeekBtn",
+      "w": 97,
+      "h": 56
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-div#writePrompt.prompt",
+    "02-div.say",
+    "03-div.toolbar",
+    "04-div.pad",
+    "05-p#stylusNote.stylusNote",
+    "06-div#writeTools.tools"
+   ]
+  },
+  "guoyu-nanyi3/l/g3-home": {
+   "dom": {
+    "screen": "scrHome",
+    "text": "🦊\n三年級\n換人\n⭐ 0\n家長（長按）\n🌙\n南一國語三上（115 學年度）\n國語練習\n全部（第8–12課）\n第8課\n第9課\n第10課\n第11課\n第12課\n共 74 個生字\n📖\n認識生字\n看字、注音和語詞\n🔤\n看注音選字\n看注音，選出對的字\n👂\n聽音找字\n聽語詞，找出缺的字\n✍️\n寫字練習\n句子挖空，看注音寫字\n🧩\n語詞練習\n選出放進句子的語詞\n💬\n造句練習\n用語詞寫一句話\n🔊 語音設定\n生字表【待確認】：第 8–12 課生字依課文與公開教材資料整理，非南一官方資料，請以課本生字表為準。第 8 課目前確認 14 字，另 1 字【待確認】。\n字型：全字庫正楷體，國家發展委員會提供，依政府資料開放授權條款第 1 版使用。",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": "switchKidBtn",
+      "text": "🦊 三年級 換人",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "parentBtn",
+      "text": "家長（長按）",
+      "aria": "家長檢視，長按兩秒進入",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "全部（第8–12課）",
+      "aria": null,
+      "pressed": "true",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第8課",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第9課",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第10課",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第11課",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第12課",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "📖 認識生字 看字、注音和語詞",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🔤 看注音選字 看注音，選出對的字",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "👂 聽音找字 聽語詞，找出缺的字",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "✍️ 寫字練習 句子挖空，看注音寫字",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🧩 語詞練習 選出放進句子的語詞",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "💬 造句練習 用語詞寫一句話",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": [
+     "H1:國語練習"
+    ]
+   },
+   "metrics": {
+    "screen": "scrHome",
+    "vw": 1180,
+    "vh": 820,
+    "targets": [
+     {
+      "id": "switchKidBtn",
+      "w": 162,
+      "h": 54
+     },
+     {
+      "id": "parentBtn",
+      "w": 118,
+      "h": 40
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "全部（第8–12課）",
+      "w": 175,
+      "h": 39
+     },
+     {
+      "id": "第8課",
+      "w": 73,
+      "h": 39
+     },
+     {
+      "id": "第9課",
+      "w": 73,
+      "h": 39
+     },
+     {
+      "id": "第10課",
+      "w": 81,
+      "h": 39
+     },
+     {
+      "id": "第11課",
+      "w": 81,
+      "h": 39
+     },
+     {
+      "id": "第12課",
+      "w": 81,
+      "h": 39
+     },
+     {
+      "id": "📖\n認識生字\n看字、注",
+      "w": 298,
+      "h": 144
+     },
+     {
+      "id": "🔤\n看注音選字\n看注音",
+      "w": 298,
+      "h": 144
+     },
+     {
+      "id": "👂\n聽音找字\n聽語詞，",
+      "w": 298,
+      "h": 144
+     },
+     {
+      "id": "✍️\n寫字練習\n句子挖空",
+      "w": 298,
+      "h": 144
+     },
+     {
+      "id": "🧩\n語詞練習\n選出放進",
+      "w": 298,
+      "h": 144
+     },
+     {
+      "id": "💬\n造句練習\n用語詞寫",
+      "w": 298,
+      "h": 144
+     },
+     {
+      "id": "voiceTestBtn",
+      "w": 78,
+      "h": 56
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.bar",
+    "01-div.homeHead",
+    "02-div#lessonChips.lessons",
+    "03-div#lessonInfo.lessonInfo",
+    "04-div.acts",
+    "05-details#voiceBox.settings",
+    "06-div.foot"
+   ]
+  },
+  "guoyu-nanyi3/l/g3-listen": {
+   "dom": {
+    "screen": "scrQuiz",
+    "text": "‹ 首頁\n1 / 10\n🌙\n聽音找字：聽語詞，選出缺的字\n青　\n🔊 再聽一次\n窪\n哇\n蛙\n娃\n看答案",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首頁",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "quizSpeakBtn",
+      "text": "🔊 再聽一次",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "窪",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "哇",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "蛙",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "娃",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "quizPeekBtn",
+      "text": "看答案",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": []
+   },
+   "metrics": {
+    "screen": "scrQuiz",
+    "vw": 1180,
+    "vh": 820,
+    "targets": [
+     {
+      "id": "‹ 首頁",
+      "w": 60,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "quizSpeakBtn",
+      "w": 122,
+      "h": 38
+     },
+     {
+      "id": "窪",
+      "w": 298,
+      "h": 97
+     },
+     {
+      "id": "哇",
+      "w": 298,
+      "h": 97
+     },
+     {
+      "id": "蛙",
+      "w": 298,
+      "h": 97
+     },
+     {
+      "id": "娃",
+      "w": 298,
+      "h": 97
+     },
+     {
+      "id": "quizPeekBtn",
+      "w": 60,
+      "h": 28
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-p#quizTitle.actTitle",
+    "02-div#quizPrompt.prompt.big",
+    "03-div#quizSay.say",
+    "04-div#quizOpts.opts",
+    "05-button#quizPeekBtn.peekBtn",
+    "06-div#quizFb.feedback"
+   ]
+  },
+  "guoyu-nanyi3/l/g3-vocab": {
+   "dom": {
+    "screen": "scrQuiz",
+    "text": "‹ 首頁\n1 / 10\n🌙\n語詞練習：選出放進句子裡的語詞\n醫生伯伯　　聽筒，仔細聽我的心跳。\n白袍\n戴上\n樹幹\n蘋果\n看答案",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首頁",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "白袍",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "戴上",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "樹幹",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "蘋果",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "quizPeekBtn",
+      "text": "看答案",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": []
+   },
+   "metrics": {
+    "screen": "scrQuiz",
+    "vw": 1180,
+    "vh": 820,
+    "targets": [
+     {
+      "id": "‹ 首頁",
+      "w": 60,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "白袍",
+      "w": 298,
+      "h": 71
+     },
+     {
+      "id": "戴上",
+      "w": 298,
+      "h": 71
+     },
+     {
+      "id": "樹幹",
+      "w": 298,
+      "h": 71
+     },
+     {
+      "id": "蘋果",
+      "w": 298,
+      "h": 71
+     },
+     {
+      "id": "quizPeekBtn",
+      "w": 60,
+      "h": 28
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-p#quizTitle.actTitle",
+    "02-div#quizPrompt.prompt",
+    "04-div#quizOpts.opts",
+    "05-button#quizPeekBtn.peekBtn",
+    "06-div#quizFb.feedback"
+   ]
+  },
+  "guoyu-nanyi3/l/g3-zhuyin": {
+   "dom": {
+    "screen": "scrQuiz",
+    "text": "‹ 首頁\n1 / 10\n🌙\n看注音選字：選出粉紅色注音的字\nㄆㄧㄥˊ果\n蘋\n蘇\n平\n頻\n看答案",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首頁",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "蘋",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "蘇",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "平",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "頻",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "quizPeekBtn",
+      "text": "看答案",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": []
+   },
+   "metrics": {
+    "screen": "scrQuiz",
+    "vw": 1180,
+    "vh": 820,
+    "targets": [
+     {
+      "id": "‹ 首頁",
+      "w": 60,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "蘋",
+      "w": 298,
+      "h": 97
+     },
+     {
+      "id": "蘇",
+      "w": 298,
+      "h": 97
+     },
+     {
+      "id": "平",
+      "w": 298,
+      "h": 97
+     },
+     {
+      "id": "頻",
+      "w": 298,
+      "h": 97
+     },
+     {
+      "id": "quizPeekBtn",
+      "w": 60,
+      "h": 28
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-p#quizTitle.actTitle",
+    "02-div#quizPrompt.prompt.big",
+    "04-div#quizOpts.opts",
+    "05-button#quizPeekBtn.peekBtn",
+    "06-div#quizFb.feedback"
+   ]
+  },
+  "guoyu-nanyi3/p/g1-cards": {
+   "dom": {
+    "screen": "scrCards",
+    "text": "‹ \n首\nㄕ\nㄡ\nˇ\n頁\nㄧ\nㄝ\nˋ\n1 / 38\n🌙\n第\nㄉ\nㄧ\nˋ\n2\n課\nㄎ\nㄜ\nˋ\n〈\n這\nㄓ\nㄜ\nˋ\n是\nㄕ\nˋ\n誰\nㄕ\nㄟ\nˊ\n的\n˙\nㄉ\nㄜ\n？〉\n這\nㄓㄜˋ\n這是\n這裡\n🔊 \n唸\nㄋ\nㄧ\nㄢ\nˋ\n這\nㄓ\nㄜ\nˋ\n個\n˙\nㄍ\nㄜ\n字\nㄗ\nˋ\n🔊 \n唸\nㄋ\nㄧ\nㄢ\nˋ\n語\nㄩ\nˇ\n詞\nㄘ\nˊ\n‹ \n上\nㄕ\nㄤ\nˋ\n一\nㄧ\n個\n˙\nㄍ\nㄜ\n下\nㄒ\nㄧ\nㄚ\nˋ\n一\nㄧ\n個\n˙\nㄍ\nㄜ\n ›",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首 ㄕ ㄡ ˇ 頁 ㄧ ㄝ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "cardSayChar",
+      "text": "🔊 唸 ㄋ ㄧ ㄢ ˋ 這 ㄓ ㄜ ˋ 個 ˙ ㄍ ㄜ 字 ㄗ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "cardSayWord",
+      "text": "🔊 唸 ㄋ ㄧ ㄢ ˋ 語 ㄩ ˇ 詞 ㄘ ˊ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "cardPrevBtn",
+      "text": "‹ 上 ㄕ ㄤ ˋ 一 ㄧ 個 ˙ ㄍ ㄜ",
+      "aria": null,
+      "pressed": null,
+      "disabled": true
+     },
+     {
+      "tag": "button",
+      "id": "cardNextBtn",
+      "text": "下 ㄒ ㄧ ㄚ ˋ 一 ㄧ 個 ˙ ㄍ ㄜ ›",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": []
+   },
+   "metrics": {
+    "screen": "scrCards",
+    "vw": 820,
+    "vh": 1180,
+    "targets": [
+     {
+      "id": "‹ \n首\nㄕ\nㄡ\nˇ\n頁",
+      "w": 91,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "cardSayChar",
+      "w": 181,
+      "h": 38
+     },
+     {
+      "id": "cardSayWord",
+      "w": 152,
+      "h": 38
+     },
+     {
+      "id": "cardPrevBtn",
+      "w": 195,
+      "h": 62
+     },
+     {
+      "id": "cardNextBtn",
+      "w": 195,
+      "h": 62
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-p#cardLesson.actTitle",
+    "02-div.cardBox"
+   ]
+  },
+  "guoyu-nanyi3/p/g1-handwrite": {
+   "dom": {
+    "screen": "scrWrite",
+    "text": "‹ \n首\nㄕ\nㄡ\nˇ\n頁\nㄧ\nㄝ\nˋ\n1 / 10\n🌙\n寫\nㄒ\nㄧ\nㄝ\nˇ\n出\nㄔ\nㄨ\n這\nㄓ\nㄜ\nˋ\n個\n˙\nㄍ\nㄜ\n字\nㄗ\nˋ\nㄍㄠ\n🔊 \n唸\nㄋ\nㄧ\nㄢ\nˋ\n這\nㄓ\nㄜ\nˋ\n個\n˙\nㄍ\nㄜ\n字\nㄗ\nˋ\n✏️ \n筆\nㄅ\nㄧ\nˇ\n🧽 \n橡\nㄒ\nㄧ\nㄤ\nˋ\n皮\nㄆ\nㄧ\nˊ\n擦\nㄘ\nㄚ\n🖊️ 觸控筆模式\n擦\nㄘ\nㄚ\n掉\nㄉ\nㄧ\nㄠ\nˋ\n一\nㄧ\n筆\nㄅ\nㄧ\nˇ\n全\nㄑ\nㄩ\nㄢ\nˊ\n部\nㄅ\nㄨ\nˋ\n擦\nㄘ\nㄚ\n掉\nㄉ\nㄧ\nㄠ\nˋ\n看\nㄎ\nㄢ\nˋ\n答\nㄉ\nㄚ\nˊ\n案\nㄢ\nˋ",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首 ㄕ ㄡ ˇ 頁 ㄧ ㄝ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "writeSayChar",
+      "text": "🔊 唸 ㄋ ㄧ ㄢ ˋ 這 ㄓ ㄜ ˋ 個 ˙ ㄍ ㄜ 字 ㄗ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "toolPen",
+      "text": "✏️ 筆 ㄅ ㄧ ˇ",
+      "aria": null,
+      "pressed": "true",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "toolEraser",
+      "text": "🧽 橡 ㄒ ㄧ ㄤ ˋ 皮 ㄆ ㄧ ˊ 擦 ㄘ ㄚ",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "stylusBtn",
+      "text": "🖊️ 觸控筆模式",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "undoBtn",
+      "text": "擦 ㄘ ㄚ 掉 ㄉ ㄧ ㄠ ˋ 一 ㄧ 筆 ㄅ ㄧ ˇ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "wipeAllBtn",
+      "text": "全 ㄑ ㄩ ㄢ ˊ 部 ㄅ ㄨ ˋ 擦 ㄘ ㄚ 掉 ㄉ ㄧ ㄠ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "writePeekBtn",
+      "text": "看 ㄎ ㄢ ˋ 答 ㄉ ㄚ ˊ 案 ㄢ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": []
+   },
+   "metrics": {
+    "screen": "scrWrite",
+    "vw": 820,
+    "vh": 1180,
+    "cell": {
+     "w": 520,
+     "h": 520,
+     "expected": 520
+    },
+    "targets": [
+     {
+      "id": "‹ \n首\nㄕ\nㄡ\nˇ\n頁",
+      "w": 91,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "writeSayChar",
+      "w": 181,
+      "h": 38
+     },
+     {
+      "id": "toolPen",
+      "w": 108,
+      "h": 53
+     },
+     {
+      "id": "toolEraser",
+      "w": 187,
+      "h": 53
+     },
+     {
+      "id": "stylusBtn",
+      "w": 172,
+      "h": 53
+     },
+     {
+      "id": "undoBtn",
+      "w": 205,
+      "h": 62
+     },
+     {
+      "id": "wipeAllBtn",
+      "w": 209,
+      "h": 62
+     },
+     {
+      "id": "writePeekBtn",
+      "w": 169,
+      "h": 62
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-div#writePrompt.prompt",
+    "02-div.say",
+    "03-div.toolbar",
+    "04-div.pad",
+    "05-p#stylusNote.stylusNote",
+    "06-div#writeTools.tools"
+   ]
+  },
+  "guoyu-nanyi3/p/g1-home": {
+   "dom": {
+    "screen": "scrHome",
+    "text": "🐣\n一年級\n換人\n⭐ 0\n家長（長按）\n🌙\n康軒國語一上（115 學年度）\n國\nㄍ\nㄨ\nㄛ\nˊ\n語\nㄩ\nˇ\n練\nㄌ\nㄧ\nㄢ\nˋ\n習\nㄒ\nㄧ\nˊ\n全\nㄑ\nㄩ\nㄢ\nˊ\n部\nㄅ\nㄨ\nˋ\n第\nㄉ\nㄧ\nˋ\n2\n課\nㄎ\nㄜ\nˋ\n第\nㄉ\nㄧ\nˋ\n3\n課\nㄎ\nㄜ\nˋ\n第\nㄉ\nㄧ\nˋ\n4\n課\nㄎ\nㄜ\nˋ\n38 \n個\nㄍ\nㄜ\nˋ\n字\nㄗ\nˋ\n📖\n認\nㄖ\nㄣ\nˋ\n識\nㄕ\nˋ\n生\nㄕ\nㄥ\n字\nㄗ\nˋ\n🔤\n看\nㄎ\nㄢ\nˋ\n注\nㄓ\nㄨ\nˋ\n音\nㄧ\nㄣ\n選\nㄒ\nㄩ\nㄢ\nˇ\n字\nㄗ\nˋ\n👂\n聽\nㄊ\nㄧ\nㄥ\n音\nㄧ\nㄣ\n找\nㄓ\nㄠ\nˇ\n字\nㄗ\nˋ\n✍️\n寫\nㄒ\nㄧ\nㄝ\nˇ\n字\nㄗ\nˋ\n練\nㄌ\nㄧ\nㄢ\nˋ\n習\nㄒ\nㄧ\nˊ\n🔊 語音設定\n一年級：第 2–4 課生字依家長確認的清單；語詞為自編。第 1 課和第 5 課以後【待確認】，尚未加入。\n字型：全字庫正楷體，國家發展委員會提供，依政府資料開放授權條款第 1 版使用。",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": "switchKidBtn",
+      "text": "🐣 一年級 換人",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "parentBtn",
+      "text": "家長（長按）",
+      "aria": "家長檢視，長按兩秒進入",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "全 ㄑ ㄩ ㄢ ˊ 部 ㄅ ㄨ ˋ",
+      "aria": null,
+      "pressed": "true",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第 ㄉ ㄧ ˋ 2 課 ㄎ ㄜ ˋ",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第 ㄉ ㄧ ˋ 3 課 ㄎ ㄜ ˋ",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第 ㄉ ㄧ ˋ 4 課 ㄎ ㄜ ˋ",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "📖 認 ㄖ ㄣ ˋ 識 ㄕ ˋ 生 ㄕ ㄥ 字 ㄗ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🔤 看 ㄎ ㄢ ˋ 注 ㄓ ㄨ ˋ 音 ㄧ ㄣ 選 ㄒ ㄩ ㄢ ˇ 字 ㄗ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "👂 聽 ㄊ ㄧ ㄥ 音 ㄧ ㄣ 找 ㄓ ㄠ ˇ 字 ㄗ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "✍️ 寫 ㄒ ㄧ ㄝ ˇ 字 ㄗ ˋ 練 ㄌ ㄧ ㄢ ˋ 習 ㄒ ㄧ ˊ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": [
+     "H1:國 ㄍ ㄨ ㄛ ˊ 語 ㄩ ˇ 練 ㄌ ㄧ ㄢ ˋ 習 ㄒ ㄧ ˊ"
+    ]
+   },
+   "metrics": {
+    "screen": "scrHome",
+    "vw": 820,
+    "vh": 1180,
+    "targets": [
+     {
+      "id": "switchKidBtn",
+      "w": 162,
+      "h": 54
+     },
+     {
+      "id": "parentBtn",
+      "w": 118,
+      "h": 40
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "全\nㄑ\nㄩ\nㄢ\nˊ\n部\n",
+      "w": 112,
+      "h": 53
+     },
+     {
+      "id": "第\nㄉ\nㄧ\nˋ\n2\n課\n",
+      "w": 123,
+      "h": 53
+     },
+     {
+      "id": "第\nㄉ\nㄧ\nˋ\n3\n課\n",
+      "w": 123,
+      "h": 53
+     },
+     {
+      "id": "第\nㄉ\nㄧ\nˋ\n4\n課\n",
+      "w": 123,
+      "h": 53
+     },
+     {
+      "id": "📖\n認\nㄖ\nㄣ\nˋ\n識",
+      "w": 298,
+      "h": 139
+     },
+     {
+      "id": "🔤\n看\nㄎ\nㄢ\nˋ\n注",
+      "w": 298,
+      "h": 139
+     },
+     {
+      "id": "👂\n聽\nㄊ\nㄧ\nㄥ\n音",
+      "w": 298,
+      "h": 139
+     },
+     {
+      "id": "✍️\n寫\nㄒ\nㄧ\nㄝ\nˇ",
+      "w": 298,
+      "h": 139
+     },
+     {
+      "id": "voiceTestBtn",
+      "w": 84,
+      "h": 61
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.bar",
+    "01-div.homeHead",
+    "02-div#lessonChips.lessons",
+    "03-div#lessonInfo.lessonInfo",
+    "04-div.acts",
+    "05-details#voiceBox.settings",
+    "06-div.foot"
+   ]
+  },
+  "guoyu-nanyi3/p/g1-listen": {
+   "dom": {
+    "screen": "scrQuiz",
+    "text": "‹ \n首\nㄕ\nㄡ\nˇ\n頁\nㄧ\nㄝ\nˋ\n1 / 10\n🌙\n聽\nㄊ\nㄧ\nㄥ\n一\nㄧ\n聽\nㄊ\nㄧ\nㄥ\n，\n選\nㄒ\nㄩ\nㄢ\nˇ\n出\nㄔ\nㄨ\n對\nㄉ\nㄨ\nㄟ\nˋ\n的\n˙\nㄉ\nㄜ\n字\nㄗ\nˋ\n👂\n🔊 \n再\nㄗ\nㄞ\nˋ\n聽\nㄊ\nㄧ\nㄥ\n一\nㄧ\n次\nㄘ\nˋ\n友\n和\n大\n秋\n看\nㄎ\nㄢ\nˋ\n答\nㄉ\nㄚ\nˊ\n案\nㄢ\nˋ",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首 ㄕ ㄡ ˇ 頁 ㄧ ㄝ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "quizSpeakBtn",
+      "text": "🔊 再 ㄗ ㄞ ˋ 聽 ㄊ ㄧ ㄥ 一 ㄧ 次 ㄘ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "友",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "和",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "大",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "秋",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "quizPeekBtn",
+      "text": "看 ㄎ ㄢ ˋ 答 ㄉ ㄚ ˊ 案 ㄢ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": []
+   },
+   "metrics": {
+    "screen": "scrQuiz",
+    "vw": 820,
+    "vh": 1180,
+    "targets": [
+     {
+      "id": "‹ \n首\nㄕ\nㄡ\nˇ\n頁",
+      "w": 91,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "quizSpeakBtn",
+      "w": 178,
+      "h": 38
+     },
+     {
+      "id": "友",
+      "w": 298,
+      "h": 114
+     },
+     {
+      "id": "和",
+      "w": 298,
+      "h": 114
+     },
+     {
+      "id": "大",
+      "w": 298,
+      "h": 114
+     },
+     {
+      "id": "秋",
+      "w": 298,
+      "h": 114
+     },
+     {
+      "id": "quizPeekBtn",
+      "w": 106,
+      "h": 28
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-p#quizTitle.actTitle",
+    "02-div#quizPrompt.prompt.big",
+    "03-div#quizSay.say",
+    "04-div#quizOpts.opts",
+    "05-button#quizPeekBtn.peekBtn",
+    "06-div#quizFb.feedback"
+   ]
+  },
+  "guoyu-nanyi3/p/g1-parent": {
+   "dom": {
+    "screen": "scrParent",
+    "text": "‹ \n首\nㄕ\nㄡ\nˇ\n頁\nㄧ\nㄝ\nˋ\n家長檢視\n🌙\n學期\n115 學年度上學期\n🐣\n一年級\n1\n練習次數\n0\n作答題數\n—\n答對率\n常錯的字（錯幾次）\n目前沒有錯字\n看過答案（幾次）\n沒有看過答案\n造句紀錄\n還沒有造句\n重設一年級的進度\n🦊\n三年級\n2\n練習次數\n0\n作答題數\n—\n答對率\n常錯的字（錯幾次）\n目前沒有錯字\n看過答案（幾次）\n沒有看過答案\n造句紀錄\n還沒有造句\n重設三年級的進度",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首 ㄕ ㄡ ˇ 頁 ㄧ ㄝ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "select",
+      "id": "semSel",
+      "text": "115 學年度上學期",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "重設一年級的進度",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "重設三年級的進度",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": [
+     "H1:家長檢視",
+     "H2:🐣 一年級",
+     "H3:常錯的字（錯幾次）",
+     "H3:看過答案（幾次）",
+     "H3:造句紀錄",
+     "H2:🦊 三年級",
+     "H3:常錯的字（錯幾次）",
+     "H3:看過答案（幾次）",
+     "H3:造句紀錄"
+    ]
+   },
+   "metrics": {
+    "screen": "scrParent",
+    "vw": 820,
+    "vh": 1180,
+    "targets": [
+     {
+      "id": "‹ \n首\nㄕ\nㄡ\nˇ\n頁",
+      "w": 91,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "重設一年級的進度",
+      "w": 216,
+      "h": 61
+     },
+     {
+      "id": "重設三年級的進度",
+      "w": 216,
+      "h": 61
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-label.actTitle",
+    "02-select#semSel",
+    "03-div#parentBody"
+   ]
+  },
+  "guoyu-nanyi3/p/g1-zhuyin": {
+   "dom": {
+    "screen": "scrQuiz",
+    "text": "‹ \n首\nㄕ\nㄡ\nˇ\n頁\nㄧ\nㄝ\nˋ\n1 / 10\n🌙\n看\nㄎ\nㄢ\nˋ\n注\nㄓ\nㄨ\nˋ\n音\nㄧ\nㄣ\n，\n選\nㄒ\nㄩ\nㄢ\nˇ\n出\nㄔ\nㄨ\n對\nㄉ\nㄨ\nㄟ\nˋ\n的\n˙\nㄉ\nㄜ\n字\nㄗ\nˋ\nㄎㄢˋ\n找\n拉\n青\n看\n看\nㄎ\nㄢ\nˋ\n答\nㄉ\nㄚ\nˊ\n案\nㄢ\nˋ",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首 ㄕ ㄡ ˇ 頁 ㄧ ㄝ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "找",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "拉",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "青",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "看",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "quizPeekBtn",
+      "text": "看 ㄎ ㄢ ˋ 答 ㄉ ㄚ ˊ 案 ㄢ ˋ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": []
+   },
+   "metrics": {
+    "screen": "scrQuiz",
+    "vw": 820,
+    "vh": 1180,
+    "targets": [
+     {
+      "id": "‹ \n首\nㄕ\nㄡ\nˇ\n頁",
+      "w": 91,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "找",
+      "w": 298,
+      "h": 114
+     },
+     {
+      "id": "拉",
+      "w": 298,
+      "h": 114
+     },
+     {
+      "id": "青",
+      "w": 298,
+      "h": 114
+     },
+     {
+      "id": "看",
+      "w": 298,
+      "h": 114
+     },
+     {
+      "id": "quizPeekBtn",
+      "w": 106,
+      "h": 28
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-p#quizTitle.actTitle",
+    "02-div#quizPrompt.prompt.big",
+    "04-div#quizOpts.opts",
+    "05-button#quizPeekBtn.peekBtn",
+    "06-div#quizFb.feedback"
+   ]
+  },
+  "guoyu-nanyi3/p/g3-cards": {
+   "dom": {
+    "screen": "scrCards",
+    "text": "‹ 首頁\n1 / 74\n🌙\n第8課〈魔「髮」哥哥〉\n魔\nㄇㄛˊ\n魔法\n魔術\n🔊 唸這個字\n🔊 唸語詞\n‹ 上一個\n下一個 ›",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首頁",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "cardSayChar",
+      "text": "🔊 唸這個字",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "cardSayWord",
+      "text": "🔊 唸語詞",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "cardPrevBtn",
+      "text": "‹ 上一個",
+      "aria": null,
+      "pressed": null,
+      "disabled": true
+     },
+     {
+      "tag": "button",
+      "id": "cardNextBtn",
+      "text": "下一個 ›",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": []
+   },
+   "metrics": {
+    "screen": "scrCards",
+    "vw": 820,
+    "vh": 1180,
+    "targets": [
+     {
+      "id": "‹ 首頁",
+      "w": 60,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "cardSayChar",
+      "w": 122,
+      "h": 38
+     },
+     {
+      "id": "cardSayWord",
+      "w": 106,
+      "h": 38
+     },
+     {
+      "id": "cardPrevBtn",
+      "w": 126,
+      "h": 56
+     },
+     {
+      "id": "cardNextBtn",
+      "w": 126,
+      "h": 56
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-p#cardLesson.actTitle",
+    "02-div.cardBox"
+   ]
+  },
+  "guoyu-nanyi3/p/g3-compose": {
+   "dom": {
+    "screen": "scrCompose",
+    "text": "‹ 首頁\n1 / 5\n🌙\n用這個語詞寫一句完整的話\n竹節蟲\n🔊 唸語詞\n寫在這裡（可以用 Apple Pencil 直接寫）\n看範例\n換一個\n寫好了",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首頁",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "compSayBtn",
+      "text": "🔊 唸語詞",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "textarea",
+      "id": "compText",
+      "text": "",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "compPeekBtn",
+      "text": "看範例",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "compSkipBtn",
+      "text": "換一個",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "compSaveBtn",
+      "text": "寫好了",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": []
+   },
+   "metrics": {
+    "screen": "scrCompose",
+    "vw": 820,
+    "vh": 1180,
+    "targets": [
+     {
+      "id": "‹ 首頁",
+      "w": 60,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "compSayBtn",
+      "w": 106,
+      "h": 38
+     },
+     {
+      "id": "compPeekBtn",
+      "w": 97,
+      "h": 56
+     },
+     {
+      "id": "compSkipBtn",
+      "w": 97,
+      "h": 56
+     },
+     {
+      "id": "compSaveBtn",
+      "w": 97,
+      "h": 56
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-p.actTitle",
+    "02-div#compWord.wordBig",
+    "03-div.say",
+    "04-label.actTitle",
+    "05-textarea#compText",
+    "07-div.tools",
+    "08-div#compFb.feedback"
+   ]
+  },
+  "guoyu-nanyi3/p/g3-handwrite": {
+   "dom": {
+    "screen": "scrWrite",
+    "text": "‹ 首頁\n1 / 10\n🌙\n石虎長得像一隻小ㄇㄠ。\n🔊 唸這個字\n🔊 唸整句\n✏️ 筆\n🧽 橡皮擦\n🖊️ 觸控筆模式\n復原一筆\n全部擦掉\n看答案",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首頁",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "writeSayChar",
+      "text": "🔊 唸這個字",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "writeSayAll",
+      "text": "🔊 唸整句",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "toolPen",
+      "text": "✏️ 筆",
+      "aria": null,
+      "pressed": "true",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "toolEraser",
+      "text": "🧽 橡皮擦",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "stylusBtn",
+      "text": "🖊️ 觸控筆模式",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "undoBtn",
+      "text": "復原一筆",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "wipeAllBtn",
+      "text": "全部擦掉",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "writePeekBtn",
+      "text": "看答案",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": []
+   },
+   "metrics": {
+    "screen": "scrWrite",
+    "vw": 820,
+    "vh": 1180,
+    "cell": {
+     "w": 520,
+     "h": 520,
+     "expected": 520
+    },
+    "targets": [
+     {
+      "id": "‹ 首頁",
+      "w": 60,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "writeSayChar",
+      "w": 122,
+      "h": 38
+     },
+     {
+      "id": "writeSayAll",
+      "w": 106,
+      "h": 38
+     },
+     {
+      "id": "toolPen",
+      "w": 77,
+      "h": 39
+     },
+     {
+      "id": "toolEraser",
+      "w": 111,
+      "h": 39
+     },
+     {
+      "id": "stylusBtn",
+      "w": 145,
+      "h": 39
+     },
+     {
+      "id": "undoBtn",
+      "w": 116,
+      "h": 56
+     },
+     {
+      "id": "wipeAllBtn",
+      "w": 116,
+      "h": 56
+     },
+     {
+      "id": "writePeekBtn",
+      "w": 97,
+      "h": 56
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-div#writePrompt.prompt",
+    "02-div.say",
+    "03-div.toolbar",
+    "04-div.pad",
+    "05-p#stylusNote.stylusNote",
+    "06-div#writeTools.tools"
+   ]
+  },
+  "guoyu-nanyi3/p/g3-home": {
+   "dom": {
+    "screen": "scrHome",
+    "text": "🦊\n三年級\n換人\n⭐ 0\n家長（長按）\n🌙\n南一國語三上（115 學年度）\n國語練習\n全部（第8–12課）\n第8課\n第9課\n第10課\n第11課\n第12課\n共 74 個生字\n📖\n認識生字\n看字、注音和語詞\n🔤\n看注音選字\n看注音，選出對的字\n👂\n聽音找字\n聽語詞，找出缺的字\n✍️\n寫字練習\n句子挖空，看注音寫字\n🧩\n語詞練習\n選出放進句子的語詞\n💬\n造句練習\n用語詞寫一句話\n🔊 語音設定\n生字表【待確認】：第 8–12 課生字依課文與公開教材資料整理，非南一官方資料，請以課本生字表為準。第 8 課目前確認 14 字，另 1 字【待確認】。\n字型：全字庫正楷體，國家發展委員會提供，依政府資料開放授權條款第 1 版使用。",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": "switchKidBtn",
+      "text": "🦊 三年級 換人",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "parentBtn",
+      "text": "家長（長按）",
+      "aria": "家長檢視，長按兩秒進入",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "全部（第8–12課）",
+      "aria": null,
+      "pressed": "true",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第8課",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第9課",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第10課",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第11課",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第12課",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "📖 認識生字 看字、注音和語詞",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🔤 看注音選字 看注音，選出對的字",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "👂 聽音找字 聽語詞，找出缺的字",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "✍️ 寫字練習 句子挖空，看注音寫字",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🧩 語詞練習 選出放進句子的語詞",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "💬 造句練習 用語詞寫一句話",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": [
+     "H1:國語練習"
+    ]
+   },
+   "metrics": {
+    "screen": "scrHome",
+    "vw": 820,
+    "vh": 1180,
+    "targets": [
+     {
+      "id": "switchKidBtn",
+      "w": 162,
+      "h": 54
+     },
+     {
+      "id": "parentBtn",
+      "w": 118,
+      "h": 40
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "全部（第8–12課）",
+      "w": 175,
+      "h": 39
+     },
+     {
+      "id": "第8課",
+      "w": 73,
+      "h": 39
+     },
+     {
+      "id": "第9課",
+      "w": 73,
+      "h": 39
+     },
+     {
+      "id": "第10課",
+      "w": 81,
+      "h": 39
+     },
+     {
+      "id": "第11課",
+      "w": 81,
+      "h": 39
+     },
+     {
+      "id": "第12課",
+      "w": 81,
+      "h": 39
+     },
+     {
+      "id": "📖\n認識生字\n看字、注",
+      "w": 298,
+      "h": 144
+     },
+     {
+      "id": "🔤\n看注音選字\n看注音",
+      "w": 298,
+      "h": 144
+     },
+     {
+      "id": "👂\n聽音找字\n聽語詞，",
+      "w": 298,
+      "h": 144
+     },
+     {
+      "id": "✍️\n寫字練習\n句子挖空",
+      "w": 298,
+      "h": 144
+     },
+     {
+      "id": "🧩\n語詞練習\n選出放進",
+      "w": 298,
+      "h": 144
+     },
+     {
+      "id": "💬\n造句練習\n用語詞寫",
+      "w": 298,
+      "h": 144
+     },
+     {
+      "id": "voiceTestBtn",
+      "w": 78,
+      "h": 56
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.bar",
+    "01-div.homeHead",
+    "02-div#lessonChips.lessons",
+    "03-div#lessonInfo.lessonInfo",
+    "04-div.acts",
+    "05-details#voiceBox.settings",
+    "06-div.foot"
+   ]
+  },
+  "guoyu-nanyi3/p/g3-listen": {
+   "dom": {
+    "screen": "scrQuiz",
+    "text": "‹ 首頁\n1 / 10\n🌙\n聽音找字：聽語詞，選出缺的字\n青　\n🔊 再聽一次\n窪\n哇\n蛙\n娃\n看答案",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首頁",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "quizSpeakBtn",
+      "text": "🔊 再聽一次",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "窪",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "哇",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "蛙",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "娃",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "quizPeekBtn",
+      "text": "看答案",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": []
+   },
+   "metrics": {
+    "screen": "scrQuiz",
+    "vw": 820,
+    "vh": 1180,
+    "targets": [
+     {
+      "id": "‹ 首頁",
+      "w": 60,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "quizSpeakBtn",
+      "w": 122,
+      "h": 38
+     },
+     {
+      "id": "窪",
+      "w": 298,
+      "h": 97
+     },
+     {
+      "id": "哇",
+      "w": 298,
+      "h": 97
+     },
+     {
+      "id": "蛙",
+      "w": 298,
+      "h": 97
+     },
+     {
+      "id": "娃",
+      "w": 298,
+      "h": 97
+     },
+     {
+      "id": "quizPeekBtn",
+      "w": 60,
+      "h": 28
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-p#quizTitle.actTitle",
+    "02-div#quizPrompt.prompt.big",
+    "03-div#quizSay.say",
+    "04-div#quizOpts.opts",
+    "05-button#quizPeekBtn.peekBtn",
+    "06-div#quizFb.feedback"
+   ]
+  },
+  "guoyu-nanyi3/p/g3-parent": {
+   "dom": {
+    "screen": "scrParent",
+    "text": "‹ 首頁\n家長檢視\n🌙\n學期\n115 學年度上學期\n🐣\n一年級\n0\n練習次數\n0\n作答題數\n—\n答對率\n常錯的字（錯幾次）\n目前沒有錯字\n看過答案（幾次）\n沒有看過答案\n造句紀錄\n還沒有造句\n重設一年級的進度\n🦊\n三年級\n2\n練習次數\n0\n作答題數\n—\n答對率\n常錯的字（錯幾次）\n目前沒有錯字\n看過答案（幾次）\n沒有看過答案\n造句紀錄\n還沒有造句\n重設三年級的進度",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首頁",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "select",
+      "id": "semSel",
+      "text": "115 學年度上學期",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "重設一年級的進度",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "重設三年級的進度",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": [
+     "H1:家長檢視",
+     "H2:🐣 一年級",
+     "H3:常錯的字（錯幾次）",
+     "H3:看過答案（幾次）",
+     "H3:造句紀錄",
+     "H2:🦊 三年級",
+     "H3:常錯的字（錯幾次）",
+     "H3:看過答案（幾次）",
+     "H3:造句紀錄"
+    ]
+   },
+   "metrics": {
+    "screen": "scrParent",
+    "vw": 820,
+    "vh": 1180,
+    "targets": [
+     {
+      "id": "‹ 首頁",
+      "w": 60,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "重設一年級的進度",
+      "w": 192,
+      "h": 56
+     },
+     {
+      "id": "重設三年級的進度",
+      "w": 192,
+      "h": 56
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-label.actTitle",
+    "02-select#semSel",
+    "03-div#parentBody"
+   ]
+  },
+  "guoyu-nanyi3/p/g3-vocab": {
+   "dom": {
+    "screen": "scrQuiz",
+    "text": "‹ 首頁\n1 / 10\n🌙\n語詞練習：選出放進句子裡的語詞\n醫生伯伯　　聽筒，仔細聽我的心跳。\n白袍\n戴上\n樹幹\n蘋果\n看答案",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首頁",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "白袍",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "戴上",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "樹幹",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "蘋果",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "quizPeekBtn",
+      "text": "看答案",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": []
+   },
+   "metrics": {
+    "screen": "scrQuiz",
+    "vw": 820,
+    "vh": 1180,
+    "targets": [
+     {
+      "id": "‹ 首頁",
+      "w": 60,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "白袍",
+      "w": 298,
+      "h": 71
+     },
+     {
+      "id": "戴上",
+      "w": 298,
+      "h": 71
+     },
+     {
+      "id": "樹幹",
+      "w": 298,
+      "h": 71
+     },
+     {
+      "id": "蘋果",
+      "w": 298,
+      "h": 71
+     },
+     {
+      "id": "quizPeekBtn",
+      "w": 60,
+      "h": 28
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-p#quizTitle.actTitle",
+    "02-div#quizPrompt.prompt",
+    "04-div#quizOpts.opts",
+    "05-button#quizPeekBtn.peekBtn",
+    "06-div#quizFb.feedback"
+   ]
+  },
+  "guoyu-nanyi3/p/g3-zhuyin": {
+   "dom": {
+    "screen": "scrQuiz",
+    "text": "‹ 首頁\n1 / 10\n🌙\n看注音選字：選出粉紅色注音的字\nㄆㄧㄥˊ果\n蘋\n蘇\n平\n頻\n看答案",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首頁",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "蘋",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "蘇",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "平",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "頻",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "quizPeekBtn",
+      "text": "看答案",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": []
+   },
+   "metrics": {
+    "screen": "scrQuiz",
+    "vw": 820,
+    "vh": 1180,
+    "targets": [
+     {
+      "id": "‹ 首頁",
+      "w": 60,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "蘋",
+      "w": 298,
+      "h": 97
+     },
+     {
+      "id": "蘇",
+      "w": 298,
+      "h": 97
+     },
+     {
+      "id": "平",
+      "w": 298,
+      "h": 97
+     },
+     {
+      "id": "頻",
+      "w": 298,
+      "h": 97
+     },
+     {
+      "id": "quizPeekBtn",
+      "w": 60,
+      "h": 28
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-p#quizTitle.actTitle",
+    "02-div#quizPrompt.prompt.big",
+    "04-div#quizOpts.opts",
+    "05-button#quizPeekBtn.peekBtn",
+    "06-div#quizFb.feedback"
+   ]
+  },
+  "guoyu-nanyi3/p/pick": {
+   "dom": {
+    "screen": "scrPick",
+    "text": "今天誰要練習？\n🐣\n一年級\n點我開始\n🦊\n三年級\n點我開始\n進度、星星和錯字本會分開記錄，隨時可以換人。",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🐣 一年級 點我開始",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🦊 三年級 點我開始",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": [
+     "H1:今天誰要練習？"
+    ]
+   },
+   "metrics": {
+    "screen": "scrPick",
+    "vw": 820,
+    "vh": 1180,
+    "targets": [
+     {
+      "id": "🐣\n一年級\n點我開始",
+      "w": 297,
+      "h": 199
+     },
+     {
+      "id": "🦊\n三年級\n點我開始",
+      "w": 297,
+      "h": 199
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.pickWrap"
+   ]
+  },
+  "shehui-kh3/l/g1-home": {
+   "dom": {
+    "screen": "scrHome",
+    "text": "🐣\n一年級\n換人\n⭐ 0\n家長（長按）\n🌙\n康軒社會三上（115 學年度）\n社會練習\n全部單元\n第一單元\n第二單元\n第三單元\n第四單元\n閃卡 55 張、配對 39 題\n🃏\n重點閃卡\n看題目想答案，翻卡對答\n🖼️\n看圖配對\n看圖片，選出正確的名稱\n只練還不熟或答錯過的\n🔊 語音設定\n單元與重點依 115 學年度康軒社會三上的學校課程計畫整理（非課本原文）。\n重點內容依課程計畫用自己的話整理；圖片為自繪 SVG 與 emoji。\n字型：全字庫正楷體，國家發展委員會提供，依政府資料開放授權條款第 1 版使用。",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": "switchKidBtn",
+      "text": "🐣 一年級 換人",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "parentBtn",
+      "text": "家長（長按）",
+      "aria": "家長檢視，長按兩秒進入",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "全部單元",
+      "aria": null,
+      "pressed": "true",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第一單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第二單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第三單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第四單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🃏 重點閃卡 看題目想答案，翻卡對答",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🖼️ 看圖配對 看圖片，選出正確的名稱",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "input",
+      "id": "onlyWeak",
+      "text": "on",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": [
+     "H1:社會練習"
+    ]
+   },
+   "metrics": {
+    "screen": "scrHome",
+    "vw": 1180,
+    "vh": 820,
+    "targets": [
+     {
+      "id": "switchKidBtn",
+      "w": 162,
+      "h": 54
+     },
+     {
+      "id": "parentBtn",
+      "w": 118,
+      "h": 40
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "全部單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第一單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第二單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第三單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第四單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "🃏\n重點閃卡\n看題目想",
+      "w": 298,
+      "h": 156
+     },
+     {
+      "id": "🖼️\n看圖配對\n看圖片",
+      "w": 298,
+      "h": 156
+     },
+     {
+      "id": "voiceTestBtn",
+      "w": 78,
+      "h": 56
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.bar",
+    "01-div.homeHead",
+    "02-div#unitChips.units",
+    "03-div#unitInfo.unitInfo",
+    "04-div.acts",
+    "05-label.onlyWeak",
+    "06-details#voiceBox.settings",
+    "07-div.foot"
+   ]
+  },
+  "shehui-kh3/l/g3-flash": {
+   "dom": {
+    "screen": "scrFlash",
+    "text": "‹ 首頁\n1 / 55\n🌙\n第二單元　學習與成長\n題目\n參加社團有什麼好處？\n想好答案後，點一下翻卡\n🔊 唸出來",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首頁",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "div",
+      "id": "card",
+      "text": "題目 參加社團有什麼好處？ 想好答案後，點一下翻卡",
+      "aria": "點一下翻卡",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "flashSayBtn",
+      "text": "🔊 唸出來",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": []
+   },
+   "metrics": {
+    "screen": "scrFlash",
+    "vw": 1180,
+    "vh": 820,
+    "targets": [
+     {
+      "id": "‹ 首頁",
+      "w": 60,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "flashSayBtn",
+      "w": 106,
+      "h": 38
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-span#flashTag.tag",
+    "02-div#card.card",
+    "03-div.say"
+   ]
+  },
+  "shehui-kh3/l/g3-home": {
+   "dom": {
+    "screen": "scrHome",
+    "text": "🦊\n三年級\n換人\n⭐ 0\n家長（長按）\n🌙\n康軒社會三上（115 學年度）\n社會練習\n全部單元\n第一單元\n第二單元\n第三單元\n第四單元\n閃卡 55 張、配對 39 題\n🃏\n重點閃卡\n看題目想答案，翻卡對答\n🖼️\n看圖配對\n看圖片，選出正確的名稱\n只練還不熟或答錯過的\n🔊 語音設定\n單元與重點依 115 學年度康軒社會三上的學校課程計畫整理（非課本原文）。\n重點內容依課程計畫用自己的話整理；圖片為自繪 SVG 與 emoji。\n字型：全字庫正楷體，國家發展委員會提供，依政府資料開放授權條款第 1 版使用。",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": "switchKidBtn",
+      "text": "🦊 三年級 換人",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "parentBtn",
+      "text": "家長（長按）",
+      "aria": "家長檢視，長按兩秒進入",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "全部單元",
+      "aria": null,
+      "pressed": "true",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第一單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第二單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第三單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第四單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🃏 重點閃卡 看題目想答案，翻卡對答",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🖼️ 看圖配對 看圖片，選出正確的名稱",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "input",
+      "id": "onlyWeak",
+      "text": "on",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": [
+     "H1:社會練習"
+    ]
+   },
+   "metrics": {
+    "screen": "scrHome",
+    "vw": 1180,
+    "vh": 820,
+    "targets": [
+     {
+      "id": "switchKidBtn",
+      "w": 162,
+      "h": 54
+     },
+     {
+      "id": "parentBtn",
+      "w": 118,
+      "h": 40
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "全部單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第一單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第二單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第三單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第四單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "🃏\n重點閃卡\n看題目想",
+      "w": 298,
+      "h": 156
+     },
+     {
+      "id": "🖼️\n看圖配對\n看圖片",
+      "w": 298,
+      "h": 156
+     },
+     {
+      "id": "voiceTestBtn",
+      "w": 78,
+      "h": 56
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.bar",
+    "01-div.homeHead",
+    "02-div#unitChips.units",
+    "03-div#unitInfo.unitInfo",
+    "04-div.acts",
+    "05-label.onlyWeak",
+    "06-details#voiceBox.settings",
+    "07-div.foot"
+   ]
+  },
+  "shehui-kh3/l/g3-match": {
+   "dom": {
+    "screen": "scrMatch",
+    "text": "‹ 首頁\n1 / 10\n🌙\n第一單元　我的家庭\n📖\n家人教我說話要有禮貌\n這是家庭的哪一種功能？\n🔊 唸題目\n保護\n照顧\n教育\n看答案",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首頁",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "matchSayBtn",
+      "text": "🔊 唸題目",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "保護",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "照顧",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "教育",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "matchPeekBtn",
+      "text": "看答案",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": []
+   },
+   "metrics": {
+    "screen": "scrMatch",
+    "vw": 1180,
+    "vh": 820,
+    "targets": [
+     {
+      "id": "‹ 首頁",
+      "w": 60,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "matchSayBtn",
+      "w": 106,
+      "h": 38
+     },
+     {
+      "id": "保護",
+      "w": 298,
+      "h": 66
+     },
+     {
+      "id": "照顧",
+      "w": 298,
+      "h": 66
+     },
+     {
+      "id": "教育",
+      "w": 298,
+      "h": 66
+     },
+     {
+      "id": "matchPeekBtn",
+      "w": 60,
+      "h": 28
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-span#matchTag.tag",
+    "02-div#matchPic.picBox",
+    "03-p#matchQ.mq",
+    "04-div.say",
+    "05-div#matchOpts.opts",
+    "06-button#matchPeekBtn.peekBtn",
+    "07-div#matchFb.feedback"
+   ]
+  },
+  "shehui-kh3/p/g1-home": {
+   "dom": {
+    "screen": "scrHome",
+    "text": "🐣\n一年級\n換人\n⭐ 0\n家長（長按）\n🌙\n康軒社會三上（115 學年度）\n社會練習\n全部單元\n第一單元\n第二單元\n第三單元\n第四單元\n閃卡 55 張、配對 39 題\n🃏\n重點閃卡\n看題目想答案，翻卡對答\n🖼️\n看圖配對\n看圖片，選出正確的名稱\n只練還不熟或答錯過的\n🔊 語音設定\n單元與重點依 115 學年度康軒社會三上的學校課程計畫整理（非課本原文）。\n重點內容依課程計畫用自己的話整理；圖片為自繪 SVG 與 emoji。\n字型：全字庫正楷體，國家發展委員會提供，依政府資料開放授權條款第 1 版使用。",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": "switchKidBtn",
+      "text": "🐣 一年級 換人",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "parentBtn",
+      "text": "家長（長按）",
+      "aria": "家長檢視，長按兩秒進入",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "全部單元",
+      "aria": null,
+      "pressed": "true",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第一單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第二單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第三單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第四單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🃏 重點閃卡 看題目想答案，翻卡對答",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🖼️ 看圖配對 看圖片，選出正確的名稱",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "input",
+      "id": "onlyWeak",
+      "text": "on",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": [
+     "H1:社會練習"
+    ]
+   },
+   "metrics": {
+    "screen": "scrHome",
+    "vw": 820,
+    "vh": 1180,
+    "targets": [
+     {
+      "id": "switchKidBtn",
+      "w": 162,
+      "h": 54
+     },
+     {
+      "id": "parentBtn",
+      "w": 118,
+      "h": 40
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "全部單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第一單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第二單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第三單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第四單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "🃏\n重點閃卡\n看題目想",
+      "w": 298,
+      "h": 156
+     },
+     {
+      "id": "🖼️\n看圖配對\n看圖片",
+      "w": 298,
+      "h": 156
+     },
+     {
+      "id": "voiceTestBtn",
+      "w": 78,
+      "h": 56
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.bar",
+    "01-div.homeHead",
+    "02-div#unitChips.units",
+    "03-div#unitInfo.unitInfo",
+    "04-div.acts",
+    "05-label.onlyWeak",
+    "06-details#voiceBox.settings",
+    "07-div.foot"
+   ]
+  },
+  "shehui-kh3/p/g1-note": {
+   "dom": {
+    "screen": "scrG1Note",
+    "text": "🐣🏫\n這\nㄓ\nㄜ\nˋ\n是\nㄕ\nˋ\n三\nㄙ\nㄢ\n年\nㄋ\nㄧ\nㄢ\nˊ\n級\nㄐ\nㄧ\nˊ\n的\n˙\nㄉ\nㄜ\n社\nㄕ\nㄜ\nˋ\n會\nㄏ\nㄨ\nㄟ\nˋ\n課\nㄎ\nㄜ\nˋ\n可\nㄎ\nㄜ\nˇ\n以\nㄧ\nˇ\n請\nㄑ\nㄧ\nㄥ\nˇ\n家\nㄐ\nㄧ\nㄚ\n人\nㄖ\nㄣ\nˊ\n陪\nㄆ\nㄟ\nˊ\n你\nㄋ\nㄧ\nˇ\n一\nㄧ\n起\nㄑ\nㄧ\nˇ\n玩\nㄨ\nㄢ\nˊ\n。\n我\nㄨ\nㄛ\nˇ\n還\nㄏ\nㄞ\nˊ\n是\nㄕ\nˋ\n要\nㄧ\nㄠ\nˋ\n玩\nㄨ\nㄢ\nˊ\n換\nㄏ\nㄨ\nㄢ\nˋ\n人\nㄖ\nㄣ\nˊ",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": "g1GoBtn",
+      "text": "我 ㄨ ㄛ ˇ 還 ㄏ ㄞ ˊ 是 ㄕ ˋ 要 ㄧ ㄠ ˋ 玩 ㄨ ㄢ ˊ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "g1BackBtn",
+      "text": "換 ㄏ ㄨ ㄢ ˋ 人 ㄖ ㄣ ˊ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": [
+     "H1:這 ㄓ ㄜ ˋ 是 ㄕ ˋ 三 ㄙ ㄢ 年 ㄋ ㄧ ㄢ ˊ 級 ㄐ ㄧ ˊ 的 ˙ ㄉ ㄜ 社 ㄕ ㄜ ˋ 會 ㄏ ㄨ ㄟ ˋ 課 ㄎ ㄜ ˋ"
+    ]
+   },
+   "metrics": {
+    "screen": "scrG1Note",
+    "vw": 820,
+    "vh": 1180,
+    "targets": [
+     {
+      "id": "g1GoBtn",
+      "w": 340,
+      "h": 75
+     },
+     {
+      "id": "g1BackBtn",
+      "w": 340,
+      "h": 75
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.pickWrap.g1note"
+   ]
+  },
+  "shehui-kh3/p/g3-flash": {
+   "dom": {
+    "screen": "scrFlash",
+    "text": "‹ 首頁\n1 / 55\n🌙\n第二單元　學習與成長\n題目\n參加社團有什麼好處？\n想好答案後，點一下翻卡\n🔊 唸出來",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首頁",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "div",
+      "id": "card",
+      "text": "題目 參加社團有什麼好處？ 想好答案後，點一下翻卡",
+      "aria": "點一下翻卡",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "flashSayBtn",
+      "text": "🔊 唸出來",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": []
+   },
+   "metrics": {
+    "screen": "scrFlash",
+    "vw": 820,
+    "vh": 1180,
+    "targets": [
+     {
+      "id": "‹ 首頁",
+      "w": 60,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "flashSayBtn",
+      "w": 106,
+      "h": 38
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-span#flashTag.tag",
+    "02-div#card.card",
+    "03-div.say"
+   ]
+  },
+  "shehui-kh3/p/g3-home": {
+   "dom": {
+    "screen": "scrHome",
+    "text": "🦊\n三年級\n換人\n⭐ 0\n家長（長按）\n🌙\n康軒社會三上（115 學年度）\n社會練習\n全部單元\n第一單元\n第二單元\n第三單元\n第四單元\n閃卡 55 張、配對 39 題\n🃏\n重點閃卡\n看題目想答案，翻卡對答\n🖼️\n看圖配對\n看圖片，選出正確的名稱\n只練還不熟或答錯過的\n🔊 語音設定\n單元與重點依 115 學年度康軒社會三上的學校課程計畫整理（非課本原文）。\n重點內容依課程計畫用自己的話整理；圖片為自繪 SVG 與 emoji。\n字型：全字庫正楷體，國家發展委員會提供，依政府資料開放授權條款第 1 版使用。",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": "switchKidBtn",
+      "text": "🦊 三年級 換人",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "parentBtn",
+      "text": "家長（長按）",
+      "aria": "家長檢視，長按兩秒進入",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "全部單元",
+      "aria": null,
+      "pressed": "true",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第一單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第二單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第三單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第四單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🃏 重點閃卡 看題目想答案，翻卡對答",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🖼️ 看圖配對 看圖片，選出正確的名稱",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "input",
+      "id": "onlyWeak",
+      "text": "on",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": [
+     "H1:社會練習"
+    ]
+   },
+   "metrics": {
+    "screen": "scrHome",
+    "vw": 820,
+    "vh": 1180,
+    "targets": [
+     {
+      "id": "switchKidBtn",
+      "w": 162,
+      "h": 54
+     },
+     {
+      "id": "parentBtn",
+      "w": 118,
+      "h": 40
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "全部單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第一單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第二單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第三單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第四單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "🃏\n重點閃卡\n看題目想",
+      "w": 298,
+      "h": 156
+     },
+     {
+      "id": "🖼️\n看圖配對\n看圖片",
+      "w": 298,
+      "h": 156
+     },
+     {
+      "id": "voiceTestBtn",
+      "w": 78,
+      "h": 56
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.bar",
+    "01-div.homeHead",
+    "02-div#unitChips.units",
+    "03-div#unitInfo.unitInfo",
+    "04-div.acts",
+    "05-label.onlyWeak",
+    "06-details#voiceBox.settings",
+    "07-div.foot"
+   ]
+  },
+  "shehui-kh3/p/g3-match": {
+   "dom": {
+    "screen": "scrMatch",
+    "text": "‹ 首頁\n1 / 10\n🌙\n第一單元　我的家庭\n📖\n家人教我說話要有禮貌\n這是家庭的哪一種功能？\n🔊 唸題目\n保護\n照顧\n教育\n看答案",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首頁",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "matchSayBtn",
+      "text": "🔊 唸題目",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "保護",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "照顧",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "教育",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "matchPeekBtn",
+      "text": "看答案",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": []
+   },
+   "metrics": {
+    "screen": "scrMatch",
+    "vw": 820,
+    "vh": 1180,
+    "targets": [
+     {
+      "id": "‹ 首頁",
+      "w": 60,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "matchSayBtn",
+      "w": 106,
+      "h": 38
+     },
+     {
+      "id": "保護",
+      "w": 298,
+      "h": 66
+     },
+     {
+      "id": "照顧",
+      "w": 298,
+      "h": 66
+     },
+     {
+      "id": "教育",
+      "w": 298,
+      "h": 66
+     },
+     {
+      "id": "matchPeekBtn",
+      "w": 60,
+      "h": 28
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-span#matchTag.tag",
+    "02-div#matchPic.picBox",
+    "03-p#matchQ.mq",
+    "04-div.say",
+    "05-div#matchOpts.opts",
+    "06-button#matchPeekBtn.peekBtn",
+    "07-div#matchFb.feedback"
+   ]
+  },
+  "shehui-kh3/p/g3-parent": {
+   "dom": {
+    "screen": "scrParent",
+    "text": "‹ 首頁\n家長檢視\n🌙\n學期\n115 學年度上學期\n🐣\n一年級\n0\n練習次數\n0\n作答題數\n—\n答對率\n常錯或還不熟的題目（次數）\n目前沒有\n看過答案（次數）\n沒有看過答案\n重設一年級的進度\n🦊\n三年級\n0\n練習次數\n0\n作答題數\n—\n答對率\n常錯或還不熟的題目（次數）\n目前沒有\n看過答案（次數）\n沒有看過答案\n重設三年級的進度",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首頁",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "select",
+      "id": "semSel",
+      "text": "115 學年度上學期",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "重設一年級的進度",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "重設三年級的進度",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": [
+     "H1:家長檢視",
+     "H2:🐣 一年級",
+     "H3:常錯或還不熟的題目（次數）",
+     "H3:看過答案（次數）",
+     "H2:🦊 三年級",
+     "H3:常錯或還不熟的題目（次數）",
+     "H3:看過答案（次數）"
+    ]
+   },
+   "metrics": {
+    "screen": "scrParent",
+    "vw": 820,
+    "vh": 1180,
+    "targets": [
+     {
+      "id": "‹ 首頁",
+      "w": 60,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "重設一年級的進度",
+      "w": 192,
+      "h": 56
+     },
+     {
+      "id": "重設三年級的進度",
+      "w": 192,
+      "h": 56
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-label.muted",
+    "02-select#semSel",
+    "03-div#parentBody"
+   ]
+  },
+  "shehui-kh3/p/pick": {
+   "dom": {
+    "screen": "scrPick",
+    "text": "今天誰要練習？\n🐣\n一年級\n點我開始\n🦊\n三年級\n點我開始\n進度、星星和常錯題目會分開記錄，隨時可以換人。",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🐣 一年級 點我開始",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🦊 三年級 點我開始",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": [
+     "H1:今天誰要練習？"
+    ]
+   },
+   "metrics": {
+    "screen": "scrPick",
+    "vw": 820,
+    "vh": 1180,
+    "targets": [
+     {
+      "id": "🐣\n一年級\n點我開始",
+      "w": 297,
+      "h": 199
+     },
+     {
+      "id": "🦊\n三年級\n點我開始",
+      "w": 297,
+      "h": 199
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.pickWrap"
+   ]
+  },
+  "ziran-kh3/l/g1-home": {
+   "dom": {
+    "screen": "scrHome",
+    "text": "🐣\n一年級\n換人\n⭐ 0\n家長（長按）\n🌙\n康軒自然三上（115 學年度）\n自然練習\n全部單元\n第一單元\n第二單元\n第三單元\n第四單元\n閃卡 62 張、配對 60 題\n🃏\n重點閃卡\n看題目想答案，翻卡對答\n🖼️\n看圖配對\n看圖片，選出正確的名稱\n只練還不熟或答錯過的\n🔊 語音設定\n單元與重點依 115 學年度康軒自然三上的學校課程計畫整理（非課本原文）。\n重點內容依課程計畫用自己的話整理；圖片為自繪 SVG 與 emoji。\n字型：全字庫正楷體，國家發展委員會提供，依政府資料開放授權條款第 1 版使用。",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": "switchKidBtn",
+      "text": "🐣 一年級 換人",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "parentBtn",
+      "text": "家長（長按）",
+      "aria": "家長檢視，長按兩秒進入",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "全部單元",
+      "aria": null,
+      "pressed": "true",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第一單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第二單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第三單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第四單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🃏 重點閃卡 看題目想答案，翻卡對答",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🖼️ 看圖配對 看圖片，選出正確的名稱",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "input",
+      "id": "onlyWeak",
+      "text": "on",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": [
+     "H1:自然練習"
+    ]
+   },
+   "metrics": {
+    "screen": "scrHome",
+    "vw": 1180,
+    "vh": 820,
+    "targets": [
+     {
+      "id": "switchKidBtn",
+      "w": 162,
+      "h": 54
+     },
+     {
+      "id": "parentBtn",
+      "w": 118,
+      "h": 40
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "全部單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第一單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第二單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第三單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第四單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "🃏\n重點閃卡\n看題目想",
+      "w": 298,
+      "h": 156
+     },
+     {
+      "id": "🖼️\n看圖配對\n看圖片",
+      "w": 298,
+      "h": 156
+     },
+     {
+      "id": "voiceTestBtn",
+      "w": 78,
+      "h": 56
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.bar",
+    "01-div.homeHead",
+    "02-div#unitChips.units",
+    "03-div#unitInfo.unitInfo",
+    "04-div.acts",
+    "05-label.onlyWeak",
+    "06-details#voiceBox.settings",
+    "07-div.foot"
+   ]
+  },
+  "ziran-kh3/l/g3-flash": {
+   "dom": {
+    "screen": "scrFlash",
+    "text": "‹ 首頁\n1 / 62\n🌙\n第二單元　生活中的力\n題目\n磁鐵可以吸住哪些物品？\n想好答案後，點一下翻卡\n🔊 唸出來",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首頁",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "div",
+      "id": "card",
+      "text": "題目 磁鐵可以吸住哪些物品？ 想好答案後，點一下翻卡",
+      "aria": "點一下翻卡",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "flashSayBtn",
+      "text": "🔊 唸出來",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": []
+   },
+   "metrics": {
+    "screen": "scrFlash",
+    "vw": 1180,
+    "vh": 820,
+    "targets": [
+     {
+      "id": "‹ 首頁",
+      "w": 60,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "flashSayBtn",
+      "w": 106,
+      "h": 38
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-span#flashTag.tag",
+    "02-div#card.card",
+    "03-div.say"
+   ]
+  },
+  "ziran-kh3/l/g3-home": {
+   "dom": {
+    "screen": "scrHome",
+    "text": "🦊\n三年級\n換人\n⭐ 0\n家長（長按）\n🌙\n康軒自然三上（115 學年度）\n自然練習\n全部單元\n第一單元\n第二單元\n第三單元\n第四單元\n閃卡 62 張、配對 60 題\n🃏\n重點閃卡\n看題目想答案，翻卡對答\n🖼️\n看圖配對\n看圖片，選出正確的名稱\n只練還不熟或答錯過的\n🔊 語音設定\n單元與重點依 115 學年度康軒自然三上的學校課程計畫整理（非課本原文）。\n重點內容依課程計畫用自己的話整理；圖片為自繪 SVG 與 emoji。\n字型：全字庫正楷體，國家發展委員會提供，依政府資料開放授權條款第 1 版使用。",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": "switchKidBtn",
+      "text": "🦊 三年級 換人",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "parentBtn",
+      "text": "家長（長按）",
+      "aria": "家長檢視，長按兩秒進入",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "全部單元",
+      "aria": null,
+      "pressed": "true",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第一單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第二單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第三單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第四單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🃏 重點閃卡 看題目想答案，翻卡對答",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🖼️ 看圖配對 看圖片，選出正確的名稱",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "input",
+      "id": "onlyWeak",
+      "text": "on",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": [
+     "H1:自然練習"
+    ]
+   },
+   "metrics": {
+    "screen": "scrHome",
+    "vw": 1180,
+    "vh": 820,
+    "targets": [
+     {
+      "id": "switchKidBtn",
+      "w": 162,
+      "h": 54
+     },
+     {
+      "id": "parentBtn",
+      "w": 118,
+      "h": 40
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "全部單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第一單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第二單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第三單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第四單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "🃏\n重點閃卡\n看題目想",
+      "w": 298,
+      "h": 156
+     },
+     {
+      "id": "🖼️\n看圖配對\n看圖片",
+      "w": 298,
+      "h": 156
+     },
+     {
+      "id": "voiceTestBtn",
+      "w": 78,
+      "h": 56
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.bar",
+    "01-div.homeHead",
+    "02-div#unitChips.units",
+    "03-div#unitInfo.unitInfo",
+    "04-div.acts",
+    "05-label.onlyWeak",
+    "06-details#voiceBox.settings",
+    "07-div.foot"
+   ]
+  },
+  "ziran-kh3/l/g3-match": {
+   "dom": {
+    "screen": "scrMatch",
+    "text": "‹ 首頁\n1 / 10\n🌙\n第二單元　生活中的力\n🪁\n風箏\n讓風箏飛上天的是什麼力？\n🔊 唸題目\n浮力\n磁力\n彈力\n風力\n看答案",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首頁",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "matchSayBtn",
+      "text": "🔊 唸題目",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "浮力",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "磁力",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "彈力",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "風力",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "matchPeekBtn",
+      "text": "看答案",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": []
+   },
+   "metrics": {
+    "screen": "scrMatch",
+    "vw": 1180,
+    "vh": 820,
+    "targets": [
+     {
+      "id": "‹ 首頁",
+      "w": 60,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "matchSayBtn",
+      "w": 106,
+      "h": 38
+     },
+     {
+      "id": "浮力",
+      "w": 298,
+      "h": 66
+     },
+     {
+      "id": "磁力",
+      "w": 298,
+      "h": 66
+     },
+     {
+      "id": "彈力",
+      "w": 298,
+      "h": 66
+     },
+     {
+      "id": "風力",
+      "w": 298,
+      "h": 66
+     },
+     {
+      "id": "matchPeekBtn",
+      "w": 60,
+      "h": 28
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-span#matchTag.tag",
+    "02-div#matchPic.picBox",
+    "03-p#matchQ.mq",
+    "04-div.say",
+    "05-div#matchOpts.opts",
+    "06-button#matchPeekBtn.peekBtn",
+    "07-div#matchFb.feedback"
+   ]
+  },
+  "ziran-kh3/p/g1-home": {
+   "dom": {
+    "screen": "scrHome",
+    "text": "🐣\n一年級\n換人\n⭐ 0\n家長（長按）\n🌙\n康軒自然三上（115 學年度）\n自然練習\n全部單元\n第一單元\n第二單元\n第三單元\n第四單元\n閃卡 62 張、配對 60 題\n🃏\n重點閃卡\n看題目想答案，翻卡對答\n🖼️\n看圖配對\n看圖片，選出正確的名稱\n只練還不熟或答錯過的\n🔊 語音設定\n單元與重點依 115 學年度康軒自然三上的學校課程計畫整理（非課本原文）。\n重點內容依課程計畫用自己的話整理；圖片為自繪 SVG 與 emoji。\n字型：全字庫正楷體，國家發展委員會提供，依政府資料開放授權條款第 1 版使用。",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": "switchKidBtn",
+      "text": "🐣 一年級 換人",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "parentBtn",
+      "text": "家長（長按）",
+      "aria": "家長檢視，長按兩秒進入",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "全部單元",
+      "aria": null,
+      "pressed": "true",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第一單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第二單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第三單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第四單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🃏 重點閃卡 看題目想答案，翻卡對答",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🖼️ 看圖配對 看圖片，選出正確的名稱",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "input",
+      "id": "onlyWeak",
+      "text": "on",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": [
+     "H1:自然練習"
+    ]
+   },
+   "metrics": {
+    "screen": "scrHome",
+    "vw": 820,
+    "vh": 1180,
+    "targets": [
+     {
+      "id": "switchKidBtn",
+      "w": 162,
+      "h": 54
+     },
+     {
+      "id": "parentBtn",
+      "w": 118,
+      "h": 40
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "全部單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第一單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第二單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第三單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第四單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "🃏\n重點閃卡\n看題目想",
+      "w": 298,
+      "h": 156
+     },
+     {
+      "id": "🖼️\n看圖配對\n看圖片",
+      "w": 298,
+      "h": 156
+     },
+     {
+      "id": "voiceTestBtn",
+      "w": 78,
+      "h": 56
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.bar",
+    "01-div.homeHead",
+    "02-div#unitChips.units",
+    "03-div#unitInfo.unitInfo",
+    "04-div.acts",
+    "05-label.onlyWeak",
+    "06-details#voiceBox.settings",
+    "07-div.foot"
+   ]
+  },
+  "ziran-kh3/p/g1-note": {
+   "dom": {
+    "screen": "scrG1Note",
+    "text": "🐣🌱\n這\nㄓ\nㄜ\nˋ\n是\nㄕ\nˋ\n三\nㄙ\nㄢ\n年\nㄋ\nㄧ\nㄢ\nˊ\n級\nㄐ\nㄧ\nˊ\n的\n˙\nㄉ\nㄜ\n自\nㄗ\nˋ\n然\nㄖ\nㄢ\nˊ\n課\nㄎ\nㄜ\nˋ\n可\nㄎ\nㄜ\nˇ\n以\nㄧ\nˇ\n請\nㄑ\nㄧ\nㄥ\nˇ\n家\nㄐ\nㄧ\nㄚ\n人\nㄖ\nㄣ\nˊ\n陪\nㄆ\nㄟ\nˊ\n你\nㄋ\nㄧ\nˇ\n一\nㄧ\n起\nㄑ\nㄧ\nˇ\n玩\nㄨ\nㄢ\nˊ\n。\n我\nㄨ\nㄛ\nˇ\n還\nㄏ\nㄞ\nˊ\n是\nㄕ\nˋ\n要\nㄧ\nㄠ\nˋ\n玩\nㄨ\nㄢ\nˊ\n換\nㄏ\nㄨ\nㄢ\nˋ\n人\nㄖ\nㄣ\nˊ",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": "g1GoBtn",
+      "text": "我 ㄨ ㄛ ˇ 還 ㄏ ㄞ ˊ 是 ㄕ ˋ 要 ㄧ ㄠ ˋ 玩 ㄨ ㄢ ˊ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "g1BackBtn",
+      "text": "換 ㄏ ㄨ ㄢ ˋ 人 ㄖ ㄣ ˊ",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": [
+     "H1:這 ㄓ ㄜ ˋ 是 ㄕ ˋ 三 ㄙ ㄢ 年 ㄋ ㄧ ㄢ ˊ 級 ㄐ ㄧ ˊ 的 ˙ ㄉ ㄜ 自 ㄗ ˋ 然 ㄖ ㄢ ˊ 課 ㄎ ㄜ ˋ"
+    ]
+   },
+   "metrics": {
+    "screen": "scrG1Note",
+    "vw": 820,
+    "vh": 1180,
+    "targets": [
+     {
+      "id": "g1GoBtn",
+      "w": 340,
+      "h": 75
+     },
+     {
+      "id": "g1BackBtn",
+      "w": 340,
+      "h": 75
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.pickWrap.g1note"
+   ]
+  },
+  "ziran-kh3/p/g3-flash": {
+   "dom": {
+    "screen": "scrFlash",
+    "text": "‹ 首頁\n1 / 62\n🌙\n第二單元　生活中的力\n題目\n磁鐵可以吸住哪些物品？\n想好答案後，點一下翻卡\n🔊 唸出來",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首頁",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "div",
+      "id": "card",
+      "text": "題目 磁鐵可以吸住哪些物品？ 想好答案後，點一下翻卡",
+      "aria": "點一下翻卡",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "flashSayBtn",
+      "text": "🔊 唸出來",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": []
+   },
+   "metrics": {
+    "screen": "scrFlash",
+    "vw": 820,
+    "vh": 1180,
+    "targets": [
+     {
+      "id": "‹ 首頁",
+      "w": 60,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "flashSayBtn",
+      "w": 106,
+      "h": 38
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-span#flashTag.tag",
+    "02-div#card.card",
+    "03-div.say"
+   ]
+  },
+  "ziran-kh3/p/g3-home": {
+   "dom": {
+    "screen": "scrHome",
+    "text": "🦊\n三年級\n換人\n⭐ 0\n家長（長按）\n🌙\n康軒自然三上（115 學年度）\n自然練習\n全部單元\n第一單元\n第二單元\n第三單元\n第四單元\n閃卡 62 張、配對 60 題\n🃏\n重點閃卡\n看題目想答案，翻卡對答\n🖼️\n看圖配對\n看圖片，選出正確的名稱\n只練還不熟或答錯過的\n🔊 語音設定\n單元與重點依 115 學年度康軒自然三上的學校課程計畫整理（非課本原文）。\n重點內容依課程計畫用自己的話整理；圖片為自繪 SVG 與 emoji。\n字型：全字庫正楷體，國家發展委員會提供，依政府資料開放授權條款第 1 版使用。",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": "switchKidBtn",
+      "text": "🦊 三年級 換人",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "parentBtn",
+      "text": "家長（長按）",
+      "aria": "家長檢視，長按兩秒進入",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "全部單元",
+      "aria": null,
+      "pressed": "true",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第一單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第二單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第三單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "第四單元",
+      "aria": null,
+      "pressed": "false",
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🃏 重點閃卡 看題目想答案，翻卡對答",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🖼️ 看圖配對 看圖片，選出正確的名稱",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "input",
+      "id": "onlyWeak",
+      "text": "on",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": [
+     "H1:自然練習"
+    ]
+   },
+   "metrics": {
+    "screen": "scrHome",
+    "vw": 820,
+    "vh": 1180,
+    "targets": [
+     {
+      "id": "switchKidBtn",
+      "w": 162,
+      "h": 54
+     },
+     {
+      "id": "parentBtn",
+      "w": 118,
+      "h": 40
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "全部單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第一單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第二單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第三單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "第四單元",
+      "w": 98,
+      "h": 39
+     },
+     {
+      "id": "🃏\n重點閃卡\n看題目想",
+      "w": 298,
+      "h": 156
+     },
+     {
+      "id": "🖼️\n看圖配對\n看圖片",
+      "w": 298,
+      "h": 156
+     },
+     {
+      "id": "voiceTestBtn",
+      "w": 78,
+      "h": 56
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.bar",
+    "01-div.homeHead",
+    "02-div#unitChips.units",
+    "03-div#unitInfo.unitInfo",
+    "04-div.acts",
+    "05-label.onlyWeak",
+    "06-details#voiceBox.settings",
+    "07-div.foot"
+   ]
+  },
+  "ziran-kh3/p/g3-match": {
+   "dom": {
+    "screen": "scrMatch",
+    "text": "‹ 首頁\n1 / 10\n🌙\n第二單元　生活中的力\n🪁\n風箏\n讓風箏飛上天的是什麼力？\n🔊 唸題目\n浮力\n磁力\n彈力\n風力\n看答案",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首頁",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "matchSayBtn",
+      "text": "🔊 唸題目",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "浮力",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "磁力",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "彈力",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "風力",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": "matchPeekBtn",
+      "text": "看答案",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": []
+   },
+   "metrics": {
+    "screen": "scrMatch",
+    "vw": 820,
+    "vh": 1180,
+    "targets": [
+     {
+      "id": "‹ 首頁",
+      "w": 60,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "matchSayBtn",
+      "w": 106,
+      "h": 38
+     },
+     {
+      "id": "浮力",
+      "w": 298,
+      "h": 66
+     },
+     {
+      "id": "磁力",
+      "w": 298,
+      "h": 66
+     },
+     {
+      "id": "彈力",
+      "w": 298,
+      "h": 66
+     },
+     {
+      "id": "風力",
+      "w": 298,
+      "h": 66
+     },
+     {
+      "id": "matchPeekBtn",
+      "w": 60,
+      "h": 28
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-span#matchTag.tag",
+    "02-div#matchPic.picBox",
+    "03-p#matchQ.mq",
+    "04-div.say",
+    "05-div#matchOpts.opts",
+    "06-button#matchPeekBtn.peekBtn",
+    "07-div#matchFb.feedback"
+   ]
+  },
+  "ziran-kh3/p/g3-parent": {
+   "dom": {
+    "screen": "scrParent",
+    "text": "‹ 首頁\n家長檢視\n🌙\n學期\n115 學年度上學期\n🐣\n一年級\n0\n練習次數\n0\n作答題數\n—\n答對率\n常錯或還不熟的題目（次數）\n目前沒有\n看過答案（次數）\n沒有看過答案\n重設一年級的進度\n🦊\n三年級\n0\n練習次數\n0\n作答題數\n—\n答對率\n常錯或還不熟的題目（次數）\n目前沒有\n看過答案（次數）\n沒有看過答案\n重設三年級的進度",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "‹ 首頁",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🌙",
+      "aria": "切換成深色",
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "select",
+      "id": "semSel",
+      "text": "115 學年度上學期",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "重設一年級的進度",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "重設三年級的進度",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": [
+     "H1:家長檢視",
+     "H2:🐣 一年級",
+     "H3:常錯或還不熟的題目（次數）",
+     "H3:看過答案（次數）",
+     "H2:🦊 三年級",
+     "H3:常錯或還不熟的題目（次數）",
+     "H3:看過答案（次數）"
+    ]
+   },
+   "metrics": {
+    "screen": "scrParent",
+    "vw": 820,
+    "vh": 1180,
+    "targets": [
+     {
+      "id": "‹ 首頁",
+      "w": 60,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "重設一年級的進度",
+      "w": 192,
+      "h": 56
+     },
+     {
+      "id": "重設三年級的進度",
+      "w": 192,
+      "h": 56
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.top",
+    "01-label.muted",
+    "02-select#semSel",
+    "03-div#parentBody"
+   ]
+  },
+  "ziran-kh3/p/pick": {
+   "dom": {
+    "screen": "scrPick",
+    "text": "今天誰要練習？\n🐣\n一年級\n點我開始\n🦊\n三年級\n點我開始\n進度、星星和常錯題目會分開記錄，隨時可以換人。",
+    "buttons": [
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🐣 一年級 點我開始",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     },
+     {
+      "tag": "button",
+      "id": null,
+      "text": "🦊 三年級 點我開始",
+      "aria": null,
+      "pressed": null,
+      "disabled": false
+     }
+    ],
+    "headings": [
+     "H1:今天誰要練習？"
+    ]
+   },
+   "metrics": {
+    "screen": "scrPick",
+    "vw": 820,
+    "vh": 1180,
+    "targets": [
+     {
+      "id": "🐣\n一年級\n點我開始",
+      "w": 297,
+      "h": 199
+     },
+     {
+      "id": "🦊\n三年級\n點我開始",
+      "w": 297,
+      "h": 199
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "regions": [
+    "00-div.pickWrap"
+   ]
+  }
+ },
+ "landscapeWrite": {
+  "guoyu-nanyi3/l/g3-handwrite": {
+   "metrics": {
+    "screen": "scrWrite",
+    "vw": 1180,
+    "vh": 820,
+    "cell": {
+     "w": 508,
+     "h": 508,
+     "expected": 508
+    },
+    "targets": [
+     {
+      "id": "‹ 首頁",
+      "w": 60,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "writeSayChar",
+      "w": 122,
+      "h": 38
+     },
+     {
+      "id": "writeSayAll",
+      "w": 106,
+      "h": 38
+     },
+     {
+      "id": "toolPen",
+      "w": 77,
+      "h": 39
+     },
+     {
+      "id": "toolEraser",
+      "w": 111,
+      "h": 39
+     },
+     {
+      "id": "stylusBtn",
+      "w": 145,
+      "h": 39
+     },
+     {
+      "id": "undoBtn",
+      "w": 116,
+      "h": 56
+     },
+     {
+      "id": "wipeAllBtn",
+      "w": 116,
+      "h": 56
+     },
+     {
+      "id": "writePeekBtn",
+      "w": 97,
+      "h": 56
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "peekBottom": 869,
+   "vh": 820
+  },
+  "guoyu-nanyi3/l/g1-handwrite": {
+   "metrics": {
+    "screen": "scrWrite",
+    "vw": 1180,
+    "vh": 820,
+    "cell": {
+     "w": 508,
+     "h": 508,
+     "expected": 508
+    },
+    "targets": [
+     {
+      "id": "‹ \n首\nㄕ\nㄡ\nˇ\n頁",
+      "w": 91,
+      "h": 38
+     },
+     {
+      "id": "🌙",
+      "w": 44,
+      "h": 44
+     },
+     {
+      "id": "writeSayChar",
+      "w": 181,
+      "h": 38
+     },
+     {
+      "id": "toolPen",
+      "w": 108,
+      "h": 53
+     },
+     {
+      "id": "toolEraser",
+      "w": 187,
+      "h": 53
+     },
+     {
+      "id": "stylusBtn",
+      "w": 172,
+      "h": 53
+     },
+     {
+      "id": "undoBtn",
+      "w": 205,
+      "h": 62
+     },
+     {
+      "id": "wipeAllBtn",
+      "w": 209,
+      "h": 62
+     },
+     {
+      "id": "writePeekBtn",
+      "w": 169,
+      "h": 62
+     }
+    ],
+    "fontFamily": "KaiSub, TW-Kai, BiauKai, DFKai-SB, \"Kaiti TC\", \"PingFang TC\", \"Noto Sans TC\", serif",
+    "kaiLoaded": true,
+    "overflowX": false
+   },
+   "peekBottom": 973,
+   "vh": 820
+  }
+ }
+}

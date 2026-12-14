@@ -1,0 +1,24 @@
+{
+ "_meta": {
+  "id": "F-14",
+  "name": "suspicious-owner",
+  "source": "handmade",
+  "generator": "tests/fixtures/scripts/handmade.py",
+  "description": "觸發提示 S1～S4：g1 只有三上的字且有造句、g3 含一上的字、自然有 g1 紀錄"
+ },
+ "keys": {
+  "guoyu-nanyi3:115-1:g1": "{\"stars\":3,\"rounds\":2,\"answered\":4,\"correct\":3,\"chars\":{\"魔\":{\"r\":2,\"w\":0,\"peek\":0},\"圍\":{\"r\":1,\"w\":1,\"peek\":0}},\"sentences\":[{\"w\":\"魔法\",\"c\":\"魔\",\"t\":\"我會變魔法。\",\"peek\":false,\"d\":\"2026-12-08\"}]}",
+  "guoyu-nanyi3:115-1:g3": "{\"stars\":2,\"rounds\":1,\"answered\":2,\"correct\":2,\"chars\":{\"巾\":{\"r\":1,\"w\":0,\"peek\":0},\"這\":{\"r\":1,\"w\":0,\"peek\":0}},\"sentences\":[]}",
+  "ziran-kh3:115-1:g1": "{\"stars\":1,\"rounds\":0,\"answered\":1,\"correct\":1,\"items\":{\"c1-0\":{\"r\":1,\"w\":0,\"peek\":0}}}"
+ },
+ "decisions": {
+  "enrollmentConfirmed": {
+   "115-1": true
+  },
+  "assign": {
+   "guoyu-nanyi3:115-1:g1": "kid_p857a5",
+   "guoyu-nanyi3:115-1:g3": "kid_c9ucty",
+   "ziran-kh3:115-1:g1": "kid_p857a5"
+  }
+ }
+}

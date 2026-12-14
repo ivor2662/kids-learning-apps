@@ -1,0 +1,27 @@
+{
+ "_meta": {
+  "id": "F-13",
+  "name": "other-keys",
+  "source": "handmade",
+  "generator": "tests/fixtures/scripts/handmade.py",
+  "description": "未知學期、未知代號、同前綴的未知 key、探針 key、其他 Artifact 的 key"
+ },
+ "keys": {
+  "guoyu-nanyi3:115-1:g2": "{\"stars\":1,\"rounds\":1,\"answered\":1,\"correct\":1,\"chars\":{\"魔\":{\"r\":1,\"w\":0,\"peek\":0}},\"sentences\":[]}",
+  "kla:probe:A": "2026-12-15T09:00:00+08:00",
+  "kla:probe:A:visits": "[\"2026-12-15T09:00:00+08:00\"]",
+  "random-key": "x",
+  "spotmap:settings": "{\"zoom\":12}",
+  "ziran-kh3:114-2:g3": "{\"stars\":1,\"rounds\":1,\"answered\":1,\"correct\":1,\"items\":{\"c1-0\":{\"r\":1,\"w\":0,\"peek\":0}}}",
+  "ziran-kh3:115-1:g3": "{\"stars\":2,\"rounds\":1,\"answered\":2,\"correct\":2,\"items\":{\"c1-0\":{\"r\":2,\"w\":0,\"peek\":0}}}",
+  "ziran-kh3:foo": "bar"
+ },
+ "decisions": {
+  "enrollmentConfirmed": {
+   "115-1": true
+  },
+  "assign": {
+   "ziran-kh3:115-1:g3": "kid_c9ucty"
+  }
+ }
+}

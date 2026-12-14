@@ -1,0 +1,48 @@
+# Phase 2 測試（TEST_STRATEGY §1.1）：Chromium 與 WebKit 各跑一次。
+# 只在私人 repo 的免費額度內執行；不部署、不發布任何東西。
+name: test
+on:
+  push:
+    branches: ["main", "phase2/**", "docs/**"]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0          # 需要 commit 9dcf568 來建置回歸基準
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: 安裝套件
+        run: |
+          pip install "playwright==1.63.0" fonttools brotli jsonschema pytest pillow
+          python -m playwright install --with-deps ${{ matrix.engine }}
+          [ "${{ matrix.engine }}" = "chromium" ] || python -m playwright install --with-deps chromium   # Fixture 產生與 smoke test 用 Chromium
+      - name: 下載字型
+        run: bash scripts/fetch-font.sh
+      - name: 執行測試
+        env:
+          KLA_ENGINE: ${{ matrix.engine }}
+        run: python scripts/run_tests.py
+      - name: 上傳報告
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-report-${{ matrix.engine }}
+          path: |
+            test-output/report.md
+            test-output/regression/
+          if-no-files-found: ignore

@@ -1,0 +1,22 @@
+{
+ "_meta": {
+  "id": "F-06",
+  "name": "unmapped",
+  "source": "handmade",
+  "generator": "tests/fixtures/scripts/handmade.py",
+  "description": "對照表沒有的題目 ID（c9-0、m1-99）與不在教材中的字（龘）"
+ },
+ "keys": {
+  "guoyu-nanyi3:115-1:g3": "{\"stars\":1,\"rounds\":1,\"answered\":3,\"correct\":2,\"chars\":{\"魔\":{\"r\":1,\"w\":0,\"peek\":0},\"龘\":{\"r\":1,\"w\":1,\"peek\":0}},\"sentences\":[]}",
+  "ziran-kh3:115-1:g3": "{\"stars\":1,\"rounds\":1,\"answered\":5,\"correct\":3,\"items\":{\"c1-0\":{\"r\":1,\"w\":0,\"peek\":0},\"c9-0\":{\"r\":2,\"w\":1,\"peek\":0},\"m1-99\":{\"r\":0,\"w\":1,\"peek\":1}}}"
+ },
+ "decisions": {
+  "enrollmentConfirmed": {
+   "115-1": true
+  },
+  "assign": {
+   "ziran-kh3:115-1:g3": "kid_c9ucty",
+   "guoyu-nanyi3:115-1:g3": "kid_c9ucty"
+  }
+ }
+}

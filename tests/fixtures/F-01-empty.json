@@ -1,0 +1,16 @@
+{
+ "_meta": {
+  "id": "F-01",
+  "name": "empty",
+  "source": "handmade",
+  "generator": "tests/fixtures/scripts/handmade.py",
+  "description": "沒有任何 key：第一次使用"
+ },
+ "keys": {},
+ "decisions": {
+  "enrollmentConfirmed": {
+   "115-1": true
+  },
+  "assign": {}
+ }
+}

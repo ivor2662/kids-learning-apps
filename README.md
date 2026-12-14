@@ -25,6 +25,16 @@ scripts/
   fetch-font.sh       下載全字庫正楷體到 fonts/（約 32 MB，不進 Git）
   build.py            切字型子集、內嵌，輸出 dist/*.html
   smoke_test.py       無頭瀏覽器冒煙測試
+  build_probe.py      建置環境探針 A、B（dist/probe/）
+  validate_content.py 教材與規格檢查（題目 ID、Schema、跨文件一致性）
+  run_tests.py        執行全部測試，輸出 test-output/report.md
+tools/env-probe/      環境探針（不讀取學習紀錄內容的獨立頁面）
+tests/
+  unit/               Node 單元測試（node --test）
+  integration/        Playwright 整合測試（探針、Fixture 載入、T-REG 回歸）
+  fixtures/           v1 資料的 Fixture（F-xx）與產生劇本
+  regression/         T-REG 擷取工具與本批次允許的畫面變更
+  baseline/           commit 9dcf568 的 DOM 快照與版面量測（不含圖片）
 docs/TESTING.md       iPad 實機測試清單
 dist/                 建置產物（不進 Git）
 ```
@@ -39,8 +49,9 @@ bash scripts/fetch-font.sh        # 第一次才需要
 # 1. 改 apps/<名稱>/app.template.html
 # 2. 建置（改了任何畫面文字都要重建，字型子集才會包含新字）
 python3 scripts/build.py          # 全部；或 python3 scripts/build.py guoyu
-# 3. 冒煙測試
-python3 scripts/smoke_test.py
+# 3. 測試（含冒煙測試、教材檢查、回歸比對；約 5 分鐘）
+pip install pytest jsonschema pillow
+python3 scripts/run_tests.py      # 或 --fast 略過回歸比對
 # 4. 把 dist/<輸出檔>.html 發布到原本的頁面（網址不變，孩子的進度保留）
 # 5. 照 docs/TESTING.md 在 iPad 實機確認
 # 6. 在 CHANGELOG.md 記一行，commit

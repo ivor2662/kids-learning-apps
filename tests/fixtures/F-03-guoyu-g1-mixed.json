@@ -1,0 +1,22 @@
+{
+ "_meta": {
+  "id": "F-03",
+  "name": "guoyu-g1-mixed",
+  "source": "handmade",
+  "generator": "tests/fixtures/scripts/handmade.py",
+  "description": "g1 同時有一上、三上的字與「蛙」（第一版國語 App 的情況）；g3 也有「蛙」"
+ },
+ "keys": {
+  "guoyu-nanyi3:115-1:g1": "{\"stars\":4,\"rounds\":2,\"answered\":9,\"correct\":5,\"chars\":{\"這\":{\"r\":2,\"w\":0,\"peek\":0},\"是\":{\"r\":1,\"w\":1,\"peek\":1},\"魔\":{\"r\":1,\"w\":2,\"peek\":0},\"圍\":{\"r\":0,\"w\":1,\"peek\":1},\"蛙\":{\"r\":1,\"w\":0,\"peek\":0}},\"sentences\":[]}",
+  "guoyu-nanyi3:115-1:g3": "{\"stars\":3,\"rounds\":1,\"answered\":5,\"correct\":3,\"chars\":{\"巾\":{\"r\":3,\"w\":0,\"peek\":0},\"蛙\":{\"r\":0,\"w\":2,\"peek\":1}},\"sentences\":[]}"
+ },
+ "decisions": {
+  "enrollmentConfirmed": {
+   "115-1": true
+  },
+  "assign": {
+   "guoyu-nanyi3:115-1:g1": "kid_p857a5",
+   "guoyu-nanyi3:115-1:g3": "kid_c9ucty"
+  }
+ }
+}
