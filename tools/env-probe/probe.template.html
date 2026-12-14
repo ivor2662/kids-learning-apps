@@ -77,6 +77,8 @@ small{color:var(--muted)}
   <p><b>下載</b>：按下後，觀察有沒有出現存檔畫面。</p>
   <button type="button" id="btnDownload">下載測試檔</button>
   <div class="row"><button type="button" data-file="download:出現存檔畫面">出現存檔畫面</button><button type="button" data-file="download:開了新頁顯示文字">開了新頁顯示文字</button><button type="button" data-file="download:沒有反應">沒有反應</button></div>
+  <p><b>下載（Claude 存檔能力）</b>：Claude 的頁面不允許一般下載，改用 Claude 提供的存檔功能。按下後如果出現確認畫面，請按同意並存檔。</p>
+  <button type="button" id="btnCapSave">用 Claude 存檔能力下載</button> <span class="st" id="capOut"></span>
   <p><b>分享</b>：<span id="canShare"></span></p>
   <button type="button" id="btnShare">分享測試檔</button> <span class="st" id="shareOut"></span>
   <p><b>選檔</b>：選任何一個檔案（只記錄副檔名與大小）。</p>
@@ -217,6 +219,17 @@ small{color:var(--muted)}
     catch(e) { S.files.download = "例外 " + (e && e.name || e); }
   });
   document.querySelectorAll("[data-file]").forEach(function(b){ b.addEventListener("click", function(){ var p = b.dataset.file.split(":"); S.files[p[0]] = p[1]; b.parentNode.querySelectorAll("button").forEach(function(x){ x.classList.remove("primary"); }); b.classList.add("primary"); }); });
+  $("btnCapSave").addEventListener("click", function(){
+    var out = $("capOut");
+    if (!window.claude || typeof window.claude.use !== "function") { S.files.capDownload = "此環境沒有 claude.use（不是在 Claude 頁面中開啟）"; out.textContent = S.files.capDownload; return; }
+    out.textContent = "等待中…";
+    window.claude.use("downloads").then(function(d){
+      if (!d) { S.files.capDownload = "不可用（claude.use 回傳 null）"; out.textContent = S.files.capDownload; return; }
+      return d.save({ filename: "probe-capability-test.json", data: JSON.stringify({ probe: PROBE_ID, at: nowIso() }) }).then(function(r){
+        S.files.capDownload = "成功：" + (r && r.status); out.textContent = S.files.capDownload;
+      }, function(e){ S.files.capDownload = "失敗：" + ((e && e.code) || (e && e.name) || e); out.textContent = S.files.capDownload; });
+    }, function(e){ S.files.capDownload = "claude.use 失敗：" + (e && e.name || e); out.textContent = S.files.capDownload; });
+  });
   var shareFile = null;
   try { shareFile = new File([testText], "probe-share-test.txt", { type: "text/plain" }); } catch(e) {}
   try { S.files.canShare = !!(navigator.canShare && shareFile && navigator.canShare({ files: [shareFile] })); } catch(e) { S.files.canShare = "例外 " + (e && e.name || e); }

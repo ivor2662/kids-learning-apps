@@ -93,3 +93,26 @@ def test_probe_in_sandboxed_iframe_without_modals(page_factory):
     frame.locator("#btnReport").click()
     assert "在最上層視窗：否（在 iframe 中）" in frame.locator("#report").inner_text()
     assert page._kla_errors == []
+
+def test_probe_capability_download_absent_outside_claude(page_factory):
+    """不在 Claude 頁面中時，沒有 claude.use：探針要明確記錄，不能當掉"""
+    page = page_factory()
+    page.goto(file_url("probe/env-probe-A.html"))
+    page.click("#btnCapSave")
+    assert "沒有 claude.use" in page.inner_text("#capOut")
+    page.click("#btnReport")
+    assert "Claude 存檔能力：此環境沒有 claude.use" in page.inner_text("#report")
+    assert page._kla_errors == []
+
+def test_probe_capability_download_with_stub(page_factory):
+    """模擬 Claude 提供 downloads 能力：成功與家長拒絕兩種結果都要正確記錄"""
+    page = page_factory()
+    page.context.add_init_script("""window.__kla_mode = 'ok'; window.claude = { use: (n) => Promise.resolve(n === 'downloads' ? { save: (r) => window.__kla_mode === 'ok' ? Promise.resolve({ status: 'saved' }) : Promise.reject({ code: 'declined', message: 'x' }) } : null) };""")
+    page.goto(file_url("probe/env-probe-A.html"))
+    page.click("#btnCapSave")
+    page.wait_for_function("() => document.getElementById('capOut').textContent.startsWith('成功')")
+    assert page.inner_text("#capOut") == "成功：saved"
+    page.evaluate("() => window.__kla_mode = 'declined'")
+    page.click("#btnCapSave")
+    page.wait_for_function("() => document.getElementById('capOut').textContent.startsWith('失敗')")
+    assert page.inner_text("#capOut") == "失敗：declined"
