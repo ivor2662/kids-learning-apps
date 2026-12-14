@@ -1,15 +1,15 @@
 # Phase 2 第二輪審查回覆
 
-日期：2026-12-14（第一～五節）；2026-12-15 補充修正（第六節）、第三輪審查修正（第七節）、第四輪審查修正（第八節）、第五輪審查修正（第九節）
+日期：2026-12-14（第一～五節）；2026-12-15 補充修正（第六節）、第三輪審查修正（第七節）、第四輪審查修正（第八節）、第五輪審查修正（第九節）、最終審查補正（第十節）
 
 對應的分支與文件版本：`docs/phase2-plan` 上的以下文件。
 
 | 文件 | 版本 |
 | --- | --- |
-| PHASE2_PLAN | 草案 6 |
-| DATA_MIGRATION_SPEC | 草案 6 |
-| TEST_STRATEGY | 草案 6 |
-| docs/schema/*.v2.schema.json | journal、failure 第 2 版；mig 第 1 版 |
+| PHASE2_PLAN | 草案 7 |
+| DATA_MIGRATION_SPEC | 草案 7 |
+| TEST_STRATEGY | 草案 7 |
+| docs/schema/*.v2.schema.json | failure 第 3 版；journal 第 2 版；mig 第 1 版 |
 | item-id-map-115-1.json | mapVersion 3 |
 
 第一～五節是第二輪審查的回覆（草案 2）。其中與孩子身分、歸屬確認、待確認事項有關的內容，已被**第六節**的補充修正取代；第一節中受影響的列有標示。
@@ -400,4 +400,68 @@ PLAN §2 有逐條對照。
 - 2-1、2-2 需要等最終審查。
 
 本文件只記錄這個意見；是否開始 2-0 或 2-3，要等家長明確指示。
+
+---
+
+## 十、最終審查補正（2026-12-15）
+
+只處理最終審查列出的 P1-01、P2-01，不擴大範圍。
+
+### 修改的檔案
+
+| 檔案 | 狀態 |
+| --- | --- |
+| `docs/DATA_MIGRATION_SPEC.md` | 草案 7：§4.5、§4.7、§8 |
+| `docs/schema/failure.v2.schema.json` | 第 3 版 |
+| `docs/TEST_STRATEGY.md` | 草案 7 |
+| `docs/PHASE2_PLAN.md` | 草案 7：只更新版本與測試編號範圍 |
+| 本文件 | 更新 |
+
+`journal.v2.schema.json`、`mig.v2.schema.json`、`apps/**`、`scripts/**`、對照表都沒有修改。沒有執行移轉，沒有發布 HTML，沒有開始任何批次。
+
+### 10.1 P1-01：`unknown` 與 `journalInvalid` 的組合
+
+**問題**：草案 6 的 schema 規定 `op = "unknown"` 只能搭配 `journalUnreadable`。所以「日誌能解析，但 `op` 不合法」的情況，沒有任何合法的紀錄可以寫。
+
+| 項目 | 修改前（草案 6） | 修改後（草案 7） | 文件章節 | 驗收測試 |
+| --- | --- | --- | --- | --- |
+| R0 的檢查步驟 | 只寫「語意驗證」 | 分三步：①解析成 JSON 物件 → ②`journal.v2.schema.json` → ③語意 J-1～J-7。任何一步不通過，都不回復、保留日誌、進入安全模式 | DMS §4.5 R0 | T-JNL-21～27 |
+| `journalUnreadable` | 「日誌無法解析」，cause 沒有定義 | 第 ① 步失敗：不是合法 JSON，或解析結果不是物件。`cause = "journalParseError"`；`op` 一律 `unknown`；計數為 0 | DMS §4.5「日誌錯誤的分類」 | **T-JNL-27** |
+| `journalInvalid` | 「語意驗證不通過」 | 第 ② 步失敗：`cause = "journalSchemaInvalid"`；`op` 合法就照記，不合法、不是字串或缺少時記 `unknown`。<br>第 ③ 步失敗：`cause = "journalSemanticInvalid"`；`op` 照記（此時一定合法） | 同上 | **T-JNL-26**、T-JNL-21～25 |
+| 審查要求的組合 | 被 schema 拒絕 | `op = "unknown"`、`result = "journalInvalid"`、`cause = "journalSchemaInvalid"` **可以通過** | `failure.v2.schema.json` | T-SCHEMA-03 |
+| schema 的組合約束 | `unknown` → 只能 `journalUnreadable` | • `unknown` → 只能 `journalUnreadable` 或 `journalInvalid`<br>• `journalUnreadable` → `op = "unknown"`、`cause = "journalParseError"`、計數為 0<br>• `journalInvalid` → cause 只能是兩種 invalid 之一<br>• `unknown` ＋ `journalInvalid` → cause 只能是 `journalSchemaInvalid`<br>• 三種新 cause 只能出現在對應的 result（反向約束） | DMS §4.7；`failure.v2.schema.json` | T-SCHEMA-03 |
+| 不會部分回復 | T-JNL-21 只寫「不回復任何 key」 | T-JNL-21、26、27 都改成逐位元組比對：除了 failure key，**所有** localStorage key 都與注入前相同；而且保留日誌、進入安全模式 | TS | T-JNL-21、26、27 |
+| T-JNL-08 | 同時涵蓋「回復失敗」和「無法解析」 | 只保留回復失敗；無法解析與不合法的情況改由 T-JNL-21～27 涵蓋 | TS | T-JNL-08 |
+
+### 10.2 P2-01：第十課附帶 key 的外部修改
+
+| 項目 | 修改前 | 修改後 | 驗收測試 |
+| --- | --- | --- | --- |
+| T-JNL-19 | 只有 prefs、`kz:theme` | 分兩組：<br>(a) prefs、`kz:theme`。<br>(b) 在**國語**執行（附帶 key 只在國語的 entries 中）：第十課試作版修改了 `l10-theme`、`l10v2-best-handwrite`，並新增 `l10v2-best-choose`；另外 `l10-voice` 沒有被修改，作為對照 | T-JNL-19 |
+| 第十課新值保留 | — | 被修改或新增的 `l10*` 逐位元組等於 R1 開始時的新值；沒被修改的 `l10-voice` 等於 `before` | T-JNL-19 |
+| 衝突資訊 | — | failure 紀錄的 `conflicts` 含 `prefsChangedByOther` | T-JNL-19 |
+| 自有 key | — | rec、mig、ui、backup、`guoyu-nanyi3:*` 全部逐位元組等於 `before` | T-JNL-19 |
+
+### 10.3 驗證結果
+
+**failure schema 正反例**（工作環境中執行，腳本不提交）：
+
+| 類別 | 案例 | 結果 |
+| --- | --- | --- |
+| 應拒絕（13 個） | 第五輪的 7 個<br>本次新增 6 個：<br>• `journalUnreadable` 搭配已知 `op`<br>• `journalUnreadable` 搭配非 parse 的 cause<br>• `journalUnreadable` 的計數不是 0<br>• `journalInvalid` 搭配 `interrupted`<br>• `unknown` ＋ `journalInvalid` ＋ `journalSemanticInvalid`<br>• `rolledBack` 搭配 `journalSchemaInvalid` | **全部拒絕** |
+| 應通過（6 個） | • `migrate` 填 `confirmedAt`<br>• `registryMerge` 搭配 `sharedWrite`<br>• `unknown` ＋ `journalUnreadable` ＋ `journalParseError`<br>• **`unknown` ＋ `journalInvalid` ＋ `journalSchemaInvalid`**<br>• `fullRestore` ＋ `journalInvalid` ＋ `journalSchemaInvalid`<br>• `migrate` ＋ `journalInvalid` ＋ `journalSemanticInvalid` | **全部通過** |
+| DMS 中的 failure 範例 | — | 通過 |
+
+第五輪 9.4 中有兩個正例，在新規則下已經不合法：
+- 「`unknown` 搭配 `journalUnreadable`」原本沒有指定 cause。
+- 「`journalInvalid`」原本沿用 `interrupted`。
+
+這兩個已改為有指定 cause 的版本，並重新執行，全部通過。
+
+**其他檢查**：
+- 日誌 schema 與語意驗證的 8 個反例重新執行，結果不變，全部拒絕。
+- 3 份 schema 本身合法。
+- 跨文件一致性檢查通過，涵蓋測試編號、Fixture、章節引用、待確認表、工時加總。
+
+**工時**：這次只調整規則和測試案例，不影響估算，維持 **22.75–24.25 人日**。
 

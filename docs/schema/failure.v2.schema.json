@@ -84,7 +84,10 @@
               "verifyFailed",
               "quotaExceeded",
               "invariantFailed",
-              "snapshotFailed"
+              "snapshotFailed",
+              "journalParseError",
+              "journalSchemaInvalid",
+              "journalSemanticInvalid"
             ]
           },
           "startedAt": {
@@ -180,7 +183,10 @@
                     "interrupted",
                     "writeFailed",
                     "verifyFailed",
-                    "quotaExceeded"
+                    "quotaExceeded",
+                    "journalParseError",
+                    "journalSchemaInvalid",
+                    "journalSemanticInvalid"
                   ]
                 }
               }
@@ -338,29 +344,6 @@
           {
             "if": {
               "properties": {
-                "op": {
-                  "const": "unknown"
-                }
-              },
-              "required": [
-                "op"
-              ]
-            },
-            "then": {
-              "properties": {
-                "stage": {
-                  "const": "transaction"
-                },
-                "result": {
-                  "const": "journalUnreadable"
-                }
-              }
-            },
-            "$comment": "unknown 只用於無法解析的日誌"
-          },
-          {
-            "if": {
-              "properties": {
                 "cause": {
                   "const": "invariantFailed"
                 }
@@ -402,6 +385,151 @@
               }
             },
             "$comment": "confirmedAt 只有 migrate 可以有值"
+          },
+          {
+            "if": {
+              "properties": {
+                "op": {
+                  "const": "unknown"
+                }
+              },
+              "required": [
+                "op"
+              ]
+            },
+            "then": {
+              "properties": {
+                "stage": {
+                  "const": "transaction"
+                },
+                "result": {
+                  "enum": [
+                    "journalUnreadable",
+                    "journalInvalid"
+                  ]
+                }
+              }
+            },
+            "$comment": "unknown 只用於日誌讀不出內容或 op 不合法"
+          },
+          {
+            "if": {
+              "properties": {
+                "result": {
+                  "const": "journalUnreadable"
+                }
+              },
+              "required": [
+                "result"
+              ]
+            },
+            "then": {
+              "properties": {
+                "op": {
+                  "const": "unknown"
+                },
+                "cause": {
+                  "const": "journalParseError"
+                },
+                "entryCount": {
+                  "const": 0
+                },
+                "appliedCount": {
+                  "const": 0
+                }
+              }
+            },
+            "$comment": "journalUnreadable：無法解析，連 op 都不知道"
+          },
+          {
+            "if": {
+              "properties": {
+                "result": {
+                  "const": "journalInvalid"
+                }
+              },
+              "required": [
+                "result"
+              ]
+            },
+            "then": {
+              "properties": {
+                "cause": {
+                  "enum": [
+                    "journalSchemaInvalid",
+                    "journalSemanticInvalid"
+                  ]
+                }
+              }
+            },
+            "$comment": "journalInvalid：可解析但結構或語意不合法"
+          },
+          {
+            "if": {
+              "properties": {
+                "op": {
+                  "const": "unknown"
+                },
+                "result": {
+                  "const": "journalInvalid"
+                }
+              },
+              "required": [
+                "op",
+                "result"
+              ]
+            },
+            "then": {
+              "properties": {
+                "cause": {
+                  "const": "journalSchemaInvalid"
+                }
+              }
+            },
+            "$comment": "op 不合法屬於結構錯誤"
+          },
+          {
+            "if": {
+              "properties": {
+                "cause": {
+                  "const": "journalParseError"
+                }
+              },
+              "required": [
+                "cause"
+              ]
+            },
+            "then": {
+              "properties": {
+                "result": {
+                  "const": "journalUnreadable"
+                }
+              }
+            },
+            "$comment": "cause → result 反向約束"
+          },
+          {
+            "if": {
+              "properties": {
+                "cause": {
+                  "enum": [
+                    "journalSchemaInvalid",
+                    "journalSemanticInvalid"
+                  ]
+                }
+              },
+              "required": [
+                "cause"
+              ]
+            },
+            "then": {
+              "properties": {
+                "result": {
+                  "const": "journalInvalid"
+                }
+              }
+            },
+            "$comment": "cause → result 反向約束"
           }
         ]
       }

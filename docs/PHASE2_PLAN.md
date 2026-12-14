@@ -1,6 +1,6 @@
 # Phase 2 重構計畫
 
-版本：草案 6（第五輪審查修訂）　日期：2026-12-15
+版本：草案 7（最終審查補正）　日期：2026-12-15
 依據：
 - commit `9dcf568` 的程式碼
 - [INDEPENDENT_REVIEW.md](INDEPENDENT_REVIEW.md)
@@ -208,7 +208,7 @@
 
 ### 自動化測試
 
-T-BAK-01～10、T-BAK-12、T-BAK-13、T-BAK-15～18、T-JNL-01～03、T-JNL-06～11、T-JNL-14～19、T-JNL-21～25、T-SCHEMA-03、T-PERS-01～03、T-RESET-02～03、T-ENV-01～02、T-REG-01～05。
+T-BAK-01～10、T-BAK-12、T-BAK-13、T-BAK-15～18、T-JNL-01～03、T-JNL-06～11、T-JNL-14～19、T-JNL-21～27、T-SCHEMA-03、T-PERS-01～03、T-RESET-02～03、T-ENV-01～02、T-REG-01～05。
 
 2-1 時 App 還是 v1，T-JNL-01 的「v2 已 committed」狀態用 Fixture 直接注入 key；2-2 完成後，再用真實移轉的結果重跑一次。日誌用到的 Fixture 是 F-17 的 fullRestore、merge、reset 組。T-JNL-04、05、12、13、20 牽涉移轉、更正與回到升級前，在 2-2 執行。
 
@@ -312,7 +312,7 @@ Claude App 必過，Safari 必測：
 | 類別 | 案例 |
 | --- | --- |
 | 移轉與 Schema | T-MIG-01～27、T-SCHEMA-01～02 |
-| 日誌復原（以真實移轉結果重跑） | T-JNL-01～25 |
+| 日誌復原（以真實移轉結果重跑） | T-JNL-01～27 |
 | 隱私 | T-PRIV-01～03 |
 | 題目 ID 與孩子隔離 | T-ID-01～05、T-ISO-01～05 |
 | Registry | T-RGY-01～05 |

@@ -1,6 +1,6 @@
 # 資料移轉規格（Storage Schema V2）
 
-版本：草案 6（第五輪審查修訂）　日期：2026-12-15
+版本：草案 7（最終審查補正）　日期：2026-12-15
 依據：
 - commit `9dcf568` 的實際程式碼
 - [INDEPENDENT_REVIEW.md](INDEPENDENT_REVIEW.md)
@@ -747,12 +747,13 @@ App 啟動、還沒顯示選孩子畫面之前，只處理**自己的** App。�
 | 沒有日誌 | 不需要處理 |
 | `phase = "committed"` | 操作已提交。刪除日誌即可，不回復 |
 | `phase = "applying"`（不論 `op` 是什麼，也不論 `mig.state` 是什麼） | 依下方「復原順序」處理 |
-| 日誌無法解析，或語意驗證不通過 | 不刪除、不回復；在 failure key 記一筆（`result = "journalUnreadable"` 或 `"journalInvalid"`）；進入安全模式 |
+| 日誌無法解析，或結構、語意驗證不通過（R0） | 不刪除、不回復；在 failure key 記一筆（`result = "journalUnreadable"` 或 `"journalInvalid"`，見下方「日誌錯誤的分類」）；進入安全模式 |
 
 **復原順序**（七種操作相同）：
 
 ```
-R0. 語意驗證日誌（本節「日誌的語意驗證」）；不通過 → 不回復任何 key，進入安全模式
+R0. 依序檢查日誌：① 能否解析成 JSON 物件 ② 是否通過 journal.v2.schema.json ③ 是否通過語意驗證 J-1～J-7
+    任何一步不通過 → 不回復任何 key，依「日誌錯誤的分類」記錄，進入安全模式
 R1. 記下每個 entry 目前的值（R1 開始時的觀察值），再依「回復目標」回復全部 entries
 R2. 讀回全部 entries，逐一和「回復目標」比對
     → 不通過：進入安全模式（保留日誌）
@@ -821,11 +822,23 @@ JSON Schema（`docs/schema/journal.v2.schema.json`）只能檢查結構，以下
 | J-6 | `reset`、`cleanupV1` 的所有 entries 都必須是刪除（`afterSha256 = null`）；`cleanupV1` 的 entries 只能是本 App 的舊 key（`<舊AppID>:` 開頭） |
 | J-7 | `applied` 不大於 entries 的數量；`phase` 為 `committed` 時，`applied` 等於 entries 的數量 |
 
-R0 不通過時，**不回復任何 key**，因為無法確定 entries 是否完整，部分回復可能讓資料更亂。處理方式：
-- failure key 記一筆 `result = "journalInvalid"`。
-- 進入安全模式，由家長用備份做完整還原（T-JNL-21～25）。
+R0 不通過時，**不回復任何 key**。因為無法確定 entries 是否完整，部分回復可能讓資料更亂。處理方式：
+- 依下表在 failure key 記一筆。
+- 保留日誌，進入安全模式，由家長用備份做完整還原。
 
-日誌無法解析（不是合法 JSON）時，記 `result = "journalUnreadable"`，處理方式相同。
+**日誌錯誤的分類**：
+
+| R0 失敗的步驟 | 情況 | `result` | `cause` | `op` |
+| --- | --- | --- | --- | --- |
+| ① 解析 | 不是合法 JSON，或解析結果不是物件（例如字串、陣列、`null`） | `journalUnreadable` | `journalParseError` | 一律 `unknown`：連操作類型都讀不出來 |
+| ② 結構 | 是 JSON 物件，但不符合 `journal.v2.schema.json`。例如：缺少欄位；`op` 不在七種操作中；`phase` 不合法；entries 含日誌、failure key 或快照 | `journalInvalid` | `journalSchemaInvalid` | `op` 是七種操作之一時，照記原值；不在清單中、不是字串或缺少時，記 `unknown` |
+| ③ 語意 | 結構正確，但違反 J-1～J-7 | `journalInvalid` | `journalSemanticInvalid` | 照記原值；此時 `op` 一定是七種操作之一，因為已經通過 ② |
+
+兩種 `result` 的差別：
+- `journalUnreadable` 表示「讀不出內容」。
+- `journalInvalid` 表示「讀得出內容，但內容不可信」。
+
+三種情況的處理完全相同：不回復、保留日誌、進入安全模式（T-JNL-08、T-JNL-21～27）。
 
 **安全模式**（回復或驗證失敗，例如儲存空間已滿）：
 - 保留日誌，App **停止寫入任何交易資料**。孩子仍可以練習，但不會記錄。唯一例外是 failure key：寫入一筆 `result = "rollbackFailed"` 的紀錄，寫不進去也不影響安全模式。
@@ -877,10 +890,10 @@ R0 不通過時，**不回復任何 key**，因為無法確定 entries 是否完
 | 欄位 | 說明 |
 | --- | --- |
 | `records[].id` | 等於日誌的 `nonce`；交易之外的失敗用新產生的 nonce。去重依據 |
-| `op` | §4.5 的七種操作之一、`registryMerge`，或 `unknown`（只用於無法解析的日誌） |
+| `op` | §4.5 的七種操作之一、`registryMerge`，或 `unknown`。`unknown` 只用於日誌讀不出內容，或日誌中的 `op` 不合法（§4.5「日誌錯誤的分類」） |
 | `stage` | `transaction`（日誌已建立）、`journal`（寫日誌失敗）、`prepare`（交易前的準備失敗）、`sharedWrite`（registry 重試失敗） |
-| `result` | `rolledBack`（已回復並驗證）、`rollbackFailed`（回復或驗證失敗，進入安全模式）、`journalUnreadable`、`journalInvalid`（語意驗證不通過）、`notStarted`（交易之外的失敗，沒有資料被改動） |
-| `cause` | `interrupted`（啟動時發現未提交的日誌）、`writeFailed`、`verifyFailed`、`quotaExceeded`、`invariantFailed`、`snapshotFailed` |
+| `result` | `rolledBack`（已回復並驗證）、`rollbackFailed`（回復或驗證失敗，進入安全模式）、`journalUnreadable`（日誌無法解析）、`journalInvalid`（日誌結構或語意驗證不通過）、`notStarted`（交易之外的失敗，沒有資料被改動） |
+| `cause` | `interrupted`（啟動時發現未提交的日誌）、`writeFailed`、`verifyFailed`、`quotaExceeded`、`invariantFailed`、`snapshotFailed`、`journalParseError`、`journalSchemaInvalid`、`journalSemanticInvalid`（後三種見 §4.5「日誌錯誤的分類」） |
 | `entryCount`、`appliedCount` | 取自日誌，只用於診斷 |
 | `failedKey` | 寫入或驗證失敗的 key 名稱；中斷時為 `null`。只記錄 key 名稱，**不記錄任何值** |
 | `conflicts` | `prefsChangedByOther`、`registryChangedByOther` |
@@ -893,13 +906,19 @@ R0 不通過時，**不回復任何 key**，因為無法確定 entries 是否完
 
 | `stage` | 允許的 `op` | 允許的 `result` | 允許的 `cause` | 其他 |
 | --- | --- | --- | --- | --- |
-| `transaction` | 七種操作；`unknown`（只能搭配 `journalUnreadable`） | `rolledBack`、`rollbackFailed`、`journalUnreadable`、`journalInvalid` | `interrupted`、`writeFailed`、`verifyFailed`、`quotaExceeded` | `conflicts` 可以有兩種值 |
+| `transaction` | 七種操作；`unknown`（只能搭配 `journalUnreadable` 或 `journalInvalid`） | `rolledBack`、`rollbackFailed`、`journalUnreadable`、`journalInvalid` | `interrupted`、`writeFailed`、`verifyFailed`、`quotaExceeded`、`journalParseError`、`journalSchemaInvalid`、`journalSemanticInvalid` | `conflicts` 可以有兩種值 |
 | `journal`（寫日誌失敗） | 七種操作 | `notStarted` | `writeFailed`、`quotaExceeded` | `entryCount`、`appliedCount` 為 0；`conflicts` 為空 |
 | `prepare`（交易前準備失敗） | 七種操作 | `notStarted` | `snapshotFailed`、`quotaExceeded`；`invariantFailed` 只能搭配 `migrate` | `entryCount`、`appliedCount` 為 0；`conflicts` 為空 |
 | `sharedWrite` | 只有 `registryMerge` | `notStarted` | `writeFailed`、`verifyFailed`、`quotaExceeded` | `conflicts` 只能是空的或 `registryChangedByOther` |
 
 另外：
 - `registryMerge` 只能搭配 `sharedWrite`。
+- `result` 與 `cause` 的對應：
+  - `journalUnreadable` 只能搭配 `cause = "journalParseError"`、`op = "unknown"`，而且 `entryCount`、`appliedCount` 都是 0。
+  - `journalInvalid` 只能搭配 `journalSchemaInvalid` 或 `journalSemanticInvalid`。
+  - `op = "unknown"` 搭配 `journalInvalid` 時，`cause` 只能是 `journalSchemaInvalid`。
+  - 反過來，這三種 `cause` 也只能出現在對應的 `result`。
+  - `rolledBack`、`rollbackFailed` 不能使用這三種 `cause`。
 - `confirmedAt` 只有 `op = "migrate"` 時可以有值，其他操作一律是 `null`。
 - `appliedCount` 不大於 `entryCount`（執行時驗證）。
 
@@ -1161,7 +1180,7 @@ localStorage 的單次讀寫是同步的，但兩個 Artifact 頁面**同時開�
 | 日誌與回復 | T-MIG-12、T-MIG-17、T-MIG-18、T-BAK-08、T-BAK-16、T-JNL-01～09 |
 | 失敗紀錄與交易資料分離 | T-JNL-10～18、T-BAK-18 |
 | 共用 key 的回復目標（外部修改） | T-JNL-19、T-JNL-20 |
-| 日誌語意驗證、failure 欄位組合 | T-JNL-21～25、T-SCHEMA-03 |
+| 日誌結構與語意驗證、日誌錯誤分類、failure 欄位組合 | T-JNL-21～27、T-SCHEMA-03 |
 | 各 App 獨立的 lastKidId | T-MIG-27、T-ISO-05 |
 | Orphan 與盤點完整性 | T-MIG-07、T-MIG-20、T-BAK-15 |
 | 備份與還原 | T-BAK-01～17 |
