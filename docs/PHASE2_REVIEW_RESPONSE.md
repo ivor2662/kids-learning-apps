@@ -1,14 +1,14 @@
 # Phase 2 第二輪審查回覆
 
-日期：2026-12-14（第一～五節）；2026-12-15 補充修正（第六節）
+日期：2026-12-14（第一～五節）；2026-12-15 補充修正（第六節）、第三輪審查修正（第七節）
 
 對應的分支與文件版本：`docs/phase2-plan` 上的以下文件。
 
 | 文件 | 版本 |
 | --- | --- |
-| PHASE2_PLAN | 草案 3 |
-| DATA_MIGRATION_SPEC | 草案 3 |
-| TEST_STRATEGY | 草案 3 |
+| PHASE2_PLAN | 草案 4 |
+| DATA_MIGRATION_SPEC | 草案 4 |
+| TEST_STRATEGY | 草案 4 |
 | item-id-map-115-1.json | mapVersion 3 |
 
 第一～五節是第二輪審查的回覆（草案 2）。其中與孩子身分、歸屬確認、待確認事項有關的內容，已被**第六節**的補充修正取代；第一節中受影響的列有標示。
@@ -166,4 +166,72 @@ PLAN §2 有逐條對照。
 | E-1～E-4 | 全部照預設 | 無需修改 |
 
 **PLAN §5 的開始條件**：改為「R 類經第三輪審查確認」，因為 A 類已決定。
+
+---
+
+## 七、第三輪審查修正（2026-12-15）
+
+本次修改的檔案：
+- `docs/DATA_MIGRATION_SPEC.md`（草案 4）
+- `docs/TEST_STRATEGY.md`（草案 4）
+- `docs/PHASE2_PLAN.md`（草案 4）
+- 本文件
+
+`apps/**`、`scripts/**`、對照表 JSON、教材與學習紀錄都**沒有修改**。沒有執行移轉，也沒有發布 HTML。
+
+### 7.1 P0：日誌復原依操作狀態判斷
+
+| 項目 | 修改前（草案 3） | 修改後（草案 4） | 文件章節 | 驗收測試 |
+| --- | --- | --- | --- | --- |
+| 啟動復原的判斷依據 | 只看 `mig.state`：不是 `committed` 才回復；是 `committed` 就**直接刪除日誌** | 只看**日誌本身**的 `op` 與 `phase`，完全不看 `mig.state`：<br>• `phase = "applying"` → 一律回復<br>• `phase = "committed"` → 只刪除日誌 | DMS §4.3 第 0 步、§4.5「啟動時的復原」 | T-JNL-01、T-JNL-06、T-JNL-07 |
+| 審查指出的情境：v2 已 committed，完整還原只完成部分 key 後中斷 | 日誌被刪除，資料停在一半 | 回復全部 entries：被覆寫的 key 改回、被刪除的 key 寫回、`mig` 回到原本的 `committed`、registry 移除本次加入的項目；讀回驗證後才刪除日誌 | DMS §4.5 範例、§6.4 | **T-JNL-01**（F-17 的每一個中斷點都跑一次） |
+| 操作分類 | 日誌只有 `migrate`、`fullRestore`、`merge`；重設、更正、回到升級前沒有定義 | 七種操作：`migrate`、`fullRestore`、`merge`、`reset`、`correct`、`rollback`、`cleanupV1`。表格列出每種操作的 entries，以及必須最後寫入的 entry | DMS §4.5 操作表；§5.1、§5.2、§5.4、§6.4 引用 | T-JNL-01～05 |
+| 提交與刪除日誌的順序 | 寫完 key → 寫 `mig` → 刪除日誌，沒有明確的提交點 | 六步執行順序：<br>1. 準備 entries<br>2. 寫日誌（`applying`）<br>3. 逐一套用並讀回<br>4. 全部重新驗證<br>5. 把 `phase` 改成 `committed` 並讀回（**提交點**）<br>6. 刪除日誌<br>`mig.state = committed` 只是 `migrate` 的一個 entry，不是提交點 | DMS §4.5「操作執行順序」 | T-JNL-06、T-JNL-07 |
+| 回復後驗證 | 「回復完成後讀回驗證」 | 讀回**全部** entries 逐一驗證；不依賴 `applied` 計數。驗證失敗就進入**安全模式**：保留日誌、停止寫入，只允許備份與完整還原 | DMS §4.5「回復後的驗證」「安全模式」；§5.2 | T-JNL-08 |
+| 日誌大小 | 存 `before` 與 `after` 全文 | `after` 改存 `afterSha256`，降低空間不足的風險；`null` 表示要刪除 | DMS §4.5 欄位表；§4.4 `sharedWrites` | T-SCHEMA-02（`journal.v2.json`） |
+| 同時只有一份日誌 | 未規定 | 日誌存在時不能開始新操作 | DMS §4.5 | T-JNL-09 |
+| merge、reset 中斷 | 沒有測試 | 補上測試，另外也補上更正歸屬、回到升級前、清除舊格式中斷的案例 | TS T-JNL | T-JNL-02、03、04、05 |
+| 實機驗收 | 無 | 2-1 加入「完整還原中途關閉 App」的抽查 | PLAN §4 驗收第 8 步 | — |
+| Fixture | F-17 只有 `writing`、`restoring` 兩種 | F-17 改為依 7 種 `op` 和每個中斷點用腳本產生，另外包含已提交未刪除、日誌無法解析兩種情況 | TS §1.2 | T-JNL-01～09 |
+
+### 7.2 P1：T-PRIV-01 的檢查範圍
+
+| 項目 | 修改前 | 修改後 | 文件章節 | 驗收測試 |
+| --- | --- | --- | --- | --- |
+| 檢查範圍 | 整份 localStorage 的 key 與值，以及整份備份檔都不得出現 Hannah、Kyle | 只檢查**身分相關欄位**：<br>• 所有 key 名稱<br>• registry、prefs、ui、mig 的完整內容<br>• rec 的 `kidId`、`appId`、`migration`<br>• 備份的中繼資料、`summary`、`keys` 的 key 名稱<br>**排除**孩子輸入的造句全文 | TS T-PRIV-01；DMS §0、§2.10、§6.2 | T-PRIV-01 |
+| 不得修改使用者輸入 | 未規定 | 新增測試：含「Hannah 和 Kyle 去公園。」的造句，在 rec、雙寫的 v1 key 與備份中都逐位元組保持原樣 | TS T-PRIV-03；DMS §0、§2.10 | **T-PRIV-03** |
+
+### 7.3 P1：`lastKidId` 的跨 App 衝突
+
+| 項目 | 修改前 | 修改後 | 文件章節 | 驗收測試 |
+| --- | --- | --- | --- | --- |
+| 存放位置 | 共用的 `kla:v2:prefs.lastKidId` | 各 App 自己的 `kla:v2:ui:<app>.lastKidId`；prefs 移除這個欄位 | DMS §0、§2.5 | T-SCHEMA-02（`prefs` 不得有 `lastKidId`） |
+| 舊 `kz:lastKid` 的轉換 | 轉成「本 App 被指定的 kidId」再寫入共用 prefs，所以後移轉的 App 會覆蓋先移轉的 | 每個 App 用**自己的** `mig.sources` 轉換，只寫入自己的 UI 設定；`kz:lastKid` 原字串不變；v2 不會寫回 `kz:lastKid` | DMS §3.1 | **T-MIG-27**（兩種移轉順序結果相同） |
+| 移轉後的選擇 | 在一個 App 選孩子，會改到其他 App 下次開啟時的預設孩子 | 只影響自己的 App | DMS §2.5 | **T-ISO-05** |
+| Fixture | 無 | 新增 F-19：共用的 `kz:lastKid = "g1"`，國語照提案指定、自然交換指定 | TS §1.2 | T-MIG-27 |
+
+### 7.4 新增與修改的測試
+
+| 類別 | 測試 |
+| --- | --- |
+| 新增 | T-JNL-01～09、T-MIG-27、T-ISO-05、T-PRIV-03；Fixture F-19；JSON Schema `ui.v2.json`、`prefs.v2.json`、`journal.v2.json` |
+| 修改 | T-MIG-17、T-BAK-16（改用 F-17 的新分組）；T-PRIV-01（範圍）；T-SCHEMA-02（加入 ui、prefs、日誌）；Fixture F-17（改用腳本產生） |
+
+### 7.5 工時與一致性
+
+**工時**：21.0–22.5 → **21.75–23.25 人日**
+- 2-1 的 `storage.js` 增加 0.25 人日（操作分類、提交點、安全模式）。
+- TS 增加 T-JNL 0.5 人日。
+
+**驗算**：DMS §10 8.75–10.25 ＋ TS §7 8.75 ＋ 2-1 開發 3.5 ＋ 2-3 0.75 ＝ PLAN 21.75–23.25。
+
+**一致性檢查**：腳本重新檢查以下各項，全部通過：
+- JSON 範例可以解析，包括新的日誌範例。
+- Record 欄位與欄位表一致。
+- 測試、Fixture、不變量、章節的引用都存在。
+- 兩份文件的待確認表相同。
+- 舊的 phase 名稱 `writing`、`restoring` 已經不再出現。
+- 共用 prefs 的範例中沒有 `lastKidId`。
+
+**R 類待確認事項**：R-1～R-5 狀態改為「待第四輪架構審查確認」。
 

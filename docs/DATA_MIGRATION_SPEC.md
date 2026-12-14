@@ -1,6 +1,6 @@
 # 資料移轉規格（Storage Schema V2）
 
-版本：草案 3（第二輪審查補充修訂）　日期：2026-12-15
+版本：草案 4（第三輪審查修訂）　日期：2026-12-15
 依據：
 - commit `9dcf568` 的實際程式碼
 - [INDEPENDENT_REVIEW.md](INDEPENDENT_REVIEW.md)
@@ -13,7 +13,8 @@
 **孩子身分**
 - 內部 Kid ID 改為**不透明、永久固定**的 `kid_p857a5`（Hannah）、`kid_c9ucty`（Kyle）：
   - 不含姓名、不含年級，也不依顯示名稱產生。
-  - localStorage 的 key、紀錄、registry、prefs、備份檔裡都只出現這兩個 ID。
+  - localStorage 的 key 名稱、registry、prefs、各 App 的 UI 設定、紀錄與備份中的**身分欄位**都只用這兩個 ID。
+  - 孩子自己輸入的造句全文照原樣保存（A-3），即使裡面寫了名字也不修改。
   - 「Hannah」「Kyle」只出現在 App 程式碼的名冊常數中，用來在畫面上顯示。
 - **不透明 ID 不是保護機制。** H2（共用儲存分區）成立時，同一個分區裡的其他 Artifact 仍然讀得到全部學習紀錄與造句；只是不會從 key 或資料中直接看到孩子的名字。§2.10 有完整說明。
 - 年級寫在「學籍（Enrollment）」，依學期管理，以 Kid ID 為準，而不是以舊代號為準。學籍預設值必須由家長確認與實際孩子一致。
@@ -31,7 +32,10 @@
 
 **移轉方式**
 - 就地、只複製不搬移、可以重複執行。
-- 寫入前先寫「寫入日誌（journal）」，記下每個要寫的 key 原本的值，包括 registry、prefs。失敗或中斷時，用日誌回復成寫入前的狀態。
+- 所有會寫入多個 key 的操作，寫入前都要先寫「寫入日誌（journal）」，記下每個 key 原本的值，包括 registry、prefs。適用的操作有：移轉、完整還原、合併匯入、重設、更正歸屬、回到升級前、清除舊格式。
+- 啟動時**依日誌本身的 `op` 與 `phase` 判斷**是否要回復，不看 `mig.state`。只要操作還沒到達提交點，就一律回復到操作前，並讀回驗證（§4.5）。
+
+**最後選擇的孩子**：`lastKidId` 改為各 App 自己的 UI 設定（`kla:v2:ui:<app>.lastKidId`），不再放在共用的 prefs 中。三個 App 的移轉不會互相覆蓋。
 
 **備份**
 - 依 App 前綴盤點所有屬於這個 App 的 key，包括未知年級代號、其他學期和舊版殘留。
@@ -249,12 +253,12 @@
 | key | 內容 | 擁有者 |
 | --- | --- | --- |
 | `kla:v2:registry` | 孩子清單與學籍（§2.6） | **共用**：合併寫入（§5.3） |
-| `kla:v2:prefs` | `{ "theme": null, "voiceURI": "", "rate": 0.8, "stylusMode": false, "lastKidId": "kid_c9ucty" }` | **共用** |
+| `kla:v2:prefs` | `{ "theme": null, "voiceURI": "", "rate": 0.8, "stylusMode": false }`（**不含** `lastKidId`） | **共用** |
 | `kla:v2:rec:<app>:<學期>:<kidId>` | 學習紀錄（§2.7），例如 `kla:v2:rec:ziran:115-1:kid_c9ucty` | 該 App |
-| `kla:v2:ui:<app>` | `{ "semester": "115-1", "scope": { "kid_p857a5": "all", "kid_c9ucty": "10" } }` | 該 App |
+| `kla:v2:ui:<app>` | `{ "semester": "115-1", "lastKidId": "kid_c9ucty", "scope": { "kid_p857a5": "all", "kid_c9ucty": "10" } }` | 該 App |
 | `kla:v2:mig:<app>` | 移轉狀態（§4.4） | 該 App |
 | `kla:v2:backup:<app>` | `{ "lastExportAt": "2026-12-20T20:00:00+08:00" }` | 該 App |
-| `kla:v2:journal:<app>` | 寫入日誌（§4.5），只在移轉或還原進行中存在 | 該 App（不備份） |
+| `kla:v2:journal:<app>` | 寫入日誌（§4.5），只在多 key 操作進行中存在；同一時間最多一份 | 該 App（不備份） |
 | `kla:snap:<app>:<時間>` | 快照：移轉、還原、重設前所有相關 key 的原始字串；最多保留 3 份 | 該 App（不備份） |
 
 ### 2.6 Registry
@@ -459,7 +463,7 @@ stars    = legacy.stars + totals.stars   （只用於雙寫與 I-8、I-10；孩�
 | 風險 | 何時成立 | 不透明 ID 能做到的 | 其他處理 |
 | --- | --- | --- | --- |
 | 其他 Artifact 讀取學習紀錄 | H2 | **無法防止** | 1. 探針判定 H2 後，由架構審查者決定是否接受這個殘留風險（【待確認】R-3）。<br>2. 在 TESTING.md 建議：孩子使用的 iPad 上，不要用同一個 Claude 帳號開啟別人分享的 Artifact。<br>3. 不加密：加密金鑰也只能放在同一個頁面或同一個分區，無法真正保護資料，反而會增加資料遺失的風險 |
-| 從 key 或資料直接看到孩子的名字 | H2 | **可以避免**：key、紀錄、registry、prefs、備份都只有 ID；名冊不存 localStorage | T-PRIV-01 檢查 localStorage 與備份檔中都沒有「Hannah」「Kyle」字樣 |
+| 從 key 或身分欄位直接看到孩子的名字 | H2 | **可以避免**：key 名稱、registry、prefs、UI 設定、紀錄與備份的身分欄位都只有 ID；名冊不存 localStorage | T-PRIV-01 只檢查這些身分欄位。孩子輸入的造句全文**不在檢查範圍**，也不會為了通過檢查而修改（T-PRIV-03） |
 | 從資料內容推測是哪個孩子 | H2 | **無法防止**：registry 有年級，紀錄有一上或三上的字，造句可能有名字 | 只能減少寫入的個人資訊（下一列） |
 | **造句內容可能有個人資訊** | 造句是孩子自由輸入的文字，可能有家人姓名、學校、班級、住址或電話。H2 時其他 Artifact 讀得到 | 無關 | 1. 造句畫面加提示「不要寫真的名字、學校或地址」（2-2）。<br>2. 家長檢視可以逐句刪除（2-2）。<br>3. 是否只記「寫過一句」、不保存全文：【待確認】A-3 |
 | App 連結被分享 | 家長把 App 分享給別人 | 無關 | 對方看得到名冊中的顯示名稱；在 TESTING.md 註明 |
@@ -488,7 +492,7 @@ stars    = legacy.stars + totals.stars   （只用於雙寫與 I-8、I-10；孩�
 | `kz:voice` | `prefs.voiceURI` | 原字串 |
 | `kz:rate` | `prefs.rate` | 轉成數字，限制在 0.5–1.3；無效值改為 0.8 |
 | `kz:stylus` | `prefs.stylusMode` | `"1"` 為 `true` |
-| `kz:lastKid` | `prefs.lastKidId` | 轉成該代號在本 App 被指定的 kidId；沒有指定或代號未知時為 `null`（下次開啟時讓孩子自己選） |
+| `kz:lastKid` | `kla:v2:ui:<app>.lastKidId`（**各 App 各自轉換**） | 每個 App 移轉時都讀同一個 `kz:lastKid`，但用**本 App** `mig.sources` 的指定結果轉換成 kidId。沒有指定或代號未知時為 `null`，下次開啟時讓孩子自己選。結果只寫進本 App 的 UI 設定，不寫 prefs，所以不同 App 的不同指定不會互相覆蓋（T-MIG-27）。v2 不會寫回 `kz:lastKid` |
 | `l10-*`、`l10v2-*` | 不移轉 | 只備份 |
 
 **Orphan 的處理**：原始字串記錄在 `kla:v2:mig:<app>.orphans`（key、原因、SHA-256、位元組數），**原 key 不動**，並且一律列入備份（§6.1）。家長檢視會列出 orphan；Phase 2 不提供指定歸屬的功能（【待確認】R-4）。
@@ -589,9 +593,8 @@ App 啟動、還沒顯示選孩子畫面之前，只處理**自己的** App。�
 ### 4.3 步驟
 
 ```
-0. 啟動時先檢查 kla:v2:journal:<app>：
-   存在而且 mig.state 不是 committed → 依日誌回復（§4.5），狀態設為 failed(step="interrupted")
-   存在而且 mig.state 是 committed     → 刪除日誌即可
+0. 啟動時先做日誌復原（§4.5「啟動時的復原」）。這一步只看日誌本身的 op 與 phase，不看 mig.state。
+   復原失敗 → 進入安全模式，以下步驟都不執行
 1. 讀 kla:v2:mig:<app>：
    committed → 檢查是否有「尚未移轉的新來源」（合併匯入加入的，§6.4）；
                沒有 → 以 v2 運作；有 → 對新來源走 §4.2
@@ -601,12 +604,10 @@ App 啟動、還沒顯示選孩子畫面之前，只處理**自己的** App。�
 3. 家長全部確認（§4.2）
 4. 寫快照 kla:snap:<app>:<時間>：包含這個 App 擁有的 key、共用 key、附帶 key 的原始字串；讀回比對
 5. 教材指紋比對（§3.3）；不一致 → blocked
-6. 在記憶體中產生全部 v2 物件：registry 合併結果、prefs、ui、每一份 rec
+6. 在記憶體中產生全部 v2 物件：registry 合併結果、prefs、ui、每一份 rec，以及 state 為 committed 的 mig
 7. 檢查不變量 I-1～I-10；任何一條不成立 → failed，不寫入
-8. 寫日誌 kla:v2:journal:<app> = { phase:"writing", entries:{ key:{ before, after } } }；讀回比對
-9. 依序寫入每個 v2 key，每寫一個就讀回比對
-10. 寫 kla:v2:mig:<app> = { state:"committed", … }
-11. 刪除日誌
+8～11. 用 §4.5 的「操作執行順序」執行 op = "migrate"
+   entries 的寫入順序：rec → ui → prefs → registry → mig（最後）
 ```
 
 任何一步失敗：依日誌回復（§4.5），`mig.state = "failed"`，App 繼續以 v1 運作。下次開啟時自動重試，最多 3 次；之後要由家長按「重試升級」。重試仍然需要家長確認過的決定；只要來源的 SHA-256 沒變，就沿用原本的確認。
@@ -633,7 +634,7 @@ App 啟動、還沒顯示選孩子畫面之前，只處理**自己的** App。�
   "orphans": [ { "key": "ziran-kh3:114-2:g3", "reason": "unknownSemester", "sha256": "3333333333333333333333333333333333333333333333333333333333333333", "bytes": 212 } ],
   "warnings": [],
   "sharedWrites": {
-    "kla:v2:prefs": { "before": null, "after": "{\"theme\":\"dark\"}" },
+    "kla:v2:prefs": { "before": null, "afterSha256": "8888888888888888888888888888888888888888888888888888888888888888" },
     "kla:v2:registry": { "before": null, "nonce": "a1b2c3d4", "registryAdds": ["kids.kid_p857a5", "kids.kid_c9ucty", "enrollments.115-1.kid_p857a5", "enrollments.115-1.kid_c9ucty"] }
   },
   "dualWriteUntil": "2027-01-19"
@@ -660,38 +661,110 @@ App 啟動、還沒顯示選孩子畫面之前，只處理**自己的** App。�
 
 `assignmentMatchesProposal` 為 `false` 時，`dualWrite` 一定是 `false`（§5.1）。
 
-`sharedWrites` 保存這次移轉對共用 key 的寫入紀錄（從日誌複製而來）。日誌在移轉完成後就會刪除，「回到升級前」（§5.2）要靠這份紀錄回復 registry 和 prefs。
+`sharedWrites` 保存這次移轉對共用 key 的寫入紀錄（在第 6 步從日誌複製到 mig 中）。日誌在提交後就會刪除，「回到升級前」（§5.2）要靠這份紀錄回復 registry 和 prefs。
 
 ### 4.5 寫入日誌與回復
 
-日誌 `kla:v2:journal:<app>`：
+**適用的操作**：每一種會寫入或刪除多個 key 的操作都使用日誌。同一個 App 同一時間只能有一份日誌。日誌存在時，不能開始新的操作，必須先完成復原（T-JNL-09）。
+
+| `op` | 觸發 | entries 包含 | 最後一個 entry | 規格 |
+| --- | --- | --- | --- | --- |
+| `migrate` | 升級 | v2 rec、ui、prefs、registry、mig | `kla:v2:mig:A`（`committed`） | §4.3 |
+| `fullRestore` | 完整還原 | 本 App 擁有的 key（寫入與刪除）、共用 key、附帶 key | `kla:v2:backup:A`（記錄還原時間） | §6.4 |
+| `merge` | 合併匯入 | 新增的 key、registry | `kla:v2:backup:A` | §6.4 |
+| `reset` | 家長重設一個孩子 | 該孩子的 v2 rec；雙寫期內加上對應的 v1 key；v1 階段只有 v1 key | 被刪除的最後一個 key | §5.1 |
+| `correct` | 更正舊資料歸屬 | 兩份 rec、mig | `kla:v2:mig:A` | §5.4 |
+| `rollback` | 回到升級前 | 從快照寫回的 v1 key、刪除的 v2 rec 與 ui、registry、prefs、mig（`rolledBack`） | `kla:v2:mig:A` | §5.2 |
+| `cleanupV1` | 清除舊格式資料 | 刪除的 v1 key | 被刪除的最後一個 key | §5.1 |
+
+**日誌格式** `kla:v2:journal:<app>`：
 
 ```json
 {
-  "phase": "writing",
-  "op": "migrate",
-  "startedAt": "2026-12-20T19:02:11+08:00",
+  "journalVersion": 1,
+  "op": "fullRestore",
+  "phase": "applying",
+  "startedAt": "2026-12-20T20:05:00+08:00",
   "nonce": "a1b2c3d4",
+  "order": ["kla:v2:rec:ziran:115-1:kid_c9ucty", "ziran-kh3:115-1:g1", "kla:v2:mig:ziran", "kla:v2:registry", "kla:v2:backup:ziran"],
   "entries": {
-    "kla:v2:rec:ziran:115-1:kid_c9ucty": { "before": null, "after": "{\"schemaVersion\":2}" },
-    "kla:v2:prefs": { "before": null, "after": "{\"theme\":\"dark\"}" },
-    "kla:v2:registry": { "before": "{\"schemaVersion\":2}", "after": "{\"schemaVersion\":2}", "registryAdds": ["enrollments.115-1.kid_c9ucty"] }
-  }
+    "kla:v2:rec:ziran:115-1:kid_c9ucty": { "before": "{\"schemaVersion\":2}", "afterSha256": "5555555555555555555555555555555555555555555555555555555555555555" },
+    "ziran-kh3:115-1:g1": { "before": "{\"stars\":4}", "afterSha256": null },
+    "kla:v2:mig:ziran": { "before": "{\"state\":\"committed\"}", "afterSha256": null },
+    "kla:v2:registry": { "before": "{\"schemaVersion\":2}", "afterSha256": "6666666666666666666666666666666666666666666666666666666666666666", "registryAdds": ["enrollments.115-1.kid_c9ucty"] },
+    "kla:v2:backup:ziran": { "before": "{\"lastExportAt\":\"2026-12-19T20:00:00+08:00\"}", "afterSha256": "7777777777777777777777777777777777777777777777777777777777777777" }
+  },
+  "applied": 2
 }
 ```
 
-範例中的 `after` 字串為了簡短只寫了部分內容；實際上是寫入的完整字串。
+| 欄位 | 說明 |
+| --- | --- |
+| `op` | 上表七種之一 |
+| `phase` | `applying`（寫入中）或 `committed`（已提交，見下方提交點） |
+| `order` | 套用順序；最後一個一定是上表「最後一個 entry」 |
+| `entries[key].before` | 操作前的原始字串；`null` 表示操作前不存在 |
+| `entries[key].afterSha256` | 寫入值的 SHA-256；`null` 表示這個 key 要刪除。只存雜湊不存全文，讓日誌大小約等於「操作前的資料」，降低空間不足的風險 |
+| `registryAdds` | 只有 registry 有：本次合併新增的項目路徑 |
+| `applied` | 已套用並讀回驗證的 entry 數量；只用於診斷與報告，**復原時不依賴它**，一律檢查全部 entries |
 
-**回復規則**（移轉、還原、重設共用）：
+範例中 `before` 的字串為了簡短只寫了部分內容；實際上是完整的原始字串。
+
+**操作執行順序**（七種操作共用）：
+
+```
+1. 在記憶體中準備好全部 entries（before 讀自目前的值），計算 afterSha256
+2. 寫入日誌 { phase:"applying", applied:0 }，讀回比對。寫不進去 → 操作取消，沒有任何 key 被改動
+3. 依 order 逐一寫入或刪除，每一個都讀回比對；比對成功後更新 applied
+4. 全部完成後，再把所有 entries 讀一次，確認每個 key 的 SHA-256 都等於 afterSha256（要刪除的 key 確實不存在）
+5. 把日誌的 phase 改成 "committed"，讀回比對          ← 提交點
+6. 刪除日誌
+任何一步失敗 → 立即依下方規則回復
+```
+
+**提交點**是第 5 步：日誌的 `phase` 成功改為 `committed` 的那一刻。
+- 在這之前中斷，即使每個 key 都已經寫完，也算**沒有提交**，要回復。
+- 在這之後中斷，只需要刪除日誌。
+
+`mig.state = "committed"` 只是 `migrate` 操作寫入的其中一個 entry，**不是**提交點。
+
+**啟動時的復原**（§4.3 第 0 步；每個 App 啟動時，在讀取任何其他資料之前執行）：
+
+| 日誌狀態 | 處理 |
+| --- | --- |
+| 沒有日誌 | 不需要處理 |
+| `phase = "committed"` | 操作已提交。刪除日誌即可，不回復 |
+| `phase = "applying"`（不論 `op` 是什麼，也不論 `mig.state` 是什麼） | **回復全部 entries**（下方規則），讀回驗證，然後刪除日誌。依 `op` 記錄失敗：`migrate`、`correct`、`rollback` 記在 `mig.lastFailure`；`fullRestore`、`merge` 記在 `kla:v2:backup:A.lastRestoreFailure`；`reset`、`cleanupV1` 記在 `kla:v2:ui:A.lastOpFailure`。家長檢視顯示「上次的〇〇沒有完成，資料已回到操作前」 |
+| 日誌無法解析 | 不刪除；進入安全模式 |
+
+**以題目中的情境為例**：
+1. App 已是 v2，`mig.state = "committed"`。
+2. 家長執行完整還原，日誌是 `op = "fullRestore"`、`phase = "applying"`。
+3. 寫到第 2 個 key 時 App 中斷。
+4. 下次啟動時，第 0 步看到 `phase = "applying"`，回復全部 entries：被覆寫的 rec 改回、被刪除的 `ziran-kh3:115-1:g1` 寫回、`kla:v2:mig:ziran` 維持原本的 `committed`、registry 移除本次加入的項目。
+5. 讀回驗證全部成功後，刪除日誌。
+6. App 以還原前的 v2 狀態運作（T-JNL-01）。
+
+**單一 key 的回復規則**：
 
 | 情況 | 回復方式 |
 | --- | --- |
-| 目前值 `=== after`（沒有被其他程式改過） | 改回 `before`；`before` 為 `null` 時刪除該 key |
-| 目前值 `!== after`，而且是**這個 App 擁有的 key** | 改回 `before`。擁有的 key 不會有別人寫入，不一致代表寫入本身失敗 |
-| 目前值 `!== after`，而且是 **`kla:v2:registry`** | 只有 H2 才可能發生（其他 App 在這段時間合併寫入過）。只移除 `registryAdds` 列出的、而且仍是本次 nonce 寫入的項目；其他 App 寫入的部分保留 |
-| 目前值 `!== after`，而且是 **`kla:v2:prefs`** | 保留目前值，並在 `mig.warnings` 記錄 `prefsChangedByOther`。prefs 只是偏好設定，可以從 `kz:*` 重算，不影響學習紀錄 |
+| 目前值的 SHA-256 等於 `afterSha256`（或 `afterSha256 = null` 而且 key 不存在），也就是已經套用 | 改回 `before`；`before` 為 `null` 時刪除該 key |
+| 目前值等於 `before`，也就是還沒套用 | 不需要處理 |
+| 其他值，而且是**這個 App 擁有的 key** | 改回 `before`。擁有的 key 不會有別人寫入，所以這代表寫入本身失敗 |
+| 其他值，而且是 **`kla:v2:registry`** | 只有 H2 才可能發生（其他 App 在這段時間合併寫入過）。只移除 `registryAdds` 列出、而且仍帶有本次 nonce 的項目；其他 App 寫入的部分保留 |
+| 其他值，而且是 **`kla:v2:prefs`** | 保留目前值，並在失敗紀錄中記 `prefsChangedByOther`。prefs 只有主題、語音、語速、觸控筆模式，不影響學習紀錄 |
 
-回復完成後讀回驗證，再刪除日誌。在 H1、H3（不共用）時，第一種情況一定成立，所以所有 key 都能完整回到寫入前（T-MIG-12、T-MIG-17、T-MIG-18）。
+**回復後的驗證**：
+- 回復完成後，讀回**全部** entries 逐一驗證：值等於 `before`，或 `before = null` 時 key 不存在。registry、prefs 依上表的例外規則驗證。
+- 全部通過才刪除日誌。
+
+**安全模式**（回復或驗證失敗，例如儲存空間已滿）：
+- 保留日誌，App **停止寫入任何 key**。孩子仍可以練習，但不會記錄。
+- 家長檢視顯示「資料復原沒有完成，請先備份目前狀態，再用之前的備份做完整還原」。
+- 安全模式中只允許兩個操作：備份（只讀取），以及家長確認後的完整還原。這次完整還原會先把舊日誌另存成 `kla:snap:A:<時間>`，再建立新日誌（T-JNL-08）。
+
+在 H1、H3（不共用分區）時，registry、prefs 的例外情況不會發生，所以所有 key 都能完整回到操作前（T-MIG-12、T-MIG-17、T-MIG-18、T-JNL-01～07）。
 
 ### 4.6 不變量（每次移轉都檢查；也是自動化驗收依據）
 
@@ -717,9 +790,9 @@ App 啟動、還沒顯示選孩子畫面之前，只處理**自己的** App。�
 | 情境 | 處理 |
 | --- | --- |
 | 移轉前（包含等待確認、`onHold`、`blocked`） | App 完全照 v1 讀寫，行為和現在一樣 |
-| 移轉後 30 天內（雙寫期），而且**歸屬與提案完全相同** | 每次寫入 v2 時，同時把舊口徑檢視（§2.7）降級寫回 v1 key。`unmapped` 與 `extraFields` 也一起寫回，所以 v1 key 不會遺失任何舊資料。家長重設一個孩子時，先快照，再同時刪除 v2 rec 與對應的 v1 key，和現行「全部清除」的行為一致 |
+| 移轉後 30 天內（雙寫期），而且**歸屬與提案完全相同** | 每次寫入 v2 時，同時把舊口徑檢視（§2.7）降級寫回 v1 key。`unmapped` 與 `extraFields` 也一起寫回，所以 v1 key 不會遺失任何舊資料。家長重設一個孩子時，先快照，再以 `op = "reset"` 的日誌（§4.5）同時刪除 v2 rec 與對應的 v1 key，和現行「全部清除」的行為一致 |
 | 歸屬與提案不同（升級時重新指定，或升級後更正） | **停用雙寫**（`mig.dualWrite = false`）。理由：舊程式依「一年級／三年級」按鈕讀 v1 key。如果把 Kyle 的紀錄寫回 `g1` key，退回舊版時一年級按鈕會顯示 Kyle 的資料；如果改成依年級寫回，又會在一個孩子還沒練習前，讓兩個 key 處於一新一舊的混合狀態。所以乾脆不寫，v1 key 停在升級當時的原樣（【待確認】R-5） |
-| 30 天之後 | 停止寫 v1，但 v1 key 保留。最早 60 天後，家長檢視才會出現「清除舊格式資料」，而且按之前會強制先備份 |
+| 30 天之後 | 停止寫 v1，但 v1 key 保留。最早 60 天後，家長檢視才會出現「清除舊格式資料」。按之前會強制先備份，刪除時使用 `op = "cleanupV1"` 的日誌 |
 | 用備份還原 | §6 |
 
 ### 5.2 失敗復原
@@ -728,10 +801,11 @@ App 啟動、還沒顯示選孩子畫面之前，只處理**自己的** App。�
 | --- | --- | --- |
 | 盤點後家長不確認 | 維持 v1 | 不會 |
 | 移轉中途失敗 | 依日誌回復，包括 registry、prefs（§4.5） | 不會 |
-| 移轉中 App 被關閉或當掉 | 下次啟動時第 0 步依日誌回復 | 不會 |
+| 任何多 key 操作（移轉、還原、合併、重設、更正、回到升級前、清除）中 App 被關閉或當掉 | 下次啟動時依日誌的 `op`、`phase` 回復（§4.5），不看 `mig.state` | 不會 |
+| 回復本身失敗（例如空間已滿） | 安全模式：停止寫入，保留日誌，請家長用備份完整還原（§4.5） | 不會再擴大；安全模式期間的練習不會記錄 |
 | 移轉成功，但新版 App 有 bug | 把 Artifact 退回上一版。舊程式讀 v1，雙寫期內 v1 是最新的 | 只失去 V2 才有的欄位（時間、新制分類）。如果停用了雙寫，退回後看到的是升級當時的資料；升級後的練習仍在 V2 key 和備份中 |
 | 舊資料歸屬指定錯誤 | 家長檢視「更正舊資料歸屬」（§5.4） | 不會 |
-| 移轉結果其他錯誤（例如對照錯誤） | 家長檢視「回到升級前」：<br>1. 先自動備份<br>2. 用 `snapshotKey` 的快照，把 v1 key 寫回<br>3. 刪除本 App 的 v2 rec、ui、mig<br>4. 用 `mig.sharedWrites` 依 §4.5 的規則回復 registry、prefs<br>5. 寫入 `mig.state = "rolledBack"` | 移轉後的練習紀錄會從 v1 key 消失；但第 1 步的備份裡有 |
+| 移轉結果其他錯誤（例如對照錯誤） | 家長檢視「回到升級前」：<br>1. 先自動備份<br>2～5 步以 `op = "rollback"` 的日誌一次執行（§4.5）：<br>2. 用 `snapshotKey` 的快照，把 v1 key 寫回<br>3. 刪除本 App 的 v2 rec、ui<br>4. 用 `mig.sharedWrites` 依 §4.5 的規則回復 registry、prefs<br>5. 最後寫入 `mig.state = "rolledBack"` | 移轉後的練習紀錄會從 v1 key 消失；但第 1 步的備份裡有 |
 | localStorage 已滿 | 第 4、8、9 步讀回比對失敗 → 回復；家長檢視提示先備份 | 不會 |
 | 第十課試作版 | 不受影響 | 不會 |
 
@@ -775,9 +849,7 @@ localStorage 的單次讀寫是同步的，但兩個 Artifact 頁面**同時開�
 1. 自動備份。
 2. 預覽「目前 → 更正後」每個孩子的舊口徑數字與星星。
 3. 家長在頁面內確認視窗輸入「更正」。
-4. 寫入日誌（§4.5）。
-5. 寫入。
-6. 更新 `mig.sources`，在 `mig.corrections` 加一筆紀錄，設 `dualWrite = false`。
+4. 以 `op = "correct"` 執行 §4.5 的操作執行順序。entries 是兩份 rec，以及最後的 mig：更新 `sources`、在 `corrections` 加一筆紀錄、設 `dualWrite = false`。
 
 任何失敗都依日誌回復。這個操作只更動該 App、該學期的兩份紀錄，不影響其他 App。
 
@@ -832,7 +904,7 @@ localStorage 的單次讀寫是同步的，但兩個 Artifact 頁面**同時開�
 - `schemaState` 的值：`v1`、`v2-pending`（盤點或確認中）、`v2-committed`。
 - `summary` 只用來顯示預覽。還原時一律依 `keys` 重新計算，不信任 `summary`。
 - `summary.records[].assignedKidId`：在 v1 階段（還沒有家長指定）一律是 `null`，預覽只顯示「一年級按鈕」「三年級按鈕」，不顯示推定的孩子。V2 紀錄則填 kidId，預覽時再從名冊查顯示名稱。
-- 備份檔中不會出現孩子的顯示名稱（T-PRIV-01）。
+- 備份檔的身分欄位（`summary`、`appId` 等中繼資料，以及 `keys` 的 key 名稱）不會出現孩子的顯示名稱（T-PRIV-01）。`keys` 的值是原始字串，可能包含孩子自己寫的造句，照原樣保存（T-PRIV-03）。
 - **checksum**：`sha256` 是對 `keys` 做正規化序列化後計算的 SHA-256：
   - 依 key 名稱排序。
   - 用 `JSON.stringify` 輸出，不加空白。
@@ -867,13 +939,22 @@ localStorage 的單次讀寫是同步的，但兩個 Artifact 頁面**同時開�
 ```
 1. 驗證（§6.3）；不通過 → 拒絕
 2. 產生預覽，家長確認
-3. 寫快照（所有可能被寫入或刪除的 key）
-4. 寫日誌 { phase:"restoring", op:"fullRestore" 或 "merge", entries:{ key:{ before, after } } }
-   要刪除的 key，after 設為 null
-5. 依序寫入或刪除，每一個都讀回比對
-6. 刪除日誌；更新 kla:v2:backup:A
-任何失敗 → 依 §4.5 回復，包括把刪除的 key 寫回
+3. 寫快照（所有可能被寫入或刪除的 key），供「復原到還原之前」使用
+4. 以 op = "fullRestore" 或 "merge" 執行 §4.5 的操作執行順序：
+   • 要刪除的 key，afterSha256 設為 null
+   • 最後一個 entry 是 kla:v2:backup:A（記錄這次還原的時間與備份的 createdAt）
+   • 提交點是日誌 phase 改成 "committed"；之後才刪除日誌
+5. 完整還原：提交並刪除日誌之後才重新載入頁面
+任何失敗，或在提交點之前中斷 → 依 §4.5 回復：
+   • 被覆寫的 key 改回
+   • 被刪除的 key 寫回
+   • kla:v2:mig:A 回到還原前的值（例如原本的 committed）
+   • 讀回驗證全部 entries
 ```
+
+**`mig.state` 與還原中斷**：完整還原會改寫或刪除 `kla:v2:mig:A`。啟動時的復原只看日誌，所以：
+- 還原中斷時，即使 `mig` 已經被改寫或刪除，也會被改回還原前的值。
+- 還原前 `mig` 是 `committed` 時，也**不會**因此跳過復原（T-JNL-01）。
 
 **v1 備份還原到 v2 App（第二輪審查第 5 點）**：
 
@@ -893,7 +974,7 @@ localStorage 的單次讀寫是同步的，但兩個 Artifact 頁面**同時開�
 
 | 檔案 | 修改內容 | 批次 |
 | --- | --- | --- |
-| `src/core/storage.js`（新增） | 安全讀寫與讀回比對、§6.1 盤點、快照、日誌與 §4.5 回復、SHA-256、備份編解碼與 §6.3 驗證、完整還原與合併匯入 | 2-1 |
+| `src/core/storage.js`（新增） | 安全讀寫與讀回比對、§6.1 盤點、快照、§4.5 日誌（操作執行順序、提交點、啟動時復原、安全模式）、SHA-256、備份編解碼與 §6.3 驗證、完整還原、合併匯入、重設 | 2-1 |
 | `src/core/identity.js`（新增） | `KID_DIRECTORY`、`PROPOSED_LEGACY_KID_MAP`、學籍查詢、registry 的 §5.3 協定 | 2-2 |
 | `src/core/itemid.js`（新增） | 對照表、指紋計算 | 2-2 |
 | `src/core/migrate-v1.js`（新增） | 盤點結果與提示 S1～S4、學籍確認、逐筆指定與檢查、§4.3 流程、不變量、降級、雙寫開關、§5.4 更正舊資料歸屬、回到升級前 | 2-2 |
@@ -920,8 +1001,9 @@ localStorage 的單次讀寫是同步的，但兩個 Artifact 頁面**同時開�
 | --- | --- |
 | 不變量 I-1～I-10 | T-MIG-01～03、T-MIG-13 |
 | 家長確認、學籍、指定與更正 | T-MIG-14～16、T-MIG-19、T-MIG-22～26 |
-| 隱私：不透明 ID、名字不入儲存 | T-PRIV-01～02 |
-| 日誌與回復 | T-MIG-12、T-MIG-17、T-MIG-18、T-BAK-08、T-BAK-16 |
+| 隱私：不透明 ID、身分欄位不含名字、使用者輸入不被修改 | T-PRIV-01～03 |
+| 日誌與回復 | T-MIG-12、T-MIG-17、T-MIG-18、T-BAK-08、T-BAK-16、T-JNL-01～09 |
+| 各 App 獨立的 lastKidId | T-MIG-27、T-ISO-05 |
 | Orphan 與盤點完整性 | T-MIG-07、T-MIG-20、T-BAK-15 |
 | 備份與還原 | T-BAK-01～17 |
 | Registry 競爭 | T-RGY-01～05 |
@@ -973,7 +1055,7 @@ localStorage 的單次讀寫是同步的，但兩個 Artifact 頁面**同時開�
 **決定紀錄（2026-12-15）**：
 - 家長已逐項回覆全部 14 項。
 - A 類已定案。
-- R 類家長同意本文件的建議，仍待第三輪架構審查確認。
+- R 類家長同意本文件的建議，仍待第四輪架構審查確認。
 - E 類照預設執行。
 
 **A. 家長必須確認（5 項）**
@@ -990,11 +1072,11 @@ localStorage 的單次讀寫是同步的，但兩個 Artifact 頁面**同時開�
 
 | # | 事項 | 本文件的建議 | 狀態 |
 | --- | --- | --- | --- |
-| R-1 | 不透明 Kid ID 方案，以及 `kid_p857a5`、`kid_c9ucty` 兩個值 | 採用；確認後永久固定，由 `content/kids.lock.json` 防止變更 | 家長同意；待第三輪審查確認（2-2 開始前） |
-| R-2 | 是否允許家長把舊資料指定給另一個孩子（確認時自由指定，以及升級後「更正舊資料歸屬」） | 允許（理由見 DATA_MIGRATION_SPEC §4.2） | 家長同意；待第三輪審查確認（2-2 開始前） |
-| R-3 | H2 的殘留風險：不透明 ID **不能**防止其他 Artifact 讀取學習紀錄。H2 成立時，是否仍接受把紀錄存在 localStorage？ | 接受，並採用 DATA_MIGRATION_SPEC §2.10 的緩解措施 | 家長接受；待第三輪審查確認（探針判定後） |
-| R-4 | 未知代號或學期的 orphan 資料，是否需要指定歸屬的功能？ | Phase 2 不提供，只列出並備份 | 家長同意；待第三輪審查確認（2-2 開始前） |
-| R-5 | 歸屬與提案不同（重新指定或更正）時，停用雙寫的取捨 | 停用（理由見 DATA_MIGRATION_SPEC §5.1） | 家長同意；待第三輪審查確認（2-2 開始前） |
+| R-1 | 不透明 Kid ID 方案，以及 `kid_p857a5`、`kid_c9ucty` 兩個值 | 採用；確認後永久固定，由 `content/kids.lock.json` 防止變更 | 家長同意；待第四輪架構審查確認（2-2 開始前） |
+| R-2 | 是否允許家長把舊資料指定給另一個孩子（確認時自由指定，以及升級後「更正舊資料歸屬」） | 允許（理由見 DATA_MIGRATION_SPEC §4.2） | 家長同意；待第四輪架構審查確認（2-2 開始前） |
+| R-3 | H2 的殘留風險：不透明 ID **不能**防止其他 Artifact 讀取學習紀錄。H2 成立時，是否仍接受把紀錄存在 localStorage？ | 接受，並採用 DATA_MIGRATION_SPEC §2.10 的緩解措施 | 家長接受；待第四輪架構審查確認（探針判定後） |
+| R-4 | 未知代號或學期的 orphan 資料，是否需要指定歸屬的功能？ | Phase 2 不提供，只列出並備份 | 家長同意；待第四輪架構審查確認（2-2 開始前） |
+| R-5 | 歸屬與提案不同（重新指定或更正）時，停用雙寫的取捨 | 停用（理由見 DATA_MIGRATION_SPEC §5.1） | 家長同意；待第四輪架構審查確認（2-2 開始前） |
 
 **E. 已有預設值、不需要額外確認的執行規則（4 項）**
 
