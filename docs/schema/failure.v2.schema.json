@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kla/failure.v2.schema.json",
+  "title": "kla:v2:failure:<app>（DATA_MIGRATION_SPEC §4.7）",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "appId", "records"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "appId": { "enum": ["guoyu", "ziran", "shehui"] },
+    "records": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "op", "stage", "result", "cause", "startedAt", "detectedAt", "entryCount", "appliedCount", "failedKey", "conflicts", "confirmedAt", "build", "acknowledgedAt"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[0-9a-f]{8,}$" },
+          "op": { "enum": ["migrate", "fullRestore", "merge", "reset", "correct", "rollback", "cleanupV1", "registryMerge"] },
+          "stage": { "enum": ["transaction", "journal", "prepare", "sharedWrite"] },
+          "result": { "enum": ["rolledBack", "rollbackFailed", "journalUnreadable", "notStarted"] },
+          "cause": { "enum": ["interrupted", "writeFailed", "verifyFailed", "quotaExceeded", "invariantFailed", "snapshotFailed"] },
+          "startedAt": { "type": ["string", "null"], "format": "date-time" },
+          "detectedAt": { "type": "string", "format": "date-time" },
+          "entryCount": { "type": "integer", "minimum": 0 },
+          "appliedCount": { "type": "integer", "minimum": 0 },
+          "failedKey": { "type": ["string", "null"], "maxLength": 200 },
+          "conflicts": { "type": "array", "uniqueItems": true, "items": { "enum": ["prefsChangedByOther", "registryChangedByOther"] } },
+          "confirmedAt": { "type": ["string", "null"], "format": "date-time" },
+          "build": { "type": "string" },
+          "acknowledgedAt": { "type": ["string", "null"], "format": "date-time" }
+        }
+      }
+    }
+  }
+}

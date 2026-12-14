@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kla/mig.v2.schema.json",
+  "title": "kla:v2:mig:<app>（DATA_MIGRATION_SPEC §4.4）",
+  "type": "object",
+  "required": ["state"],
+  "properties": {
+    "state": { "enum": ["pendingConfirm", "onHold", "blocked", "confirmed", "committed", "rolledBack"], "$comment": "沒有 failed：失敗只記在 kla:v2:failure:<app>" },
+    "holdReason": { "enum": ["uncertain", "enrollmentMismatch"] },
+    "sources": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["kidId", "proposedKidId", "decision", "sha256", "flags"],
+        "properties": {
+          "kidId": { "type": "string", "pattern": "^kid_[a-hjkmnp-z2-9]{6}$" },
+          "proposedKidId": { "type": ["string", "null"], "pattern": "^kid_[a-hjkmnp-z2-9]{6}$" },
+          "decision": { "const": "assigned" },
+          "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "flags": { "type": "array", "items": { "enum": ["S1", "S2", "S3", "S4"] } }
+        }
+      }
+    },
+    "sharedWrites": {
+      "type": "object",
+      "properties": {
+        "kla:v2:prefs": { "type": "object", "required": ["before", "afterSha256"] },
+        "kla:v2:registry": { "type": "object", "required": ["before", "nonce", "registryAdds"] }
+      },
+      "additionalProperties": false
+    }
+  },
+  "not": {
+    "anyOf": [
+      { "required": ["lastFailure"] },
+      { "required": ["failures"] }
+    ]
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "state": { "enum": ["confirmed", "committed"] } } },
+      "then": { "required": ["sources", "confirmedAt", "enrollmentConfirmed"] }
+    },
+    {
+      "if": { "properties": { "state": { "const": "committed" } } },
+      "then": { "required": ["at", "build", "snapshotKey", "assignmentMatchesProposal", "dualWrite", "corrections", "counts", "orphans", "warnings", "sharedWrites", "dualWriteUntil"] }
+    }
+  ]
+}

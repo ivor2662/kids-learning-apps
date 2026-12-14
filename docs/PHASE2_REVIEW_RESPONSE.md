@@ -1,14 +1,15 @@
 # Phase 2 第二輪審查回覆
 
-日期：2026-12-14（第一～五節）；2026-12-15 補充修正（第六節）、第三輪審查修正（第七節）
+日期：2026-12-14（第一～五節）；2026-12-15 補充修正（第六節）、第三輪審查修正（第七節）、第四輪審查修正（第八節）
 
 對應的分支與文件版本：`docs/phase2-plan` 上的以下文件。
 
 | 文件 | 版本 |
 | --- | --- |
-| PHASE2_PLAN | 草案 4 |
-| DATA_MIGRATION_SPEC | 草案 4 |
-| TEST_STRATEGY | 草案 4 |
+| PHASE2_PLAN | 草案 5 |
+| DATA_MIGRATION_SPEC | 草案 5 |
+| TEST_STRATEGY | 草案 5 |
+| docs/schema/*.v2.schema.json | 第 1 版（journal、failure、mig） |
 | item-id-map-115-1.json | mapVersion 3 |
 
 第一～五節是第二輪審查的回覆（草案 2）。其中與孩子身分、歸屬確認、待確認事項有關的內容，已被**第六節**的補充修正取代；第一節中受影響的列有標示。
@@ -234,4 +235,85 @@ PLAN §2 有逐條對照。
 - 共用 prefs 的範例中沒有 `lastKidId`。
 
 **R 類待確認事項**：R-1～R-5 狀態改為「待第四輪架構審查確認」。
+
+---
+
+## 八、第四輪審查修正（2026-12-15）
+
+### 修改的檔案
+
+| 檔案 | 狀態 |
+| --- | --- |
+| `docs/DATA_MIGRATION_SPEC.md` | 草案 5 |
+| `docs/TEST_STRATEGY.md` | 草案 5 |
+| `docs/PHASE2_PLAN.md` | 草案 5 |
+| 本文件 | 更新 |
+| `docs/schema/journal.v2.schema.json` | **新增** |
+| `docs/schema/failure.v2.schema.json` | **新增** |
+| `docs/schema/mig.v2.schema.json` | **新增** |
+
+沒有修改：`apps/**`、`scripts/**`、對照表 JSON、教材與學習紀錄。沒有執行移轉，沒有發布 HTML。
+
+### 8.1 P1：交易復原結果與失敗診斷紀錄分離
+
+| # | 要求 | 修改前（草案 4） | 修改後（草案 5） | 文件章節 | 驗收測試 |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 復原結果與診斷紀錄分離 | 復原後把失敗寫入以下三處，而這些 key 本身就可能是 entry：<br>• `mig.lastFailure`（migrate、correct、rollback）<br>• `backup.lastRestoreFailure`（fullRestore、merge）<br>• `ui.lastOpFailure`（reset、cleanupV1） | 三種寫法全部移除。失敗只寫入獨立的 `kla:v2:failure:<app>` | DMS §0、§4.5、§4.7 | T-JNL-10、11、14、15 |
+| 2 | 評估 `kla:v2:failure:<app>` | — | **採用**。它永遠不會是任何交易的 entry；建立日誌時會檢查，schema 也禁止 | DMS §4.5、§4.7；`journal.v2.schema.json` 的 `entryKey` | T-JNL-15 |
+| 3 | Schema、保存期限、覆寫規則 | — | **Schema**：`failure.v2.schema.json`<br>**保存**：最多 20 筆、180 天<br>**覆寫**：只能新增、依 `id`（日誌 nonce）更新同一筆，或填寫 `acknowledgedAt`；超過上限時先刪最舊的已確認紀錄<br>內容不含任何值、造句或名字 | DMS §4.7 | T-JNL-16、18；T-PRIV-01 |
+| 4 | 備份、完整還原、合併匯入 | — | 不納入備份；完整還原與合併匯入都**不寫入、不刪除**；備份中如果出現，驗證時拒絕。Key Inventory 的類別改名為「復原與診斷」 | DMS §4.7、§6.1、§6.4 | T-BAK-15、T-BAK-18 |
+| 5 | 不得覆蓋交易需要回復的資料 | 可能覆蓋 | failure key 只在 R2 驗證之後才寫入，而且只寫這一個 key。寫入失敗也不影響復原，只在畫面上提示 | DMS §4.5「復原順序」R1～R4 | T-JNL-17 |
+| 6 | 復原後 entries 可以依 `before` 逐一驗證 | 驗證後又寫入 mig、backup、ui | 定義共通驗收條件 C1～C4。測試在**刪除日誌之後**，用事先另存的日誌，逐一比對每個 entry 是否等於 `before` | TS T-JNL 共通條件 | T-JNL-01～06、10～16 |
+| 7 | 同步四份文件 | — | 已更新 | — | 一致性腳本 |
+| 8 | 更新 JSON Schema 與 T-JNL-01～09 | Schema 只有計畫，沒有檔案 | 新增 3 份 schema，並用 jsonschema 驗證 DMS 中的範例（日誌、failure、mig 都通過）。<br>反例會被拒絕：<br>• entries 含 failure key 的日誌<br>• `state = "failed"` 的 mig<br>• 含 `lastFailure` 的 mig<br>T-JNL-01～09 改用 C1～C4，移除舊的失敗位置 | `docs/schema/`；TS T-JNL、T-SCHEMA-02 | T-SCHEMA-02 |
+| 9 | 七種操作一致 | 依操作寫到三個不同的 key | 七種操作，以及交易之外的失敗（準備失敗、寫日誌失敗、registry 重試失敗），都使用同一個 failure key、同一份 schema、同一個復原順序 R1～R4 | DMS §4.5、§4.7 | T-JNL-15（七種 op × 全部中斷點） |
+
+### 8.2 連帶修正
+
+| 項目 | 修改前 | 修改後 | 理由 |
+| --- | --- | --- | --- |
+| `mig.state = "failed"` | 移轉失敗時寫入 | **移除**；新增 `confirmed`，保存家長確認結果，作為 `migrate` 的 `before` | 寫入 `failed` 同樣會改動 entry。改用 `confirmed` 之後，失敗回復時家長的確認不會遺失 |
+| 自動重試次數 | `mig.attempts` | 從 failure key 中相同 `confirmedAt` 的 `migrate` 失敗筆數計算；`mig.attempts` 只在提交時記錄 | 不需要在失敗時寫 mig |
+| registry 重試失敗 | 記入 `mig.warnings` | 記入 failure key（`op = "registryMerge"`） | 同上 |
+| prefs 被其他 App 改動 | 記在「失敗紀錄」，位置不明確 | 記在 failure key 的 `conflicts` | 同上 |
+| 安全模式 | 停止寫入任何 key | 停止寫入交易資料；只允許寫 failure key，寫不進去也不影響 | 讓家長看得到原因 |
+
+### 8.3 新增的驗收測試
+
+| 審查要求的案例 | 測試 |
+| --- | --- |
+| 完整還原中斷，原本不存在 backup key | **T-JNL-10** |
+| 完整還原中斷，原本已存在 backup key | **T-JNL-11** |
+| 移轉中斷，原本不存在 mig key | **T-JNL-12** |
+| 移轉中斷，原本已存在 mig key | **T-JNL-13** |
+| 重設中斷，ui key 必須完整回復 | **T-JNL-14** |
+| 復原完成後 failure 紀錄存在，而且所有原始 entries 仍符合回復前狀態 | **T-JNL-15**（七種 op × 全部中斷點） |
+
+另外新增以下測試：
+
+| 測試 | 內容 |
+| --- | --- |
+| T-JNL-16 | 復原時再次中斷，failure 紀錄不重複 |
+| T-JNL-17 | failure key 寫不進去時，復原照常完成 |
+| T-JNL-18 | 保存期限與覆寫規則 |
+| T-BAK-18 | 備份與還原時不處理 failure key |
+
+修改的測試：
+- T-MIG-12、T-MIG-17、T-MIG-18
+- T-JNL-01～09（改用共通條件 C1～C4）
+- T-SCHEMA-02、T-PRIV-01（範圍加入 failure key）、T-BAK-15
+- Fixture F-17（加入 backup、mig、ui、failure 存在與不存在的起始狀態）
+
+### 8.4 工時與檢查
+
+**工時**：21.75–23.25 → **22.25–23.75 人日**
+- 2-1 的 `storage.js` 增加 0.25 人日。
+- TS 的 T-JNL 增加 0.25 人日。
+
+**驗算**：DMS §10 8.75–10.25 ＋ TS §7 9.0 ＋ 2-1 開發 3.75 ＋ 2-3 0.75 ＝ PLAN 22.25–23.75。
+
+**檢查結果**：
+- 一致性腳本全部通過。
+- 3 份 schema 本身合法，DMS 範例全部通過驗證，3 個反例都被拒絕。
+- 文件中已經沒有 `lastFailure`、`lastRestoreFailure`、`lastOpFailure`、`mig.warnings`（registry 用途），也沒有 `failed` 狀態。
 
