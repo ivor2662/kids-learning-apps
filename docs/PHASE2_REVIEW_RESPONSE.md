@@ -1,15 +1,15 @@
 # Phase 2 第二輪審查回覆
 
-日期：2026-12-14（第一～五節）；2026-12-15 補充修正（第六節）、第三輪審查修正（第七節）、第四輪審查修正（第八節）
+日期：2026-12-14（第一～五節）；2026-12-15 補充修正（第六節）、第三輪審查修正（第七節）、第四輪審查修正（第八節）、第五輪審查修正（第九節）
 
 對應的分支與文件版本：`docs/phase2-plan` 上的以下文件。
 
 | 文件 | 版本 |
 | --- | --- |
-| PHASE2_PLAN | 草案 5 |
-| DATA_MIGRATION_SPEC | 草案 5 |
-| TEST_STRATEGY | 草案 5 |
-| docs/schema/*.v2.schema.json | 第 1 版（journal、failure、mig） |
+| PHASE2_PLAN | 草案 6 |
+| DATA_MIGRATION_SPEC | 草案 6 |
+| TEST_STRATEGY | 草案 6 |
+| docs/schema/*.v2.schema.json | journal、failure 第 2 版；mig 第 1 版 |
 | item-id-map-115-1.json | mapVersion 3 |
 
 第一～五節是第二輪審查的回覆（草案 2）。其中與孩子身分、歸屬確認、待確認事項有關的內容，已被**第六節**的補充修正取代；第一節中受影響的列有標示。
@@ -263,7 +263,7 @@ PLAN §2 有逐條對照。
 | 3 | Schema、保存期限、覆寫規則 | — | **Schema**：`failure.v2.schema.json`<br>**保存**：最多 20 筆、180 天<br>**覆寫**：只能新增、依 `id`（日誌 nonce）更新同一筆，或填寫 `acknowledgedAt`；超過上限時先刪最舊的已確認紀錄<br>內容不含任何值、造句或名字 | DMS §4.7 | T-JNL-16、18；T-PRIV-01 |
 | 4 | 備份、完整還原、合併匯入 | — | 不納入備份；完整還原與合併匯入都**不寫入、不刪除**；備份中如果出現，驗證時拒絕。Key Inventory 的類別改名為「復原與診斷」 | DMS §4.7、§6.1、§6.4 | T-BAK-15、T-BAK-18 |
 | 5 | 不得覆蓋交易需要回復的資料 | 可能覆蓋 | failure key 只在 R2 驗證之後才寫入，而且只寫這一個 key。寫入失敗也不影響復原，只在畫面上提示 | DMS §4.5「復原順序」R1～R4 | T-JNL-17 |
-| 6 | 復原後 entries 可以依 `before` 逐一驗證 | 驗證後又寫入 mig、backup、ui | 定義共通驗收條件 C1～C4。測試在**刪除日誌之後**，用事先另存的日誌，逐一比對每個 entry 是否等於 `before` | TS T-JNL 共通條件 | T-JNL-01～06、10～16 |
+| 6 | 復原後 entries 可以依 `before` 逐一驗證 | 驗證後又寫入 mig、backup、ui | 定義共通驗收條件 C1～C4。**（第五輪修正：「逐一等於 `before`」只適用於自有 key 與沒有外部修改的共用 key；有外部修改時依「回復目標」表，見 9.1）**測試在**刪除日誌之後**，用事先另存的日誌，逐一比對每個 entry 是否等於 `before` | TS T-JNL 共通條件 | T-JNL-01～06、10～16 |
 | 7 | 同步四份文件 | — | 已更新 | — | 一致性腳本 |
 | 8 | 更新 JSON Schema 與 T-JNL-01～09 | Schema 只有計畫，沒有檔案 | 新增 3 份 schema，並用 jsonschema 驗證 DMS 中的範例（日誌、failure、mig 都通過）。<br>反例會被拒絕：<br>• entries 含 failure key 的日誌<br>• `state = "failed"` 的 mig<br>• 含 `lastFailure` 的 mig<br>T-JNL-01～09 改用 C1～C4，移除舊的失敗位置 | `docs/schema/`；TS T-JNL、T-SCHEMA-02 | T-SCHEMA-02 |
 | 9 | 七種操作一致 | 依操作寫到三個不同的 key | 七種操作，以及交易之外的失敗（準備失敗、寫日誌失敗、registry 重試失敗），都使用同一個 failure key、同一份 schema、同一個復原順序 R1～R4 | DMS §4.5、§4.7 | T-JNL-15（七種 op × 全部中斷點） |
@@ -316,4 +316,88 @@ PLAN §2 有逐條對照。
 - 一致性腳本全部通過。
 - 3 份 schema 本身合法，DMS 範例全部通過驗證，3 個反例都被拒絕。
 - 文件中已經沒有 `lastFailure`、`lastRestoreFailure`、`lastOpFailure`、`mig.warnings`（registry 用途），也沒有 `failed` 狀態。
+
+---
+
+## 九、第五輪審查修正（2026-12-15）
+
+只處理審查列出的 1 項 P1、2 項 P2，不擴大範圍。
+
+### 修改的檔案
+
+| 檔案 | 狀態 |
+| --- | --- |
+| `docs/DATA_MIGRATION_SPEC.md` | 草案 6 |
+| `docs/TEST_STRATEGY.md` | 草案 6 |
+| `docs/PHASE2_PLAN.md` | 草案 6 |
+| 本文件 | 更新 |
+| `docs/schema/journal.v2.schema.json` | 修訂 |
+| `docs/schema/failure.v2.schema.json` | 修訂 |
+
+`mig.v2.schema.json`、`apps/**`、`scripts/**`、對照表都沒有修改。沒有執行移轉，沒有發布 HTML。
+
+### 9.1 P1-01：C1、T-JNL-15 與共用 key 例外規則矛盾
+
+| 項目 | 修改前（草案 5） | 修改後（草案 6） | 文件章節 | 驗收測試 |
+| --- | --- | --- | --- | --- |
+| 規則來源 | 三處各自描述：<br>• DMS §4.5 的回復規則表<br>• C1：「逐一等於 `before`，registry、prefs 依例外規則」<br>• T-JNL-15：「所有原始交易 entries 仍等於 `before`」 | 統一成 DMS §4.5 的**一張「回復目標」表**。R1 依它寫入、R2 依它驗證、C1 引用它，T-JNL-15 依 C1 判斷，不再各寫一套 | DMS §4.5；TS C1 | — |
+| 自有 key | — | 一律逐位元組等於 `before`，沒有例外 | DMS §4.5 | T-JNL-15 |
+| Registry | 「保留其他 App 的變更」，但驗證方式不明確 | 沒有外部修改：等於 `before`。有外部修改：本次 nonce 的路徑改回 `before` 的子值（原本就存在的）或移除（本次新增的），其他路徑等於 R1 開始時的觀察值，並記錄 `registryChangedByOther` | DMS §4.5 | **T-JNL-20**、T-MIG-18 |
+| 共用值 | 只寫了 prefs | 範圍擴大為 prefs、`kz:*`、第十課的 `l10*`，因為這些在 H2 時都可能被其他 App 寫入。沒有外部修改：等於 `before`。有外部修改：保留 R1 開始時的觀察值，並記錄 `prefsChangedByOther` | DMS §4.5 | **T-JNL-19** |
+| T-JNL-15 | 只跑沒有外部修改的情況 | 每個組合跑兩輪：沒有外部修改時全部等於 `before`；注入外部修改時依 C1 判斷 | TS T-JNL-15 | T-JNL-15 |
+| 審查舉的例子（A 還原中、B 改了 prefs） | 規格保留 B 的值，測試卻要求等於 `before` | 規格與測試都是：保留 B 的新值、記錄衝突、A 的自有 key 全部等於 `before` | DMS §4.5；TS C1 | T-JNL-19 |
+| 8.1 第 6 項 | 「逐一比對每個 entry 是否等於 `before`」 | 已加註更正，指向本節 | 本文件 §8.1 | — |
+
+### 9.2 P2-01：日誌的跨欄位語意驗證
+
+| 項目 | 修改前 | 修改後 | 文件章節 | 驗收測試 |
+| --- | --- | --- | --- | --- |
+| 驗證方式 | 只有 JSON Schema | **JSON Schema ＋ 執行時語意驗證**。建立日誌時檢查，啟動復原前（新增的 R0）也檢查 | DMS §4.5「日誌的語意驗證」 | — |
+| `order` 與 entries 集合相同 | 沒有檢查 | J-1、J-2 | DMS §4.5 | **T-JNL-21、22、23** |
+| 最後一個 entry 符合 op | 文件有寫，但沒有檢查 | J-3：依 op 檢查最後一個 key，以及它是寫入還是刪除 | DMS §4.5 | **T-JNL-24** |
+| 其他規則 | — | J-4：key 必須屬於本 App。J-5：只有 registry 有 `registryAdds`。J-6：reset、cleanupV1 只能刪除，而且 cleanupV1 只能刪舊 key。J-7：`applied` 的範圍 | DMS §4.5 | **T-JNL-25** |
+| 不合法時的處理 | — | **不回復任何 key**（無法確定 entries 是否完整，部分回復反而更亂），記 `journalInvalid`，進入安全模式，由家長用備份完整還原 | DMS §4.5 | T-JNL-21～25 |
+| Schema 本身 | — | 加入能用 JSON Schema 表達的部分：<br>• registry 必須有 `registryAdds`，其他 entry 不得有<br>• reset、cleanupV1 只能刪除<br>• cleanupV1 只能刪舊 key<br>其餘規則在 `$comment` 註明由執行時驗證 | `journal.v2.schema.json` | T-SCHEMA-02 |
+
+### 9.3 P2-02：failure 紀錄的欄位組合
+
+| 項目 | 修改前 | 修改後 | 文件章節 | 驗收測試 |
+| --- | --- | --- | --- | --- |
+| 組合限制 | 各欄位只有 enum | DMS §4.7 新增組合表，schema 用 if/then 實作：<br>• 每個 `stage` 允許的 `op`、`result`、`cause`<br>• `registryMerge` 只能搭配 `sharedWrite`<br>• `confirmedAt` 只有 `migrate` 可以有值<br>• `invariantFailed` 只能在 migrate 的 prepare 階段<br>• `journal`、`prepare` 階段的計數必須是 0<br>`appliedCount ≤ entryCount` 無法用 schema 表達，由執行時驗證 | DMS §4.7；`failure.v2.schema.json` | **T-SCHEMA-03** |
+| 新增的值 | — | `result = "journalInvalid"`（配合 9.2）；`op = "unknown"`，只能搭配 `journalUnreadable`，因為日誌無法解析時無法得知是哪種操作 | DMS §4.7 | T-SCHEMA-03 |
+
+### 9.4 實際驗證（不只修改文字）
+
+在工作環境中寫了一個暫時的語意驗證器（沒有提交，到 2-1 時正式實作在 `storage.js`），連同修訂後的 schema 一起測試：
+
+| 檢查 | 結果 |
+| --- | --- |
+| 3 份 schema 本身合法；DMS 中的日誌、failure、mig 範例通過 schema 與語意驗證 | 通過 |
+| 日誌反例：order 少一個、order 多一個不存在的 key、order 有重複、最後一個 entry 不符、其他 App 的 key、非 registry 有 `registryAdds`、reset 含寫入、`applied` 超過 | **8 個全部被拒絕**。其中「order 少一個」「order 多一個」「最後一個不符」「其他 App 的 key」「applied 超過」這 5 個能通過 JSON Schema，證明審查指出的「schema 不足以保證語意」是正確的，必須靠執行時驗證 |
+| failure 反例：審查舉的 3 個組合，加上 journal 階段計數不為 0、invariantFailed 搭配非 migrate、unknown 搭配 rolledBack、transaction 搭配 notStarted | **7 個全部被拒絕** |
+| failure 正例：migrate 填 confirmedAt、registryMerge 搭配 sharedWrite、unknown 搭配 journalUnreadable、journalInvalid | **4 個全部通過** |
+| 跨文件一致性（測試編號、Fixture、章節引用、待確認表、工時） | 通過 |
+
+### 9.5 新增與修改的測試
+
+| 類別 | 測試 |
+| --- | --- |
+| 新增 | T-JNL-19（共用值被外部修改）、T-JNL-20（registry 被外部修改）、T-JNL-21～25（日誌語意不合法）、T-SCHEMA-03（failure 欄位組合） |
+| 修改 | C1（引用回復目標表）、T-JNL-15（兩輪：有、無外部修改）、T-MIG-18（加入 prefs 外部修改）、F-17（加入語意不合法的日誌） |
+
+### 9.6 工時
+
+**工時**：22.25–23.75 → **22.75–24.25 人日**
+- 2-1 的 `storage.js` 增加 0.25 人日（語意驗證器、failure 組合檢查）。
+- TS 的 T-JNL 與 T-SCHEMA-03 增加 0.25 人日。
+
+**驗算**：DMS §10 8.75–10.25 ＋ TS §7 9.25 ＋ 2-1 開發 4.0 ＋ 2-3 0.75 ＝ PLAN 22.75–24.25。
+
+### 9.7 關於各批次能否開始
+
+審查意見認為：
+- 2-0（環境探針）和 2-3（橫向寫字 UX）不依賴本次修正的交易規格。
+- 2-1、2-2 需要等最終審查。
+
+本文件只記錄這個意見；是否開始 2-0 或 2-3，要等家長明確指示。
 

@@ -1,6 +1,6 @@
 # 資料移轉規格（Storage Schema V2）
 
-版本：草案 5（第四輪審查修訂）　日期：2026-12-15
+版本：草案 6（第五輪審查修訂）　日期：2026-12-15
 依據：
 - commit `9dcf568` 的實際程式碼
 - [INDEPENDENT_REVIEW.md](INDEPENDENT_REVIEW.md)
@@ -747,13 +747,14 @@ App 啟動、還沒顯示選孩子畫面之前，只處理**自己的** App。�
 | 沒有日誌 | 不需要處理 |
 | `phase = "committed"` | 操作已提交。刪除日誌即可，不回復 |
 | `phase = "applying"`（不論 `op` 是什麼，也不論 `mig.state` 是什麼） | 依下方「復原順序」處理 |
-| 日誌無法解析 | 不刪除；在 failure key 記一筆（`result = "journalUnreadable"`）；進入安全模式 |
+| 日誌無法解析，或語意驗證不通過 | 不刪除、不回復；在 failure key 記一筆（`result = "journalUnreadable"` 或 `"journalInvalid"`）；進入安全模式 |
 
 **復原順序**（七種操作相同）：
 
 ```
-R1. 依「單一 key 的回復規則」回復全部 entries
-R2. 讀回全部 entries，逐一和 before 比對（registry、prefs 依例外規則）
+R0. 語意驗證日誌（本節「日誌的語意驗證」）；不通過 → 不回復任何 key，進入安全模式
+R1. 記下每個 entry 目前的值（R1 開始時的觀察值），再依「回復目標」回復全部 entries
+R2. 讀回全部 entries，逐一和「回復目標」比對
     → 不通過：進入安全模式（保留日誌）
 R3. 在 kla:v2:failure:<app> 寫入一筆失敗紀錄（§4.7）：
     • 依日誌的 nonce 去重；同一個 nonce 已有紀錄就更新那一筆，不新增
@@ -763,7 +764,7 @@ R4. 刪除日誌
 ```
 
 - R3 在 R4 之前：如果 R3、R4 之間又中斷，下次啟動會再看到 `applying` 的日誌。
-  - R1 對已經回復的 key 不會有作用，因為它們的值已經等於 `before`。
+  - R1 對已經回復的 key 不會有作用：自有 key 已經等於 `before`；有外部修改的共用值與 registry，再判斷一次的結果相同。
   - R2 再驗證一次。
   - R3 用同一個 nonce 更新同一筆紀錄。
   
@@ -778,20 +779,53 @@ R4. 刪除日誌
 5. 讀回驗證全部成功後，刪除日誌。
 6. App 以還原前的 v2 狀態運作（T-JNL-01）。
 
-**單一 key 的回復規則**：
+**回復目標**：
 
-| 情況 | 回復方式 |
-| --- | --- |
-| 目前值的 SHA-256 等於 `afterSha256`（或 `afterSha256 = null` 而且 key 不存在），也就是已經套用 | 改回 `before`；`before` 為 `null` 時刪除該 key |
-| 目前值等於 `before`，也就是還沒套用 | 不需要處理 |
-| 其他值，而且是**這個 App 擁有的 key** | 改回 `before`。擁有的 key 不會有別人寫入，所以這代表寫入本身失敗 |
-| 其他值，而且是 **`kla:v2:registry`** | 只有 H2 才可能發生（其他 App 在這段時間合併寫入過）。只移除 `registryAdds` 列出、而且仍帶有本次 nonce 的項目；其他 App 寫入的部分保留 |
-| 其他值，而且是 **`kla:v2:prefs`** | 保留目前值，並在 failure key 的這筆紀錄中記 `conflicts: ["prefsChangedByOther"]`。prefs 只有主題、語音、語速、觸控筆模式，不影響學習紀錄 |
+R1 與 R2 共用同一張表；TEST_STRATEGY 的 C1 也引用這張表，三處不另寫規則。
+
+依 key 的類別決定回復目標：
+
+| 類別 | 包含的 key | 判斷 | 回復目標（R1 寫成這個值；R2、C1 驗證這個值） | failure 紀錄 |
+| --- | --- | --- | --- | --- |
+| **自有** | 本 App「擁有（舊）」「擁有（新）」的 key（§6.1） | — | **一律等於 `before`**，逐位元組相同；`before = null` 時 key 不存在。這類 key 只有本 App 會寫，所以不論目前值是什麼都改回 `before` | 無 |
+| **Registry** | `kla:v2:registry` | 目前值的 SHA-256 等於 `afterSha256`，或目前值等於 `before` | **等於 `before`**，逐位元組相同 | 無 |
+| | | 其他值（H2：有其他 App 在這段時間合併寫入） | 以 R1 開始時的目前值為基礎，對 `registryAdds` 列出、而且仍帶有本次 nonce 的每個路徑：如果該路徑在 `before` 中存在，就改回 `before` 中的子值；如果不存在，就移除。**其他路徑保持 R1 開始時的值不變** | `conflicts` 含 `registryChangedByOther` |
+| **共用值** | `kla:v2:prefs`、`kz:*`、附帶 key（`l10-*`、`l10v2-*`） | 目前值的 SHA-256 等於 `afterSha256`（或 `afterSha256 = null` 而且 key 不存在） | **等於 `before`** | 無 |
+| | | 目前值等於 `before` | 等於 `before`，不需寫入 | 無 |
+| | | 其他值（H2：其他 App，或第十課試作版，在這段時間改過） | **保留 R1 開始時的目前值**，逐位元組相同，不覆蓋別人的設定 | `conflicts` 含 `prefsChangedByOther` |
+
+說明：
+- 在 H1、H3（不共用分區）時，不會有其他 App 寫入。所以 Registry 與共用值一定落在「等於 `before`」那一列，**所有 entries 都等於 `before`**。
+- 共用值保留外部新值，是因為這些 key 只是偏好設定或第十課的最高分，不影響學習紀錄。覆蓋它們反而會抹掉另一個 App 剛做的變更。
+- 自有 key 沒有例外。學習紀錄、移轉狀態、UI 設定、備份時間都一定回到 `before`。
 
 **回復後的驗證**（R2）：
-- 回復完成後，讀回**全部** entries 逐一驗證：值等於 `before`，或 `before = null` 時 key 不存在。registry、prefs 依上表的例外規則驗證。
-- 因為 failure key 不是 entry，而且只在 R2 之後才寫入，所以驗證結果不會被診斷資訊影響。
-- 自動化測試在 R4 之後再對全部 entries 驗證一次（T-JNL-15）。
+- 讀回**全部** entries，逐一和上表的「回復目標」比對：
+  - 自有 key 和沒有外部修改的 key，比對 `before`。
+  - 有外部修改的 key，比對「R1 開始時的觀察值」以及 registry 的子值規則。
+- 只要有一個不符，就進入安全模式。
+- failure key 不是 entry，而且只在 R2 之後才寫入，所以不影響驗證結果。
+- 自動化測試在 R4 之後，再用同一張表驗證一次（TEST_STRATEGY C1、T-JNL-15）。
+
+**日誌的語意驗證**（R0；建立日誌時也同樣檢查，不通過就拒絕執行操作）：
+
+JSON Schema（`docs/schema/journal.v2.schema.json`）只能檢查結構，以下跨欄位規則由執行時的驗證器檢查：
+
+| 編號 | 規則 |
+| --- | --- |
+| J-1 | `order` 的 key 集合與 `entries` 的 key 集合**完全相同**：`order` 不得少列 entries 中的 key，也不得引用 entries 中沒有的 key |
+| J-2 | `order` 的長度等於 `entries` 的數量，而且沒有重複（由 J-1 加上 schema 的 `uniqueItems` 保證） |
+| J-3 | `order` 的最後一個 key 符合該 `op` 的提交規則：<br>• `migrate`、`correct`、`rollback` → `kla:v2:mig:<app>`，而且 `afterSha256` 不是 `null`<br>• `fullRestore`、`merge` → `kla:v2:backup:<app>`，而且 `afterSha256` 不是 `null`<br>• `reset`、`cleanupV1` → 任一要刪除的 key，`afterSha256` 為 `null` |
+| J-4 | 每個 entry key 都屬於本 App 的自有、Registry 或共用值類別（§6.1）。不得包含其他 App 的 key、日誌、failure key 或快照 |
+| J-5 | 只有 `kla:v2:registry` 可以有 `registryAdds`；registry 是 entry 時，`registryAdds` 必須存在（可以是空陣列） |
+| J-6 | `reset`、`cleanupV1` 的所有 entries 都必須是刪除（`afterSha256 = null`）；`cleanupV1` 的 entries 只能是本 App 的舊 key（`<舊AppID>:` 開頭） |
+| J-7 | `applied` 不大於 entries 的數量；`phase` 為 `committed` 時，`applied` 等於 entries 的數量 |
+
+R0 不通過時，**不回復任何 key**，因為無法確定 entries 是否完整，部分回復可能讓資料更亂。處理方式：
+- failure key 記一筆 `result = "journalInvalid"`。
+- 進入安全模式，由家長用備份做完整還原（T-JNL-21～25）。
+
+日誌無法解析（不是合法 JSON）時，記 `result = "journalUnreadable"`，處理方式相同。
 
 **安全模式**（回復或驗證失敗，例如儲存空間已滿）：
 - 保留日誌，App **停止寫入任何交易資料**。孩子仍可以練習，但不會記錄。唯一例外是 failure key：寫入一筆 `result = "rollbackFailed"` 的紀錄，寫不進去也不影響安全模式。
@@ -843,15 +877,31 @@ R4. 刪除日誌
 | 欄位 | 說明 |
 | --- | --- |
 | `records[].id` | 等於日誌的 `nonce`；交易之外的失敗用新產生的 nonce。去重依據 |
-| `op` | §4.5 的七種操作之一，或 `registryMerge` |
+| `op` | §4.5 的七種操作之一、`registryMerge`，或 `unknown`（只用於無法解析的日誌） |
 | `stage` | `transaction`（日誌已建立）、`journal`（寫日誌失敗）、`prepare`（交易前的準備失敗）、`sharedWrite`（registry 重試失敗） |
-| `result` | `rolledBack`（已回復並驗證）、`rollbackFailed`（進入安全模式）、`journalUnreadable`、`notStarted`（交易之外的失敗，沒有資料被改動） |
+| `result` | `rolledBack`（已回復並驗證）、`rollbackFailed`（回復或驗證失敗，進入安全模式）、`journalUnreadable`、`journalInvalid`（語意驗證不通過）、`notStarted`（交易之外的失敗，沒有資料被改動） |
 | `cause` | `interrupted`（啟動時發現未提交的日誌）、`writeFailed`、`verifyFailed`、`quotaExceeded`、`invariantFailed`、`snapshotFailed` |
 | `entryCount`、`appliedCount` | 取自日誌，只用於診斷 |
 | `failedKey` | 寫入或驗證失敗的 key 名稱；中斷時為 `null`。只記錄 key 名稱，**不記錄任何值** |
 | `conflicts` | `prefsChangedByOther`、`registryChangedByOther` |
 | `confirmedAt` | 只有 `op = "migrate"` 時填寫，用於計算自動重試次數 |
 | `acknowledgedAt` | 家長按「知道了」的時間；未確認時為 `null` |
+
+**欄位組合規則**：
+
+以下規則寫在 `docs/schema/failure.v2.schema.json` 的條件約束中。最後一條無法用 JSON Schema 表示，由執行時的驗證器檢查。
+
+| `stage` | 允許的 `op` | 允許的 `result` | 允許的 `cause` | 其他 |
+| --- | --- | --- | --- | --- |
+| `transaction` | 七種操作；`unknown`（只能搭配 `journalUnreadable`） | `rolledBack`、`rollbackFailed`、`journalUnreadable`、`journalInvalid` | `interrupted`、`writeFailed`、`verifyFailed`、`quotaExceeded` | `conflicts` 可以有兩種值 |
+| `journal`（寫日誌失敗） | 七種操作 | `notStarted` | `writeFailed`、`quotaExceeded` | `entryCount`、`appliedCount` 為 0；`conflicts` 為空 |
+| `prepare`（交易前準備失敗） | 七種操作 | `notStarted` | `snapshotFailed`、`quotaExceeded`；`invariantFailed` 只能搭配 `migrate` | `entryCount`、`appliedCount` 為 0；`conflicts` 為空 |
+| `sharedWrite` | 只有 `registryMerge` | `notStarted` | `writeFailed`、`verifyFailed`、`quotaExceeded` | `conflicts` 只能是空的或 `registryChangedByOther` |
+
+另外：
+- `registryMerge` 只能搭配 `sharedWrite`。
+- `confirmedAt` 只有 `op = "migrate"` 時可以有值，其他操作一律是 `null`。
+- `appliedCount` 不大於 `entryCount`（執行時驗證）。
 
 **寫入與覆寫規則**：
 1. 只能新增紀錄、用相同 `id` 更新同一筆，或填寫 `acknowledgedAt`。不刪改其他紀錄的內容。
@@ -1110,6 +1160,8 @@ localStorage 的單次讀寫是同步的，但兩個 Artifact 頁面**同時開�
 | 隱私：不透明 ID、身分欄位不含名字、使用者輸入不被修改 | T-PRIV-01～03 |
 | 日誌與回復 | T-MIG-12、T-MIG-17、T-MIG-18、T-BAK-08、T-BAK-16、T-JNL-01～09 |
 | 失敗紀錄與交易資料分離 | T-JNL-10～18、T-BAK-18 |
+| 共用 key 的回復目標（外部修改） | T-JNL-19、T-JNL-20 |
+| 日誌語意驗證、failure 欄位組合 | T-JNL-21～25、T-SCHEMA-03 |
 | 各 App 獨立的 lastKidId | T-MIG-27、T-ISO-05 |
 | Orphan 與盤點完整性 | T-MIG-07、T-MIG-20、T-BAK-15 |
 | 備份與還原 | T-BAK-01～17 |
@@ -1162,7 +1214,7 @@ localStorage 的單次讀寫是同步的，但兩個 Artifact 頁面**同時開�
 **決定紀錄（2026-12-15）**：
 - 家長已逐項回覆全部 14 項。
 - A 類已定案。
-- R 類家長同意本文件的建議，仍待第五輪架構審查確認。
+- R 類家長同意本文件的建議，仍待最終架構審查確認。
 - E 類照預設執行。
 
 **A. 家長必須確認（5 項）**
@@ -1179,11 +1231,11 @@ localStorage 的單次讀寫是同步的，但兩個 Artifact 頁面**同時開�
 
 | # | 事項 | 本文件的建議 | 狀態 |
 | --- | --- | --- | --- |
-| R-1 | 不透明 Kid ID 方案，以及 `kid_p857a5`、`kid_c9ucty` 兩個值 | 採用；確認後永久固定，由 `content/kids.lock.json` 防止變更 | 家長同意；待第五輪架構審查確認（2-2 開始前） |
-| R-2 | 是否允許家長把舊資料指定給另一個孩子（確認時自由指定，以及升級後「更正舊資料歸屬」） | 允許（理由見 DATA_MIGRATION_SPEC §4.2） | 家長同意；待第五輪架構審查確認（2-2 開始前） |
-| R-3 | H2 的殘留風險：不透明 ID **不能**防止其他 Artifact 讀取學習紀錄。H2 成立時，是否仍接受把紀錄存在 localStorage？ | 接受，並採用 DATA_MIGRATION_SPEC §2.10 的緩解措施 | 家長接受；待第五輪架構審查確認（探針判定後） |
-| R-4 | 未知代號或學期的 orphan 資料，是否需要指定歸屬的功能？ | Phase 2 不提供，只列出並備份 | 家長同意；待第五輪架構審查確認（2-2 開始前） |
-| R-5 | 歸屬與提案不同（重新指定或更正）時，停用雙寫的取捨 | 停用（理由見 DATA_MIGRATION_SPEC §5.1） | 家長同意；待第五輪架構審查確認（2-2 開始前） |
+| R-1 | 不透明 Kid ID 方案，以及 `kid_p857a5`、`kid_c9ucty` 兩個值 | 採用；確認後永久固定，由 `content/kids.lock.json` 防止變更 | 家長同意；待最終架構審查確認（2-2 開始前） |
+| R-2 | 是否允許家長把舊資料指定給另一個孩子（確認時自由指定，以及升級後「更正舊資料歸屬」） | 允許（理由見 DATA_MIGRATION_SPEC §4.2） | 家長同意；待最終架構審查確認（2-2 開始前） |
+| R-3 | H2 的殘留風險：不透明 ID **不能**防止其他 Artifact 讀取學習紀錄。H2 成立時，是否仍接受把紀錄存在 localStorage？ | 接受，並採用 DATA_MIGRATION_SPEC §2.10 的緩解措施 | 家長接受；待最終架構審查確認（探針判定後） |
+| R-4 | 未知代號或學期的 orphan 資料，是否需要指定歸屬的功能？ | Phase 2 不提供，只列出並備份 | 家長同意；待最終架構審查確認（2-2 開始前） |
+| R-5 | 歸屬與提案不同（重新指定或更正）時，停用雙寫的取捨 | 停用（理由見 DATA_MIGRATION_SPEC §5.1） | 家長同意；待最終架構審查確認（2-2 開始前） |
 
 **E. 已有預設值、不需要額外確認的執行規則（4 項）**
 

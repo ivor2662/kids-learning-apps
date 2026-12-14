@@ -1,7 +1,7 @@
 # 測試策略（Phase 2）
 
-版本：草案 5（第四輪審查修訂）　日期：2026-12-15
-依據：commit `9dcf568` 的程式碼、[INDEPENDENT_REVIEW.md](INDEPENDENT_REVIEW.md)、[DATA_MIGRATION_SPEC.md](DATA_MIGRATION_SPEC.md)（草案 5）
+版本：草案 6（第五輪審查修訂）　日期：2026-12-15
+依據：commit `9dcf568` 的程式碼、[INDEPENDENT_REVIEW.md](INDEPENDENT_REVIEW.md)、[DATA_MIGRATION_SPEC.md](DATA_MIGRATION_SPEC.md)（草案 6）
 狀態：**設計文件，尚未實作。**
 
 ## 0. 結論
@@ -85,7 +85,7 @@ Fixture 本身（`keys`）只有舊程式寫出的真實資料，不含任何推
 | F-14 | `suspicious-owner` | 手工 | 國語 `g1` 只有三上的字而且有造句；`g3` 含一上的字；自然有 `g1` 紀錄 | 提示 S1～S4 都出現 |
 | F-15 | `backups` | 由 F-02、F-09 匯出後手工變化 | v1 備份、v2 備份、checksum 錯、其他 App、版本較新、含不屬於本 App 的 key、重新排版過的檔案 | DATA_MIGRATION_SPEC §6.3 驗證規則 |
 | F-16 | `registry-race` | 腳本 | 兩個頁面交錯寫入的時間表 | DATA_MIGRATION_SPEC §5.3 協定 |
-| F-17 | `interrupted` | 腳本產生 | 每一種 `op`（migrate、fullRestore、merge、reset、correct、rollback、cleanupV1）各一組：從某個起始狀態出發，在「第 k 個 entry 套用後」中斷，k 從 0 到全部；外加「全部套用、但 phase 仍是 applying」和「phase 已 committed、日誌尚未刪除」兩種；另有一份無法解析的日誌。起始狀態至少包含：`kla:v2:backup:A` 不存在／已存在；`kla:v2:mig:A` 不存在（沒有舊來源的新裝置）／已存在（`confirmed` 或 `committed`）；`kla:v2:ui:A` 已存在；`kla:v2:failure:A` 不存在／已有其他紀錄 | 啟動時依 `op`、`phase` 復原（T-JNL） |
+| F-17 | `interrupted` | 腳本產生 | 每一種 `op`（migrate、fullRestore、merge、reset、correct、rollback、cleanupV1）各一組：從某個起始狀態出發，在「第 k 個 entry 套用後」中斷，k 從 0 到全部；外加「全部套用、但 phase 仍是 applying」和「phase 已 committed、日誌尚未刪除」兩種；另有一份無法解析的日誌，以及 T-JNL-21～25 用的語意不合法日誌。起始狀態至少包含：`kla:v2:backup:A` 不存在／已存在；`kla:v2:mig:A` 不存在（沒有舊來源的新裝置）／已存在（`confirmed` 或 `committed`）；`kla:v2:ui:A` 已存在；`kla:v2:failure:A` 不存在／已有其他紀錄 | 啟動時依 `op`、`phase` 復原（T-JNL） |
 | F-18 | `reassigned` | 由 F-02 加上不同的 `decisions` | 同一份 F-02 資料，搭配四組 `decisions`：交換（`g1` → `kid_c9ucty`、`g3` → `kid_p857a5`）、兩筆指定給同一個孩子、學籍不正確、一筆「不確定」 | 重新指定、檢查規則、`onHold` |
 | F-19 | `per-app-assignment` | 由 F-02 加上 `decisions` | `kz:lastKid = "g1"`；國語依提案指定，自然把 `g1`、`g3` 交換指定 | 各 App 的 `lastKidId` 各自轉換、互不覆蓋 |
 
@@ -119,7 +119,7 @@ Fixture 本身（`keys`）只有舊程式寫出的真實資料，不含任何推
 | T-MIG-15 | F-02，一筆選「不確定」 | `state = "onHold"`；不寫任何 V2 資料 |
 | T-MIG-16 | F-14 | 盤點結果的 S1、S2、S3、S4 各出現在正確的來源上 |
 | T-MIG-17 | F-17 的 `migrate` 組（`phase: "applying"`，各個中斷點） | 啟動時依日誌回復；所有 entries 等於操作前（含 registry、prefs、mig）；`kla:v2:failure:A` 有一筆 `cause = "interrupted"`；v1 完整 |
-| T-MIG-18 | 第 9 步寫完 registry 後，模擬另一個 App 再寫入 registry，接著讓本 App 後續步驟失敗 | 回復時只移除本次 nonce 新增的項目，另一個 App 寫的保留；prefs 被別人改過時保留；這兩種衝突只記在 failure key 的 `conflicts`，不寫入 mig |
+| T-MIG-18 | 第 9 步寫完 registry 後，模擬另一個 App 再寫入 registry 與 prefs，接著讓本 App 後續步驟失敗 | 依 C1：registry 中本次 nonce 的項目改回或移除，另一個 App 寫的保留；prefs 保留另一個 App 的新值；兩種衝突記在 failure key 的 `conflicts`，不寫入 mig；所有自有 key 等於 `before` |
 | T-MIG-19 | 確認後、執行前，v1 來源被練習改變 | 偵測到 SHA-256 不同，重新產生盤點結果並要求再確認；不使用舊的確認 |
 | T-MIG-20 | F-13 | `114-2`、`g2`、`foo` 列為 orphan（原因正確）；原 key 不變；I-5 成立 |
 | T-MIG-21 | 「回到升級前」之後 | v1 等於快照；本 App 的 v2 rec、ui、mig 被刪除；registry、prefs 依 `mig.sharedWrites` 回復 |
@@ -136,6 +136,7 @@ Fixture 本身（`keys`）只有舊程式寫出的真實資料，不含任何推
 | --- | --- | --- |
 | T-SCHEMA-01 | 解析 DATA_MIGRATION_SPEC 中的 Record、practiceLog、mig、日誌、備份範例 | 每個 JSON 範例都能解析；Record 範例的欄位集合等於 DATA_MIGRATION_SPEC §2.7 三張欄位表；計數器欄位在 item、totals、log 三處完全相同 |
 | T-SCHEMA-02 | 移轉與練習產生的每一份 rec、ui、prefs、mig，操作中的日誌，以及 failure key | 分別通過 JSON Schema 驗證：`docs/schema/journal.v2.schema.json`、`failure.v2.schema.json`、`mig.v2.schema.json`（本次已提供），以及 `record.v2`、`ui.v2`、`prefs.v2`（2-0、2-2 時新增）。不能少欄位，也不能多欄位。`prefs` 不得有 `lastKidId`；`mig` 不得有 `failed` 狀態或 `lastFailure`；日誌 entries 不得包含日誌、failure key、快照 |
+| T-SCHEMA-03 | failure 紀錄的欄位組合（DATA_MIGRATION_SPEC §4.7 組合表）：每個 `stage` 的合法與不合法組合各至少一例，包括 `registryMerge` 搭配 `transaction`、`fullRestore` 搭配 `sharedWrite`、非 `migrate` 卻填了 `confirmedAt`、`journal` 階段的 `appliedCount` 不是 0、`invariantFailed` 搭配非 `migrate`、`unknown` 搭配 `rolledBack`、`transaction` 搭配 `notStarted`；以及 `appliedCount` 大於 `entryCount` | 不合法的組合全部被 `failure.v2.schema.json` 拒絕；`appliedCount` 由執行時驗證器拒絕；合法的組合全部通過 |
 
 **Storage Persistence（T-PERS）**：L3
 
@@ -171,8 +172,16 @@ Fixture 本身（`keys`）只有舊程式寫出的真實資料，不含任何推
 
 **日誌復原（T-JNL）**：L1 ＋ L3。依 DATA_MIGRATION_SPEC §4.5、§4.7。每一項都在中斷後「重新啟動 App」，再逐 key 比對原始字串。
 
-**共通驗收條件**：凡是預期「回復」的案例（T-JNL-01～06、10～16），都要同時符合以下各點。T-JNL-07（已提交）不回復，T-JNL-08（安全模式）另有條件。
-- C1：復原結束、日誌刪除之後，日誌中**每一個 entry** 的值都等於它的 `before`；`before = null` 的 key 不存在。registry、prefs 依例外規則判斷。測試在啟動前先把日誌另存一份，結束後用它逐一比對。
+**共通驗收條件**：凡是預期「回復」的案例（T-JNL-01～06、10～16、19、20），都要同時符合以下各點。T-JNL-07（已提交）不回復；T-JNL-08、21～25（安全模式）另有條件。
+- C1：復原結束、日誌刪除之後，日誌中每一個 entry 都符合 DATA_MIGRATION_SPEC §4.5「回復目標」表（與 R1、R2 使用同一張表，不另訂規則）：
+  - **自有 key**：一律逐位元組等於 `before`；`before = null` 時 key 不存在。
+  - **Registry**：沒有外部修改時，逐位元組等於 `before`。有外部修改時，本次 nonce 在 `registryAdds` 中的每個路徑都已改回 `before` 的子值或已移除，其他路徑都等於「R1 開始時的觀察值」，而且 failure 紀錄的 `conflicts` 含 `registryChangedByOther`。
+  - **共用值**（prefs、`kz:*`、`l10*`）：沒有外部修改時，逐位元組等於 `before`。有外部修改時，逐位元組等於「R1 開始時的觀察值」（也就是保留另一個 App 的新值），而且 `conflicts` 含 `prefsChangedByOther`。
+  
+  測試的做法：
+  - 在啟動前先把日誌另存一份，並記錄注入的外部修改。
+  - 結束後逐一比對。
+  - 沒有注入外部修改的案例，所有 entries 都必須等於 `before`。
 - C2：`kla:v2:failure:A` 恰好多出一筆紀錄，`id` 等於日誌的 `nonce`，`result = "rolledBack"`；原有的其他紀錄不變。
 - C3：mig、backup、ui 的值都沒有被加入任何失敗資訊（由 C1 保證，另外以 schema 確認沒有 `lastFailure` 等欄位）。
 - C4：不在日誌 entries 中的 key（failure key 除外）都沒有被改動。
@@ -193,10 +202,17 @@ Fixture 本身（`keys`）只有舊程式寫出的真實資料，不含任何推
 | T-JNL-12 | 移轉中斷，**原本不存在** `kla:v2:mig:A`（沒有舊來源的新裝置） | 復原後 `kla:v2:mig:A` **不存在**；下次啟動重新確認學籍；failure key 有一筆 `op = "migrate"`；C1～C4 成立 |
 | T-JNL-13 | 移轉中斷，**原本已存在** `kla:v2:mig:A`（`state = "confirmed"`，含家長的指定） | 復原後 mig 與原始字串逐位元組相同（仍是 `confirmed`，沒有 `failed`）；下次啟動依 failure key 計算重試次數並沿用原本的確認；連續失敗 3 次後停止自動重試；C1～C4 成立 |
 | T-JNL-14 | 重設中斷；`kla:v2:ui:A` 原本已存在（含 `lastKidId`、`scope`） | `kla:v2:ui:A` 與原始字串**逐位元組相同**：沒有被寫入任何失敗資訊；被重設的 rec 與 v1 key 回到重設前；C1～C4 成立 |
-| T-JNL-15 | 七種 `op` × F-17 的全部中斷點（性質測試） | 每一個組合都符合 C1～C4：failure key 存在，而且所有原始交易 entries 仍等於回復前的 `before`。另外檢查：嘗試建立 entries 含日誌、failure key 或快照的日誌時被拒絕 |
+| T-JNL-15 | 七種 `op` × F-17 的全部中斷點（性質測試），每個組合跑兩次：不注入外部修改；以及在中斷後、重新啟動前，注入 registry 與 prefs 的外部修改（模擬 H2 下其他 App 寫入） | 每一個組合都符合 C1～C4：failure key 存在。所有**自有** entries 逐位元組等於 `before`。Registry 與共用值依 C1 的規則判斷：沒有外部修改的那一輪全部等於 `before`；有外部修改的那一輪保留外部新值並記錄衝突。另外檢查：嘗試建立 entries 含日誌、failure key 或快照的日誌時被拒絕 |
 | T-JNL-16 | 復原寫完 failure key（R3）、還沒刪除日誌（R4）時再次中斷，重新啟動 | 再跑一次復原；entries 不變；failure key 仍只有一筆該 `id` 的紀錄（去重）；最後日誌被刪除 |
 | T-JNL-17 | 復原時 failure key 寫入失敗（模擬空間已滿，但交易 key 已回復） | 交易資料仍完整回復並通過 C1；日誌照常刪除；畫面顯示提示；沒有進入安全模式 |
 | T-JNL-18 | failure key 的保存與覆寫 | 超過 180 天的紀錄被刪除；超過 20 筆時先刪最舊的已確認紀錄；按「知道了」只改 `acknowledgedAt`；其他紀錄內容不變；任何時候都通過 `failure.v2.schema.json` |
+| T-JNL-19 | 完整還原中斷後、重新啟動前，另一個 App 修改了 `kla:v2:prefs`（主題改成深色）與 `kz:theme` | 復原後 prefs 與 `kz:theme` **保留另一個 App 的新值**，沒有被改回 `before`；failure 紀錄 `conflicts` 含 `prefsChangedByOther`；所有自有 entries 逐位元組等於 `before`；C2～C4 成立 |
+| T-JNL-20 | 移轉中斷後、重新啟動前，另一個 App 在 registry 合併了新的學籍項目；本次 nonce 曾新增一個項目、也修改了一個原本就存在的項目 | 本次新增的項目被移除；本次修改的項目改回 `before` 中的子值；另一個 App 的項目保留；`conflicts` 含 `registryChangedByOther`；所有自有 entries 等於 `before` |
+| T-JNL-21 | 語意不合法的日誌：`order` 少列一個 entries 中的 key | 語意驗證（R0）不通過；**不回復任何 key**；failure 紀錄 `result = "journalInvalid"`；進入安全模式。建立這種日誌時也會被拒絕 |
+| T-JNL-22 | `order` 引用一個 entries 中沒有的 key | 同 T-JNL-21 |
+| T-JNL-23 | `order` 與 entries 數量不同（含 `order` 有重複項目） | 同 T-JNL-21；重複項目在 schema 階段就被拒絕 |
+| T-JNL-24 | 最後一個 entry 不符合 op 的規則（例如 `fullRestore` 的最後一個不是 `kla:v2:backup:A`；`migrate` 的最後一個 mig 是刪除；`reset` 含寫入） | 同 T-JNL-21 |
+| T-JNL-25 | 其他語意規則：entry 是其他 App 的 key（J-4）；非 registry 的 entry 有 `registryAdds`（J-5）；`cleanupV1` 含新格式 key（J-6）；`applied` 超過 entries 數量（J-7） | 同 T-JNL-21 |
 
 **Kid Data Isolation（T-ISO）**：L3
 
@@ -484,12 +500,12 @@ Fixture 本身（`keys`）只有舊程式寫出的真實資料，不含任何推
 | L2 教材與規格檢查（含 T-SCHEMA、缺字允許清單） | 0.75 |
 | L3：T-PERS、T-ISO、T-RGY、T-RULE、T-ROUND、T-RESET、T-RB | 1.5 |
 | T-BAK（17 項） | 1.0 |
-| T-JNL（18 項，含 F-17 中斷點產生器與性質測試） | 0.75 |
+| T-JNL（25 項，含 F-17 中斷點產生器、性質測試、外部修改注入、語意驗證）與 T-SCHEMA-03 | 1.0 |
 | L4 iframe 模擬與 T-ENV | 0.5 |
 | CI（含 WebKit）與 `run_tests.py` | 0.5 |
 | T-REG 基準：DOM 快照、版面量測、分區截圖 | 0.75 |
 | 改寫 TESTING.md | 0.25 |
-| **合計** | **9.0** |
+| **合計** | **9.25** |
 
 假設：
 - 已乘 1.5 倍風險係數。

@@ -4,39 +4,180 @@
   "title": "kla:v2:journal:<app>（DATA_MIGRATION_SPEC §4.5）",
   "type": "object",
   "additionalProperties": false,
-  "required": ["journalVersion", "op", "phase", "startedAt", "nonce", "order", "entries", "applied"],
+  "required": [
+    "journalVersion",
+    "op",
+    "phase",
+    "startedAt",
+    "nonce",
+    "order",
+    "entries",
+    "applied"
+  ],
   "properties": {
-    "journalVersion": { "const": 1 },
-    "op": { "enum": ["migrate", "fullRestore", "merge", "reset", "correct", "rollback", "cleanupV1"] },
-    "phase": { "enum": ["applying", "committed"] },
-    "startedAt": { "type": "string", "format": "date-time" },
-    "nonce": { "type": "string", "pattern": "^[0-9a-f]{8,}$" },
+    "journalVersion": {
+      "const": 1
+    },
+    "op": {
+      "enum": [
+        "migrate",
+        "fullRestore",
+        "merge",
+        "reset",
+        "correct",
+        "rollback",
+        "cleanupV1"
+      ]
+    },
+    "phase": {
+      "enum": [
+        "applying",
+        "committed"
+      ]
+    },
+    "startedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "nonce": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{8,}$"
+    },
     "order": {
-      "type": "array", "minItems": 1, "uniqueItems": true,
-      "items": { "$ref": "#/$defs/entryKey" }
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/entryKey"
+      }
     },
     "entries": {
-      "type": "object", "minProperties": 1,
-      "propertyNames": { "$ref": "#/$defs/entryKey" },
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "$ref": "#/$defs/entryKey"
+      },
+      "properties": {
+        "kla:v2:registry": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "before",
+            "afterSha256",
+            "registryAdds"
+          ],
+          "properties": {
+            "before": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "afterSha256": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "registryAdds": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      },
       "additionalProperties": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["before", "afterSha256"],
+        "required": [
+          "before",
+          "afterSha256"
+        ],
         "properties": {
-          "before": { "type": ["string", "null"] },
-          "afterSha256": { "type": ["string", "null"], "pattern": "^[0-9a-f]{64}$" },
-          "registryAdds": { "type": "array", "items": { "type": "string" } }
+          "before": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "afterSha256": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[0-9a-f]{64}$"
+          }
         }
-      }
+      },
+      "$comment": "J-5：只有 kla:v2:registry 可以（而且必須）有 registryAdds"
     },
-    "applied": { "type": "integer", "minimum": 0 }
+    "applied": {
+      "type": "integer",
+      "minimum": 0
+    }
   },
   "$defs": {
     "entryKey": {
       "type": "string",
       "minLength": 1,
-      "not": { "pattern": "^(kla:v2:journal:|kla:v2:failure:|kla:snap:)" },
+      "not": {
+        "pattern": "^(kla:v2:journal:|kla:v2:failure:|kla:snap:)"
+      },
       "$comment": "日誌、失敗紀錄、快照永遠不得成為交易 entry（§4.5、§4.7；T-JNL-15）"
     }
-  }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "op": {
+            "enum": [
+              "reset",
+              "cleanupV1"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "entries": {
+            "additionalProperties": {
+              "properties": {
+                "afterSha256": {
+                  "const": null
+                }
+              }
+            },
+            "properties": {
+              "kla:v2:registry": false
+            }
+          }
+        }
+      },
+      "$comment": "J-6：reset、cleanupV1 只能刪除"
+    },
+    {
+      "if": {
+        "properties": {
+          "op": {
+            "const": "cleanupV1"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "entries": {
+            "propertyNames": {
+              "pattern": "^(guoyu-nanyi3|ziran-kh3|shehui-kh3):"
+            }
+          }
+        }
+      },
+      "$comment": "J-6：cleanupV1 只能刪除舊 key"
+    }
+  ],
+  "$comment": "結構檢查。跨欄位規則 J-1（order 與 entries 集合相同）、J-3（最後一個 entry 依 op）、J-4（key 屬於本 App）、J-7（applied 範圍）由執行時驗證器檢查（DATA_MIGRATION_SPEC §4.5「日誌的語意驗證」）"
 }

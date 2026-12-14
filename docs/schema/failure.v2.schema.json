@@ -4,34 +4,408 @@
   "title": "kla:v2:failure:<app>（DATA_MIGRATION_SPEC §4.7）",
   "type": "object",
   "additionalProperties": false,
-  "required": ["schemaVersion", "appId", "records"],
+  "required": [
+    "schemaVersion",
+    "appId",
+    "records"
+  ],
   "properties": {
-    "schemaVersion": { "const": 1 },
-    "appId": { "enum": ["guoyu", "ziran", "shehui"] },
+    "schemaVersion": {
+      "const": 1
+    },
+    "appId": {
+      "enum": [
+        "guoyu",
+        "ziran",
+        "shehui"
+      ]
+    },
     "records": {
       "type": "array",
       "maxItems": 20,
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["id", "op", "stage", "result", "cause", "startedAt", "detectedAt", "entryCount", "appliedCount", "failedKey", "conflicts", "confirmedAt", "build", "acknowledgedAt"],
+        "required": [
+          "id",
+          "op",
+          "stage",
+          "result",
+          "cause",
+          "startedAt",
+          "detectedAt",
+          "entryCount",
+          "appliedCount",
+          "failedKey",
+          "conflicts",
+          "confirmedAt",
+          "build",
+          "acknowledgedAt"
+        ],
         "properties": {
-          "id": { "type": "string", "pattern": "^[0-9a-f]{8,}$" },
-          "op": { "enum": ["migrate", "fullRestore", "merge", "reset", "correct", "rollback", "cleanupV1", "registryMerge"] },
-          "stage": { "enum": ["transaction", "journal", "prepare", "sharedWrite"] },
-          "result": { "enum": ["rolledBack", "rollbackFailed", "journalUnreadable", "notStarted"] },
-          "cause": { "enum": ["interrupted", "writeFailed", "verifyFailed", "quotaExceeded", "invariantFailed", "snapshotFailed"] },
-          "startedAt": { "type": ["string", "null"], "format": "date-time" },
-          "detectedAt": { "type": "string", "format": "date-time" },
-          "entryCount": { "type": "integer", "minimum": 0 },
-          "appliedCount": { "type": "integer", "minimum": 0 },
-          "failedKey": { "type": ["string", "null"], "maxLength": 200 },
-          "conflicts": { "type": "array", "uniqueItems": true, "items": { "enum": ["prefsChangedByOther", "registryChangedByOther"] } },
-          "confirmedAt": { "type": ["string", "null"], "format": "date-time" },
-          "build": { "type": "string" },
-          "acknowledgedAt": { "type": ["string", "null"], "format": "date-time" }
-        }
+          "id": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{8,}$"
+          },
+          "op": {
+            "enum": [
+              "migrate",
+              "fullRestore",
+              "merge",
+              "reset",
+              "correct",
+              "rollback",
+              "cleanupV1",
+              "registryMerge",
+              "unknown"
+            ]
+          },
+          "stage": {
+            "enum": [
+              "transaction",
+              "journal",
+              "prepare",
+              "sharedWrite"
+            ]
+          },
+          "result": {
+            "enum": [
+              "rolledBack",
+              "rollbackFailed",
+              "journalUnreadable",
+              "journalInvalid",
+              "notStarted"
+            ]
+          },
+          "cause": {
+            "enum": [
+              "interrupted",
+              "writeFailed",
+              "verifyFailed",
+              "quotaExceeded",
+              "invariantFailed",
+              "snapshotFailed"
+            ]
+          },
+          "startedAt": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "detectedAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "entryCount": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "appliedCount": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "failedKey": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 200
+          },
+          "conflicts": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "enum": [
+                "prefsChangedByOther",
+                "registryChangedByOther"
+              ]
+            }
+          },
+          "confirmedAt": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "build": {
+            "type": "string"
+          },
+          "acknowledgedAt": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "stage": {
+                  "const": "transaction"
+                }
+              },
+              "required": [
+                "stage"
+              ]
+            },
+            "then": {
+              "properties": {
+                "op": {
+                  "enum": [
+                    "migrate",
+                    "fullRestore",
+                    "merge",
+                    "reset",
+                    "correct",
+                    "rollback",
+                    "cleanupV1",
+                    "unknown"
+                  ]
+                },
+                "result": {
+                  "enum": [
+                    "rolledBack",
+                    "rollbackFailed",
+                    "journalUnreadable",
+                    "journalInvalid"
+                  ]
+                },
+                "cause": {
+                  "enum": [
+                    "interrupted",
+                    "writeFailed",
+                    "verifyFailed",
+                    "quotaExceeded"
+                  ]
+                }
+              }
+            },
+            "$comment": "transaction 的組合"
+          },
+          {
+            "if": {
+              "properties": {
+                "stage": {
+                  "const": "journal"
+                }
+              },
+              "required": [
+                "stage"
+              ]
+            },
+            "then": {
+              "properties": {
+                "op": {
+                  "enum": [
+                    "migrate",
+                    "fullRestore",
+                    "merge",
+                    "reset",
+                    "correct",
+                    "rollback",
+                    "cleanupV1"
+                  ]
+                },
+                "result": {
+                  "const": "notStarted"
+                },
+                "cause": {
+                  "enum": [
+                    "writeFailed",
+                    "quotaExceeded"
+                  ]
+                },
+                "entryCount": {
+                  "const": 0
+                },
+                "appliedCount": {
+                  "const": 0
+                },
+                "conflicts": {
+                  "maxItems": 0
+                }
+              }
+            },
+            "$comment": "寫日誌失敗：沒有資料被改動"
+          },
+          {
+            "if": {
+              "properties": {
+                "stage": {
+                  "const": "prepare"
+                }
+              },
+              "required": [
+                "stage"
+              ]
+            },
+            "then": {
+              "properties": {
+                "op": {
+                  "enum": [
+                    "migrate",
+                    "fullRestore",
+                    "merge",
+                    "reset",
+                    "correct",
+                    "rollback",
+                    "cleanupV1"
+                  ]
+                },
+                "result": {
+                  "const": "notStarted"
+                },
+                "cause": {
+                  "enum": [
+                    "snapshotFailed",
+                    "quotaExceeded",
+                    "invariantFailed"
+                  ]
+                },
+                "entryCount": {
+                  "const": 0
+                },
+                "appliedCount": {
+                  "const": 0
+                },
+                "conflicts": {
+                  "maxItems": 0
+                }
+              }
+            },
+            "$comment": "交易前準備失敗"
+          },
+          {
+            "if": {
+              "properties": {
+                "stage": {
+                  "const": "sharedWrite"
+                }
+              },
+              "required": [
+                "stage"
+              ]
+            },
+            "then": {
+              "properties": {
+                "op": {
+                  "const": "registryMerge"
+                },
+                "result": {
+                  "const": "notStarted"
+                },
+                "cause": {
+                  "enum": [
+                    "writeFailed",
+                    "verifyFailed",
+                    "quotaExceeded"
+                  ]
+                },
+                "conflicts": {
+                  "items": {
+                    "const": "registryChangedByOther"
+                  }
+                }
+              }
+            },
+            "$comment": "registry 重試失敗"
+          },
+          {
+            "if": {
+              "properties": {
+                "op": {
+                  "const": "registryMerge"
+                }
+              },
+              "required": [
+                "op"
+              ]
+            },
+            "then": {
+              "properties": {
+                "stage": {
+                  "const": "sharedWrite"
+                }
+              }
+            },
+            "$comment": "registryMerge 只能搭配 sharedWrite"
+          },
+          {
+            "if": {
+              "properties": {
+                "op": {
+                  "const": "unknown"
+                }
+              },
+              "required": [
+                "op"
+              ]
+            },
+            "then": {
+              "properties": {
+                "stage": {
+                  "const": "transaction"
+                },
+                "result": {
+                  "const": "journalUnreadable"
+                }
+              }
+            },
+            "$comment": "unknown 只用於無法解析的日誌"
+          },
+          {
+            "if": {
+              "properties": {
+                "cause": {
+                  "const": "invariantFailed"
+                }
+              },
+              "required": [
+                "cause"
+              ]
+            },
+            "then": {
+              "properties": {
+                "op": {
+                  "const": "migrate"
+                },
+                "stage": {
+                  "const": "prepare"
+                }
+              }
+            },
+            "$comment": "不變量只在移轉準備階段檢查"
+          },
+          {
+            "if": {
+              "not": {
+                "properties": {
+                  "op": {
+                    "const": "migrate"
+                  }
+                },
+                "required": [
+                  "op"
+                ]
+              }
+            },
+            "then": {
+              "properties": {
+                "confirmedAt": {
+                  "const": null
+                }
+              }
+            },
+            "$comment": "confirmedAt 只有 migrate 可以有值"
+          }
+        ]
       }
     }
-  }
+  },
+  "$comment": "欄位組合規則見 DATA_MIGRATION_SPEC §4.7。appliedCount ≤ entryCount 由執行時驗證器檢查"
 }
