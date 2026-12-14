@@ -1,0 +1,2000 @@
+{
+ "generatedFrom": "commit 9dcf568（2026-12-08 起發布中的教材）",
+ "semester": "115-1",
+ "curricula": {
+  "guoyu/ny3a-115": {
+   "subject": "guoyu",
+   "publisher": "南一",
+   "grade": 3,
+   "term": "上",
+   "schoolYear": 115,
+   "legacyAppId": "guoyu-nanyi3",
+   "legacyKidCode": "g3"
+  },
+  "guoyu/kx1a-115": {
+   "subject": "guoyu",
+   "publisher": "康軒",
+   "grade": 1,
+   "term": "上",
+   "schoolYear": 115,
+   "legacyAppId": "guoyu-nanyi3",
+   "legacyKidCode": "g1"
+  },
+  "ziran/kx3a-115": {
+   "subject": "ziran",
+   "publisher": "康軒",
+   "grade": 3,
+   "term": "上",
+   "schoolYear": 115,
+   "legacyAppId": "ziran-kh3"
+  },
+  "shehui/kx3a-115": {
+   "subject": "shehui",
+   "publisher": "康軒",
+   "grade": 3,
+   "term": "上",
+   "schoolYear": 115,
+   "legacyAppId": "shehui-kh3"
+  }
+ },
+ "guoyu": {
+  "guoyu/ny3a-115": {
+   "魔": {
+    "newId": "guoyu/ny3a-115/魔",
+    "lesson": 8,
+    "zhuyin": "ㄇㄛˊ",
+    "fingerprint": "292e6ad28986"
+   },
+   "圍": {
+    "newId": "guoyu/ny3a-115/圍",
+    "lesson": 8,
+    "zhuyin": "ㄨㄟˊ",
+    "fingerprint": "7cd7e7ffb357"
+   },
+   "巾": {
+    "newId": "guoyu/ny3a-115/巾",
+    "lesson": 8,
+    "zhuyin": "ㄐㄧㄣ",
+    "fingerprint": "6cbd9caeeab2"
+   },
+   "視": {
+    "newId": "guoyu/ny3a-115/視",
+    "lesson": 8,
+    "zhuyin": "ㄕˋ",
+    "fingerprint": "bb2c04b96594"
+   },
+   "框": {
+    "newId": "guoyu/ny3a-115/框",
+    "lesson": 8,
+    "zhuyin": "ㄎㄨㄤ",
+    "fingerprint": "29e4dbb06cd3"
+   },
+   "哦": {
+    "newId": "guoyu/ny3a-115/哦",
+    "lesson": 8,
+    "zhuyin": "ㄛˊ",
+    "fingerprint": "5b1cddc652f4"
+   },
+   "愉": {
+    "newId": "guoyu/ny3a-115/愉",
+    "lesson": 8,
+    "zhuyin": "ㄩˊ",
+    "fingerprint": "5fe2500d6854"
+   },
+   "桶": {
+    "newId": "guoyu/ny3a-115/桶",
+    "lesson": 8,
+    "zhuyin": "ㄊㄨㄥˇ",
+    "fingerprint": "98f9222dafb2"
+   },
+   "刀": {
+    "newId": "guoyu/ny3a-115/刀",
+    "lesson": 8,
+    "zhuyin": "ㄉㄠ",
+    "fingerprint": "3d0f6d9549b3"
+   },
+   "密": {
+    "newId": "guoyu/ny3a-115/密",
+    "lesson": 8,
+    "zhuyin": "ㄇㄧˋ",
+    "fingerprint": "d4941fe62e15"
+   },
+   "曾": {
+    "newId": "guoyu/ny3a-115/曾",
+    "lesson": 8,
+    "zhuyin": "ㄘㄥˊ",
+    "fingerprint": "a97e2f6789e4"
+   },
+   "機": {
+    "newId": "guoyu/ny3a-115/機",
+    "lesson": 8,
+    "zhuyin": "ㄐㄧ",
+    "fingerprint": "b9d0ee23d11b"
+   },
+   "鏡": {
+    "newId": "guoyu/ny3a-115/鏡",
+    "lesson": 8,
+    "zhuyin": "ㄐㄧㄥˋ",
+    "fingerprint": "5b897ae1e566"
+   },
+   "齊": {
+    "newId": "guoyu/ny3a-115/齊",
+    "lesson": 8,
+    "zhuyin": "ㄑㄧˊ",
+    "fingerprint": "d654aa574373"
+   },
+   "醫": {
+    "newId": "guoyu/ny3a-115/醫",
+    "lesson": 9,
+    "zhuyin": "ㄧ",
+    "fingerprint": "4e6c9e089a7d"
+   },
+   "穿": {
+    "newId": "guoyu/ny3a-115/穿",
+    "lesson": 9,
+    "zhuyin": "ㄔㄨㄢ",
+    "fingerprint": "cce19c6cab7a"
+   },
+   "袍": {
+    "newId": "guoyu/ny3a-115/袍",
+    "lesson": 9,
+    "zhuyin": "ㄆㄠˊ",
+    "fingerprint": "70a3c3c607d2"
+   },
+   "戴": {
+    "newId": "guoyu/ny3a-115/戴",
+    "lesson": 9,
+    "zhuyin": "ㄉㄞˋ",
+    "fingerprint": "ead3efa802fb"
+   },
+   "筒": {
+    "newId": "guoyu/ny3a-115/筒",
+    "lesson": 9,
+    "zhuyin": "ㄊㄨㄥˇ",
+    "fingerprint": "0b5abdc07806"
+   },
+   "啄": {
+    "newId": "guoyu/ny3a-115/啄",
+    "lesson": 9,
+    "zhuyin": "ㄓㄨㄛˊ",
+    "fingerprint": "cbaf7d551863"
+   },
+   "備": {
+    "newId": "guoyu/ny3a-115/備",
+    "lesson": 9,
+    "zhuyin": "ㄅㄟˋ",
+    "fingerprint": "644f955fa0aa"
+   },
+   "幹": {
+    "newId": "guoyu/ny3a-115/幹",
+    "lesson": 9,
+    "zhuyin": "ㄍㄢˋ",
+    "fingerprint": "0ac14dc62566"
+   },
+   "敲": {
+    "newId": "guoyu/ny3a-115/敲",
+    "lesson": 9,
+    "zhuyin": "ㄑㄧㄠ",
+    "fingerprint": "08b10ff3eb45"
+   },
+   "毒": {
+    "newId": "guoyu/ny3a-115/毒",
+    "lesson": 9,
+    "zhuyin": "ㄉㄨˊ",
+    "fingerprint": "35f546330a60"
+   },
+   "體": {
+    "newId": "guoyu/ny3a-115/體",
+    "lesson": 9,
+    "zhuyin": "ㄊㄧˇ",
+    "fingerprint": "9ecfac4749fb"
+   },
+   "淘": {
+    "newId": "guoyu/ny3a-115/淘",
+    "lesson": 9,
+    "zhuyin": "ㄊㄠˊ",
+    "fingerprint": "ec7aa30d1c2c"
+   },
+   "蘋": {
+    "newId": "guoyu/ny3a-115/蘋",
+    "lesson": 9,
+    "zhuyin": "ㄆㄧㄥˊ",
+    "fingerprint": "c59836ea7845"
+   },
+   "般": {
+    "newId": "guoyu/ny3a-115/般",
+    "lesson": 9,
+    "zhuyin": "ㄅㄢ",
+    "fingerprint": "e176e9bd2592"
+   },
+   "藥": {
+    "newId": "guoyu/ny3a-115/藥",
+    "lesson": 9,
+    "zhuyin": "ㄧㄠˋ",
+    "fingerprint": "6c61746e94a2"
+   },
+   "極": {
+    "newId": "guoyu/ny3a-115/極",
+    "lesson": 10,
+    "zhuyin": "ㄐㄧˊ",
+    "fingerprint": "e383db1c2afd"
+   },
+   "熊": {
+    "newId": "guoyu/ny3a-115/熊",
+    "lesson": 10,
+    "zhuyin": "ㄒㄩㄥˊ",
+    "fingerprint": "097c35d028c2"
+   },
+   "雪": {
+    "newId": "guoyu/ny3a-115/雪",
+    "lesson": 10,
+    "zhuyin": "ㄒㄩㄝˇ",
+    "fingerprint": "551630a388fe"
+   },
+   "腦": {
+    "newId": "guoyu/ny3a-115/腦",
+    "lesson": 10,
+    "zhuyin": "ㄋㄠˇ",
+    "fingerprint": "8afb317590ea"
+   },
+   "實": {
+    "newId": "guoyu/ny3a-115/實",
+    "lesson": 10,
+    "zhuyin": "ㄕˊ",
+    "fingerprint": "4bb64251c864"
+   },
+   "根": {
+    "newId": "guoyu/ny3a-115/根",
+    "lesson": 10,
+    "zhuyin": "ㄍㄣ",
+    "fingerprint": "a91120552f47"
+   },
+   "反": {
+    "newId": "guoyu/ny3a-115/反",
+    "lesson": 10,
+    "zhuyin": "ㄈㄢˇ",
+    "fingerprint": "75cd017a21c7"
+   },
+   "射": {
+    "newId": "guoyu/ny3a-115/射",
+    "lesson": 10,
+    "zhuyin": "ㄕㄜˋ",
+    "fingerprint": "7996daa20948"
+   },
+   "膚": {
+    "newId": "guoyu/ny3a-115/膚",
+    "lesson": 10,
+    "zhuyin": "ㄈㄨ",
+    "fingerprint": "5b55c42f9891"
+   },
+   "豬": {
+    "newId": "guoyu/ny3a-115/豬",
+    "lesson": 10,
+    "zhuyin": "ㄓㄨ",
+    "fingerprint": "b2f2ce52d0ad"
+   },
+   "呆": {
+    "newId": "guoyu/ny3a-115/呆",
+    "lesson": 10,
+    "zhuyin": "ㄉㄞ",
+    "fingerprint": "7b6d799c35a6"
+   },
+   "印": {
+    "newId": "guoyu/ny3a-115/印",
+    "lesson": 10,
+    "zhuyin": "ㄧㄣˋ",
+    "fingerprint": "895188711cb5"
+   },
+   "象": {
+    "newId": "guoyu/ny3a-115/象",
+    "lesson": 10,
+    "zhuyin": "ㄒㄧㄤˋ",
+    "fingerprint": "8d774c9f8a28"
+   },
+   "憶": {
+    "newId": "guoyu/ny3a-115/憶",
+    "lesson": 10,
+    "zhuyin": "ㄧˋ",
+    "fingerprint": "fdc1d2a39e06"
+   },
+   "滾": {
+    "newId": "guoyu/ny3a-115/滾",
+    "lesson": 10,
+    "zhuyin": "ㄍㄨㄣˇ",
+    "fingerprint": "57daf2acb043"
+   },
+   "額": {
+    "newId": "guoyu/ny3a-115/額",
+    "lesson": 11,
+    "zhuyin": "ㄜˊ",
+    "fingerprint": "a29e614fd8ac"
+   },
+   "虎": {
+    "newId": "guoyu/ny3a-115/虎",
+    "lesson": 11,
+    "zhuyin": "ㄏㄨˇ",
+    "fingerprint": "bc38eab2ee30"
+   },
+   "貓": {
+    "newId": "guoyu/ny3a-115/貓",
+    "lesson": 11,
+    "zhuyin": "ㄇㄠ",
+    "fingerprint": "9b153e8880d6"
+   },
+   "臺": {
+    "newId": "guoyu/ny3a-115/臺",
+    "lesson": 11,
+    "zhuyin": "ㄊㄞˊ",
+    "fingerprint": "0a5ea9bf4757"
+   },
+   "灣": {
+    "newId": "guoyu/ny3a-115/灣",
+    "lesson": 11,
+    "zhuyin": "ㄨㄢ",
+    "fingerprint": "e624bf06d9f5"
+   },
+   "獨": {
+    "newId": "guoyu/ny3a-115/獨",
+    "lesson": 11,
+    "zhuyin": "ㄉㄨˊ",
+    "fingerprint": "945b76cec92d"
+   },
+   "萬": {
+    "newId": "guoyu/ny3a-115/萬",
+    "lesson": 11,
+    "zhuyin": "ㄨㄢˋ",
+    "fingerprint": "521688ae8b6b"
+   },
+   "祖": {
+    "newId": "guoyu/ny3a-115/祖",
+    "lesson": 11,
+    "zhuyin": "ㄗㄨˇ",
+    "fingerprint": "b2cce496ceb4"
+   },
+   "蛙": {
+    "newId": "guoyu/ny3a-115/蛙",
+    "lesson": 11,
+    "zhuyin": "ㄨㄚ",
+    "fingerprint": "7584f8242769"
+   },
+   "捉": {
+    "newId": "guoyu/ny3a-115/捉",
+    "lesson": 11,
+    "zhuyin": "ㄓㄨㄛ",
+    "fingerprint": "c17de2598559"
+   },
+   "類": {
+    "newId": "guoyu/ny3a-115/類",
+    "lesson": 11,
+    "zhuyin": "ㄌㄟˋ",
+    "fingerprint": "0d6100b84357"
+   },
+   "占": {
+    "newId": "guoyu/ny3a-115/占",
+    "lesson": 11,
+    "zhuyin": "ㄓㄢˋ",
+    "fingerprint": "f2a417eeaa15"
+   },
+   "雞": {
+    "newId": "guoyu/ny3a-115/雞",
+    "lesson": 11,
+    "zhuyin": "ㄐㄧ",
+    "fingerprint": "c73d1b1a80fb"
+   },
+   "肉": {
+    "newId": "guoyu/ny3a-115/肉",
+    "lesson": 11,
+    "zhuyin": "ㄖㄡˋ",
+    "fingerprint": "576d28ce3f97"
+   },
+   "威": {
+    "newId": "guoyu/ny3a-115/威",
+    "lesson": 11,
+    "zhuyin": "ㄨㄟ",
+    "fingerprint": "a839ab1dc431"
+   },
+   "昆": {
+    "newId": "guoyu/ny3a-115/昆",
+    "lesson": 12,
+    "zhuyin": "ㄎㄨㄣ",
+    "fingerprint": "cc511b627c25"
+   },
+   "攻": {
+    "newId": "guoyu/ny3a-115/攻",
+    "lesson": 12,
+    "zhuyin": "ㄍㄨㄥ",
+    "fingerprint": "f40d5903426e"
+   },
+   "擊": {
+    "newId": "guoyu/ny3a-115/擊",
+    "lesson": 12,
+    "zhuyin": "ㄐㄧ",
+    "fingerprint": "4e4e5c7f8d9a"
+   },
+   "演": {
+    "newId": "guoyu/ny3a-115/演",
+    "lesson": 12,
+    "zhuyin": "ㄧㄢˇ",
+    "fingerprint": "76227b1991f4"
+   },
+   "保": {
+    "newId": "guoyu/ny3a-115/保",
+    "lesson": 12,
+    "zhuyin": "ㄅㄠˇ",
+    "fingerprint": "72e3fb7605db"
+   },
+   "命": {
+    "newId": "guoyu/ny3a-115/命",
+    "lesson": 12,
+    "zhuyin": "ㄇㄧㄥˋ",
+    "fingerprint": "604708df2d1c"
+   },
+   "翅": {
+    "newId": "guoyu/ny3a-115/翅",
+    "lesson": 12,
+    "zhuyin": "ㄔˋ",
+    "fingerprint": "7d6b0f5eb51b"
+   },
+   "敵": {
+    "newId": "guoyu/ny3a-115/敵",
+    "lesson": 12,
+    "zhuyin": "ㄉㄧˊ",
+    "fingerprint": "667abf887060"
+   },
+   "周": {
+    "newId": "guoyu/ny3a-115/周",
+    "lesson": 12,
+    "zhuyin": "ㄓㄡ",
+    "fingerprint": "09f2b1106bc4"
+   },
+   "竹": {
+    "newId": "guoyu/ny3a-115/竹",
+    "lesson": 12,
+    "zhuyin": "ㄓㄨˊ",
+    "fingerprint": "ea93322e68ff"
+   },
+   "節": {
+    "newId": "guoyu/ny3a-115/節",
+    "lesson": 12,
+    "zhuyin": "ㄐㄧㄝˊ",
+    "fingerprint": "a0a1f5ebfcda"
+   },
+   "逼": {
+    "newId": "guoyu/ny3a-115/逼",
+    "lesson": 12,
+    "zhuyin": "ㄅㄧ",
+    "fingerprint": "d29f43a9bcd9"
+   },
+   "技": {
+    "newId": "guoyu/ny3a-115/技",
+    "lesson": 12,
+    "zhuyin": "ㄐㄧˋ",
+    "fingerprint": "7c86adff3f66"
+   },
+   "退": {
+    "newId": "guoyu/ny3a-115/退",
+    "lesson": 12,
+    "zhuyin": "ㄊㄨㄟˋ",
+    "fingerprint": "7bbd8fc885d5"
+   },
+   "屁": {
+    "newId": "guoyu/ny3a-115/屁",
+    "lesson": 12,
+    "zhuyin": "ㄆㄧˋ",
+    "fingerprint": "c166e91ab8c2"
+   }
+  },
+  "guoyu/kx1a-115": {
+   "這": {
+    "newId": "guoyu/kx1a-115/這",
+    "lesson": 2,
+    "zhuyin": "ㄓㄜˋ",
+    "fingerprint": "9400a3064a01"
+   },
+   "是": {
+    "newId": "guoyu/kx1a-115/是",
+    "lesson": 2,
+    "zhuyin": "ㄕˋ",
+    "fingerprint": "c83fb5eaf436"
+   },
+   "誰": {
+    "newId": "guoyu/kx1a-115/誰",
+    "lesson": 2,
+    "zhuyin": "ㄕㄟˊ",
+    "fingerprint": "ca4315d5b37b"
+   },
+   "的": {
+    "newId": "guoyu/kx1a-115/的",
+    "lesson": 2,
+    "zhuyin": "˙ㄉㄜ",
+    "fingerprint": "d7ec4c5ae298"
+   },
+   "我": {
+    "newId": "guoyu/kx1a-115/我",
+    "lesson": 2,
+    "zhuyin": "ㄨㄛˇ",
+    "fingerprint": "821340ce7aa1"
+   },
+   "分": {
+    "newId": "guoyu/kx1a-115/分",
+    "lesson": 2,
+    "zhuyin": "ㄈㄣ",
+    "fingerprint": "0fb03e1cdc42"
+   },
+   "好": {
+    "newId": "guoyu/kx1a-115/好",
+    "lesson": 2,
+    "zhuyin": "ㄏㄠˇ",
+    "fingerprint": "464779b2af49"
+   },
+   "了": {
+    "newId": "guoyu/kx1a-115/了",
+    "lesson": 2,
+    "zhuyin": "˙ㄌㄜ",
+    "fingerprint": "1c2a9e658f86"
+   },
+   "啊": {
+    "newId": "guoyu/kx1a-115/啊",
+    "lesson": 2,
+    "zhuyin": "˙ㄚ",
+    "fingerprint": "c452c7cceb7e"
+   },
+   "多": {
+    "newId": "guoyu/kx1a-115/多",
+    "lesson": 2,
+    "zhuyin": "ㄉㄨㄛ",
+    "fingerprint": "f08e0de9feb6"
+   },
+   "個": {
+    "newId": "guoyu/kx1a-115/個",
+    "lesson": 2,
+    "zhuyin": "ㄍㄜˋ",
+    "fingerprint": "33c696aaf711"
+   },
+   "秋": {
+    "newId": "guoyu/kx1a-115/秋",
+    "lesson": 3,
+    "zhuyin": "ㄑㄧㄡ",
+    "fingerprint": "900e04934414"
+   },
+   "千": {
+    "newId": "guoyu/kx1a-115/千",
+    "lesson": 3,
+    "zhuyin": "ㄑㄧㄢ",
+    "fingerprint": "7c098a70e838"
+   },
+   "和": {
+    "newId": "guoyu/kx1a-115/和",
+    "lesson": 3,
+    "zhuyin": "ㄏㄜˊ",
+    "fingerprint": "704c4bb834e2"
+   },
+   "玩": {
+    "newId": "guoyu/kx1a-115/玩",
+    "lesson": 3,
+    "zhuyin": "ㄨㄢˊ",
+    "fingerprint": "60f4c9770f3d"
+   },
+   "陪": {
+    "newId": "guoyu/kx1a-115/陪",
+    "lesson": 3,
+    "zhuyin": "ㄆㄟˊ",
+    "fingerprint": "abdd566db795"
+   },
+   "高": {
+    "newId": "guoyu/kx1a-115/高",
+    "lesson": 3,
+    "zhuyin": "ㄍㄠ",
+    "fingerprint": "baaf95b888a2"
+   },
+   "山": {
+    "newId": "guoyu/kx1a-115/山",
+    "lesson": 3,
+    "zhuyin": "ㄕㄢ",
+    "fingerprint": "fe88140dc815"
+   },
+   "到": {
+    "newId": "guoyu/kx1a-115/到",
+    "lesson": 3,
+    "zhuyin": "ㄉㄠˋ",
+    "fingerprint": "d2903f7afd93"
+   },
+   "大": {
+    "newId": "guoyu/kx1a-115/大",
+    "lesson": 3,
+    "zhuyin": "ㄉㄚˋ",
+    "fingerprint": "3112a9648978"
+   },
+   "海": {
+    "newId": "guoyu/kx1a-115/海",
+    "lesson": 3,
+    "zhuyin": "ㄏㄞˇ",
+    "fingerprint": "232256e5d432"
+   },
+   "朋": {
+    "newId": "guoyu/kx1a-115/朋",
+    "lesson": 3,
+    "zhuyin": "ㄆㄥˊ",
+    "fingerprint": "7d3b8c4e9269"
+   },
+   "友": {
+    "newId": "guoyu/kx1a-115/友",
+    "lesson": 3,
+    "zhuyin": "ㄧㄡˇ",
+    "fingerprint": "2b47ff44b3bc"
+   },
+   "們": {
+    "newId": "guoyu/kx1a-115/們",
+    "lesson": 3,
+    "zhuyin": "˙ㄇㄣ",
+    "fingerprint": "c6b60fa5f460"
+   },
+   "起": {
+    "newId": "guoyu/kx1a-115/起",
+    "lesson": 3,
+    "zhuyin": "ㄑㄧˇ",
+    "fingerprint": "e1d61266fcca"
+   },
+   "子": {
+    "newId": "guoyu/kx1a-115/子",
+    "lesson": 4,
+    "zhuyin": "ㄗˇ",
+    "fingerprint": "49a7c35217a5"
+   },
+   "小": {
+    "newId": "guoyu/kx1a-115/小",
+    "lesson": 4,
+    "zhuyin": "ㄒㄧㄠˇ",
+    "fingerprint": "6138212f8141"
+   },
+   "課": {
+    "newId": "guoyu/kx1a-115/課",
+    "lesson": 4,
+    "zhuyin": "ㄎㄜˋ",
+    "fingerprint": "0ba1144acd57"
+   },
+   "兩": {
+    "newId": "guoyu/kx1a-115/兩",
+    "lesson": 4,
+    "zhuyin": "ㄌㄧㄤˇ",
+    "fingerprint": "53f71d91deb8"
+   },
+   "人": {
+    "newId": "guoyu/kx1a-115/人",
+    "lesson": 4,
+    "zhuyin": "ㄖㄣˊ",
+    "fingerprint": "a92f0c1f4273"
+   },
+   "拉": {
+    "newId": "guoyu/kx1a-115/拉",
+    "lesson": 4,
+    "zhuyin": "ㄌㄚ",
+    "fingerprint": "0c49629c24f1"
+   },
+   "看": {
+    "newId": "guoyu/kx1a-115/看",
+    "lesson": 4,
+    "zhuyin": "ㄎㄢˋ",
+    "fingerprint": "f5c00a027de7"
+   },
+   "找": {
+    "newId": "guoyu/kx1a-115/找",
+    "lesson": 4,
+    "zhuyin": "ㄓㄠˇ",
+    "fingerprint": "6059b6221a6e"
+   },
+   "隻": {
+    "newId": "guoyu/kx1a-115/隻",
+    "lesson": 4,
+    "zhuyin": "ㄓ",
+    "fingerprint": "6a59f116bc34"
+   },
+   "青": {
+    "newId": "guoyu/kx1a-115/青",
+    "lesson": 4,
+    "zhuyin": "ㄑㄧㄥ",
+    "fingerprint": "a6f0841d5ccb"
+   },
+   "蛙": {
+    "newId": "guoyu/kx1a-115/蛙",
+    "lesson": 4,
+    "zhuyin": "ㄨㄚ",
+    "fingerprint": "7584f8242769"
+   },
+   "開": {
+    "newId": "guoyu/kx1a-115/開",
+    "lesson": 4,
+    "zhuyin": "ㄎㄞ",
+    "fingerprint": "dcfc690c9b22"
+   },
+   "心": {
+    "newId": "guoyu/kx1a-115/心",
+    "lesson": 4,
+    "zhuyin": "ㄒㄧㄣ",
+    "fingerprint": "9ee16ccbef20"
+   }
+  }
+ },
+ "ziran": {
+  "c1-0": {
+   "newId": "ziran/kx3a-115/u1/c01",
+   "q": "生物和非生物怎麼分？",
+   "fingerprint": "c559b02883d1"
+  },
+  "c1-1": {
+   "newId": "ziran/kx3a-115/u1/c02",
+   "q": "植物和動物有什麼不一樣？",
+   "fingerprint": "c27c5e357a62"
+  },
+  "c1-2": {
+   "newId": "ziran/kx3a-115/u1/c03",
+   "q": "大部分植物的身體可以分成哪幾個部位？",
+   "fingerprint": "b78465195fd7"
+  },
+  "c1-3": {
+   "newId": "ziran/kx3a-115/u1/c04",
+   "q": "觀察葉子時，可以比較哪些特徵？",
+   "fingerprint": "83de55ff4877"
+  },
+  "c1-4": {
+   "newId": "ziran/kx3a-115/u1/c05",
+   "q": "什麼是「葉序」？",
+   "fingerprint": "180c984ba806"
+  },
+  "c1-5": {
+   "newId": "ziran/kx3a-115/u1/c06",
+   "q": "葉子為什麼要交錯著長？",
+   "fingerprint": "ce67fde73c4d"
+  },
+  "c1-6": {
+   "newId": "ziran/kx3a-115/u1/c07",
+   "q": "莖對植物有什麼幫助？",
+   "fingerprint": "db0694567cce"
+  },
+  "c1-7": {
+   "newId": "ziran/kx3a-115/u1/c08",
+   "q": "木本莖有什麼特色？",
+   "fingerprint": "c912e71ed619"
+  },
+  "c1-8": {
+   "newId": "ziran/kx3a-115/u1/c09",
+   "q": "草本莖有什麼特色？",
+   "fingerprint": "1ff5b134fb42"
+  },
+  "c1-9": {
+   "newId": "ziran/kx3a-115/u1/c10",
+   "q": "藤本莖有什麼特色？",
+   "fingerprint": "18519e21952a"
+  },
+  "c1-10": {
+   "newId": "ziran/kx3a-115/u1/c11",
+   "q": "根對植物有什麼幫助？",
+   "fingerprint": "14b5cce8fb8a"
+  },
+  "c1-11": {
+   "newId": "ziran/kx3a-115/u1/c12",
+   "q": "軸根長什麼樣子？",
+   "fingerprint": "098fc80f6116"
+  },
+  "c1-12": {
+   "newId": "ziran/kx3a-115/u1/c13",
+   "q": "鬚根長什麼樣子？",
+   "fingerprint": "d8b200fbb582"
+  },
+  "c1-13": {
+   "newId": "ziran/kx3a-115/u1/c14",
+   "q": "怎麼證明植物的根會吸水？",
+   "fingerprint": "d0e3c5d0fb6d"
+  },
+  "c1-14": {
+   "newId": "ziran/kx3a-115/u1/c15",
+   "q": "花的基本構造有哪些？",
+   "fingerprint": "794d23192632"
+  },
+  "c1-15": {
+   "newId": "ziran/kx3a-115/u1/c16",
+   "q": "花為什麼常常顏色鮮豔、有花蜜或香味？",
+   "fingerprint": "e12d8b1e93a6"
+  },
+  "c1-16": {
+   "newId": "ziran/kx3a-115/u1/c17",
+   "q": "果實和種子有什麼關係？",
+   "fingerprint": "90cd9ddb20d8"
+  },
+  "c1-17": {
+   "newId": "ziran/kx3a-115/u1/c18",
+   "q": "果實有什麼功用？",
+   "fingerprint": "45d5ff2afd92"
+  },
+  "c1-18": {
+   "newId": "ziran/kx3a-115/u1/c19",
+   "q": "植物和我們的生活有什麼關係？",
+   "fingerprint": "8c3ffe719dd7"
+  },
+  "m1-0": {
+   "newId": "ziran/kx3a-115/u1/m01",
+   "q": "標示 1 號 的部位是什麼？",
+   "pic": "plant:1",
+   "answer": "花",
+   "fingerprint": "dcbb10314059"
+  },
+  "m1-1": {
+   "newId": "ziran/kx3a-115/u1/m02",
+   "q": "標示 2 號 的部位是什麼？",
+   "pic": "plant:2",
+   "answer": "葉",
+   "fingerprint": "e9e246b61474"
+  },
+  "m1-2": {
+   "newId": "ziran/kx3a-115/u1/m03",
+   "q": "標示 3 號 的部位是什麼？",
+   "pic": "plant:3",
+   "answer": "莖",
+   "fingerprint": "f2172b7c7260"
+  },
+  "m1-3": {
+   "newId": "ziran/kx3a-115/u1/m04",
+   "q": "標示 4 號 的部位是什麼？",
+   "pic": "plant:4",
+   "answer": "根",
+   "fingerprint": "640145891a25"
+  },
+  "m1-4": {
+   "newId": "ziran/kx3a-115/u1/m05",
+   "q": "標示 5 號 的部位是什麼？",
+   "pic": "plant:5",
+   "answer": "果實",
+   "fingerprint": "743e54c4952d"
+  },
+  "m1-5": {
+   "newId": "ziran/kx3a-115/u1/m06",
+   "q": "標示 6 號（果實裡面）是什麼？",
+   "pic": "plant:6",
+   "answer": "種子",
+   "fingerprint": "fb531fe690f3"
+  },
+  "m1-6": {
+   "newId": "ziran/kx3a-115/u1/m07",
+   "q": "標示 1 號 的花的構造是什麼？",
+   "pic": "flower:1",
+   "answer": "花瓣",
+   "fingerprint": "dbdc8f7d4984"
+  },
+  "m1-7": {
+   "newId": "ziran/kx3a-115/u1/m08",
+   "q": "標示 2 號 的花的構造是什麼？",
+   "pic": "flower:2",
+   "answer": "花萼",
+   "fingerprint": "92b78ceb6c8c"
+  },
+  "m1-8": {
+   "newId": "ziran/kx3a-115/u1/m09",
+   "q": "標示 3 號 的花的構造是什麼？",
+   "pic": "flower:3",
+   "answer": "雄蕊",
+   "fingerprint": "9308fe7a076a"
+  },
+  "m1-9": {
+   "newId": "ziran/kx3a-115/u1/m10",
+   "q": "標示 4 號（正中間）的花的構造是什麼？",
+   "pic": "flower:4",
+   "answer": "雌蕊",
+   "fingerprint": "98f071883d39"
+  },
+  "m1-10": {
+   "newId": "ziran/kx3a-115/u1/m11",
+   "q": "這株植物的葉序是哪一種？",
+   "pic": "leaf:opp",
+   "answer": "對生",
+   "fingerprint": "2d9bc7dd4f26"
+  },
+  "m1-11": {
+   "newId": "ziran/kx3a-115/u1/m12",
+   "q": "這株植物的葉序是哪一種？",
+   "pic": "leaf:alt",
+   "answer": "互生",
+   "fingerprint": "cca55d10e29b"
+  },
+  "m1-12": {
+   "newId": "ziran/kx3a-115/u1/m13",
+   "q": "這株植物的葉序是哪一種？",
+   "pic": "leaf:whorl",
+   "answer": "輪生",
+   "fingerprint": "c1b2166e3e03"
+  },
+  "m1-13": {
+   "newId": "ziran/kx3a-115/u1/m14",
+   "q": "這是哪一種根？",
+   "pic": "root:tap",
+   "answer": "軸根",
+   "fingerprint": "53deb2f61bf7"
+  },
+  "m1-14": {
+   "newId": "ziran/kx3a-115/u1/m15",
+   "q": "這是哪一種根？",
+   "pic": "root:fib",
+   "answer": "鬚根",
+   "fingerprint": "c7d8dfa3967a"
+  },
+  "m1-15": {
+   "newId": "ziran/kx3a-115/u1/m16",
+   "q": "這是哪一種莖？",
+   "pic": "stem:wood",
+   "answer": "木本莖",
+   "fingerprint": "d519ea150c07"
+  },
+  "m1-16": {
+   "newId": "ziran/kx3a-115/u1/m17",
+   "q": "這是哪一種莖？",
+   "pic": "stem:herb",
+   "answer": "草本莖",
+   "fingerprint": "d690218f854b"
+  },
+  "m1-17": {
+   "newId": "ziran/kx3a-115/u1/m18",
+   "q": "這是哪一種莖？",
+   "pic": "stem:vine",
+   "answer": "藤本莖",
+   "fingerprint": "f41623c56537"
+  },
+  "m1-18": {
+   "newId": "ziran/kx3a-115/u1/m19",
+   "q": "蔥的根屬於哪一種？",
+   "pic": "emo:🧅|蔥",
+   "answer": "鬚根",
+   "fingerprint": "5d12fa5581d3"
+  },
+  "m1-19": {
+   "newId": "ziran/kx3a-115/u1/m20",
+   "q": "小白菜的根屬於哪一種？",
+   "pic": "emo:🥬|小白菜",
+   "answer": "軸根",
+   "fingerprint": "eb72767fd8ae"
+  },
+  "c2-0": {
+   "newId": "ziran/kx3a-115/u2/c01",
+   "q": "物體受到力的作用，可能會有哪些改變？",
+   "fingerprint": "11d0c790b167"
+  },
+  "c2-1": {
+   "newId": "ziran/kx3a-115/u2/c02",
+   "q": "物體受力變形後，都能恢復原狀嗎？",
+   "fingerprint": "43fcf0cb52c6"
+  },
+  "c2-2": {
+   "newId": "ziran/kx3a-115/u2/c03",
+   "q": "力有哪三個要素？",
+   "fingerprint": "8d0229c6b4fd"
+  },
+  "c2-3": {
+   "newId": "ziran/kx3a-115/u2/c04",
+   "q": "怎麼用符號表示力？",
+   "fingerprint": "08938751bf93"
+  },
+  "c2-4": {
+   "newId": "ziran/kx3a-115/u2/c05",
+   "q": "磁鐵可以吸住哪些物品？",
+   "fingerprint": "f57c534f59a6"
+  },
+  "c2-5": {
+   "newId": "ziran/kx3a-115/u2/c06",
+   "q": "磁鐵哪裡的磁力最強？",
+   "fingerprint": "854a84bc323b"
+  },
+  "c2-6": {
+   "newId": "ziran/kx3a-115/u2/c07",
+   "q": "怎麼比較磁力的強弱？",
+   "fingerprint": "df3d59ae5e4d"
+  },
+  "c2-7": {
+   "newId": "ziran/kx3a-115/u2/c08",
+   "q": "磁鐵的兩個磁極叫什麼？",
+   "fingerprint": "7453f9c8c56c"
+  },
+  "c2-8": {
+   "newId": "ziran/kx3a-115/u2/c09",
+   "q": "兩個磁鐵互相靠近會怎樣？",
+   "fingerprint": "782f3abc50da"
+  },
+  "c2-9": {
+   "newId": "ziran/kx3a-115/u2/c10",
+   "q": "生活中哪裡用到磁鐵？",
+   "fingerprint": "7c664138f4b1"
+  },
+  "c2-10": {
+   "newId": "ziran/kx3a-115/u2/c11",
+   "q": "生活中哪裡用到彈力？",
+   "fingerprint": "751ff30a5d85"
+  },
+  "c2-11": {
+   "newId": "ziran/kx3a-115/u2/c12",
+   "q": "生活中哪裡用到風力？",
+   "fingerprint": "66ba2526cbc3"
+  },
+  "c2-12": {
+   "newId": "ziran/kx3a-115/u2/c13",
+   "q": "什麼是浮力？",
+   "fingerprint": "671eaa9096ce"
+  },
+  "c2-13": {
+   "newId": "ziran/kx3a-115/u2/c14",
+   "q": "怎樣讓會沉的膠泥浮起來？",
+   "fingerprint": "6ab6282c2a67"
+  },
+  "c2-14": {
+   "newId": "ziran/kx3a-115/u2/c15",
+   "q": "水除了浮力，還能做什麼？",
+   "fingerprint": "5bea4b73bc5f"
+  },
+  "m2-0": {
+   "newId": "ziran/kx3a-115/u2/m01",
+   "q": "兩個磁鐵這樣靠近，會怎樣？",
+   "pic": "magnet:attract",
+   "answer": "互相吸引",
+   "fingerprint": "8f391d54b407"
+  },
+  "m2-1": {
+   "newId": "ziran/kx3a-115/u2/m02",
+   "q": "兩個磁鐵這樣靠近，會怎樣？",
+   "pic": "magnet:repelN",
+   "answer": "互相推開",
+   "fingerprint": "6b7b15f805f7"
+  },
+  "m2-2": {
+   "newId": "ziran/kx3a-115/u2/m03",
+   "q": "兩個磁鐵這樣靠近，會怎樣？",
+   "pic": "magnet:repelS",
+   "answer": "互相推開",
+   "fingerprint": "0aa89246d962"
+  },
+  "m2-3": {
+   "newId": "ziran/kx3a-115/u2/m04",
+   "q": "磁鐵標示 1 號 和 2 號 的兩端，叫做什麼？",
+   "pic": "bar:ends",
+   "answer": "磁極",
+   "fingerprint": "171d36c0d81e"
+  },
+  "m2-4": {
+   "newId": "ziran/kx3a-115/u2/m05",
+   "q": "磁鐵的哪個位置磁力最弱？",
+   "pic": "bar:mid",
+   "answer": "中間",
+   "fingerprint": "8701e02adddb"
+  },
+  "m2-5": {
+   "newId": "ziran/kx3a-115/u2/m06",
+   "q": "箭頭標示 1 號 的起點，代表力的什麼？",
+   "pic": "arrow:tail",
+   "answer": "作用點",
+   "fingerprint": "e48e866ab6df"
+  },
+  "m2-6": {
+   "newId": "ziran/kx3a-115/u2/m07",
+   "q": "箭頭標示 2 號 指的方向，代表力的什麼？",
+   "pic": "arrow:head",
+   "answer": "方向",
+   "fingerprint": "49ef5116cc11"
+  },
+  "m2-7": {
+   "newId": "ziran/kx3a-115/u2/m08",
+   "q": "哪一個箭頭代表的力比較大？",
+   "pic": "arrow:two",
+   "answer": "上面比較長的",
+   "fingerprint": "ac3b7dad111d"
+  },
+  "m2-8": {
+   "newId": "ziran/kx3a-115/u2/m09",
+   "q": "讓風箏飛上天的是什麼力？",
+   "pic": "emo:🪁|風箏",
+   "answer": "風力",
+   "fingerprint": "54b2ed2aa13a"
+  },
+  "m2-9": {
+   "newId": "ziran/kx3a-115/u2/m10",
+   "q": "原子筆裡的彈簧讓筆心伸縮，用到什麼力？",
+   "pic": "spring",
+   "answer": "彈力",
+   "fingerprint": "af8ff0f25c8e"
+  },
+  "m2-10": {
+   "newId": "ziran/kx3a-115/u2/m11",
+   "q": "游泳圈讓人浮在水上，用到什麼力？",
+   "pic": "emo:🛟|游泳圈",
+   "answer": "浮力",
+   "fingerprint": "e89784d887a9"
+  },
+  "m2-11": {
+   "newId": "ziran/kx3a-115/u2/m12",
+   "q": "門擋吸住門板，用到什麼力？",
+   "pic": "emo:🧲|磁鐵",
+   "answer": "磁力",
+   "fingerprint": "c34732fbc09f"
+  },
+  "m2-12": {
+   "newId": "ziran/kx3a-115/u2/m13",
+   "q": "水流讓水車轉動，說明水可以怎樣？",
+   "pic": "wheel",
+   "answer": "傳送動力",
+   "fingerprint": "bef17cf594c3"
+  },
+  "m2-13": {
+   "newId": "ziran/kx3a-115/u2/m14",
+   "q": "會沉的膠泥捏成哪種形狀比較容易浮起來？",
+   "pic": "clay",
+   "answer": "碗或小船的形狀",
+   "fingerprint": "f02164e7fb78"
+  },
+  "m2-14": {
+   "newId": "ziran/kx3a-115/u2/m15",
+   "q": "磁鐵吸得住鐵釘嗎？",
+   "pic": "emo:🔩|鐵釘",
+   "answer": "吸得住",
+   "fingerprint": "9b852419efb2"
+  },
+  "m2-15": {
+   "newId": "ziran/kx3a-115/u2/m16",
+   "q": "磁鐵吸得住木頭嗎？",
+   "pic": "emo:🪵|木頭",
+   "answer": "吸不住",
+   "fingerprint": "837ce7c686b9"
+  },
+  "c3-0": {
+   "newId": "ziran/kx3a-115/u3/c01",
+   "q": "空氣看得到、摸得到嗎？",
+   "fingerprint": "f10dd3bb4f2a"
+  },
+  "c3-1": {
+   "newId": "ziran/kx3a-115/u3/c02",
+   "q": "怎麼知道塑膠袋裡裝了空氣？",
+   "fingerprint": "49b3f8255f4a"
+  },
+  "c3-2": {
+   "newId": "ziran/kx3a-115/u3/c03",
+   "q": "海綿、粉筆放進水裡會冒泡，代表什麼？",
+   "fingerprint": "ab6e32f733bd"
+  },
+  "c3-3": {
+   "newId": "ziran/kx3a-115/u3/c04",
+   "q": "杯底塞紙團、倒扣壓進水裡，紙團為什麼不會溼？",
+   "fingerprint": "df77876519aa"
+  },
+  "c3-4": {
+   "newId": "ziran/kx3a-115/u3/c05",
+   "q": "空氣有固定的形狀嗎？",
+   "fingerprint": "dd8d0c3f53b4"
+  },
+  "c3-5": {
+   "newId": "ziran/kx3a-115/u3/c06",
+   "q": "哪些物品利用了空氣占有空間的特性？",
+   "fingerprint": "a1db1d13133d"
+  },
+  "c3-6": {
+   "newId": "ziran/kx3a-115/u3/c07",
+   "q": "風是怎麼形成的？",
+   "fingerprint": "1b6a2387c5d0"
+  },
+  "c3-7": {
+   "newId": "ziran/kx3a-115/u3/c08",
+   "q": "怎麼看出風的大小？",
+   "fingerprint": "10219afb4384"
+  },
+  "c3-8": {
+   "newId": "ziran/kx3a-115/u3/c09",
+   "q": "空氣可以被壓縮嗎？",
+   "fingerprint": "b79a67b2b1b6"
+  },
+  "c3-9": {
+   "newId": "ziran/kx3a-115/u3/c10",
+   "q": "空氣槍玩具為什麼能把胡蘿蔔片射出去？",
+   "fingerprint": "c7dc7548d3b2"
+  },
+  "c3-10": {
+   "newId": "ziran/kx3a-115/u3/c11",
+   "q": "空氣在生活中有哪些用途？",
+   "fingerprint": "c33cd2a60941"
+  },
+  "c3-11": {
+   "newId": "ziran/kx3a-115/u3/c12",
+   "q": "空氣被汙染會有什麼影響？",
+   "fingerprint": "ac73932f0dd6"
+  },
+  "c3-12": {
+   "newId": "ziran/kx3a-115/u3/c13",
+   "q": "怎麼減少空氣汙染？",
+   "fingerprint": "2ffefa358947"
+  },
+  "c3-13": {
+   "newId": "ziran/kx3a-115/u3/c14",
+   "q": "空氣品質指標是什麼？",
+   "fingerprint": "c2f606bb2ba2"
+  },
+  "m3-0": {
+   "newId": "ziran/kx3a-115/u3/m01",
+   "q": "這說明空氣有什麼特性？",
+   "pic": "emo:🎈|氣球捏成不同形狀",
+   "answer": "沒有固定形狀",
+   "fingerprint": "85574cf1c543"
+  },
+  "m3-1": {
+   "newId": "ziran/kx3a-115/u3/m02",
+   "q": "堵住注射筒口還能把活塞壓下去，說明空氣有什麼特性？",
+   "pic": "syringe",
+   "answer": "可以被壓縮",
+   "fingerprint": "581fca951a61"
+  },
+  "m3-2": {
+   "newId": "ziran/kx3a-115/u3/m03",
+   "q": "杯子倒扣壓進水裡，杯底紙團沒有溼，說明空氣有什麼特性？",
+   "pic": "cup",
+   "answer": "占有空間",
+   "fingerprint": "2942e2b324d3"
+  },
+  "m3-3": {
+   "newId": "ziran/kx3a-115/u3/m04",
+   "q": "風車被吹得轉動，說明空氣有什麼特性？",
+   "pic": "emo:🌬️|吹動風車",
+   "answer": "流動形成風",
+   "fingerprint": "76d33e4436f6"
+  },
+  "m3-4": {
+   "newId": "ziran/kx3a-115/u3/m05",
+   "q": "游泳圈充氣後變得鼓鼓的，是利用空氣的什麼特性？",
+   "pic": "emo:🛟|游泳圈充氣",
+   "answer": "占有空間",
+   "fingerprint": "ef7d49a4dd29"
+  },
+  "m3-5": {
+   "newId": "ziran/kx3a-115/u3/m06",
+   "q": "把塑膠袋放進水裡擠壓會冒泡泡，表示袋子裡有什麼？",
+   "pic": "emo:🫧|水裡冒泡泡",
+   "answer": "空氣",
+   "fingerprint": "1d6eaa154999"
+  },
+  "m3-6": {
+   "newId": "ziran/kx3a-115/u3/m07",
+   "q": "這個行為對空氣品質有什麼影響？",
+   "pic": "emo:🚌|搭公車",
+   "answer": "可以減少汙染",
+   "fingerprint": "536a3f14763f"
+  },
+  "m3-7": {
+   "newId": "ziran/kx3a-115/u3/m08",
+   "q": "這個行為對空氣品質有什麼影響？",
+   "pic": "emo:🚲|騎腳踏車",
+   "answer": "可以減少汙染",
+   "fingerprint": "29a0c2a70538"
+  },
+  "m3-8": {
+   "newId": "ziran/kx3a-115/u3/m09",
+   "q": "這個行為對空氣品質有什麼影響？",
+   "pic": "emo:🌳|多種樹",
+   "answer": "可以減少汙染",
+   "fingerprint": "01dcc18e68af"
+  },
+  "m3-9": {
+   "newId": "ziran/kx3a-115/u3/m10",
+   "q": "這個情形對空氣品質有什麼影響？",
+   "pic": "emo:🏭|工廠排黑煙",
+   "answer": "會造成汙染",
+   "fingerprint": "9166ade12fb9"
+  },
+  "m3-10": {
+   "newId": "ziran/kx3a-115/u3/m11",
+   "q": "這個行為對空氣品質有什麼影響？",
+   "pic": "emo:🔥|露天燒垃圾",
+   "answer": "會造成汙染",
+   "fingerprint": "fe3cd799a2db"
+  },
+  "m3-11": {
+   "newId": "ziran/kx3a-115/u3/m12",
+   "q": "這種發電方式對空氣品質有什麼影響？",
+   "pic": "emo:☀️|太陽能發電",
+   "answer": "可以減少汙染",
+   "fingerprint": "7cb5f1f06f3e"
+  },
+  "c4-0": {
+   "newId": "ziran/kx3a-115/u4/c01",
+   "q": "怎麼用感官觀察調味品和粉末？",
+   "fingerprint": "538b7546d468"
+  },
+  "c4-1": {
+   "newId": "ziran/kx3a-115/u4/c02",
+   "q": "什麼是「溶解」？",
+   "fingerprint": "006f7741bf1f"
+  },
+  "c4-2": {
+   "newId": "ziran/kx3a-115/u4/c03",
+   "q": "砂糖溶解在水裡就消失了嗎？",
+   "fingerprint": "563e27580e6d"
+  },
+  "c4-3": {
+   "newId": "ziran/kx3a-115/u4/c04",
+   "q": "哪些材料可以完全溶解在水中？",
+   "fingerprint": "7e38241b1a9f"
+  },
+  "c4-4": {
+   "newId": "ziran/kx3a-115/u4/c05",
+   "q": "食鹽和沙子混在一起，怎麼分開？",
+   "fingerprint": "0f538bf9855a"
+  },
+  "c4-5": {
+   "newId": "ziran/kx3a-115/u4/c06",
+   "q": "食鹽可以無限的溶解在水裡嗎？",
+   "fingerprint": "6983c12943ea"
+  },
+  "c4-6": {
+   "newId": "ziran/kx3a-115/u4/c07",
+   "q": "水溫會影響食鹽溶解的量嗎？",
+   "fingerprint": "0c4382c78bfe"
+  },
+  "c4-7": {
+   "newId": "ziran/kx3a-115/u4/c08",
+   "q": "攪拌越久，可以溶解越多食鹽嗎？",
+   "fingerprint": "d0a558c85059"
+  },
+  "c4-8": {
+   "newId": "ziran/kx3a-115/u4/c09",
+   "q": "水溶液可以分成哪三種？",
+   "fingerprint": "17a0f78fac11"
+  },
+  "c4-9": {
+   "newId": "ziran/kx3a-115/u4/c10",
+   "q": "可以用嘴巴嘗來判斷酸鹼嗎？",
+   "fingerprint": "aab37cd14990"
+  },
+  "c4-10": {
+   "newId": "ziran/kx3a-115/u4/c11",
+   "q": "紫色高麗菜汁怎麼做？",
+   "fingerprint": "700aa5d2e83c"
+  },
+  "c4-11": {
+   "newId": "ziran/kx3a-115/u4/c12",
+   "q": "紫色高麗菜汁可以用來做什麼？",
+   "fingerprint": "a5dd42f1542b"
+  },
+  "c4-12": {
+   "newId": "ziran/kx3a-115/u4/c13",
+   "q": "生活中有哪些應用溶解的例子？",
+   "fingerprint": "dd8b080cdbec"
+  },
+  "c4-13": {
+   "newId": "ziran/kx3a-115/u4/c14",
+   "q": "氣泡水是怎麼來的？",
+   "fingerprint": "36ec2b5e2e1e"
+  },
+  "m4-0": {
+   "newId": "ziran/kx3a-115/u4/m01",
+   "q": "砂糖加進水裡攪拌後會怎樣？",
+   "pic": "cupSol:clear|砂糖",
+   "answer": "完全溶解",
+   "fingerprint": "4312b2f5e845"
+  },
+  "m4-1": {
+   "newId": "ziran/kx3a-115/u4/m02",
+   "q": "食鹽加進水裡攪拌後會怎樣？",
+   "pic": "cupSol:clear|食鹽",
+   "answer": "完全溶解",
+   "fingerprint": "77f8aca3ee7f"
+  },
+  "m4-2": {
+   "newId": "ziran/kx3a-115/u4/m03",
+   "q": "黑胡椒粒加進水裡攪拌後，杯底還有顆粒，代表什麼？",
+   "pic": "cupSol:sed|黑胡椒粒",
+   "answer": "不能完全溶解",
+   "fingerprint": "8ddf4ae0f6d8"
+  },
+  "m4-3": {
+   "newId": "ziran/kx3a-115/u4/m04",
+   "q": "小蘇打粉加進水裡攪拌後會怎樣？",
+   "pic": "cupSol:clear|小蘇打粉",
+   "answer": "完全溶解",
+   "fingerprint": "df0adcfbab65"
+  },
+  "m4-4": {
+   "newId": "ziran/kx3a-115/u4/m05",
+   "q": "加入一樣多的食鹽，哪一杯溶解的量比較多？",
+   "pic": "twoCups",
+   "answer": "熱水那一杯",
+   "fingerprint": "df33aea0800e"
+  },
+  "m4-5": {
+   "newId": "ziran/kx3a-115/u4/m06",
+   "q": "醋屬於哪一種水溶液？",
+   "pic": "cabbage:acid|醋",
+   "answer": "酸性",
+   "fingerprint": "b9037906dff9"
+  },
+  "m4-6": {
+   "newId": "ziran/kx3a-115/u4/m07",
+   "q": "檸檬酸水屬於哪一種水溶液？",
+   "pic": "cabbage:acid|檸檬酸水",
+   "answer": "酸性",
+   "fingerprint": "f36969f2b670"
+  },
+  "m4-7": {
+   "newId": "ziran/kx3a-115/u4/m08",
+   "q": "小蘇打水屬於哪一種水溶液？",
+   "pic": "cabbage:base|小蘇打水",
+   "answer": "鹼性",
+   "fingerprint": "de2102f18ce4"
+  },
+  "m4-8": {
+   "newId": "ziran/kx3a-115/u4/m09",
+   "q": "滴入紫色高麗菜汁還是紫色，食鹽水屬於哪一種？",
+   "pic": "cabbage:neutral|食鹽水",
+   "answer": "中性",
+   "fingerprint": "9b37a854b29a"
+  },
+  "m4-9": {
+   "newId": "ziran/kx3a-115/u4/m10",
+   "q": "滴入紫色高麗菜汁還是紫色，砂糖水屬於哪一種？",
+   "pic": "cabbage:neutral|砂糖水",
+   "answer": "中性",
+   "fingerprint": "ad2b894f1df2"
+  },
+  "m4-10": {
+   "newId": "ziran/kx3a-115/u4/m11",
+   "q": "食鹽和沙子混在一起，加水攪拌後要用什麼方法把沙子分出來？",
+   "pic": "filter",
+   "answer": "過濾",
+   "fingerprint": "88b703e865e2"
+  },
+  "m4-11": {
+   "newId": "ziran/kx3a-115/u4/m12",
+   "q": "實驗時，哪一種觀察方法不可以用？",
+   "pic": "emo:👃|用鼻子聞",
+   "answer": "用嘴巴嘗",
+   "fingerprint": "98d67fc77091"
+  }
+ },
+ "shehui": {
+  "c1-0": {
+   "newId": "shehui/kx3a-115/u1/c01",
+   "q": "每個家庭的成員都一樣嗎？",
+   "fingerprint": "9aa5305bd12d"
+  },
+  "c1-1": {
+   "newId": "shehui/kx3a-115/u1/c02",
+   "q": "家庭的成員會改變嗎？",
+   "fingerprint": "210c090ceb39"
+  },
+  "c1-2": {
+   "newId": "shehui/kx3a-115/u1/c03",
+   "q": "怎麼知道自己名字的由來？",
+   "fingerprint": "c258decb9947"
+  },
+  "c1-3": {
+   "newId": "shehui/kx3a-115/u1/c04",
+   "q": "對同學的名字或綽號，要注意什麼？",
+   "fingerprint": "67b14fb68923"
+  },
+  "c1-4": {
+   "newId": "shehui/kx3a-115/u1/c05",
+   "q": "家庭怎麼照顧我們？",
+   "fingerprint": "8dcd6057d6f9"
+  },
+  "c1-5": {
+   "newId": "shehui/kx3a-115/u1/c06",
+   "q": "家庭怎麼保護我們？",
+   "fingerprint": "d659c692ec10"
+  },
+  "c1-6": {
+   "newId": "shehui/kx3a-115/u1/c07",
+   "q": "家庭會教我們什麼？",
+   "fingerprint": "477450df6cc6"
+  },
+  "c1-7": {
+   "newId": "shehui/kx3a-115/u1/c08",
+   "q": "為什麼要分擔家務？",
+   "fingerprint": "336fa917a907"
+  },
+  "c1-8": {
+   "newId": "shehui/kx3a-115/u1/c09",
+   "q": "家庭的收入從哪裡來？",
+   "fingerprint": "8b6276fdaf25"
+  },
+  "c1-9": {
+   "newId": "shehui/kx3a-115/u1/c10",
+   "q": "什麼是「消費」？",
+   "fingerprint": "f925695d03d0"
+  },
+  "c1-10": {
+   "newId": "shehui/kx3a-115/u1/c11",
+   "q": "儲蓄有什麼好處？",
+   "fingerprint": "7a51cb2d62e4"
+  },
+  "c1-11": {
+   "newId": "shehui/kx3a-115/u1/c12",
+   "q": "買東西之前要先想什麼？",
+   "fingerprint": "378da2a8d10f"
+  },
+  "c1-12": {
+   "newId": "shehui/kx3a-115/u1/c13",
+   "q": "爸爸的爸爸、媽媽要怎麼稱呼？",
+   "fingerprint": "1a82b5bdac3f"
+  },
+  "c1-13": {
+   "newId": "shehui/kx3a-115/u1/c14",
+   "q": "媽媽的爸爸、媽媽要怎麼稱呼？",
+   "fingerprint": "a8269f5cf5d6"
+  },
+  "c1-14": {
+   "newId": "shehui/kx3a-115/u1/c15",
+   "q": "爸爸的哥哥、弟弟、姊妹要怎麼稱呼？",
+   "fingerprint": "49aae2d621e5"
+  },
+  "c1-15": {
+   "newId": "shehui/kx3a-115/u1/c16",
+   "q": "媽媽的兄弟、姊妹要怎麼稱呼？",
+   "fingerprint": "0b5394619358"
+  },
+  "c1-16": {
+   "newId": "shehui/kx3a-115/u1/c17",
+   "q": "不同族群對親人的稱呼一樣嗎？",
+   "fingerprint": "fe64ae128481"
+  },
+  "c1-17": {
+   "newId": "shehui/kx3a-115/u1/c18",
+   "q": "怎麼和親人保持好感情？",
+   "fingerprint": "e592f62035b0"
+  },
+  "c1-18": {
+   "newId": "shehui/kx3a-115/u1/c19",
+   "q": "怎麼做才算孝順？",
+   "fingerprint": "a55eb440ad0e"
+  },
+  "c1-19": {
+   "newId": "shehui/kx3a-115/u1/c20",
+   "q": "和家人想法不一樣時，怎麼辦？",
+   "fingerprint": "a232e7e2c9df"
+  },
+  "m1-0": {
+   "newId": "shehui/kx3a-115/u1/m01",
+   "q": "爸爸的哥哥，要怎麼稱呼？",
+   "pic": "kin:伯伯",
+   "answer": "伯伯",
+   "fingerprint": "30746d64247b"
+  },
+  "m1-1": {
+   "newId": "shehui/kx3a-115/u1/m02",
+   "q": "爸爸的弟弟，要怎麼稱呼？",
+   "pic": "kin:叔叔",
+   "answer": "叔叔",
+   "fingerprint": "095862ad6a3c"
+  },
+  "m1-2": {
+   "newId": "shehui/kx3a-115/u1/m03",
+   "q": "爸爸的姊妹，要怎麼稱呼？",
+   "pic": "kin:姑姑",
+   "answer": "姑姑",
+   "fingerprint": "e94c6688678a"
+  },
+  "m1-3": {
+   "newId": "shehui/kx3a-115/u1/m04",
+   "q": "媽媽的兄弟，要怎麼稱呼？",
+   "pic": "kin:舅舅",
+   "answer": "舅舅",
+   "fingerprint": "44c65eaf1fca"
+  },
+  "m1-4": {
+   "newId": "shehui/kx3a-115/u1/m05",
+   "q": "媽媽的姊妹，要怎麼稱呼？",
+   "pic": "kin:阿姨",
+   "answer": "阿姨",
+   "fingerprint": "dddc6b6a2ddb"
+  },
+  "m1-5": {
+   "newId": "shehui/kx3a-115/u1/m06",
+   "q": "爸爸的爸爸，要怎麼稱呼？",
+   "pic": "kin:爺爺",
+   "answer": "爺爺",
+   "fingerprint": "8a8d83c2a02e"
+  },
+  "m1-6": {
+   "newId": "shehui/kx3a-115/u1/m07",
+   "q": "媽媽的媽媽，要怎麼稱呼？",
+   "pic": "kin:外婆",
+   "answer": "外婆",
+   "fingerprint": "364e54ad4876"
+  },
+  "m1-7": {
+   "newId": "shehui/kx3a-115/u1/m08",
+   "q": "這是在做什麼？",
+   "pic": "emo:🐷|把零用錢存進撲滿",
+   "answer": "儲蓄",
+   "fingerprint": "5081dcfb55bc"
+  },
+  "m1-8": {
+   "newId": "shehui/kx3a-115/u1/m09",
+   "q": "這是在做什麼？",
+   "pic": "emo:🛒|到超市買東西",
+   "answer": "消費",
+   "fingerprint": "708dee56838e"
+  },
+  "m1-9": {
+   "newId": "shehui/kx3a-115/u1/m10",
+   "q": "這是家庭的什麼？",
+   "pic": "emo:💼|爸媽工作領薪水",
+   "answer": "收入",
+   "fingerprint": "2400c26d9617"
+  },
+  "m1-10": {
+   "newId": "shehui/kx3a-115/u1/m11",
+   "q": "這是家庭的哪一種功能？",
+   "pic": "emo:🍲|家人煮飯給我吃",
+   "answer": "照顧",
+   "fingerprint": "36f72e39b8f3"
+  },
+  "m1-11": {
+   "newId": "shehui/kx3a-115/u1/m12",
+   "q": "這是家庭的哪一種功能？",
+   "pic": "emo:🚸|過馬路時家人牽著我",
+   "answer": "保護",
+   "fingerprint": "a53a6a9d9b68"
+  },
+  "m1-12": {
+   "newId": "shehui/kx3a-115/u1/m13",
+   "q": "這是家庭的哪一種功能？",
+   "pic": "emo:📖|家人教我說話要有禮貌",
+   "answer": "教育",
+   "fingerprint": "f05edc372469"
+  },
+  "m1-13": {
+   "newId": "shehui/kx3a-115/u1/m14",
+   "q": "這樣做是在做什麼？",
+   "pic": "emo:🧹|幫忙掃地、洗碗",
+   "answer": "分擔家務",
+   "fingerprint": "47c63b9da9c1"
+  },
+  "c2-0": {
+   "newId": "shehui/kx3a-115/u2/c01",
+   "q": "三年級和低年級的學習有什麼不同？",
+   "fingerprint": "ad741df40c1f"
+  },
+  "c2-1": {
+   "newId": "shehui/kx3a-115/u2/c02",
+   "q": "遇到學習困難怎麼辦？",
+   "fingerprint": "f49bb8d5364d"
+  },
+  "c2-2": {
+   "newId": "shehui/kx3a-115/u2/c03",
+   "q": "放學後和假日要怎麼安排時間？",
+   "fingerprint": "16a11e3353b4"
+  },
+  "c2-3": {
+   "newId": "shehui/kx3a-115/u2/c04",
+   "q": "什麼是「學習權」？",
+   "fingerprint": "9f6903a1361a"
+  },
+  "c2-4": {
+   "newId": "shehui/kx3a-115/u2/c05",
+   "q": "怎樣算是為自己的學習負責？",
+   "fingerprint": "319693e7cd5b"
+  },
+  "c2-5": {
+   "newId": "shehui/kx3a-115/u2/c06",
+   "q": "學校會舉辦哪些活動？",
+   "fingerprint": "98c925201740"
+  },
+  "c2-6": {
+   "newId": "shehui/kx3a-115/u2/c07",
+   "q": "參加社團有什麼好處？",
+   "fingerprint": "98b4ea7d27cd"
+  },
+  "c2-7": {
+   "newId": "shehui/kx3a-115/u2/c08",
+   "q": "戶外教育（校外教學）能學到什麼？",
+   "fingerprint": "6c9e0d3062aa"
+  },
+  "c2-8": {
+   "newId": "shehui/kx3a-115/u2/c09",
+   "q": "大隊接力怎麼才能跑出好成績？",
+   "fingerprint": "1627a0df0717"
+  },
+  "c2-9": {
+   "newId": "shehui/kx3a-115/u2/c10",
+   "q": "有想學的東西時，可以怎麼做？",
+   "fingerprint": "ed5129e7bd74"
+  },
+  "m2-0": {
+   "newId": "shehui/kx3a-115/u2/m01",
+   "q": "這樣做對同學的學習權有什麼影響？",
+   "pic": "emo:🤫|上課安靜、專心聽講",
+   "answer": "尊重別人的學習權",
+   "fingerprint": "821c8ac6c944"
+  },
+  "m2-1": {
+   "newId": "shehui/kx3a-115/u2/m02",
+   "q": "這樣做對同學的學習權有什麼影響？",
+   "pic": "emo:📢|上課時大聲聊天",
+   "answer": "妨礙別人學習",
+   "fingerprint": "14df52037ea8"
+  },
+  "m2-2": {
+   "newId": "shehui/kx3a-115/u2/m03",
+   "q": "參加社團有什麼好處？",
+   "pic": "emo:🎻|參加社團",
+   "answer": "培養興趣、認識朋友",
+   "fingerprint": "a8034df0b199"
+  },
+  "m2-3": {
+   "newId": "shehui/kx3a-115/u2/m04",
+   "q": "校外教學的意義是什麼？",
+   "pic": "emo:🚌|校外教學",
+   "answer": "走出教室學習",
+   "fingerprint": "97f290ea2895"
+  },
+  "m2-4": {
+   "newId": "shehui/kx3a-115/u2/m05",
+   "q": "大隊接力最需要什麼？",
+   "pic": "emo:🏃|大隊接力",
+   "answer": "分工合作",
+   "fingerprint": "82bb858a7e3c"
+  },
+  "m2-5": {
+   "newId": "shehui/kx3a-115/u2/m06",
+   "q": "放假時比較好的做法是什麼？",
+   "pic": "emo:🗓️|放暑假了",
+   "answer": "做好時間規劃",
+   "fingerprint": "c12bda2908df"
+  },
+  "m2-6": {
+   "newId": "shehui/kx3a-115/u2/m07",
+   "q": "怎樣算是為自己的學習負責？",
+   "pic": "emo:🎒|上學前",
+   "answer": "自己整理好書包",
+   "fingerprint": "d1aa23da5a25"
+  },
+  "c3-0": {
+   "newId": "shehui/kx3a-115/u3/c01",
+   "q": "班上每個人都一樣嗎？",
+   "fingerprint": "5780956f31ad"
+  },
+  "c3-1": {
+   "newId": "shehui/kx3a-115/u3/c02",
+   "q": "和來自不同文化的同學相處，要注意什麼？",
+   "fingerprint": "71c79b1478cd"
+  },
+  "c3-2": {
+   "newId": "shehui/kx3a-115/u3/c03",
+   "q": "什麼是「六何法」？",
+   "fingerprint": "0a4a7762abe2"
+  },
+  "c3-3": {
+   "newId": "shehui/kx3a-115/u3/c04",
+   "q": "同學吵架時怎麼辦？",
+   "fingerprint": "065064ff685e"
+  },
+  "c3-4": {
+   "newId": "shehui/kx3a-115/u3/c05",
+   "q": "被同學欺負或強迫做不想做的事？",
+   "fingerprint": "28456f3e47b9"
+  },
+  "c3-5": {
+   "newId": "shehui/kx3a-115/u3/c06",
+   "q": "什麼是班級自治？",
+   "fingerprint": "991fd0eaf132"
+  },
+  "c3-6": {
+   "newId": "shehui/kx3a-115/u3/c07",
+   "q": "班會可以討論哪些事？",
+   "fingerprint": "28271e136478"
+  },
+  "c3-7": {
+   "newId": "shehui/kx3a-115/u3/c08",
+   "q": "班級幹部怎麼產生？",
+   "fingerprint": "7051f32763e7"
+  },
+  "c3-8": {
+   "newId": "shehui/kx3a-115/u3/c09",
+   "q": "當了班級幹部要做什麼？",
+   "fingerprint": "b959e98fb630"
+  },
+  "c3-9": {
+   "newId": "shehui/kx3a-115/u3/c10",
+   "q": "班級公約是怎麼訂出來的？",
+   "fingerprint": "2e89a8cd3124"
+  },
+  "c3-10": {
+   "newId": "shehui/kx3a-115/u3/c11",
+   "q": "為什麼需要班級公約？",
+   "fingerprint": "b6c3c22a79ea"
+  },
+  "c3-11": {
+   "newId": "shehui/kx3a-115/u3/c12",
+   "q": "開班會時，發言要注意什麼？",
+   "fingerprint": "e2edc2276efb"
+  },
+  "m3-0": {
+   "newId": "shehui/kx3a-115/u3/m01",
+   "q": "應該怎麼做？",
+   "pic": "emo:🙋|開會時想發言",
+   "answer": "先舉手，經主席同意",
+   "fingerprint": "a08725833a5c"
+  },
+  "m3-1": {
+   "newId": "shehui/kx3a-115/u3/m02",
+   "q": "通常怎麼選出來？",
+   "pic": "emo:🗳️|選班級幹部",
+   "answer": "提名後投票",
+   "fingerprint": "2cf01e100cb4"
+  },
+  "m3-2": {
+   "newId": "shehui/kx3a-115/u3/m03",
+   "q": "班級公約怎麼產生？",
+   "pic": "emo:📜|班級公約",
+   "answer": "全班討論、表決",
+   "fingerprint": "7b66c7029081"
+  },
+  "m3-3": {
+   "newId": "shehui/kx3a-115/u3/m04",
+   "q": "比較好的做法是什麼？",
+   "pic": "emo:😠|同學吵架了",
+   "answer": "冷靜溝通，需要時請老師幫忙",
+   "fingerprint": "4cf616bf6c0e"
+  },
+  "m3-4": {
+   "newId": "shehui/kx3a-115/u3/m05",
+   "q": "應該怎麼做？",
+   "pic": "emo:🙅|被同學強迫做不想做的事",
+   "answer": "拒絕並告訴大人",
+   "fingerprint": "9616e557b336"
+  },
+  "m3-5": {
+   "newId": "shehui/kx3a-115/u3/m06",
+   "q": "「何時」是在問什麼？",
+   "pic": "emo:❓|六何法",
+   "answer": "事情發生的時間",
+   "fingerprint": "e868cc7483ec"
+  },
+  "m3-6": {
+   "newId": "shehui/kx3a-115/u3/m07",
+   "q": "「何地」是在問什麼？",
+   "pic": "emo:❓|六何法",
+   "answer": "事情發生的地點",
+   "fingerprint": "52ebd7a3a6da"
+  },
+  "m3-7": {
+   "newId": "shehui/kx3a-115/u3/m08",
+   "q": "要怎麼相處？",
+   "pic": "emo:🌏|同學來自不同國家",
+   "answer": "尊重彼此的文化",
+   "fingerprint": "a428347b12f6"
+  },
+  "c4-0": {
+   "newId": "shehui/kx3a-115/u4/c01",
+   "q": "為什麼要分工合作？",
+   "fingerprint": "e5450079ce8d"
+  },
+  "c4-1": {
+   "newId": "shehui/kx3a-115/u4/c02",
+   "q": "什麼是公平競爭？",
+   "fingerprint": "3f6dd990500c"
+  },
+  "c4-2": {
+   "newId": "shehui/kx3a-115/u4/c03",
+   "q": "競爭有什麼好處？",
+   "fingerprint": "7c4c0c26802c"
+  },
+  "c4-3": {
+   "newId": "shehui/kx3a-115/u4/c04",
+   "q": "比賽輸了怎麼辦？",
+   "fingerprint": "8f6281f6a75a"
+  },
+  "c4-4": {
+   "newId": "shehui/kx3a-115/u4/c05",
+   "q": "工作會分男生做的、女生做的嗎？",
+   "fingerprint": "d1d7287cb849"
+  },
+  "c4-5": {
+   "newId": "shehui/kx3a-115/u4/c06",
+   "q": "什麼是隱私權？",
+   "fingerprint": "de8c75d33ce3"
+  },
+  "c4-6": {
+   "newId": "shehui/kx3a-115/u4/c07",
+   "q": "什麼是身體自主權？",
+   "fingerprint": "b217d10395d6"
+  },
+  "c4-7": {
+   "newId": "shehui/kx3a-115/u4/c08",
+   "q": "有人碰你、讓你不舒服時怎麼辦？",
+   "fingerprint": "171f59f7c5c5"
+  },
+  "c4-8": {
+   "newId": "shehui/kx3a-115/u4/c09",
+   "q": "學校裡有哪些人為我們服務？",
+   "fingerprint": "8bceea69614e"
+  },
+  "c4-9": {
+   "newId": "shehui/kx3a-115/u4/c10",
+   "q": "怎麼感謝為我們服務的人？",
+   "fingerprint": "a10ae613994b"
+  },
+  "c4-10": {
+   "newId": "shehui/kx3a-115/u4/c11",
+   "q": "為什麼要有校規？",
+   "fingerprint": "74c4bc3ca1e2"
+  },
+  "c4-11": {
+   "newId": "shehui/kx3a-115/u4/c12",
+   "q": "使用學校的公共設施要注意什麼？",
+   "fingerprint": "df7956abcc44"
+  },
+  "c4-12": {
+   "newId": "shehui/kx3a-115/u4/c13",
+   "q": "「讓班級更美好」的探究步驟是什麼？",
+   "fingerprint": "95e1ffc7ee16"
+  },
+  "m4-0": {
+   "newId": "shehui/kx3a-115/u4/m01",
+   "q": "這是怎樣的競爭？",
+   "pic": "emo:🏃|賽跑時偷跑",
+   "answer": "不公平的競爭",
+   "fingerprint": "ecc47d5433ac"
+  },
+  "m4-1": {
+   "newId": "shehui/kx3a-115/u4/m02",
+   "q": "這表現了什麼態度？",
+   "pic": "emo:👏|輸了比賽，還為對手鼓掌",
+   "answer": "勝不驕、敗不餒",
+   "fingerprint": "feb2a8a3d638"
+  },
+  "m4-2": {
+   "newId": "shehui/kx3a-115/u4/m03",
+   "q": "女生可以當消防員嗎？",
+   "pic": "emo:🧑‍🚒|女生想當消防員",
+   "answer": "可以",
+   "fingerprint": "ef7d86a7032a"
+  },
+  "m4-3": {
+   "newId": "shehui/kx3a-115/u4/m04",
+   "q": "男生可以當廚師嗎？",
+   "pic": "emo:🧑‍🍳|男生想當廚師",
+   "answer": "可以",
+   "fingerprint": "65479c44b7e4"
+  },
+  "m4-4": {
+   "newId": "shehui/kx3a-115/u4/m05",
+   "q": "這樣做對嗎？",
+   "pic": "emo:📔|偷看同學的日記",
+   "answer": "不對，侵犯隱私",
+   "fingerprint": "0c0b180a6957"
+  },
+  "m4-5": {
+   "newId": "shehui/kx3a-115/u4/m06",
+   "q": "應該怎麼做？",
+   "pic": "emo:✋|有人碰你，讓你不舒服",
+   "answer": "說「不要」並告訴信任的大人",
+   "fingerprint": "99168880b9f9"
+  },
+  "m4-6": {
+   "newId": "shehui/kx3a-115/u4/m07",
+   "q": "要到哪裡處理傷口？",
+   "pic": "emo:🩹|在學校受傷了",
+   "answer": "健康中心",
+   "fingerprint": "39f1094cf301"
+  },
+  "m4-7": {
+   "newId": "shehui/kx3a-115/u4/m08",
+   "q": "要到哪裡借？",
+   "pic": "emo:📚|想借故事書",
+   "answer": "圖書館",
+   "fingerprint": "95e8ae30b273"
+  },
+  "m4-8": {
+   "newId": "shehui/kx3a-115/u4/m09",
+   "q": "這是哪一位為我們服務的人？",
+   "pic": "emo:🏫|守在校門口，注意進出安全",
+   "answer": "警衛",
+   "fingerprint": "b24ab34173f2"
+  },
+  "m4-9": {
+   "newId": "shehui/kx3a-115/u4/m10",
+   "q": "這是在做什麼？",
+   "pic": "emo:🧹|打掃時大家分區負責",
+   "answer": "分工合作",
+   "fingerprint": "3c79df583c31"
+  }
+ }
+}
