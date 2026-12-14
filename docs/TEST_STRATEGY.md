@@ -1,7 +1,7 @@
 # 測試策略（Phase 2）
 
-版本：草案 2（第二輪審查修訂）　日期：2026-12-14
-依據：commit `9dcf568` 的程式碼、[INDEPENDENT_REVIEW.md](INDEPENDENT_REVIEW.md)、[DATA_MIGRATION_SPEC.md](DATA_MIGRATION_SPEC.md)（草案 2）
+版本：草案 3（第二輪審查補充修訂）　日期：2026-12-15
+依據：commit `9dcf568` 的程式碼、[INDEPENDENT_REVIEW.md](INDEPENDENT_REVIEW.md)、[DATA_MIGRATION_SPEC.md](DATA_MIGRATION_SPEC.md)（草案 3）
 狀態：**設計文件，尚未實作。**
 
 ## 0. 結論
@@ -55,10 +55,17 @@
 ```json
 { "_meta": { "source": "generated-from-9dcf568", "createdAt": "2026-12-20T19:00:00+08:00", "description": "typical" },
   "keys": { "ziran-kh3:115-1:g3": "{\"stars\":3}", "kz:theme": "dark" },
-  "decisions": { "ziran-kh3:115-1:g1": "confirmed", "ziran-kh3:115-1:g3": "confirmed" } }
+  "decisions": {
+    "enrollmentConfirmed": { "115-1": true },
+    "assign": { "ziran-kh3:115-1:g1": "kid_p857a5", "ziran-kh3:115-1:g3": "kid_c9ucty" }
+  } }
 ```
 
-`decisions` 是測試用的「家長確認結果」，由測試替家長按下確認。沒有寫的來源，就視為還沒確認。
+`decisions` 是測試用的「家長操作結果」，由測試替家長操作升級確認畫面：
+- `enrollmentConfirmed`：第一步學籍確認的答案。
+- `assign`：第二步每一筆來源指定的 kidId，或 `"uncertain"`。沒有列出的來源視為還沒選擇。
+
+Fixture 本身（`keys`）只有舊程式寫出的真實資料，不含任何推定的歸屬。名冊只在程式中，所以 Fixture 和預期結果中都只使用 kidId，不使用孩子的名字。
 
 | 編號 | 名稱 | 產生方式 | 內容 | 驗證重點 |
 | --- | --- | --- | --- | --- |
@@ -79,6 +86,7 @@
 | F-15 | `backups` | 由 F-02、F-09 匯出後手工變化 | v1 備份、v2 備份、checksum 錯、其他 App、版本較新、含不屬於本 App 的 key、重新排版過的檔案 | DATA_MIGRATION_SPEC §6.3 驗證規則 |
 | F-16 | `registry-race` | 腳本 | 兩個頁面交錯寫入的時間表 | DATA_MIGRATION_SPEC §5.3 協定 |
 | F-17 | `interrupted` | 手工 | 日誌 `phase: "writing"` 或 `"restoring"`，而且只寫了一半的 key | 啟動時回復 |
+| F-18 | `reassigned` | 由 F-02 加上不同的 `decisions` | 同一份 F-02 資料，搭配四組 `decisions`：交換（`g1` → `kid_c9ucty`、`g3` → `kid_p857a5`）、兩筆指定給同一個孩子、學籍不正確、一筆「不確定」 | 重新指定、檢查規則、`onHold` |
 
 **F-02 的產生方式**：
 1. 用 Playwright 開啟 commit `9dcf568` 建置出的 HTML。
@@ -93,10 +101,10 @@
 
 | 編號 | 案例 | 預期 |
 | --- | --- | --- |
-| T-MIG-01 | F-02，全部確認後移轉 | I-1～I-10 全部成立；`g1` 的紀錄進 `hannah`、`g3` 的進 `kyle` |
+| T-MIG-01 | F-02，依 `decisions` 指定（與提案相同）後移轉 | I-1～I-10 全部成立；`g1` 來源進 `kid_p857a5`、`g3` 來源進 `kid_c9ucty`；`assignmentMatchesProposal = true`、`dualWrite = true` |
 | T-MIG-02 | F-02 移轉兩次 | 輸出相同（忽略時間欄位）；I-6 |
 | T-MIG-03 | F-02 移轉後立刻降級 | 與原本的 v1 相同；I-8 |
-| T-MIG-04 | F-03 | `g1`（確認為 Hannah）：一上的字歸 `kx1a`，三上的字歸 `ny3a`，「蛙」歸 `kx1a`。`g3`（Kyle）的「蛙」歸 `ny3a` |
+| T-MIG-04 | F-03，分別用「與提案相同」和「交換」兩組指定各跑一次 | 兩次的題目 ID 完全相同：`g1` 來源的一上字歸 `kx1a`、三上字歸 `ny3a`、「蛙」歸 `kx1a`；`g3` 來源的「蛙」歸 `ny3a`。查表只依來源代號，不依被指定的孩子 |
 | T-MIG-05 | F-04 | 兩個孩子的 scope 都等於舊殘留 key 的值 |
 | T-MIG-06 | F-05 | 不丟例外；orphan 原因 `corrupt`；原字串保留；`warnings` 有紀錄 |
 | T-MIG-07 | F-06 | `c9-0` 和教材外的字進 `unmapped`；I-3 守恆 |
@@ -106,7 +114,7 @@
 | T-MIG-11 | F-10 | registry 合併後保留其他 App 寫的內容；prefs 已存在時不被覆蓋 |
 | T-MIG-12 | 第 9 步第 3 個 key 寫入失敗 | 依日誌回復：本次寫入的 rec、ui、**registry、prefs** 全部回到寫入前（逐 key 比對原始字串）；v1 完整；`state = "failed"` |
 | T-MIG-13 | F-02 移轉後檢查統計 | 所有 `items[*].counters`、`totals.counters` 都是 0；`totals.rounds = 0`；`legacy` 等於 v1；`totals.stars` 等於 v1 `stars` |
-| T-MIG-14 | F-02，不確認 | `state = "pendingConfirm"`；**沒有任何 `kla:v2:rec`、`ui`、`prefs`、`registry` 被寫入**；App 以 v1 運作，練習後 v1 key 正常更新 |
+| T-MIG-14 | F-02，`decisions` 為空（沒有學籍確認、沒有指定） | `state = "pendingConfirm"`；**沒有任何 `kla:v2:rec`、`ui`、`prefs`、`registry` 被寫入**；App 以 v1 運作，練習後 v1 key 正常更新 |
 | T-MIG-15 | F-02，一筆選「不確定」 | `state = "onHold"`；不寫任何 V2 資料 |
 | T-MIG-16 | F-14 | 盤點結果的 S1、S2、S3、S4 各出現在正確的來源上 |
 | T-MIG-17 | F-17（`phase: "writing"`） | 啟動時依日誌回復；所有 key 等於寫入前；`state = "failed"`、`step = "interrupted"` |
@@ -114,6 +122,11 @@
 | T-MIG-19 | 確認後、執行前，v1 來源被練習改變 | 偵測到 SHA-256 不同，重新產生盤點結果並要求再確認；不使用舊的確認 |
 | T-MIG-20 | F-13 | `114-2`、`g2`、`foo` 列為 orphan（原因正確）；原 key 不變；I-5 成立 |
 | T-MIG-21 | 「回到升級前」之後 | v1 等於快照；本 App 的 v2 rec、ui、mig 被刪除；registry、prefs 依 `mig.sharedWrites` 回復 |
+| T-MIG-22 | F-18 交換 | `g1` 來源進 `kid_c9ucty`、`g3` 來源進 `kid_p857a5`；I-1～I-10 成立（I-8 以各自的來源比較）；`assignmentMatchesProposal = false`、`dualWrite = false`；學籍不變（`kid_p857a5` 仍是一年級） |
+| T-MIG-23 | F-18 兩筆指定給同一個孩子 | 驗證拒絕；不寫任何 V2 資料；`state` 維持 `pendingConfirm` |
+| T-MIG-24 | F-18 學籍不正確 | `state = "onHold"`、`holdReason = "enrollmentMismatch"`；不寫任何 V2 資料 |
+| T-MIG-25 | 升級確認畫面（L3） | 每一筆來源預設都沒有選取；畫面上不出現「提案：Hannah」之類的推定文字；全部選擇前「開始升級」不能按 |
+| T-MIG-26 | 升級後「更正舊資料歸屬」：交換，再交換回來 | 第一次：兩個孩子的 `legacy`、`unmapped`、舊造句互換，`counters`、`rounds`、log、新造句不動，星星依 `legacy.stars` 增減，`dualWrite = false`，`corrections` 多一筆。第二次之後，紀錄回到更正前（只有 `corrections` 和時間欄位不同）。中途失敗時依日誌回復 |
 
 **Schema 一致性（T-SCHEMA）**：L2
 
@@ -148,7 +161,7 @@
 | T-BAK-11 | **v1 備份完整還原到已 `committed` 的 v2 App** | 本 App 的 `kla:v2:mig` 和所有 `kla:v2:rec` 被刪除；重新載入後 `state = "pendingConfirm"`；確認後的結果等於直接移轉這份 v1 |
 | T-BAK-12 | 目前有 `ziran-kh3:115-1:g1`，備份沒有；完整還原 | 該 key 被刪除；共用、附帶、快照、其他 App 的 key 都不受影響 |
 | T-BAK-13 | 合併匯入 | 只新增目前不存在的 key；不覆寫、不刪除；`mig`、`ui`、`prefs` 不變 |
-| T-BAK-14 | 合併匯入到 v2 App：備份有 `g1`、`g3` 的 v1 來源，目前只有 `kyle` 的 v2 rec | `g3` 略過並列出；`g1` 新增後進入 `pendingConfirm`；確認前 V2 紀錄不變 |
+| T-BAK-14 | 合併匯入到已 `committed` 的 v2 App：目前只有 `g3` 來源（已指定給 `kid_c9ucty`），備份另外有 `g1` 來源 | `g3` 已存在、略過；`g1` 新增後進入 `pendingConfirm`，沒有預先選取；不能指定給已有 `totals.legacy` 的 `kid_c9ucty`；確認前 V2 紀錄不變 |
 | T-BAK-15 | F-13 ＋ F-07 ＋ F-06 匯出 | 未知學期、未知代號、`foo`、`l10*`（國語）都在備份中；其他 App、`kla:probe`、快照、日誌都不在 |
 | T-BAK-16 | F-17（`phase: "restoring"`） | 啟動時回復到還原前 |
 | T-BAK-17 | 備份檔重新排版、key 順序打亂 | 仍然通過 checksum |
@@ -160,7 +173,14 @@
 | T-ISO-01 | Hannah 練一回合 | Kyle 的紀錄一個位元組都沒變 |
 | T-ISO-02 | 切換孩子 | 星星、錯題、scope 各自獨立 |
 | T-ISO-03 | 國語 | Hannah：一上的題目和注音介面；Kyle：三上 |
-| T-ISO-04 | 加入 `116-1` 學籍（Hannah 改成二年級） | Kid ID 不變；`115-1` 的紀錄原封不動而且讀得到；新學期是新的 rec key |
+| T-ISO-04 | 加入 `116-1` 學籍（`kid_p857a5` 改成二年級） | Kid ID 不變；`115-1` 的紀錄原封不動而且讀得到；新學期是新的 rec key |
+
+**隱私（T-PRIV）**：L1 ＋ L3
+
+| 編號 | 案例 | 預期 |
+| --- | --- | --- |
+| T-PRIV-01 | F-02 升級、練習、匯出備份後，掃描所有 localStorage key 與值，以及備份檔 | 不出現名冊中的任何顯示名稱（不分大小寫）；kidId 都符合 `^kid_[a-hjkmnp-z2-9]{6}$` |
+| T-PRIV-02 | build 時比對三個 App 的名冊與 `content/kids.lock.json` | 三個 App 的 kidId 完全相同；修改、刪除或重複使用 lock 檔中的 ID 時 build 失敗；新增孩子只能新增 ID |
 
 **Registry（T-RGY）**：L1 ＋ L3
 
@@ -216,7 +236,7 @@
 
 | 編號 | 案例 | 預期 |
 | --- | --- | --- |
-| T-RB-01 | 雙寫期間，用 9dcf568 的舊程式開啟 | 舊程式讀到最新的數字（等於舊口徑檢視） |
+| T-RB-01 | 雙寫期間（`dualWrite = true`），用 9dcf568 的舊程式開啟 | 舊程式讀到最新的數字（等於舊口徑檢視）。`dualWrite = false` 時，v1 key 停在升級當時的原樣 |
 | T-RB-02 | 回到升級前 | 同 T-MIG-21 |
 | T-RB-03 | 回到升級前之後再升級 | 結果等同第一次升級（需要再確認一次） |
 
@@ -376,7 +396,7 @@
 - 所有測試只從外部注入 Fixture、讀取結果，不修改 App。
 - F-02 用舊程式產生，測的是**真正的舊格式**。
 - T-REG-03 保證教材題目沒有被修改；T-RULE-07、T-RULE-08 保證答題、星星、篩選規則沒有改變。
-- T-RB-01 保證雙寫期內退回舊版程式仍然讀得到最新資料。
+- T-RB-01 保證雙寫期內退回舊版程式仍然讀得到最新資料（歸屬與提案相同時）。
 
 ## 5. 失敗復原方式
 
@@ -405,7 +425,8 @@
 | 複製／貼上備份 | 複製 → 清除 → 貼上完整還原 | 資料一致 | 必過 | 必過 |
 | checksum 不符 | 手動改一個字再貼上 | 拒絕還原 | 必過 | 必測 |
 | alert、confirm、prompt | §3.2 | 有判定結果；重設不依賴 `confirm()` | 必過 | 必測 |
-| 升級確認 | 2-2 | 家長看得懂盤點結果，可以逐筆確認 | 必過 | — |
+| 升級確認 | 2-2 | 學籍確認、逐筆指定沒有預先選取、兩筆不能指定給同一個孩子 | 必過 | — |
+| 名字不入儲存 | 2-2 後用探針看 key 名稱 | 只有 `kid_` 開頭的 ID | 必過 | 必測 |
 | 語音 | 國語「唸這個字」 | 有聲音；記錄是否為加強版 | 必測 | 必測 |
 | Apple Pencil | 寫字、觸控筆模式 | 手掌不畫線；筆壓有變化 | 必過 | 必測 |
 | 橫向版面 | 橫向進寫字練習 | 不捲動也按得到「看答案」（2-3 之後） | 必測 | 必測 |
@@ -423,7 +444,7 @@
 | 項目 | 人日 |
 | --- | --- |
 | 環境探針（含彈窗判斷與報告） | 1.0 |
-| Fixture 產生劇本與 F-01～F-17 | 1.5 |
+| Fixture 產生劇本與 F-01～F-18 | 1.75 |
 | L1 單元測試框架（移轉案例本身列在 DATA_MIGRATION_SPEC §10） | 0.25 |
 | L2 教材與規格檢查（含 T-SCHEMA、缺字允許清單） | 0.75 |
 | L3：T-PERS、T-ISO、T-RGY、T-RULE、T-ROUND、T-RESET、T-RB | 1.5 |
@@ -432,7 +453,7 @@
 | CI（含 WebKit）與 `run_tests.py` | 0.5 |
 | T-REG 基準：DOM 快照、版面量測、分區截圖 | 0.75 |
 | 改寫 TESTING.md | 0.25 |
-| **合計** | **8.0** |
+| **合計** | **8.25** |
 
 假設：
 - 已乘 1.5 倍風險係數。

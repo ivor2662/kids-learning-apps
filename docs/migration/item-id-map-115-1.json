@@ -1,34 +1,40 @@
 {
- "mapVersion": 2,
+ "mapVersion": 3,
  "generatedFrom": "commit 9dcf568（2026-12-08 起發布中的教材）",
- "revisedAt": "2026-12-14",
+ "revisedAt": "2026-12-15",
  "semester": "115-1",
- "status": "draft — 第二輪審查前；題目 ID 已凍結，不可更改",
+ "status": "draft — 第二輪審查補充修訂；題目 ID 已凍結。Kid ID 待架構審查確認（R-1）後永久固定",
  "kids": {
-  "note": "Kid ID 永久固定，與年級分離。displayName 只用於畫面。舊代號對照為預設提案，移轉前必須由家長在盤點畫面逐筆確認（DATA_MIGRATION_SPEC §4.2）。",
+  "note": "Kid ID 是不透明的隨機值，不由姓名或年級推導，確認後永久固定。displayName 只存在 App 程式碼的名冊常數，不寫入 localStorage 或備份。不透明 ID 不能防止 H2 下其他 Artifact 讀取學習紀錄（DATA_MIGRATION_SPEC §2.10）。",
+  "idFormat": "kid_ + 6 個字元，字元集 abcdefghjkmnpqrstuvwxyz23456789",
   "directory": {
-   "hannah": {
+   "kid_p857a5": {
     "displayName": "Hannah"
    },
-   "kyle": {
+   "kid_c9ucty": {
     "displayName": "Kyle"
    }
   },
-  "legacyKidMap": {
-   "g1": "hannah",
-   "g3": "kyle"
+  "proposedLegacyKidMap": {
+   "status": "proposal-only",
+   "note": "只是提案，不推定孩子身分。升級確認畫面不預先選取；實際歸屬以家長逐筆指定為準，記錄在 kla:v2:mig:<app>.sources（DATA_MIGRATION_SPEC §4.2）。",
+   "map": {
+    "g1": "kid_p857a5",
+    "g3": "kid_c9ucty"
+   }
   },
-  "unknownLegacyCodes": "不對應任何孩子；原始字串保留為 orphan，等家長指定（DATA_MIGRATION_SPEC §3.1）"
+  "unknownLegacyCodes": "不對應任何孩子；原始字串保留為 orphan（DATA_MIGRATION_SPEC §3.1）"
  },
  "enrollments": {
+  "note": "學籍以 Kid ID（孩子本人）為準，和舊代號無關；預設值須由家長確認（A-1）。",
   "115-1": {
-   "hannah": {
+   "kid_p857a5": {
     "grade": 1,
     "curricula": {
      "guoyu": "guoyu/kx1a-115"
     }
    },
-   "kyle": {
+   "kid_c9ucty": {
     "grade": 3,
     "curricula": {
      "guoyu": "guoyu/ny3a-115",
@@ -54,6 +60,16 @@
    "legacyAppId": "shehui-kh3",
    "attachedLegacyPrefixes": []
   }
+ },
+ "guoyuLookupBySourceCode": {
+  "note": "國語字的查表順序依來源代號（當時按鈕出的教材），和被指定的孩子無關（DATA_MIGRATION_SPEC §3.3）",
+  "g3": [
+   "guoyu/ny3a-115"
+  ],
+  "g1": [
+   "guoyu/kx1a-115",
+   "guoyu/ny3a-115"
+  ]
  },
  "fingerprint": {
   "algorithm": "SHA-256（UTF-8），取十六進位前 12 碼",
