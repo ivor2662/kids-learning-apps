@@ -1,15 +1,32 @@
 # 測試策略（Phase 2）
 
-版本：草案 1　日期：2026-12-14　依據：commit `9dcf568` 的程式碼、[INDEPENDENT_REVIEW.md](INDEPENDENT_REVIEW.md)、[DATA_MIGRATION_SPEC.md](DATA_MIGRATION_SPEC.md)
+版本：草案 2（第二輪審查修訂）　日期：2026-12-14
+依據：commit `9dcf568` 的程式碼、[INDEPENDENT_REVIEW.md](INDEPENDENT_REVIEW.md)、[DATA_MIGRATION_SPEC.md](DATA_MIGRATION_SPEC.md)（草案 2）
 狀態：**設計文件，尚未實作。**
 
 ## 0. 結論
 
-- **測試涵蓋程度改用「測試案例清單的通過與失敗」來衡量**，不再用估算的百分比。第一階段文件裡寫的「約 40%」是估算，作廢。
-- **「各 App 是不是不同網域」先用一個獨立的環境探針頁面實測**，在結果出來之前，任何設計都不以它為前提。探針是一個新的、獨立的頁面，**不修改任何 App 原始碼**。
-- **Fixture 優先用「目前發布中的程式」實際操作產生**，確保格式與 iPad 上的資料一致；另外用手工建立的邊界案例補足。
-- **自動化測試分三層**：Node 單元測試（移轉的核心邏輯）、Playwright Chromium 整合測試（本機每次跑）、Playwright WebKit（在 GitHub Actions 跑，比較接近 Safari）。三層都不能取代 iPad 實機測試。
-- **實機測試分兩個環境**：Claude App 內建瀏覽器（孩子實際使用的環境，必測）和 iPad Safari（對照組，必測）。現有的 [TESTING.md](TESTING.md) 只寫 Safari，要改寫。
+**怎麼衡量**：測試涵蓋程度用「測試案例清單的通過與失敗」衡量，不用估算的百分比。
+
+**「不同 Origin」的假設**：先用獨立的環境探針頁面實測。探針不修改任何 App。
+
+**彈窗判斷**：改用「回傳值證明＋家長觀察」判斷，時間只當輔助紀錄，不能單靠 50 ms 門檻。
+
+**第 8 天持久化**：資料消失只記為「持久化失敗（原因未判定）」，不直接歸因於 ITP 或任何特定政策。
+
+**Fixture**：
+- 優先用 commit `9dcf568` 的程式實際操作產生。
+- 再用手工建立的邊界案例補足，包括未知學期、未知代號、可疑歸屬、中斷的日誌、各種備份檔。
+
+**畫面回歸**：不再只靠 0.5% 像素差異，改用四道檢查：
+1. DOM 與文字快照完全相同
+2. 版面量測
+3. 分區像素比對
+4. 有差異時人工確認
+
+**自動化分層**：Node 單元測試 → Chromium 整合 → WebKit（GitHub Actions）。三層都不能取代 iPad 實機。
+
+**實機環境**：Claude App 內建瀏覽器（孩子實際使用，必須通過）與 iPad Safari（對照組）都要測。
 
 ---
 
@@ -19,166 +36,236 @@
 
 | 層級 | 工具 | 執行環境 | 測什麼 | 什麼時候跑 |
 | --- | --- | --- | --- | --- |
-| L1 單元 | `node --test`（不需安裝套件） | 本機、CI | 移轉、ID 對照、不變量、備份編解碼、checksum | 每次 commit |
-| L2 教材檢查 | `scripts/validate_content.py` | 本機、CI | 教材格式、ID 唯一、lock 檔、指紋、來源與版本 | 每次 build |
-| L3 整合 | Playwright（Python）＋ Chromium | 本機、CI | 載入建置後的 HTML，預先放入 Fixture，操作後檢查 localStorage | 每次 build |
-| L3W 整合（WebKit） | Playwright ＋ WebKit | GitHub Actions（ubuntu） | 與 L3 相同的案例，換 WebKit 引擎跑 | push 到 GitHub 時 |
-| L4 iframe 模擬 | Playwright ＋ `tests/harness/frame.html` | 本機、CI | 把 App 放進有 sandbox 屬性的 iframe，模擬彈窗或下載被封鎖 | 每次 build |
-| L5 環境探針 | 探針頁面（§3） | iPad 實機 | 網域、持久化、彈窗、下載、語音、Pencil | 每次 iPadOS 或 Claude App 大改版後跑一次 |
-| L6 實機驗收 | 人工，依 §6 清單 | iPad：Claude App ＋ Safari | 交付前的最終確認 | 每次交付 |
+| L1 單元 | `node --test` | 本機、CI | 移轉、盤點、日誌回復、ID 對照、不變量、備份編解碼、checksum、registry 合併 | 每次 commit |
+| L2 教材與規格檢查 | `scripts/validate_content.py` | 本機、CI | 教材格式、ID 唯一、lock 檔、指紋、來源與版本、缺字（允許清單：emoji 相關範圍與 ✓ ★ 等符號）、規格範例與欄位定義一致 | 每次 build |
+| L3 整合 | Playwright（Python）＋ Chromium | 本機、CI | 載入建置後的 HTML，注入 Fixture，操作後檢查 localStorage 與畫面 | 每次 build |
+| L3W 整合（WebKit） | Playwright ＋ WebKit | GitHub Actions | 與 L3 相同 | push 時 |
+| L4 iframe 模擬 | Playwright ＋ `tests/harness/frame.html` | 本機、CI | 放進有 sandbox 屬性的 iframe，模擬彈窗、下載被封鎖 | 每次 build |
+| L5 環境探針 | 探針頁面（§3） | iPad 實機 | origin、分區、持久化、彈窗、下載、語音、Pencil | iPadOS 或 Claude App 大改版後 |
+| L6 實機驗收 | 人工，依 §6 | iPad：Claude App ＋ Safari | 交付前的最終確認 | 每次交付 |
 
 **限制**：
-- WebKit 不等於 iPad Safari，iPad Safari 也不等於 Claude App 的內建瀏覽器。L3W 和 L4 只能提早抓到問題，不能代替 L5、L6。
-- 這個開發環境不能另外安裝 WebKit，所以 L3W 只在 GitHub Actions 執行。私人 repo 每月有 2,000 分鐘免費額度，估計每次約 5 分鐘，不會產生費用。
+- WebKit 不等於 iPad Safari，iPad Safari 也不等於 Claude App。
+- 本機不能安裝 WebKit，所以 L3W 只在 GitHub Actions 執行。私人 repo 有免費額度，估計每次約 5 分鐘。
 
-### 1.2 Fixture 設計
+### 1.2 Fixture
 
-Fixture 存放在 `tests/fixtures/v1/<名稱>.json`，格式統一為「key → 原始字串」，與 localStorage 存的內容完全一樣：
+存放在 `tests/fixtures/<名稱>.json`，格式統一為「key → 原始字串」：
 
 ```json
-{ "_meta": { "source": "generated-from-9dcf568", "createdAt": "…", "description": "…" },
-  "keys": { "ziran-kh3:115-1:g3": "{\"stars\":3,…}", "kz:theme": "dark" } }
+{ "_meta": { "source": "generated-from-9dcf568", "createdAt": "2026-12-20T19:00:00+08:00", "description": "typical" },
+  "keys": { "ziran-kh3:115-1:g3": "{\"stars\":3}", "kz:theme": "dark" },
+  "decisions": { "ziran-kh3:115-1:g1": "confirmed", "ziran-kh3:115-1:g3": "confirmed" } }
 ```
+
+`decisions` 是測試用的「家長確認結果」，由測試替家長按下確認。沒有寫的來源，就視為還沒確認。
 
 | 編號 | 名稱 | 產生方式 | 內容 | 驗證重點 |
 | --- | --- | --- | --- | --- |
-| F-01 | `empty` | 手工 | 沒有任何 key | 第一次使用時不出錯，不建立多餘的紀錄 |
-| F-02 | `typical` | **用 commit 9dcf568 的程式實際操作產生** | 兩個孩子、三個 App 各練數回合，包含答錯、看答案、閃卡「還不熟」、寫字自評、2 句造句、`kz:*` 設定 | 主要的移轉驗收基準 |
-| F-03 | `guoyu-g1-mixed` | 產生後再手工補上 | `guoyu-nanyi3:115-1:g1` 同時有一上的字、三上的字（模擬第一版 App 的情況），以及「蛙」 | 國語的字對照規則 |
-| F-04 | `legacy-lesson-key` | 手工 | 只有 `guoyu-nanyi3:lesson`，沒有 per-kid 的選課 key | 舊殘留 key 當成預設值 |
-| F-05 | `corrupt` | 手工 | 一份進度是壞掉的 JSON、一份是 `null`、一份少了 `items` 欄位 | 不崩潰、原始字串保留、回報警告 |
-| F-06 | `orphans` | 手工 | `ziran-kh3:115-1:g2`、`items` 裡有 `c9-0`、`chars` 裡有不在教材中的字 | 進 orphans 或 unmapped，數量守恆 |
-| F-07 | `lesson10` | 產生 | 第十課所有 `l10-*` 與 `l10v2-*` key | 不移轉、不改動、會被備份 |
-| F-08 | `half-migrated` | 手工 | 已寫了部分 v2 key，但沒有 `kla:v2:mig` 完成標記 | 重新移轉後結果正確 |
-| F-09 | `migrated` | 由 F-02 跑移轉產生 | 完整的 v2 加 v1 | 冪等：再跑一次不變 |
-| F-10 | `shared-partition` | 手工 | 同一份資料裡同時有國語、自然、社會的 key，以及 `kla:v2:registry` 已由其他 App 建立 | 模擬 H2 情境：registry 合併、不覆蓋 |
-| F-11 | `near-quota` | 手工 | 1,000 筆 practiceLogs 加大量造句 | 保留規則、寫入失敗時的處理 |
-| F-12 | `ipad-real`（之後才有） | R-4 上線後，由家長從 iPad 匯出的真實備份 | 真實資料 | 移轉在真實資料上也成立。**只存在本機，不 commit**，因為含孩子的造句 |
+| F-01 | `empty` | 手工 | 沒有任何 key | 不需確認，直接建立空白 V2 |
+| F-02 | `typical` | **commit 9dcf568 實際操作** | 兩個按鈕、三個 App 各練數回合。包含每一種計分事件（答錯、看答案後答對或答錯、閃卡兩種自評、寫字看範字前後的自評、造句看與不看範例），以及 `kz:*` | 主要移轉基準 |
+| F-03 | `guoyu-g1-mixed` | 產生後手工補 | `guoyu-nanyi3:115-1:g1` 同時有一上、三上的字和「蛙」 | 國語查表規則、提示 S1 |
+| F-04 | `legacy-lesson-key` | 手工 | 只有 `guoyu-nanyi3:lesson` | 舊殘留當預設值 |
+| F-05 | `corrupt` | 手工 | 一份壞掉的 JSON、一份 `null`、一份缺少 `items` | 不崩潰、orphan 原因 `corrupt`、原字串保留 |
+| F-06 | `unmapped` | 手工 | `items` 有 `c9-0`；`chars` 有不在教材的字 | 進入 `unmapped`、數量守恆 |
+| F-07 | `lesson10` | 產生 | 所有 `l10-*`、`l10v2-*` | 不移轉、不改動、會備份 |
+| F-08 | `stale-v2` | 手工 | 有 v2 rec，但沒有 `mig`，也沒有日誌 | 重新移轉時覆寫成正確結果 |
+| F-09 | `migrated` | 由 F-02 移轉產生 | v2 ＋ v1 | 冪等 |
+| F-10 | `shared-partition` | 手工 | 三科 key 同時存在；registry 已由其他 App 建立 | 合併、不覆蓋 |
+| F-11 | `near-quota` | 手工 | 1,000 筆 log ＋ 大量造句，剩餘空間不足 1 MB | 保留規則、寫入失敗處理 |
+| F-12 | `ipad-real`（之後才有） | 2-1 上線後，家長匯出的真實備份 | 真實資料 | 移轉在真實資料上成立。**只存在本機，不 commit** |
+| F-13 | `other-keys` | 手工 | `ziran-kh3:114-2:g3`、`guoyu-nanyi3:115-1:g2`、`ziran-kh3:foo`、`kla:probe:A`、其他 App 的 key、陌生 key | 盤點完整；orphan 分類正確；不讀不屬於本 App 的值 |
+| F-14 | `suspicious-owner` | 手工 | 國語 `g1` 只有三上的字而且有造句；`g3` 含一上的字；自然有 `g1` 紀錄 | 提示 S1～S4 都出現 |
+| F-15 | `backups` | 由 F-02、F-09 匯出後手工變化 | v1 備份、v2 備份、checksum 錯、其他 App、版本較新、含不屬於本 App 的 key、重新排版過的檔案 | DATA_MIGRATION_SPEC §6.3 驗證規則 |
+| F-16 | `registry-race` | 腳本 | 兩個頁面交錯寫入的時間表 | DATA_MIGRATION_SPEC §5.3 協定 |
+| F-17 | `interrupted` | 手工 | 日誌 `phase: "writing"` 或 `"restoring"`，而且只寫了一半的 key | 啟動時回復 |
 
-**F-02 的產生方式**：用 Playwright 開啟 `git show 9dcf568` 建置出來的 HTML，照固定劇本操作（固定亂數種子，把 `Math.random` 換成可重現的版本），結束後把 localStorage 全部匯出。劇本存成 `tests/fixtures/scripts/typical.py`，之後可以重新產生。
+**F-02 的產生方式**：
+1. 用 Playwright 開啟 commit `9dcf568` 建置出的 HTML。
+2. 照固定劇本操作，並把 `Math.random` 換成固定種子的版本，讓結果可以重現。
+3. 結束後匯出所有 key。
+
+劇本存成 `tests/fixtures/scripts/typical.py`。F-02 中的孩子代號仍是 `g1`、`g3`，因為這是舊程式寫出的真實格式。
 
 ### 1.3 自動化測試案例
 
-依 INDEPENDENT_REVIEW 要求的八類，加上回復測試和回歸測試。
-
-**Migration（T-MIG）** — L1
+**Migration（T-MIG）**：L1
 
 | 編號 | 案例 | 預期 |
 | --- | --- | --- |
-| T-MIG-01 | F-02 移轉 | 不變量 I-1～I-7 全部成立 |
-| T-MIG-02 | F-02 移轉兩次 | 兩次的輸出相同（忽略時間欄位）；I-6 |
-| T-MIG-03 | F-02 移轉後降級 | 降級結果與原本的 v1 相同；I-8 |
-| T-MIG-04 | F-03 | 一上的字歸到 `kx1a`，三上的字歸到 `ny3a`；`g1` 的「蛙」歸到 `kx1a`，`g3` 的「蛙」歸到 `ny3a` |
+| T-MIG-01 | F-02，全部確認後移轉 | I-1～I-10 全部成立；`g1` 的紀錄進 `hannah`、`g3` 的進 `kyle` |
+| T-MIG-02 | F-02 移轉兩次 | 輸出相同（忽略時間欄位）；I-6 |
+| T-MIG-03 | F-02 移轉後立刻降級 | 與原本的 v1 相同；I-8 |
+| T-MIG-04 | F-03 | `g1`（確認為 Hannah）：一上的字歸 `kx1a`，三上的字歸 `ny3a`，「蛙」歸 `kx1a`。`g3`（Kyle）的「蛙」歸 `ny3a` |
 | T-MIG-05 | F-04 | 兩個孩子的 scope 都等於舊殘留 key 的值 |
-| T-MIG-06 | F-05 | 不丟例外；壞掉的原始字串保留在快照裡；`mig.warnings` 有紀錄 |
-| T-MIG-07 | F-06 | `g2` 進 orphans；`c9-0` 和不在教材中的字進 unmapped；I-3 數量守恆 |
+| T-MIG-06 | F-05 | 不丟例外；orphan 原因 `corrupt`；原字串保留；`warnings` 有紀錄 |
+| T-MIG-07 | F-06 | `c9-0` 和教材外的字進 `unmapped`；I-3 守恆 |
 | T-MIG-08 | F-07 | 所有 `l10*` key 一個位元組都沒變 |
-| T-MIG-09 | F-08 | 重新移轉成功，結果與 F-02 直接移轉的結果相同 |
-| T-MIG-10 | 教材指紋不一致 | 竄改一題教材後移轉：停止移轉、維持 v1、`mig.state = "blocked"` |
-| T-MIG-11 | F-10 | `registry` 與 `prefs` 只補上缺的欄位，不覆蓋其他 App 已寫的內容 |
-| T-MIG-12 | 第 7 步寫入失敗 | 模擬 `setItem` 丟出例外：本次寫入的 v2 key 被清掉，v1 完整，狀態是 `failed` |
+| T-MIG-09 | F-08 | 移轉後的 v2 和 F-02 直接移轉的結果相同 |
+| T-MIG-10 | 竄改一題教材後移轉 | `state = "blocked"`；不寫任何 v2；v1 不變 |
+| T-MIG-11 | F-10 | registry 合併後保留其他 App 寫的內容；prefs 已存在時不被覆蓋 |
+| T-MIG-12 | 第 9 步第 3 個 key 寫入失敗 | 依日誌回復：本次寫入的 rec、ui、**registry、prefs** 全部回到寫入前（逐 key 比對原始字串）；v1 完整；`state = "failed"` |
+| T-MIG-13 | F-02 移轉後檢查統計 | 所有 `items[*].counters`、`totals.counters` 都是 0；`totals.rounds = 0`；`legacy` 等於 v1；`totals.stars` 等於 v1 `stars` |
+| T-MIG-14 | F-02，不確認 | `state = "pendingConfirm"`；**沒有任何 `kla:v2:rec`、`ui`、`prefs`、`registry` 被寫入**；App 以 v1 運作，練習後 v1 key 正常更新 |
+| T-MIG-15 | F-02，一筆選「不確定」 | `state = "onHold"`；不寫任何 V2 資料 |
+| T-MIG-16 | F-14 | 盤點結果的 S1、S2、S3、S4 各出現在正確的來源上 |
+| T-MIG-17 | F-17（`phase: "writing"`） | 啟動時依日誌回復；所有 key 等於寫入前；`state = "failed"`、`step = "interrupted"` |
+| T-MIG-18 | 第 9 步寫完 registry 後，模擬另一個 App 再寫入 registry，接著讓本 App 後續步驟失敗 | 回復時只移除本次 nonce 新增的項目，另一個 App 寫的保留；prefs 被別人改過時保留並記 `prefsChangedByOther` |
+| T-MIG-19 | 確認後、執行前，v1 來源被練習改變 | 偵測到 SHA-256 不同，重新產生盤點結果並要求再確認；不使用舊的確認 |
+| T-MIG-20 | F-13 | `114-2`、`g2`、`foo` 列為 orphan（原因正確）；原 key 不變；I-5 成立 |
+| T-MIG-21 | 「回到升級前」之後 | v1 等於快照；本 App 的 v2 rec、ui、mig 被刪除；registry、prefs 依 `mig.sharedWrites` 回復 |
 
-**Storage Persistence（T-PERS）** — L3
-
-| 編號 | 案例 | 預期 |
-| --- | --- | --- |
-| T-PERS-01 | 練一回合後重新載入頁面 | 星星、題目紀錄、log 都還在 |
-| T-PERS-02 | `setItem` 被設成永遠失敗 | 畫面出現「紀錄沒有存到」提示，練習可以繼續，不崩潰 |
-| T-PERS-03 | 寫入後讀回的內容不同（模擬儲存被竄改） | 視為寫入失敗，處理方式同 T-PERS-02 |
-
-**Backup／Restore（T-BAK）** — L1 ＋ L3
-
-| 編號 | 案例 | 預期 |
-| --- | --- | --- |
-| T-BAK-01 | F-02 匯出 → 清空 → 匯入 | 所有 key 的原始字串與匯出前完全相同 |
-| T-BAK-02 | F-09（v2）同上 | 同上 |
-| T-BAK-03 | 匯入格式錯誤的 JSON | 拒絕；現有資料不變 |
-| T-BAK-04 | 匯入 checksum 不符的檔案 | 警告並要求家長再次確認；選擇取消時資料不變 |
-| T-BAK-05 | 匯入其他 App 的備份（例如在國語匯入自然的備份） | 拒絕，提示這是哪一個 App 的備份 |
-| T-BAK-06 | 匯入比 App 支援的版本還新的備份 | 拒絕 |
-| T-BAK-07 | 還原前自動備份 | 還原之後，`kla:snap` 裡有還原前的完整資料 |
-| T-BAK-08 | 還原寫到一半失敗 | 自動用快照寫回，資料等於還原前 |
-| T-BAK-09 | 預覽 | 預覽顯示的孩子、題數、最後練習日，與備份內容一致 |
-| T-BAK-10 | 複製文字 → 貼上還原 | 與檔案還原的結果相同 |
-| T-BAK-11 | 匯入 v1 格式的備份到已經是 v2 的 App | 還原 v1 key，並重新移轉 |
-
-**Kid Data Isolation（T-ISO）** — L3
+**Schema 一致性（T-SCHEMA）**：L2
 
 | 編號 | 案例 | 預期 |
 | --- | --- | --- |
-| T-ISO-01 | `kid-01` 練一回合 | `kid-02` 的紀錄一個位元組都沒變 |
-| T-ISO-02 | 切換孩子 | 星星、錯題、scope 都是各自的 |
-| T-ISO-03 | 國語 `kid-01` | 出一上的題目和注音介面；`kid-02` 出三上的題目 |
+| T-SCHEMA-01 | 解析 DATA_MIGRATION_SPEC 中的 Record、practiceLog、mig、日誌、備份範例 | 每個 JSON 範例都能解析；Record 範例的欄位集合等於 DATA_MIGRATION_SPEC §2.7 三張欄位表；計數器欄位在 item、totals、log 三處完全相同 |
+| T-SCHEMA-02 | 移轉與練習產生的每一份 rec | 通過 `tests/schema/record.v2.json`（JSON Schema）的驗證：不能少欄位，也不能多欄位 |
 
-**Item ID Stability（T-ID）** — L1 ＋ L2
+**Storage Persistence（T-PERS）**：L3
+
+| 編號 | 案例 | 預期 |
+| --- | --- | --- |
+| T-PERS-01 | 練一回合後重新載入 | 星星、題目紀錄、log 都還在 |
+| T-PERS-02 | `setItem` 永遠失敗 | 提示「紀錄沒有存到」；練習可以繼續 |
+| T-PERS-03 | 讀回的值和寫入的不同 | 視為寫入失敗 |
+| T-PERS-04 | F-11 | 剩餘空間不足 1 MB 時，log 上限降為 500 筆；`totals` 不變 |
+
+**Backup／Restore（T-BAK）**：L1 ＋ L3
+
+| 編號 | 案例 | 預期 |
+| --- | --- | --- |
+| T-BAK-01 | F-02 匯出 → 清空 → 完整還原 | 所有「含」類別 key 的原始字串與匯出前相同 |
+| T-BAK-02 | F-09（v2）同上 | 同上；`mig` 也相同 |
+| T-BAK-03 | 格式錯誤的 JSON | 拒絕；資料不變 |
+| T-BAK-04 | checksum 不符 | **拒絕**；沒有「仍要繼續」選項；資料不變 |
+| T-BAK-05 | 其他 App 的備份 | 拒絕，提示是哪一個 App 的備份 |
+| T-BAK-06 | 較新的 `formatVersion` | 拒絕 |
+| T-BAK-07 | 還原前快照 | 還原後，`kla:snap` 裡有還原前所有會被寫入或刪除的 key |
+| T-BAK-08 | 完整還原的刪除步驟中途失敗 | 依日誌回復：被刪除的 key 寫回、被覆寫的 key 復原 |
+| T-BAK-09 | 預覽 | 新增、覆寫、刪除的數量，以及每個孩子「目前 → 還原後」的星星、題數，和實際結果一致 |
+| T-BAK-10 | 複製文字 → 貼上還原 | 與檔案還原結果相同 |
+| T-BAK-11 | **v1 備份完整還原到已 `committed` 的 v2 App** | 本 App 的 `kla:v2:mig` 和所有 `kla:v2:rec` 被刪除；重新載入後 `state = "pendingConfirm"`；確認後的結果等於直接移轉這份 v1 |
+| T-BAK-12 | 目前有 `ziran-kh3:115-1:g1`，備份沒有；完整還原 | 該 key 被刪除；共用、附帶、快照、其他 App 的 key 都不受影響 |
+| T-BAK-13 | 合併匯入 | 只新增目前不存在的 key；不覆寫、不刪除；`mig`、`ui`、`prefs` 不變 |
+| T-BAK-14 | 合併匯入到 v2 App：備份有 `g1`、`g3` 的 v1 來源，目前只有 `kyle` 的 v2 rec | `g3` 略過並列出；`g1` 新增後進入 `pendingConfirm`；確認前 V2 紀錄不變 |
+| T-BAK-15 | F-13 ＋ F-07 ＋ F-06 匯出 | 未知學期、未知代號、`foo`、`l10*`（國語）都在備份中；其他 App、`kla:probe`、快照、日誌都不在 |
+| T-BAK-16 | F-17（`phase: "restoring"`） | 啟動時回復到還原前 |
+| T-BAK-17 | 備份檔重新排版、key 順序打亂 | 仍然通過 checksum |
+
+**Kid Data Isolation（T-ISO）**：L3
+
+| 編號 | 案例 | 預期 |
+| --- | --- | --- |
+| T-ISO-01 | Hannah 練一回合 | Kyle 的紀錄一個位元組都沒變 |
+| T-ISO-02 | 切換孩子 | 星星、錯題、scope 各自獨立 |
+| T-ISO-03 | 國語 | Hannah：一上的題目和注音介面；Kyle：三上 |
+| T-ISO-04 | 加入 `116-1` 學籍（Hannah 改成二年級） | Kid ID 不變；`115-1` 的紀錄原封不動而且讀得到；新學期是新的 rec key |
+
+**Registry（T-RGY）**：L1 ＋ L3
+
+| 編號 | 案例 | 預期 |
+| --- | --- | --- |
+| T-RGY-01 | 同一個 context 開兩個頁面，各自寫入不同學籍 | 最後兩者都在 registry |
+| T-RGY-02 | 在「讀」和「寫」之間插入另一個頁面的寫入（F-16） | 被蓋掉的一方偵測到並重新合併；最後雙方的變更都在 |
+| T-RGY-03 | 其他頁面改了 registry | `storage` 事件觸發後，記憶體副本更新 |
+| T-RGY-04 | registry 是壞掉的 JSON | 練習正常；以程式常數重建；壞的原字串先存快照 |
+| T-RGY-05 | 同一個 App 開兩個分頁 | 第二個分頁提示「另一個視窗正在使用」並停止寫入 |
+
+**Item ID Stability（T-ID）**：L1 ＋ L2
 
 | 編號 | 案例 | 預期 |
 | --- | --- | --- |
 | T-ID-01 | 所有教材的 ID 唯一 | 通過 |
-| T-ID-02 | lock 檔中的每一個 ID 都還存在（或標成 retired） | 通過；刪除一個 ID 時 build 失敗 |
-| T-ID-03 | 在單元中間插入一題 | 既有題目的 ID 不變；新題拿到新的流水號 |
-| T-ID-04 | 修改題目文字但沒有在 lock 檔寫原因 | build 失敗 |
-| T-ID-05 | 對照表的 216 筆指紋與目前教材一致 | 通過 |
+| T-ID-02 | lock 檔的每一個 ID 都還存在，或標成 retired | 刪除一個 ID 時 build 失敗 |
+| T-ID-03 | 在單元中間插入一題 | 既有 ID 不變；新題拿新的流水號 |
+| T-ID-04 | 改題目文字但沒在 lock 檔寫原因 | build 失敗 |
+| T-ID-05 | 對照表 328 筆的 ID 與指紋 | 以目前教材重新計算全部一致（演算法見 DATA_MIGRATION_SPEC §2.3） |
 
-**Correct／Wrong／Peek 規則（T-RULE）** — L3
-
-| 編號 | 案例 | 預期 |
-| --- | --- | --- |
-| T-RULE-01 | 選擇題答對、沒看答案 | `correctCount + 1`、`stars + 1`、`auto.correct + 1` |
-| T-RULE-02 | 看答案後才答對 | `peekCount + 1`、`peekCorrectCount + 1`；**`correctCount` 不變**；不給星星 |
-| T-RULE-03 | 答錯 | `wrongCount + 1`；`wrongAt` 有值；`fixStreak = 0` |
-| T-RULE-04 | 閃卡「記住了」／「還不熟」 | 只加 `selfKnownCount`／`selfWeakCount`，不影響 `auto`；「記住了」照現行規則給星星 |
-| T-RULE-05 | 寫字自評 | 同上；看過範字的話另外加 `peekCount` |
-| T-RULE-06 | 造句看範例 | 一句最多加一次 `peekCount`（維持現行規則） |
-
-**Full Round（T-ROUND）** — L3
+**計分規則（T-RULE）**：L3。欄位名稱依 DATA_MIGRATION_SPEC §2.4。
 
 | 編號 | 案例 | 預期 |
 | --- | --- | --- |
-| T-ROUND-01 | 每個練習完整做完 10 題 | 進到結果頁；`rounds + 1`；新增一筆 `done: true` 的 log |
-| T-ROUND-02 | 做到一半回首頁 | 作答過的題目有紀錄；log 記 `done: false`；`rounds` 不變 |
+| T-RULE-01 | 自動批改，沒看答案就答對 | `correctCount + 1`、`stars + 1` |
+| T-RULE-02 | 自動批改，看答案後答對 | `peekCount + 1`、`peekCorrectCount + 1`；`correctCount` 不變；不給星星 |
+| T-RULE-03 | 自動批改，答錯（沒看／看過） | `wrongCount` 或 `peekWrongCount` 加一；`wrongAt` 有值；`fixStreak = 0` |
+| T-RULE-04 | 閃卡「記住了」／「還不熟」 | `selfKnownCount` 或 `selfWeakCount` 加一；自動批改欄位不變；「記住了」給星星 |
+| T-RULE-05 | 寫字：沒看範字自評；看範字後自評 | 沒看：`selfKnownCount`／`selfWeakCount`，寫對了給星星。看過：`peekCount + 1`，再加 `peekSelfKnownCount`／`peekSelfWeakCount`，不給星星 |
+| T-RULE-06 | 造句看範例 | 一句最多加一次 `peekCount`；看過的不給星星 |
+| T-RULE-07 | 「只練不熟的」篩選 | 舊口徑檢視算出的 `isWeak` 名單，和用同一份資料在 commit 9dcf568 算出的完全相同 |
+| T-RULE-08 | **新舊程式對照重播**：同一串操作（固定種子）分別在 9dcf568 與新版執行 | 新版雙寫出的 v1 key 與舊版的 v1 key 解析後相等；兩邊的星星、練習次數、家長檢視數字都相同 |
+| T-RULE-09 | 一回合結束 | 該筆 log 的 `counts` 等於這回合 items 計數器增量的加總；`starsEarned` 等於星星增量；`roundCounted` 符合 DATA_MIGRATION_SPEC §1.7 的加一時機 |
+
+**Full Round（T-ROUND）**：L3
+
+| 編號 | 案例 | 預期 |
+| --- | --- | --- |
+| T-ROUND-01 | 每個練習完整做完 | 進結果頁；`rounds` 依現行時機加一；新增一筆 `done: true` 的 log |
+| T-ROUND-02 | 做到一半回首頁 | 作答過的題目有紀錄；log 記 `done: false` |
 | T-ROUND-03 | 「錯的再練一次」 | 只出現上一回合答錯的題目 |
 
-**Reset Scope（T-RESET）** — L3 ＋ L4
+**Reset Scope（T-RESET）**：L3 ＋ L4
 
 | 編號 | 案例 | 預期 |
 | --- | --- | --- |
-| T-RESET-01 | 重設 `kid-01` | 只清除 `kid-01` 在這個 App、這個學期的紀錄 |
-| T-RESET-02 | 重設前自動快照 | `kla:snap` 裡有重設前的資料 |
-| T-RESET-03 | 在禁止彈窗的 iframe 中重設 | 使用頁面內的確認視窗，可以正常完成；不依賴 `confirm()` |
+| T-RESET-01 | 重設 Hannah | 只清除 Hannah 在這個 App、這個學期的紀錄；`legacy` 也一起清除（與現行「全部清除」一致） |
+| T-RESET-02 | 重設前快照 | `kla:snap` 有重設前的資料 |
+| T-RESET-03 | 在禁止彈窗的 iframe 中重設 | 頁面內確認視窗可以完成；不依賴 `confirm()` |
 
-**Rollback（T-RB）** — L1 ＋ L3
+**Rollback（T-RB）**：L1 ＋ L3
 
 | 編號 | 案例 | 預期 |
 | --- | --- | --- |
-| T-RB-01 | 雙寫期間用 commit 9dcf568 的舊程式開啟 | 舊程式讀到最新的練習數字（雙寫生效） |
-| T-RB-02 | 「回到移轉前」 | v1 等於快照；v2 紀錄被刪除；`mig.state = "rolledBack"` |
-| T-RB-03 | 回到移轉前之後再移轉 | 結果等同第一次移轉 |
+| T-RB-01 | 雙寫期間，用 9dcf568 的舊程式開啟 | 舊程式讀到最新的數字（等於舊口徑檢視） |
+| T-RB-02 | 回到升級前 | 同 T-MIG-21 |
+| T-RB-03 | 回到升級前之後再升級 | 結果等同第一次升級（需要再確認一次） |
 
-**回歸（T-REG）** — L3
+**回歸（T-REG）**：L3
 
 | 編號 | 案例 | 預期 |
 | --- | --- | --- |
 | T-REG-01 | 既有的 `smoke_test.py` | 全部通過 |
-| T-REG-02 | 每個畫面與 commit 9dcf568 截圖比對 | 除了家長檢視新增的區塊，像素差異 < 0.5% |
-| T-REG-03 | 各練習的題目、選項、答案 | 與 commit 9dcf568 的 DATA 完全相同；保證教材沒有被改 |
+| T-REG-02 | 分區像素比對（§1.4） | 依 §1.4 的區域規則 |
+| T-REG-03 | 各練習的題目、選項、答案 | 與 9dcf568 的 DATA 完全相同 |
+| T-REG-04 | DOM 與文字快照 | 每個畫面的可見文字、按鈕清單（文字、`aria-label`、`disabled`）、標題階層，與基準**完全相同**；只允許本次交付清單中列出的新增項目 |
+| T-REG-05 | 版面量測 | 寫字格寬高等於 `min(92vw,62vh,520px)`（誤差 ±1 px）；觸控目標不小於基準；字型實際解析到 `KaiSub`；沒有任何元素超出視窗寬度 |
 
-**iframe 模擬（T-ENV）** — L4
+**iframe 模擬與探針（T-ENV）**：L4 ＋ L1
 
 | 編號 | 案例 | 預期 |
 | --- | --- | --- |
-| T-ENV-01 | `sandbox="allow-scripts allow-same-origin"`（沒有 allow-modals、allow-downloads） | 備份可以改用「複製文字」完成；重設與還原的確認都能用 |
-| T-ENV-02 | localStorage 被封鎖（存取時丟出例外） | 顯示「這個環境無法保存紀錄」，練習仍然可以進行 |
+| T-ENV-01 | `sandbox="allow-scripts allow-same-origin"`（沒有 allow-modals、allow-downloads） | 備份可以用「複製文字」完成；重設與還原的確認都能使用 |
+| T-ENV-02 | localStorage 存取丟出例外 | 顯示「這個環境無法保存紀錄」；練習仍可進行 |
+| T-ENV-03 | 探針的彈窗判斷邏輯（§3.2） | 各種回傳值與家長回答的組合，都判定為正確的「可用／被封鎖／無法判定」 |
+| T-ENV-04 | 探針報告 | 用含有特殊字串的 Fixture 測試，報告中只出現 key 名稱與數量，**不出現任何值** |
 
-### 1.4 測試報告
+### 1.4 畫面回歸的判定方式（取代「像素差異 < 0.5%」）
 
-`scripts/run_tests.py` 依序執行 L1 → L2 → L3（WebKit 在 CI 執行），輸出 `test-output/report.md`，內容包含：
+只用全畫面像素百分比，會漏掉小但重要的變化，例如一個字變了、一個按鈕不見；也會被字型反鋸齒等無害差異誤報。改成四道檢查，**前三道全部自動，任何一道失敗就不能合併**。
 
-- 每個案例的通過或失敗、所用時間
-- 失敗時的截圖路徑
-- 使用的 Fixture 和 build 的 commit
+| 順序 | 檢查 | 判定方式 |
+| --- | --- | --- |
+| 1 | DOM 與文字（T-REG-04） | 完全相同；只能有交付清單中列出的新增項目 |
+| 2 | 版面量測（T-REG-05） | 數值規則 |
+| 3 | 分區像素比對（T-REG-02） | 見下方分區規則 |
+| 4 | 人工確認 | 任何一張截圖有非零差異時，產生「基準｜新版｜差異」三聯圖放進報告，由家長或開發者逐張確認後才能合併 |
 
-每次交付時把這份報告附在 PR 裡。**以案例清單的通過數為準**，不另外計算覆蓋率百分比。
+**分區像素比對的規則**：
+- 每個畫面依 DOM 位置切成多個區域：題目區、選項區、寫字格、工具列、家長檢視各區塊。
+- 動態內容一律遮罩，包括時間、語音清單、亂數順序。截圖前把 `Math.random` 換成固定種子。
+- 本次交付**沒有修改**的區域：像素差異必須為 0。
+- **有修改**的區域：不設門檻，直接進第 4 道人工確認。
+- Chromium 與 WebKit 各自保存基準，不互相比對。
+
+### 1.5 測試報告
+
+`scripts/run_tests.py` 依序執行 L1 → L2 → L3，輸出 `test-output/report.md`。報告內容：
+- 每個案例的結果與時間
+- 失敗截圖
+- 三聯圖
+- 使用的 Fixture、build commit
+
+報告附在 PR 中，以案例通過數為準。
 
 ---
 
@@ -187,15 +274,17 @@ Fixture 存放在 `tests/fixtures/v1/<名稱>.json`，格式統一為「key → 
 | 檔案 | 類型 |
 | --- | --- |
 | `tests/unit/*.test.mjs` | 新增：L1 |
-| `tests/fixtures/v1/*.json`、`tests/fixtures/scripts/*.py` | 新增：Fixture 與產生劇本 |
+| `tests/fixtures/*.json`、`tests/fixtures/scripts/*.py` | 新增：Fixture 與產生劇本 |
+| `tests/schema/record.v2.json` | 新增：T-SCHEMA-02 |
 | `tests/integration/*.py` | 新增：L3、L4 |
 | `tests/harness/frame.html` | 新增：iframe 模擬頁 |
+| `tests/baseline/<engine>/…` | 新增：DOM 快照、量測值、截圖基準 |
 | `scripts/validate_content.py`、`scripts/run_tests.py` | 新增 |
 | `.github/workflows/test.yml` | 新增：CI，含 WebKit |
-| `tools/env-probe/probe.html` | 新增：環境探針，獨立頁面 |
-| `docs/TESTING.md` | 改寫：分成 Claude App 與 Safari 兩欄 |
+| `tools/env-probe/probe.html` | 新增：環境探針 |
+| `docs/TESTING.md` | 改寫：Claude App 與 Safari 兩欄 |
 | `scripts/smoke_test.py` | 保留，納入 T-REG-01 |
-| `apps/*` | **不修改**。測試只從外部載入建置後的 HTML |
+| `apps/*` | **不修改** |
 
 ---
 
@@ -203,117 +292,148 @@ Fixture 存放在 `tests/fixtures/v1/<名稱>.json`，格式統一為「key → 
 
 ### 3.1 為什麼要驗證
 
-第一階段文件寫「每個 Claude 頁面是獨立的網域」，依據的是發布工具的說明，**並沒有在孩子實際使用的環境驗證過**。INDEPENDENT_REVIEW 指出，網址都是 `claude.ai/artifact/...`，不同路徑不代表不同 origin，實際隔離方式取決於頁面是否放在 iframe、iframe 的來源，以及瀏覽器的儲存分區規則。
+第一階段文件寫「每個 Claude 頁面是獨立的網域」，但沒有在孩子實際使用的環境驗證過。網址都是 `claude.ai/artifact/...`，不同路徑不代表不同 origin。實際隔離方式取決於：
+- 頁面是否放在 iframe 裡
+- iframe 的來源
+- 瀏覽器的儲存分區規則
 
-這個答案會影響三件事：
-
-- `kz:*` 和 `kla:v2:registry` 到底有沒有共用。
-- 跨科目的家長儀表板能不能直接讀取其他科目的資料。
-- 其他 Artifact 能不能讀到孩子的資料（隱私）。
+這個答案會影響：
+- 共用 key 是否真的共用
+- 跨科儀表板的做法
+- 隱私風險（DATA_MIGRATION_SPEC §2.10）
 
 ### 3.2 探針頁面規格
 
-這是一個**新的、獨立的頁面**，放在 `tools/env-probe/probe.html`，用同樣的方式發布成 **兩個** Claude 頁面（探針 A、探針 B）。它不讀取也不顯示任何 key 的內容，只統計 key 的名稱和數量。
+這是一個獨立的新頁面 `tools/env-probe/probe.html`，發布成**兩個** Artifact（探針 A、B）。**不讀取、不顯示、不匯出任何 key 的值**，只統計 key 名稱與數量（T-ENV-04）。
 
 | 檢查項目 | 做法 | 回答的問題 |
 | --- | --- | --- |
-| Origin | 顯示 `location.origin`、`window.top === window`、`location.ancestorOrigins`、`document.referrer` 的 origin | 頁面在哪個 origin、是不是在 iframe 裡 |
-| 看得到國語、自然、社會的 key 嗎 | 數 `guoyu-nanyi3:`、`ziran-kh3:`、`shehui-kh3:`、`kz:`、`l10`、`kla:` 開頭的 key 各有幾個；**只顯示數量和 key 名稱，不顯示內容** | 探針與 App 是否在同一個儲存分區 |
-| 其他 key | 只顯示「其他 key：N 個」，不列名稱 | 是否與其他 Artifact 共用（隱私） |
-| 探針 A、B 互看 | 各自寫入 `kla:probe:<A或B>` = 開啟時間；顯示看到幾個對方的標記 | 不同 Artifact 是否互相可見 |
-| 持久化 | 每次開啟在 `kla:probe:<A或B>:visits` 加一筆時間，顯示歷史 | 關閉後、隔天、8 天後資料是否還在 |
-| 儲存配額 | `navigator.storage.estimate()`、`navigator.storage.persisted()` | 可用空間、是否會被系統清除 |
-| `alert`、`confirm`、`prompt` | 呼叫後計時：50 ms 內就返回而且沒有跳出視窗，判定為被封鎖 | 家長重設能不能用 `confirm()` |
-| 下載 | 用 Blob 產生下載連結，請家長回報是否出現存檔畫面 | 備份能不能直接存檔 |
-| 分享 | `navigator.canShare({ files })`，按下後呼叫 `navigator.share` | 能不能用分享選單存到「檔案」App |
-| 選檔 | `<input type=file>`，選檔後顯示檔名與大小 | 還原能不能選檔 |
-| 剪貼簿 | `navigator.clipboard.writeText`／`readText` | 「複製備份文字」能不能用 |
-| 語音 | 列出 `zh-TW` 的語音清單，有試聽按鈕 | 能不能用加強版語音 |
-| Pencil | 一塊測試區，顯示 `touchType`、`force`、`pointerType`、`pressure` | 觸控筆模式能不能用 |
-| 視窗尺寸 | 直向、橫向的 `innerHeight` 與 `visualViewport.height` | Claude App 工具列佔多少高度（影響 U-6 橫向版面） |
-| 報告 | 「複製報告」按鈕，產生一段純文字，請家長貼回對話 | |
+| Origin | `location.origin`、`window.top === window`、`location.ancestorOrigins`、`document.referrer` 的 origin | 在哪個 origin、是否在 iframe 裡 |
+| 看得到 App 的 key 嗎 | 依 DATA_MIGRATION_SPEC §6.1 的前綴統計數量，只列 key 名稱 | 與 App 是否同分區 |
+| 其他 key | 只顯示「其他：N 個」 | 是否與其他 Artifact 共用 |
+| A、B 互看 | 各寫 `kla:probe:<A或B>`，顯示看到幾個對方的標記 | 不同 Artifact 是否互相可見 |
+| 持久化 | 每次開啟在 `kla:probe:<A或B>:visits` 加一筆時間 | 關閉後、隔天、第 8 天是否還在 |
+| 配額 | `navigator.storage.estimate()`、`persisted()` | 可用空間 |
+| `crypto.subtle` | 檢查是否存在 | 記錄用；備份不依賴它 |
+| alert、confirm、prompt | 見下方「彈窗判斷」 | 家長重設能不能用 `confirm()` |
+| 下載 | 用 Blob 產生下載連結，請家長回報有沒有出現存檔畫面 | 備份能不能存檔 |
+| 分享 | `navigator.canShare({ files })`，按下後呼叫 `share` | 能不能存到「檔案」App |
+| 選檔 | `<input type=file>`，顯示檔名與大小 | 還原能不能選檔 |
+| 剪貼簿 | `clipboard.writeText`／`readText` | 能不能複製備份文字 |
+| 語音 | 列出 `zh-TW` 語音，有試聽按鈕 | 能不能用加強版語音 |
+| Pencil | 測試區顯示 `touchType`、`force`、`pointerType`、`pressure` | 觸控筆模式能不能用 |
+| 視窗尺寸 | 直向、橫向的 `innerHeight`、`visualViewport.height` | 橫向版面可用的高度 |
+| 環境資訊 | 由家長在報告中填寫 Claude App 版本、iPadOS 版本 | 結果可以追溯 |
+| 報告 | 「複製報告」按鈕，產生純文字 | |
 
 探針不連任何網路。
 
-### 3.3 執行步驟（家長操作，約 20 分鐘，分三天看結果）
+**彈窗判斷**（取代「50 ms 內返回就判定被封鎖」）
+
+時間不能作為依據：
+- 被封鎖時，不同環境可能延遲返回。
+- 家長也可能非常快按下按鈕。
+
+所以改用**只有對話框真的出現才可能得到的回傳值**作為證明，再加上家長的觀察。
+
+| 測試 | 指示 | 判定 |
+| --- | --- | --- |
+| `confirm` | 畫面先寫「接下來會跳出視窗，請按『確定』」，再呼叫 `confirm("請按確定")` | 回傳 `true` → **可用**（被封鎖時只會回傳 `false`）。回傳 `false` → 問家長「剛才有看到視窗嗎？」：家長答「沒有」→ **被封鎖**；答「有，我按了取消」→ 重測一次；仍不確定 → **無法判定** |
+| `prompt` | 「請在視窗中輸入 `ok7`」，呼叫 `prompt("請輸入 ok7")` | 回傳 `"ok7"` → **可用**。回傳 `null` 或空字串 → 同上，問家長 |
+| `alert` | 呼叫 `alert("看到這個視窗請按好")`，返回後問家長「有沒有看到視窗？」 | `alert` 沒有回傳值，**只依家長回答**判定 |
+
+報告記錄的內容：回傳值、家長的回答、經過的毫秒數（只作輔助紀錄）、最後的判定。判定為「被封鎖」或「無法判定」時，App 一律使用頁面內的確認視窗。這其實是 2-1 的預設做法，所以結果不影響交付，只是記錄環境差異。T-ENV-03 用單元測試涵蓋所有組合。
+
+### 3.3 執行步驟（家長操作，約 20 分鐘，分三天）
 
 | 天數 | 步驟 |
 | --- | --- |
-| 第 0 天 | 1. 在 **Claude App** 開探針 A → 複製報告。2. 開探針 B → 複製報告。3. 在 **iPad Safari** 登入 claude.ai，開探針 A、B → 各自複製報告。4. 在兩個環境都測一次下載、分享、選檔、語音、Pencil、彈窗。 |
-| 第 1 天 | 在兩個環境再開一次探針 A，確認第 0 天的造訪紀錄還在。 |
-| 第 8 天 | 中間 7 天**都不要開探針 A**，第 8 天在兩個環境再開一次探針 A。造訪紀錄還在，表示這個環境沒有 7 天清除；不在，就確認有清除。不論結果如何，備份還原都是必要功能。 |
+| 第 0 天 | 1. 在 **Claude App** 開探針 A，複製報告。<br>2. 開探針 B，複製報告。<br>3. 在 **iPad Safari** 登入 claude.ai，開探針 A、B，各自複製報告。<br>4. 兩個環境都測一次下載、分享、選檔、語音、Pencil、彈窗。<br>5. 報告中填寫 Claude App 與 iPadOS 版本。 |
+| 第 1 天 | 在兩個環境開探針 A，確認第 0 天的造訪紀錄還在。 |
+| 第 8 天 | 中間 7 天**不要開探針 A**（其他 App 照常使用）。第 8 天在兩個環境開探針 A；同時記錄這段期間有沒有更新 Claude App、更新 iPadOS、清除網站資料、登出或換帳號。 |
 
 ### 3.4 怎麼解讀結果
 
 | 觀察結果 | 結論 | 對設計的影響 |
 | --- | --- | --- |
-| 探針 A、B 的 origin 不同；B 看不到 A 的標記；探針看不到任何 App 的 key | **H1：每個 Artifact 獨立隔離** | `kz:*` 實際上沒有共用；跨科儀表板只能靠匯入備份（R-9 方案 B） |
-| A、B 的 origin 相同；B 看得到 A；探針看得到國語、自然、社會的 key | **H2：所有 Artifact 共用一個分區** | registry、prefs 真的會共用，必須用合併方式寫入（T-MIG-11）；跨科儀表板可以直接讀取；**其他 Artifact 也看得到孩子的紀錄** → 加強 §2.6 的隱私提醒 |
-| Claude App 的結果與 Safari 不同（例如 Safari 看不到 App 的 key） | **H3：依瀏覽環境分區** | 確認孩子的資料只在 Claude App 裡；在 TESTING.md 加註「不要在 Safari 開啟 App，否則會是空白的紀錄」 |
-| 第 8 天造訪紀錄不見了 | 這個環境會清除資料 | 備份提醒的天數從 14 天縮短到 5 天 |
+| A、B 的 origin 不同；B 看不到 A 的標記；探針看不到 App 的 key | **H1：每個 Artifact 獨立隔離** | 共用 key 實際上不共用；跨科儀表板只能靠匯入備份 |
+| A、B 的 origin 相同；B 看得到 A；探針看得到 App 的 key | **H2：共用一個分區** | Registry 協定（DATA_MIGRATION_SPEC §5.3）實際會用到；確認隱私事項（DATA_MIGRATION_SPEC §2.10、§11 #2、#3） |
+| Claude App 和 Safari 結果不同 | **H3：依瀏覽環境分區** | 孩子的資料只在 Claude App；TESTING.md 註明「不要用 Safari 開 App」 |
+| 第 8 天造訪紀錄還在 | 這次觀察期間**沒有**發生持久化失敗 | 只代表這一次沒消失，不保證以後不會消失；備份仍是必要功能 |
+| 第 8 天造訪紀錄**不見了** | **持久化失敗（原因未判定）** | 不歸因於 ITP 或任何特定政策（見下方說明）。處理：<br>1. 備份提醒從 14 天縮短到 5 天<br>2. 重新跑一次觀察，記錄更多環境資訊<br>3. 在 Safari 和 Claude App 分別比對 |
 
-不論是哪一種情況，DATA_MIGRATION_SPEC.md 的移轉方式都適用，因為 key 都有 App 前綴，而且只用固定清單讀取。
+**為什麼不能直接認定是 ITP**：
+- 可能的原因有很多：瀏覽器的網站資料清除機制、系統儲存空間不足、App 更新後換了儲存位置、登出或換帳號、手動清除網站資料，或 Claude App 內建瀏覽器自己的規則。
+- 探針只能看到「資料不在了」，看不到原因。
+- 而且 H2、H3 的情況下，這 7 天裡孩子照常使用其他 App，算不算同一個網站的「使用」，探針也無法判斷。
+
+不論是哪一種情況，DATA_MIGRATION_SPEC 的移轉與備份方式都適用。
 
 ---
 
 ## 4. 舊資料相容方式
 
 - 所有測試只從外部注入 Fixture、讀取結果，不修改 App。
-- F-02 用 commit `9dcf568` 的程式產生，所以測試的是**真正的舊格式**，不是依文件想像出來的格式。
-- T-REG-03 保證教材題目在整個 Phase 2 中沒有被修改。
-- T-RB-01 保證雙寫期間，退回舊版程式仍然讀得到最新資料。
+- F-02 用舊程式產生，測的是**真正的舊格式**。
+- T-REG-03 保證教材題目沒有被修改；T-RULE-07、T-RULE-08 保證答題、星星、篩選規則沒有改變。
+- T-RB-01 保證雙寫期內退回舊版程式仍然讀得到最新資料。
 
 ## 5. 失敗復原方式
 
 | 情況 | 處理 |
 | --- | --- |
-| L1～L4 有任何一項失敗 | 不發布。PR 不可合併 |
-| WebKit（L3W）失敗但 Chromium 通過 | 不發布。先在 iPad 用探針確認是不是 WebKit 特有的問題 |
-| 發布後實機驗收（L6）失敗 | 把 Artifact 退回上一版（發布工具保留版本紀錄）。資料面依 DATA_MIGRATION_SPEC.md §5.2 處理 |
-| 測試本身有誤（誤報） | 修正測試要另外 commit，並在 PR 說明原因；不可以為了讓測試通過而放寬不變量 |
+| L1～L4 任何一項失敗 | 不發布，PR 不可合併 |
+| WebKit 失敗但 Chromium 通過 | 不發布；先用探針確認是不是 WebKit 特有的問題 |
+| 畫面回歸第 4 道人工確認沒通過 | 不發布 |
+| 發布後實機驗收失敗 | 把 Artifact 退回上一版；資料面依 DATA_MIGRATION_SPEC §5.2 處理 |
+| 測試本身有誤 | 修正測試要另外 commit 並說明原因；不得為了讓測試通過而放寬不變量或回歸規則 |
 
 ## 6. iPad 實機驗收條件
 
 ### 6.1 兩個環境的測試矩陣
 
-**Claude App** 是孩子實際使用的環境，必須全部通過。**Safari** 作為對照，結果不同時要記錄並評估影響，不擋交付，但「資料持久化」與「備份還原」兩項例外。
+**Claude App** 必須全部通過。**Safari** 作為對照，結果不同時要記錄並評估，但下表標為「必過」的項目兩個環境都必須通過。
 
-| 測試項目 | 怎麼測 | 通過條件 | Claude App | Safari |
+| 項目 | 怎麼測 | 通過條件 | Claude App | Safari |
 | --- | --- | --- | --- | --- |
-| localStorage 可用 | 探針 | 可以讀寫 | 必測、必過 | 必測、必過 |
-| 資料持久化 | 練一回合 → 完全關閉 App → 重開 | 紀錄還在 | 必測、必過 | 必測、必過 |
-| 第 8 天持久化 | 探針 §3.3 | 記錄結果 | 必測 | 必測 |
-| 不同 Artifact 可見性 | 探針 A、B | 記錄是 H1、H2 或 H3 | 必測 | 必測 |
+| localStorage 可用 | 探針 | 可以讀寫 | 必過 | 必過 |
+| 資料持久化 | 練一回合 → 完全關閉 → 重開 | 紀錄還在 | 必過 | 必過 |
+| 第 8 天持久化 | §3.3 | 依 §3.4 記錄 | 必測 | 必測 |
+| 不同 Artifact 可見性 | 探針 A、B | 判定 H1、H2 或 H3 | 必測 | 必測 |
 | 檔案下載 | 家長檢視「備份成檔案」 | 出現存檔畫面，或明確提示改用複製 | 必測 | 必測 |
-| 檔案匯入 | 家長檢視「從檔案還原」 | 可以選到剛才的備份檔 | 必測 | 必測 |
-| 複製／貼上備份 | 複製 → 清除 → 貼上還原 | 資料一致 | 必測、必過 | 必測、必過 |
-| alert／confirm | 探針、家長重設 | 記錄結果；重設不依賴 `confirm()` 也能完成 | 必測、必過 | 必測 |
-| 語音 | 國語「唸這個字」 | 有聲音；記錄是不是加強版 | 必測 | 必測 |
-| Apple Pencil | 寫字、觸控筆模式 | 手掌不會畫出線；筆壓有變化 | 必測、必過 | 必測 |
-| 橫向版面 | 橫向進寫字練習 | 不捲動也按得到「看答案」（U-6 完成後） | 必測 | 必測 |
+| 檔案匯入 | 「從檔案還原」 | 選得到備份檔 | 必測 | 必測 |
+| 複製／貼上備份 | 複製 → 清除 → 貼上完整還原 | 資料一致 | 必過 | 必過 |
+| checksum 不符 | 手動改一個字再貼上 | 拒絕還原 | 必過 | 必測 |
+| alert、confirm、prompt | §3.2 | 有判定結果；重設不依賴 `confirm()` | 必過 | 必測 |
+| 升級確認 | 2-2 | 家長看得懂盤點結果，可以逐筆確認 | 必過 | — |
+| 語音 | 國語「唸這個字」 | 有聲音；記錄是否為加強版 | 必測 | 必測 |
+| Apple Pencil | 寫字、觸控筆模式 | 手掌不畫線；筆壓有變化 | 必過 | 必測 |
+| 橫向版面 | 橫向進寫字練習 | 不捲動也按得到「看答案」（2-3 之後） | 必測 | 必測 |
 
 ### 6.2 每次交付的通用條件
 
-1. 在 Claude App 中，先用備份功能匯出現有資料（R-4 上線前，改用探針確認 key 數量）。
-2. 安裝新版後，家長檢視的數字與步驟 1 截圖一致。
-3. 兩個孩子各練一回合，關閉 App 再開，紀錄都在而且沒有互相影響。
-4. 依該次交付的功能，跑完 §6.1 相關的項目。
-5. 把結果填進 `docs/TESTING.md` 的紀錄表，附上 Claude App 版本與 iPadOS 版本。
+1. 在 Claude App 中先備份（2-1 上線前，改用探針記錄 key 數量）。
+2. 安裝新版後，家長檢視的數字與第 1 步的截圖一致。
+3. Hannah、Kyle 各練一回合，關閉再開，紀錄都在，而且沒有互相影響。
+4. 依交付內容，跑完 §6.1 的相關項目。
+5. 結果填進 `docs/TESTING.md` 的紀錄表，附上 Claude App 與 iPadOS 版本。
 
 ## 7. 預估工時
 
 | 項目 | 人日 |
 | --- | --- |
-| 環境探針頁面（§3） | 0.75 |
-| Fixture 產生劇本與 F-01～F-11 | 1–1.25 |
-| L1 單元測試框架（移轉案例本身列在 DATA_MIGRATION_SPEC §9） | 0.25 |
-| L2 教材檢查 | 0.75 |
-| L3 整合測試：T-PERS、T-ISO、T-RULE、T-ROUND、T-RESET | 1.5 |
-| L3 備份測試 T-BAK | 0.5 |
-| L4 iframe 模擬 | 0.5 |
-| CI（含 WebKit）與 `run_tests.py` 測試報告 | 0.5 |
-| T-REG 截圖基準 | 0.5 |
+| 環境探針（含彈窗判斷與報告） | 1.0 |
+| Fixture 產生劇本與 F-01～F-17 | 1.5 |
+| L1 單元測試框架（移轉案例本身列在 DATA_MIGRATION_SPEC §10） | 0.25 |
+| L2 教材與規格檢查（含 T-SCHEMA、缺字允許清單） | 0.75 |
+| L3：T-PERS、T-ISO、T-RGY、T-RULE、T-ROUND、T-RESET、T-RB | 1.5 |
+| T-BAK（17 項） | 1.0 |
+| L4 iframe 模擬與 T-ENV | 0.5 |
+| CI（含 WebKit）與 `run_tests.py` | 0.5 |
+| T-REG 基準：DOM 快照、版面量測、分區截圖 | 0.75 |
 | 改寫 TESTING.md | 0.25 |
-| **合計** | **6.5–6.75** |
+| **合計** | **8.0** |
 
-不含家長實機時間：探針約 20 分鐘，分三天；每次交付約 30–45 分鐘。已乘 1.5 倍風險係數。
+假設：
+- 已乘 1.5 倍風險係數。
+- 不含家長實機時間：探針約 20 分鐘，分三天；每次交付約 30–45 分鐘；畫面差異人工確認視差異數量而定。

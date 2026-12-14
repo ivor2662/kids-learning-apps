@@ -1,6 +1,69 @@
 {
+ "mapVersion": 2,
  "generatedFrom": "commit 9dcf568（2026-12-08 起發布中的教材）",
+ "revisedAt": "2026-12-14",
  "semester": "115-1",
+ "status": "draft — 第二輪審查前；題目 ID 已凍結，不可更改",
+ "kids": {
+  "note": "Kid ID 永久固定，與年級分離。displayName 只用於畫面。舊代號對照為預設提案，移轉前必須由家長在盤點畫面逐筆確認（DATA_MIGRATION_SPEC §4.2）。",
+  "directory": {
+   "hannah": {
+    "displayName": "Hannah"
+   },
+   "kyle": {
+    "displayName": "Kyle"
+   }
+  },
+  "legacyKidMap": {
+   "g1": "hannah",
+   "g3": "kyle"
+  },
+  "unknownLegacyCodes": "不對應任何孩子；原始字串保留為 orphan，等家長指定（DATA_MIGRATION_SPEC §3.1）"
+ },
+ "enrollments": {
+  "115-1": {
+   "hannah": {
+    "grade": 1,
+    "curricula": {
+     "guoyu": "guoyu/kx1a-115"
+    }
+   },
+   "kyle": {
+    "grade": 3,
+    "curricula": {
+     "guoyu": "guoyu/ny3a-115",
+     "ziran": "ziran/kx3a-115",
+     "shehui": "shehui/kx3a-115"
+    }
+   }
+  }
+ },
+ "apps": {
+  "guoyu": {
+   "legacyAppId": "guoyu-nanyi3",
+   "attachedLegacyPrefixes": [
+    "l10-",
+    "l10v2-"
+   ]
+  },
+  "ziran": {
+   "legacyAppId": "ziran-kh3",
+   "attachedLegacyPrefixes": []
+  },
+  "shehui": {
+   "legacyAppId": "shehui-kh3",
+   "attachedLegacyPrefixes": []
+  }
+ },
+ "fingerprint": {
+  "algorithm": "SHA-256（UTF-8），取十六進位前 12 碼",
+  "input": {
+   "guoyu": "<字>|<注音>",
+   "card": "<題目>|<答案>",
+   "match": "<圖片代碼>|<題目>|<答案>（不含選項 o 與解說 e）"
+  },
+  "verifiedAgainst": "commit 9dcf568 的 DATA；328 筆全部重算一致（國語 112、自然 122、社會 94）"
+ },
  "curricula": {
   "guoyu/ny3a-115": {
    "subject": "guoyu",
@@ -8,8 +71,7 @@
    "grade": 3,
    "term": "上",
    "schoolYear": 115,
-   "legacyAppId": "guoyu-nanyi3",
-   "legacyKidCode": "g3"
+   "legacyAppId": "guoyu-nanyi3"
   },
   "guoyu/kx1a-115": {
    "subject": "guoyu",
@@ -17,8 +79,7 @@
    "grade": 1,
    "term": "上",
    "schoolYear": 115,
-   "legacyAppId": "guoyu-nanyi3",
-   "legacyKidCode": "g1"
+   "legacyAppId": "guoyu-nanyi3"
   },
   "ziran/kx3a-115": {
    "subject": "ziran",
