@@ -113,7 +113,7 @@ Fixture 本身（`keys`）只有舊程式寫出的真實資料，不含任何推
 | T-MIG-10 | 竄改一題教材後移轉 | `state = "blocked"`；不寫任何 v2；v1 不變 |
 | T-MIG-11 | F-10 | registry 合併後保留其他 App 寫的內容；prefs 已存在時不被覆蓋 |
 | T-MIG-12 | 第 9 步第 3 個 key 寫入失敗 | 依日誌回復：本次寫入的 rec、ui、**registry、prefs** 全部回到寫入前（逐 key 比對原始字串）；v1 完整；`state = "failed"` |
-| T-MIG-13 | F-02 移轉後檢查統計 | 所有 `items[*].counters`、`totals.counters` 都是 0；`totals.rounds = 0`；`legacy` 等於 v1；`totals.stars` 等於 v1 `stars` |
+| T-MIG-13 | F-02 移轉後檢查統計 | 所有 `items[*].counters`、`totals.counters` 都是 0；`totals.rounds = 0`；`legacy` 等於 v1（含 `legacy.stars`）；`totals.stars = 0` |
 | T-MIG-14 | F-02，`decisions` 為空（沒有學籍確認、沒有指定） | `state = "pendingConfirm"`；**沒有任何 `kla:v2:rec`、`ui`、`prefs`、`registry` 被寫入**；App 以 v1 運作，練習後 v1 key 正常更新 |
 | T-MIG-15 | F-02，一筆選「不確定」 | `state = "onHold"`；不寫任何 V2 資料 |
 | T-MIG-16 | F-14 | 盤點結果的 S1、S2、S3、S4 各出現在正確的來源上 |
@@ -126,7 +126,7 @@ Fixture 本身（`keys`）只有舊程式寫出的真實資料，不含任何推
 | T-MIG-23 | F-18 兩筆指定給同一個孩子 | 驗證拒絕；不寫任何 V2 資料；`state` 維持 `pendingConfirm` |
 | T-MIG-24 | F-18 學籍不正確 | `state = "onHold"`、`holdReason = "enrollmentMismatch"`；不寫任何 V2 資料 |
 | T-MIG-25 | 升級確認畫面（L3） | 每一筆來源預設都沒有選取；畫面上不出現「提案：Hannah」之類的推定文字；全部選擇前「開始升級」不能按 |
-| T-MIG-26 | 升級後「更正舊資料歸屬」：交換，再交換回來 | 第一次：兩個孩子的 `legacy`、`unmapped`、舊造句互換，`counters`、`rounds`、log、新造句不動，星星依 `legacy.stars` 增減，`dualWrite = false`，`corrections` 多一筆。第二次之後，紀錄回到更正前（只有 `corrections` 和時間欄位不同）。中途失敗時依日誌回復 |
+| T-MIG-26 | 升級後「更正舊資料歸屬」：交換，再交換回來 | 第一次：兩個孩子的 `legacy`、`unmapped`、舊造句互換，`counters`、`rounds`、log、新造句不動，`legacy.stars` 跟著舊資料一起搬、`totals.stars` 不動，`dualWrite = false`，`corrections` 多一筆。第二次之後，紀錄回到更正前（只有 `corrections` 和時間欄位不同）。中途失敗時依日誌回復 |
 
 **Schema 一致性（T-SCHEMA）**：L2
 
@@ -213,7 +213,7 @@ Fixture 本身（`keys`）只有舊程式寫出的真實資料，不含任何推
 | T-RULE-05 | 寫字：沒看範字自評；看範字後自評 | 沒看：`selfKnownCount`／`selfWeakCount`，寫對了給星星。看過：`peekCount + 1`，再加 `peekSelfKnownCount`／`peekSelfWeakCount`，不給星星 |
 | T-RULE-06 | 造句看範例 | 一句最多加一次 `peekCount`；看過的不給星星 |
 | T-RULE-07 | 「只練不熟的」篩選 | 舊口徑檢視算出的 `isWeak` 名單，和用同一份資料在 commit 9dcf568 算出的完全相同 |
-| T-RULE-08 | **新舊程式對照重播**：同一串操作（固定種子）分別在 9dcf568 與新版執行 | 新版雙寫出的 v1 key 與舊版的 v1 key 解析後相等；兩邊的星星、練習次數、家長檢視數字都相同 |
+| T-RULE-08 | **新舊程式對照重播**：同一串操作（固定種子）分別在 9dcf568 與新版執行 | 新版雙寫出的 v1 key 與舊版的 v1 key 解析後相等（含 `stars`）；家長檢視的舊口徑數字相同；新版孩子畫面的星星等於「舊版星星 − 升級時的 `legacy.stars`」，也就是給星星的規則不變 |
 | T-RULE-09 | 一回合結束 | 該筆 log 的 `counts` 等於這回合 items 計數器增量的加總；`starsEarned` 等於星星增量；`roundCounted` 符合 DATA_MIGRATION_SPEC §1.7 的加一時機 |
 
 **Full Round（T-ROUND）**：L3
