@@ -7,15 +7,33 @@
 | A | https://claude.ai/artifact/G8cAZaKyVwcocc7YUKX9Bo | 61f2202 |
 | B | https://claude.ai/artifact/QT4qFpLJr4h66YxLLjuWNj | 61f2202 |
 
-**2026-12-15 實機發現（探針執行前）**：
-- 探針宣告 `downloads` 能力之後，執行環境版本升到 `0.2.110`。家長的 iPad 在 Claude App 中開啟時顯示「不支援此瀏覽器，請更新至 iPadOS 26.2 或更新版本」（截圖存於對話中）。
-- 四個 App 的版本是 `0.0.0`，沒有這個限制，所以能正常開啟。
-- 處理：已移除兩個探針的能力宣告，並以 `contract 0.0.0` 重新發布，網址不變。探針中的「Claude 存檔能力」按鈕現在會顯示不可用，這是預期結果。
-- **對 2-1 的影響**：在這台 iPad 升級到 iPadOS 26.2 之前，**任何宣告能力的頁面都打不開**。所以 2-1 不能依賴 `downloads` 能力，App 也不能加上任何能力宣告，否則孩子會打不開。
-  - 備份以「複製備份文字」為主。
-  - 依發布規範，一般下載與 Web Share 在 Claude 頁面中也會被拒絕。
-  - 實際結果以探針報告為準。
-- 這台 iPad 的 iPadOS 版本：【待家長填寫】依發布規範，Claude 頁面中的 `alert`、`confirm`、`prompt`、一般下載、讀取剪貼簿、Web Share 都會被拒絕；探針要確認 iPad 上的 Claude App 是否也是如此。
+## 2026-12-15 實機發現：這台 iPad 目前打不開任何 Claude 頁面
+
+**裝置**：iPad Air（第 3 代，A12），iPadOS **18.7.8**。
+
+**觀察**（家長實機操作，截圖保存在對話中；截圖含其他對話標題，所以不放進 repo）：
+
+| 時間 | 頁面 | contract | 環境 | 結果 |
+| --- | --- | --- | --- | --- |
+| 21:11 | 探針 A（已宣告 `downloads`） | 0.2.110 | Claude App | 「不支援此瀏覽器，請更新至 iPadOS 26.2 或更新版本」 |
+| 21:14 | 探針 A（已移除宣告，contract 0.0.0） | 0.0.0 | Claude App | 同上 |
+| 21:18 | 國語 App（12/8 發布，從未宣告能力） | 0.0.0 | Claude App | 同上 |
+| 21:18 | 相容性測試頁（只有一行字，當天新發布） | 0.0.0 | Claude App | 同上 |
+| 21:18 | 探針 A（再次重新發布，已刪除 `claude.use` 程式碼） | 0.0.0 | Claude App | 同上 |
+| 22:41 | 國語 App | 0.0.0 | **iPad Safari**（claude.ai 網頁版） | 同上 |
+
+**結論**：
+- Claude 的成品頁面現在要求 **iPadOS 26.2 以上**，與頁面內容、contract 版本、有沒有宣告能力都無關；Claude App 與 Safari 都一樣。
+- 所以孩子目前**無法在這台 iPad 上使用國語、自然、社會三個 App**。
+- 已經存在 Claude App 裡的學習紀錄，因為 App 打不開，**目前無法讀取或匯出**。
+
+**更正**：本文件先前寫「宣告 `downloads` 能力才會要求 iPadOS 26.2」，已經被上表推翻，予以刪除。不過「App 不得宣告能力」這條限制，在 iPad 更新前仍有參考價值，見 [ARCH_CHANGE_PROPOSAL.md](ARCH_CHANGE_PROPOSAL.md)。
+
+**沒有找到官方說明**：網路搜尋沒有找到 Anthropic 說明這項系統版本需求的公告。以上結論只根據實機觀察。
+
+**探針的狀態**：探針要等 iPad 能開啟 Claude 頁面才能執行（取決於 ARCH_CHANGE_PROPOSAL 的決定）。依發布規範，Claude 頁面中的 `alert`、`confirm`、`prompt`、一般下載、讀取剪貼簿、Web Share 都會被拒絕；探針會實測 iPad 上是否也是如此。
+
+## 探針報告（尚未取得）
 
 | 項目 | Claude App | Safari |
 | --- | --- | --- |
