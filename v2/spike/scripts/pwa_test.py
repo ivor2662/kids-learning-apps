@@ -10,6 +10,13 @@ from threading import Thread
 from playwright.sync_api import sync_playwright
 
 
+def publish(path, content):
+    # HTTP Last-Modified has one-second resolution. Distinguish rapid fixture releases.
+    stamp = int(path.stat().st_mtime) + 2
+    path.write_text(content)
+    os.utime(path, (stamp, stamp))
+
+
 def run(browser, root, base):
     context = browser.new_context()
     page = context.new_page()
@@ -25,7 +32,7 @@ def run(browser, root, base):
     assert page.evaluate(counts) == [2, 1]
     worker = root / "sw.js"
     old = worker.read_text()
-    worker.write_text(old.replace('["spike-size.html"', '["absent.html"').replace('prefix + "', 'prefix + "bad'))
+    publish(worker, old.replace('["spike-size.html"', '["absent.html"').replace('prefix + "', 'prefix + "bad'))
     page.evaluate("""async () => {
       const reg = await navigator.serviceWorker.ready;
       const failed = new Promise(resolve => reg.onupdatefound = () => {
@@ -44,17 +51,22 @@ def run(browser, root, base):
         page.wait_for_selector("#btnCopy")
     assert page.evaluate(counts) == [2, 1]
     print("PASS offline cold page navigation after failed update")
-    context.set_offline(False)
-    worker.write_text(old.replace('prefix + "', 'prefix + "next'))
     html = root / "spike-tools.html"
-    html.write_text(html.read_text().replace("<title>", "<title>NEW "))
+    publish(html, html.read_text().replace("<title>", "<title>NEW "))
+    publish(worker, old.replace('prefix + "', 'prefix + "next'))
+    context.set_offline(False)
     page.evaluate("navigator.serviceWorker.ready.then(r=>r.update()).then(()=>true)")
     page.wait_for_function("async () => !!(await navigator.serviceWorker.ready).waiting")
     assert not page.title().startswith("NEW ")
     page.close()
     page = context.new_page()
     page.goto(base + "spike-tools.html")
-    page.wait_for_function("async () => (await caches.keys()).filter(k=>k.startsWith('klv2-spike:')).length===1",timeout=10000)
+    page.wait_for_function("""async () => {
+      const keys = (await caches.keys()).filter(k => k.startsWith('klv2-spike:'));
+      const reg = await navigator.serviceWorker.ready;
+      return keys.length === 1 && keys[0].includes(':next') &&
+             reg.active?.state === 'activated' && !reg.waiting;
+    }""", timeout=10000)
     page.reload()
     assert page.title().startswith("NEW ")
     assert page.evaluate(counts) == [2, 1]
