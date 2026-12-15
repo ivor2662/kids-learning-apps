@@ -1,6 +1,6 @@
 const prefix = "klv2-spike:" + self.registration.scope + ":";
-const version = prefix + "__VERSION__";
-const assets = __ASSETS__.map(path => new URL(path, self.registration.scope).href);
+const version = prefix + "cda4b95b5c94c0ba1512bdb2bb463d14e1fd76b66f694cea461b21b9da1dc712";
+const assets = ["./","index.html","spike-size.html","spike-tools.html","app.webmanifest","icon.svg","pwa.js"].map(path => new URL(path, self.registration.scope).href);
 
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(version).then(cache =>
