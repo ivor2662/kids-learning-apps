@@ -1,6 +1,6 @@
 """環境探針在瀏覽器中的整合測試（2-0）。"""
 import json
-from conftest import file_url, preload, url_of, ROOT
+from conftest import file_url, preload, url_of, ROOT, DIST
 
 SECRETS = {
     "guoyu-nanyi3:115-1:g1": json.dumps({"stars": 3, "sentences": [{"t": "SECRET-Hannah-去公園"}]}, ensure_ascii=False),
@@ -97,25 +97,7 @@ def test_probe_in_sandboxed_iframe_without_modals(page_factory):
     known = "Use of window.confirm is not allowed in a sandboxed frame"
     assert [e for e in page._kla_errors if known not in e] == []
 
-def test_probe_capability_download_absent_outside_claude(page_factory):
-    """不在 Claude 頁面中時，沒有 claude.use：探針要明確記錄，不能當掉"""
-    page = page_factory()
-    page.goto(file_url("probe/env-probe-A.html"))
-    page.click("#btnCapSave")
-    assert "沒有 claude.use" in page.inner_text("#capOut")
-    page.click("#btnReport")
-    assert "Claude 存檔能力：此環境沒有 claude.use" in page.inner_text("#report")
-    assert page._kla_errors == []
-
-def test_probe_capability_download_with_stub(page_factory):
-    """模擬 Claude 提供 downloads 能力：成功與家長拒絕兩種結果都要正確記錄"""
-    page = page_factory()
-    page.context.add_init_script("""window.__kla_mode = 'ok'; window.claude = { use: (n) => Promise.resolve(n === 'downloads' ? { save: (r) => window.__kla_mode === 'ok' ? Promise.resolve({ status: 'saved' }) : Promise.reject({ code: 'declined', message: 'x' }) } : null) };""")
-    page.goto(file_url("probe/env-probe-A.html"))
-    page.click("#btnCapSave")
-    page.wait_for_function("() => document.getElementById('capOut').textContent.startsWith('成功')")
-    assert page.inner_text("#capOut") == "成功：saved"
-    page.evaluate("() => window.__kla_mode = 'declined'")
-    page.click("#btnCapSave")
-    page.wait_for_function("() => document.getElementById('capOut').textContent.startsWith('失敗')")
-    assert page.inner_text("#capOut") == "失敗：declined"
+def test_probe_has_no_capability_code():
+    """宣告或使用 Claude 頁面能力（claude.use）會讓頁面在 iPadOS 26.2 以前無法開啟（ENV_FINDINGS）"""
+    html = (DIST / "probe" / "env-probe-A.html").read_text(encoding="utf-8")
+    assert "claude.use" not in html

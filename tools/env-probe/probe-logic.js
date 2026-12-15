@@ -130,7 +130,6 @@
     L.push("■ 檔案與剪貼簿（家長觀察）");
     var f = s.files || {};
     L.push("一般下載：" + (f.download || "未測"));
-    L.push("Claude 存檔能力：" + (f.capDownload || "未測"));
     L.push("分享：canShare(files) = " + (f.canShare === undefined ? "?" : f.canShare) + "；結果 = " + (f.share || "未測"));
     L.push("選檔：" + (f.pick || "未測"));
     L.push("剪貼簿：寫入 = " + (f.clipWrite || "未測") + "；讀回 = " + (f.clipRead || "未測"));
