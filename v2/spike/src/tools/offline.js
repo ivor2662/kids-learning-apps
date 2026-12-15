@@ -20,7 +20,7 @@ function logNet(type) {
 export function initOffline() {
   // 記錄頁面本身載入的資源（data: 與 blob: 不算外部）
   const take = (entries) => {
-    for (const e of entries) if (!/^(data|blob):/.test(e.name)) external.push(e.name);
+    for (const e of entries) if (/^https?:/.test(e.name) && new URL(e.name).origin !== location.origin) external.push(e.name);
     paintNet();
   };
   try {

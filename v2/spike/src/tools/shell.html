@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>米粒學堂 驗證 2：iPad 功能</title>
-<meta name="claude:search" content="米粒學堂 V2 技術驗證頁：在 iPad 上逐項測試 localStorage 保存、兩個孩子的資料隔離、離線使用、Apple Pencil 寫字板（筆壓與手掌誤觸）、中文語音、程式相容性、備份匯出匯入與網址 hash。每項有通過或不通過按鈕，最後可複製或上傳測試結果。">
 <script>window.__spikeErrors=[];window.addEventListener("error",function(e){window.__spikeErrors.push(String(e.message||e.type))});window.addEventListener("unhandledrejection",function(e){window.__spikeErrors.push("Promise: "+String(e.reason&&e.reason.message||e.reason))});</script>
 <style>/*__FONT_FACE__*/</style>
 <style>/*__CSS__*/</style>
@@ -23,7 +22,7 @@
   <div class="muted" id="buildInfo"></div>
   <div id="errBanner" hidden></div>
   <nav class="jump">
-    <a href="#storage">儲存</a><a href="#offline">離線</a><a href="#padsec">寫字板</a><a href="#speech">語音</a><a href="#compat">相容</a><a href="#backup">備份</a><a href="#hash">網址</a><a href="#send">送出</a>
+    <a href="#storage">儲存</a><a href="#offline">離線</a><a href="#padsec">寫字板</a><a href="#speech">語音</a><a href="#compat">相容</a><a href="#backup">備份</a><a href="#hash">網址</a><a href="#send">結果</a>
   </nav>
 </header>
 <main>
@@ -45,7 +44,7 @@
     <ol class="steps"><li>按「一年級 寫入一筆」兩次、「三年級 寫入一筆」一次。</li><li>按「重新整理頁面」。</li><li>上面顯示「資料和上次離開時一致」，筆數沒變就通過。</li></ol>
     <div class="verdict" data-id="2a"></div></div>
   <div class="item"><h3>2b 完全關閉 App 再打開，資料還在</h3>
-    <ol class="steps"><li>記下兩個孩子的筆數。</li><li>從 App 切換器把 Safari 或 Claude App 往上滑掉。</li><li>重新打開這一頁，筆數相同就通過。</li></ol>
+    <ol class="steps"><li>記下兩個孩子的筆數。</li><li>從 App 切換器把 Safari 或 主畫面 PWA 往上滑掉。</li><li>重新打開這一頁，筆數相同就通過。</li></ol>
     <div class="verdict" data-id="2b"></div></div>
   <div class="item"><h3>2c 隔天打開、頁面更新版本後，資料還在</h3>
     <ol class="steps"><li>明天再打開一次，看筆數。</li><li>我會再發布一次新版本到同一個網址；更新後打開，畫面會顯示「頁面版本已更新」，筆數相同就通過。</li></ol>
@@ -114,15 +113,13 @@
   <h2>備份匯出／匯入</h2>
   <p class="muted">每種方式都試一次，看哪些在這個環境可行。還原會覆蓋上面「儲存」區的測試資料。</p>
   <table class="kv">
-    <tr><th><button type="button" data-bk="dl-cap">1. 下載備份檔（平台下載功能）</button></th><td id="bk-dl-cap">—</td></tr>
-    <tr><th><button type="button" data-bk="dl-a">2. 下載備份檔（一般連結）</button></th><td id="bk-dl-a">—</td></tr>
-    <tr><th><button type="button" data-bk="copy">3. 複製備份文字</button></th><td id="bk-copy">—</td></tr>
-    <tr><th><label>4. 從檔案還原 <input type="file" id="bkFile" accept="application/json,.json"></label></th><td id="bk-file">—</td></tr>
-    <tr><th><button type="button" data-bk="paste">5. 從下方文字還原</button></th><td id="bk-paste">—</td></tr>
-    <tr><th><button type="button" data-bk="db">6. 雲端備份（需要網路）</button></th><td id="bk-db">—</td></tr>
+    <tr><th><button type="button" data-bk="dl-a">1. 下載備份檔（一般連結）</button></th><td id="bk-dl-a">—</td></tr>
+    <tr><th><button type="button" data-bk="copy">2. 複製備份文字</button></th><td id="bk-copy">—</td></tr>
+    <tr><th><label>3. 從檔案還原 <input type="file" id="bkFile" accept="application/json,.json"></label></th><td id="bk-file">—</td></tr>
+    <tr><th><button type="button" data-bk="paste">4. 從下方文字還原</button></th><td id="bk-paste">—</td></tr>
   </table>
   <textarea id="bkText" rows="4" placeholder="複製的備份文字會出現在這裡；也可以把備份文字貼進來還原"></textarea>
-  <div class="item"><h3>9 備份</h3><p class="muted">至少有一種「匯出」（1. 2. 3. 6. 其中之一）和一種「還原」（4. 5. 6. 其中之一）成功就通過。請在備註寫哪幾種成功。</p><div class="verdict" data-id="9"></div></div>
+  <div class="item"><h3>9 備份</h3><p class="muted">下載後從檔案還原，核對筆數。失敗請另測文字複製與貼上並記錄。</p><div class="verdict" data-id="9"></div></div>
 </section>
 
 <section id="hash">
@@ -134,7 +131,7 @@
 </section>
 
 <section id="send">
-  <h2>送出結果</h2>
+  <h2>結果結果</h2>
   <div id="export"></div>
 </section>
 </main>

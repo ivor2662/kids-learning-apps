@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 // 建置兩個驗證頁面到 dist/：
 //   dist/spike-size.html   驗證 1：檔案大小與開啟速度（內嵌四科規模的假資料）
 //   dist/spike-tools.html  驗證 2：儲存、隔離、離線、寫字板、語音、相容、備份、hash
@@ -21,7 +22,7 @@ if (!existsSync(FONT)) {
 mkdirSync(DIST, { recursive: true });
 
 let commit = "dev";
-try { commit = execFileSync("git", ["rev-parse", "--short", "HEAD"], { cwd: ROOT }).toString().trim(); } catch { /* 非 git 環境 */ }
+try { commit = execFileSync("git", ["rev-parse", "--short", "HEAD"], { cwd: ROOT, stdio: ["ignore", "pipe", "ignore"] }).toString().trim(); } catch { /* 非 git 環境 */ }
 const time = new Date().toLocaleString("sv-SE", { timeZone: "Asia/Taipei" }).slice(0, 16);
 const CSS = readFileSync(join(ROOT, "src/shared/base.css"), "utf8");
 
@@ -119,7 +120,7 @@ function fill(html, map) {
 
 async function page({ name, shell, entry, content }) {
   const js = await bundle(entry);
-  const tpl = readFileSync(join(ROOT, shell), "utf8");
+  const tpl = readFileSync(join(ROOT, shell), "utf8").replace("</head>", locationHead + "</head>");
   const contentJson = content ? JSON.stringify(content).replace(/</g, "\\u003c") : null;
   const { face, info } = fontFace(tpl + CSS + js + (contentJson || ""), name);
   const buildInfo = { commit, time, fontChars: info.chars, fontBytes: info.woff2Bytes, bytes: 9999999999 };
@@ -136,7 +137,23 @@ async function page({ name, shell, entry, content }) {
   return { name, bytes, fontChars: info.chars, fontBytes: info.woff2Bytes, missing: info.missing };
 }
 
+const locationHead = '<link rel="manifest" href="./app.webmanifest"><link rel="icon" href="./icon.svg"><script defer src="./pwa.js"></script>';
 const report = [];
 report.push(await page({ name: "spike-size", shell: "src/size/shell.html", entry: "src/size/main.js", content: fakeContent() }));
 report.push(await page({ name: "spike-tools", shell: "src/tools/shell.html", entry: "src/tools/main.js" }));
 writeFileSync(join(DIST, "build-report.json"), JSON.stringify({ commit, time, pages: report }, null, 2));
+
+const manifest = {
+  name: "米粒學堂｜技術驗證", short_name: "米粒驗證", lang: "zh-Hant",
+  start_url: "./spike-size.html", scope: "./", display: "standalone",
+  theme_color: "#15554c", background_color: "#ffffff",
+  icons: [{src:"./icon.svg", sizes:"any", type:"image/svg+xml"}],
+};
+writeFileSync(join(DIST,"app.webmanifest"),JSON.stringify(manifest));
+writeFileSync(join(DIST,"icon.svg"),'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="#15554c"/><ellipse cx="50" cy="50" rx="22" ry="36" fill="#fff3cf" transform="rotate(35 50 50)"/></svg>');
+writeFileSync(join(DIST,"pwa.js"),readFileSync(join(ROOT,"src/shared/pwa.js")));
+const assets = ["spike-size.html","spike-tools.html","app.webmanifest","icon.svg","pwa.js"];
+const worker = readFileSync(join(ROOT,"src/shared/sw.js"),"utf8");
+const hash = createHash("sha256").update(worker).update(JSON.stringify(assets));
+for (const file of assets) hash.update(readFileSync(join(DIST,file)));
+writeFileSync(join(DIST,"sw.js"),worker.replace("__VERSION__",hash.digest("hex")).replace("__ASSETS__",JSON.stringify(assets)));

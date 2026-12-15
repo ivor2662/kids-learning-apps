@@ -1,5 +1,4 @@
 // 驗證 #11（新增）：hash 路由。設計文件原本用 #/kid-a/guoyu/... 這種格式；
-// 平台說明指出 artifact 網址與 location.hash 之間只傳遞 #name，這裡確認頁面內的 hash 能不能用、重新整理後還在不在。
 import { $, ls, esc, setAuto } from "../shared/report.js";
 
 const FORMS = [

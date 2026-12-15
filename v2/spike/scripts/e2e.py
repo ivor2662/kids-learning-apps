@@ -156,7 +156,8 @@ def test_tools(browser):
 
 def main():
     with sync_playwright() as p:
-        browser = p.chromium.launch()
+        import os
+        browser = p.chromium.launch(executable_path=os.environ.get("CHROMIUM_PATH"))
         test_size(browser)
         test_tools(browser)
         browser.close()
