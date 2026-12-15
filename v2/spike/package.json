@@ -1,0 +1,14 @@
+{
+  "name": "kids-learning-v2-spike",
+  "private": true,
+  "description": "米粒學堂 V2 階段 1 技術驗證（丟棄式，不進正式結構）",
+  "type": "module",
+  "scripts": {
+    "fetch-font": "bash scripts/fetch-font.sh",
+    "build": "node scripts/build.mjs",
+    "test": "python3 scripts/e2e.py"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}
