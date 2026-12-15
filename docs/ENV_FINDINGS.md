@@ -7,7 +7,15 @@
 | A | https://claude.ai/artifact/G8cAZaKyVwcocc7YUKX9Bo | 61f2202 |
 | B | https://claude.ai/artifact/QT4qFpLJr4h66YxLLjuWNj | 61f2202 |
 
-兩個探針都宣告了 `downloads` 能力，用來測試 Claude 頁面能不能存檔。依發布規範，Claude 頁面中的 `alert`、`confirm`、`prompt`、一般下載、讀取剪貼簿、Web Share 都會被拒絕；探針要確認 iPad 上的 Claude App 是否也是如此。
+**2026-12-15 實機發現（探針執行前）**：
+- 探針宣告 `downloads` 能力之後，執行環境版本升到 `0.2.110`。家長的 iPad 在 Claude App 中開啟時顯示「不支援此瀏覽器，請更新至 iPadOS 26.2 或更新版本」（截圖存於對話中）。
+- 四個 App 的版本是 `0.0.0`，沒有這個限制，所以能正常開啟。
+- 處理：已移除兩個探針的能力宣告，並以 `contract 0.0.0` 重新發布，網址不變。探針中的「Claude 存檔能力」按鈕現在會顯示不可用，這是預期結果。
+- **對 2-1 的影響**：在這台 iPad 升級到 iPadOS 26.2 之前，**任何宣告能力的頁面都打不開**。所以 2-1 不能依賴 `downloads` 能力，App 也不能加上任何能力宣告，否則孩子會打不開。
+  - 備份以「複製備份文字」為主。
+  - 依發布規範，一般下載與 Web Share 在 Claude 頁面中也會被拒絕。
+  - 實際結果以探針報告為準。
+- 這台 iPad 的 iPadOS 版本：【待家長填寫】依發布規範，Claude 頁面中的 `alert`、`confirm`、`prompt`、一般下載、讀取剪貼簿、Web Share 都會被拒絕；探針要確認 iPad 上的 Claude App 是否也是如此。
 
 | 項目 | Claude App | Safari |
 | --- | --- | --- |
