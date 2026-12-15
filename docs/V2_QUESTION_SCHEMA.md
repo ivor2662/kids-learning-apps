@@ -2,58 +2,75 @@
 
 | 項目 | 內容 |
 | --- | --- |
-| 文件狀態 | 審查中（第一輪決策已確認） |
-| 版本 | v0.2（2026-12-15），`schemaVersion: 1` |
+| 文件狀態 | 第二輪審查中 |
+| 版本 | v0.3（2026-12-15），`schemaVersion: 1` |
 | 相關文件 | [產品規格](V2_PRODUCT_SPEC.md)、[架構](V2_ARCHITECTURE.md) |
 
-> 本文件中的教材內容僅為格式示意。正式教材一律依教育部「教育百科・生字詞彙表」或課本查證，並寫明學年度與版本。
+> 本文件中的教材內容僅為格式示意。正式教材依產品規格 §6 的來源與著作權規則整理：事實性資料（生字、注音、課名）查證後註明學年度與版本；例句、閃卡、測驗、短文一律自行編寫；不放課本掃描、照片或照抄的內容。
 
 ## 1. 資料階層
 
 ```
 學期 semester.json
- └─ 單元檔 unit（一課或一單元一個 JSON）
+ └─ 單元檔（一課或一單元一個 JSON）
      ├─ source         來源與查證資訊
-     ├─ items[]        教材項目：生字、詞語、閃卡、圖解（由各科 generator 自動出題）
-     └─ questions[]    手寫題目：測驗、閱讀、造句等
+     ├─ items[]        教材項目：生字、閃卡（國語生字由出題規則自動產生題目）
+     └─ questions[]    手寫題目：測驗、配對、造句等
 ```
 
-`content/<學期>/<科目>/<版本-年級>/<單元>.json`，例如 `content/115-1/guoyu/kh-g1/l03.json`。
+路徑：`content/<學期>/<科目>/<版本-年級>/<單元>.json`，例如 `content/115-1/guoyu/kh-g1/l03.json`。
 
 ## 2. ID 規則
 
 ### 2.1 格式
 
 ```
-<科目>.<學期>.<版本-年級>.<單元>[.<項目或題目>][#<出題方式>]
+<科目>.<學期>.<版本-年級>.<單元>[.<項目或題目>][#<出題規則>]
 ```
 
 | 層級 | 範例 | 說明 |
 | --- | --- | --- |
 | 單元 | `gy.115-1.kh-g1.l03` | 康軒一上第 3 課 |
 | 生字項目 | `gy.115-1.kh-g1.l03.c-79cb` | `c-` + 字的 Unicode 碼位（「秋」= U+79CB） |
-| 詞語項目 | `gy.115-1.ny-g3.l08.w-<slug>` | slug 人工命名，小寫英數與 `-` |
-| 閃卡項目 | `zr.115-1.kh-g3.u2.k-root-water` | `k-` + slug |
-| 手寫題目 | `zr.115-1.kh-g3.u2.q-leaf-function` | `q-` + slug |
-| 自動產生題目 | `gy.115-1.kh-g1.l03.c-79cb#zhuyin-to-char` | 項目 ID + `#` + generator ID |
+| 閃卡項目 | `zr.115-1.kh-g3.u2.k-root-water` | `k-` + 人工命名 |
+| 手寫題目 | `zr.115-1.kh-g3.u2.q-leaf-function` | `q-` + 人工命名 |
+| 自動產生題目 | `gy.115-1.kh-g1.l03.c-79cb#zhuyin-to-char` | 項目 ID + `#` + 出題規則 ID |
 
-- 科目代碼：`gy` 國語、`zr` 自然、`sh` 社會（預留 `sx` 數學）。
-- 版本代碼：`kh` 康軒、`ny` 南一、`hl` 翰林。
+- 科目代碼：`gy` 國語、`zr` 自然、`sh` 社會。版本代碼：`kh` 康軒、`ny` 南一、`hl` 翰林。
 - 正規表示式：`^[a-z]{2}\.\d{3}-[12]\.[a-z]{2}-g[1-6]\.[a-z0-9-]+(\.[a-z]-[a-z0-9-]+)?(#[a-z0-9-]+)?$`
-- ID 只用 ASCII，避免檔名、網址、命令列處理中文出錯；生字用碼位，可由工具自動產生且不會撞名。
+- 只用 ASCII；生字用碼位，可由工具產生且不會撞名。
 
 ### 2.2 穩定性規則
 
-1. **ID 一經發布永不重用、永不改指向。** 進度、錯題本、家長統計都以 ID 為鍵。
+1. **ID 一經寫入 Lock 永不重用、永不改指向。** 進度與錯題本都以 ID 為鍵。
 2. 修正錯字、補解析、調整干擾選項 → ID 不變，`rev` 加 1。
-3. 題意或正解改變 → 舊題標 `"status": "deprecated"`，新增一個新 ID。
-4. 不可用陣列位置組成 ID（V1 的 `c1-0` 方式）。
-5. `content/ids.lock.json` 記錄每個 ID 的內容指紋（正解與題幹的雜湊）。建置時：
-   - 新 ID → 自動加入 lock。
-   - lock 中的 ID 在題庫中消失 → **建置失敗**（必須改為 `deprecated`，不能直接刪除）。
-   - 同 ID 正解指紋改變但 `rev` 沒加 → **建置失敗**。
+3. 題意或正解改變 → 舊題標 `"status": "deprecated"`，另開新 ID。
+4. 不可用陣列位置組成 ID。
 
-## 3. 單元檔（unit）
+### 2.3 ID Lock
+
+`content/ids.lock.json` 記錄每個 ID 的內容指紋（題幹與正解的雜湊）與狀態。
+
+| 規則 | 說明 |
+| --- | --- |
+| 誰能改 | **只有開發者明確執行 `npm run update-lock`** |
+| validate／build | 只讀 Lock、不寫入；發現新 ID、ID 消失、指紋改變但 `rev` 未加時**失敗**，並提示執行 `update-lock` 或修正題庫 |
+| update-lock | 新 ID → 加入；指紋改變且 `rev` 有加 → 更新；`deprecated` → 標記停用；ID 從題庫消失或指紋改變但 `rev` 未加 → **拒絕並列出原因，不寫檔** |
+| CI | 只跑 validate、test、build；不產生、不修改 Lock，不提交任何檔案 |
+| 審查 | `ids.lock.json` 的變動與題庫修改一起 commit，從 Git 差異確認 |
+
+```json
+// content/ids.lock.json（示意）
+{
+  "v": 1,
+  "ids": {
+    "gy.115-1.kh-g1.l03.c-79cb#zhuyin-to-char": { "fp": "3f9a…", "rev": 1, "status": "active" },
+    "zr.115-1.kh-g3.u2.q-old-question":         { "fp": "a12c…", "rev": 2, "status": "deprecated" }
+  }
+}
+```
+
+## 3. 單元檔
 
 ```json
 {
@@ -83,106 +100,87 @@
 | 欄位 | 必填 | 說明 |
 | --- | --- | --- |
 | `schemaVersion` | ✓ | 目前為 1 |
-| `unitId` | ✓ | 須與檔案路徑一致（驗證） |
-| `subject`、`semester`、`grade` | ✓ | 須與路徑一致 |
+| `unitId`、`subject`、`semester`、`grade` | ✓ | 須與檔案路徑一致 |
 | `order` | ✓ | 單元排序 |
-| `title` / `titleZhuyin` | ✓ / 一年級必填 | 注音以空白分隔，每個字一組，標點用 `-` |
-| `source.status` | ✓ | `verified`：已查證；`pending`：【待確認】，正式建置會排除整個單元 |
+| `title` / `titleZhuyin` | ✓ / 一年級必填 | 注音每字一組、空白分隔，標點用 `-` |
+| `source.status` | ✓ | `verified`；`pending` = 【待確認】，正式建置排除整個單元 |
 | `source.refs` | ✓ | 至少一筆查證來源 |
 
-## 4. 共用欄位（items 與 questions）
+## 4. 共用欄位
 
-| 欄位 | 必填 | 型別 | 說明 |
-| --- | --- | --- | --- |
-| `id` | ✓ | string | 見 §2 |
-| `kind` / `type` | ✓ | string | items 用 `kind`、questions 用 `type` |
-| `rev` | | int | 小修訂版次，預設 1 |
-| `status` | | enum | `verified`（預設，繼承單元）、`pending`、`deprecated` |
-| `tags` | | string[] | 例如 `words`、`sentence`、`review`；活動以 tag 篩題 |
-| `grades` | | int[] | 預設為單元年級；跨年級共用時才填 |
-| `difficulty` | | 1–3 | 選題參考 |
-| `note` | | string | 給維護者看的備註，不顯示、不收字型 |
+| 欄位 | 必填 | 說明 |
+| --- | --- | --- |
+| `id` | ✓ | 見 §2 |
+| `kind`（items）／`type`（questions） | ✓ | |
+| `rev` | | 小修訂版次，預設 1 |
+| `status` | | `verified`（預設，繼承單元）、`pending`、`deprecated` |
+| `tags` | | 活動以 tag 篩題，例如 `words`、`sentence` |
+| `note` | | 維護者備註，不顯示 |
 
 ### 4.1 文字欄位（RichText）
 
-題幹、選項、解析等可以是字串，或下列物件：
+可為字串，或：
 
 ```json
-{ "text": "我們去盪秋千。", "zhuyin": "ㄨㄛˇ ˙ㄇㄣ ㄑㄩˋ ㄉㄤˋ ㄑㄧㄡ ㄑㄧㄢ -", "speak": "我們去盪秋千", "zhuyinMode": "all" }
+{ "text": "我們去盪秋千。", "zhuyin": "ㄨㄛˇ ˙ㄇㄣ ㄑㄩˋ ㄉㄤˋ ㄑㄧㄡ ㄑㄧㄢ -", "speak": "我們去盪秋千" }
 ```
 
-| 欄位 | 說明 |
-| --- | --- |
-| `text` | 顯示文字 |
-| `zhuyin` | 與 `text` 逐字對齊，以空白分隔；標點或不標注音的字用 `-`；建置驗證組數 = 字數 |
-| `zhuyinMode` | `all` 全部標（一年級預設）、`hint` 只標 `hint` 範圍（三年級挖空處）、`none` |
-| `speak` | 語音朗讀用文字；未填時用 `text` |
+- `zhuyin` 與 `text` 逐字對齊，不標的字或標點用 `-`；驗證組數 = 字數。
+- `speak`：朗讀用文字（P1）。
+- **破音字注音一律人工填寫**，不由程式推導。
 
-**破音字的注音一律人工填寫**，不由程式推導。
-
-### 4.2 媒體欄位（Media）— 圖片題的做法
-
-圖片不是獨立題型，而是任何題型的題幹或選項都可以帶圖：
+### 4.2 圖片（題幹或選項皆可帶）
 
 ```json
-{ "image": { "asset": "zr/plant-parts.svg", "alt": "植物全株圖，根、莖、葉、花標上 1 到 4 號", "hotspots": [ { "id": "h1", "label": "1", "x": 0.52, "y": 0.86 } ] } }
+{ "image": { "asset": "zr/plant-parts.svg", "alt": "植物全株圖，標上 1 到 3 號", "hotspots": [ { "id": "h1", "label": "1", "x": 0.50, "y": 0.88 } ] } }
 { "image": { "emoji": "🌱", "alt": "幼苗" } }
 ```
 
-| 欄位 | 說明 |
-| --- | --- |
-| `asset` | `content/assets/svg/` 下的相對路徑；只能是自繪 SVG |
-| `emoji` | 用 emoji 代替圖片 |
-| `alt` | 必填，供語音朗讀與無法顯示時替代 |
-| `hotspots` | 圖上的編號點（座標為 0–1 比例），配對題與點圖題使用 |
+- 圖片不是獨立題型：看圖選答案 = 單選帶圖；看圖判斷 = 是非帶圖；圖上配對 = 配對帶 hotspot。判斷邏輯不重寫。
+- `asset` 只能是自繪 SVG（`content/assets/svg/`）；用 `currentColor` 或 CSS 變數上色；不含 `<script>`、事件屬性、外部連結、點陣圖。
+- `alt` 必填。
 
-**決策理由**：「看圖選答案」「看圖判斷對錯」「圖上配對」的判斷邏輯分別等同單選、是非、配對；把圖片做成通用欄位，就不用為每種組合重寫判斷程式。產品規格中的「圖片題」由 `prompt.image` / `options[].image` / `hotspots` 實現。
+## 5. 題型
 
-SVG 規則：用 `currentColor` 或 CSS 變數上色（深色模式自動適用）；不含 `<script>`、事件屬性、外部連結、點陣圖；建置時消毒後內嵌。
+| 題型 | 用途 | 優先 |
+| --- | --- | --- |
+| `single-choice` | 看注音選字、選對的字、語詞、測驗、看圖選答案 | P0 |
+| `true-false` | 測驗 | P0 |
+| `flashcard` | 認識生字、閃卡、記憶卡（自評） | P0 |
+| `matching` | 看圖配對 | P1 |
+| `handwriting` | 寫字、挖空寫字（自評） | P1 |
+| `text-input` | 三年級造句（自評） | P1 |
+| `ordering` | 一年級排句子 | P1 |
+| `zhuyin` | 看字選注音 | P1 |
+| `passage` | 閱讀題組 | P2 |
 
-## 5. 題型（questions）
-
-所有題型共用欄位：
-
-```json
-{
-  "id": "…",
-  "type": "single-choice",
-  "prompt": { "text": "…" },
-  "explanation": { "text": "…" },
-  "retry": true
-}
-```
+共用欄位：
 
 | 欄位 | 說明 |
 | --- | --- |
 | `prompt` | RichText，可帶 `image` |
 | `explanation` | RichText；答錯或看答案時顯示。測驗題必填 |
-| `retry` | 答錯是否可再試一次，預設 `true` |
+| `retry` | 答錯可否再試一次，預設 `true`（只適用一般題型，配對另有規則） |
 
-### 5.1 單選題 `single-choice`
+結果代碼（與架構 §4.3 一致）：`first`、`second`、`wrong`、`peeked`、`self-ok`、`self-ng`。
+
+### 5.1 單選題 `single-choice`（P0）
 
 ```json
 {
   "id": "zr.115-1.kh-g3.u2.q-leaf-function",
   "type": "single-choice",
   "prompt": { "text": "植物的哪個部位最主要負責製造養分？" },
-  "options": [
-    { "id": "a", "text": "葉" },
-    { "id": "b", "text": "根" },
-    { "id": "c", "text": "花" }
-  ],
+  "options": [ { "id": "a", "text": "葉" }, { "id": "b", "text": "根" }, { "id": "c", "text": "花" } ],
   "answer": "a",
-  "shuffle": true,
   "explanation": { "text": "葉子利用陽光製造養分，再送到植物各部位。" }
 }
 ```
 
-- `options` 2–4 個；`answer` 為選項 `id`；選項 `id` 在題內唯一。
-- 選項可以是 RichText 或帶 `image`（看圖選字、選圖）。
-- 判斷：`response.optionId === answer`。
+- `options` 2–4 個，`id` 題內唯一；選項可帶 `image`。
+- 判斷：`optionId === answer`。第 1 次答錯，該選項變灰、可再選 1 次。
 
-### 5.2 是非題 `true-false`
+### 5.2 是非題 `true-false`（P0）
 
 ```json
 {
@@ -194,9 +192,9 @@ SVG 規則：用 `currentColor` 或 CSS 變數上色（深色模式自動適用�
 }
 ```
 
-- 介面顯示「⭕ 對」「❌ 不對」兩顆大按鈕。
+- 預設 `retry: false`（只有兩個選項，再試等於直接給答案）。
 
-### 5.3 配對題 `matching`
+### 5.3 配對題 `matching`（P1）
 
 ```json
 {
@@ -207,18 +205,46 @@ SVG 規則：用 `currentColor` 或 CSS 變數上色（深色模式自動適用�
     { "id": "h2", "label": "2", "x": 0.50, "y": 0.55 },
     { "id": "h3", "label": "3", "x": 0.70, "y": 0.40 }
   ] } },
-  "left": [ { "id": "h1", "ref": "hotspot" }, { "id": "h2", "ref": "hotspot" }, { "id": "h3", "ref": "hotspot" } ],
+  "left":  [ { "id": "h1", "ref": "hotspot" }, { "id": "h2", "ref": "hotspot" }, { "id": "h3", "ref": "hotspot" } ],
   "right": [ { "id": "root", "text": "根" }, { "id": "stem", "text": "莖" }, { "id": "leaf", "text": "葉" } ],
   "pairs": [ ["h1", "root"], ["h2", "stem"], ["h3", "leaf"] ]
 }
 ```
 
-- 左右各 2–5 項；操作為「點左邊再點右邊」，不用拖曳（兒童拖曳容易失誤）。
-- 左側可為文字、圖片或圖上的 hotspot（`ref: "hotspot"`）。
-- 判斷：每配一組即時判斷，配錯該組彈回；整題「第一次就答對」= 全程沒有配錯。
-- `right` 可多於 `left`（加干擾項）。
+資料規則：
 
-### 5.4 注音題 `zhuyin`
+- `left` 2–5 項；`right` 數量 = `left`，或多 1 個干擾項。
+- 每個 `left` 恰好出現在一組 `pairs`；`pairs` 兩端都必須存在。
+- 左側可為文字、圖片或圖上 hotspot（`ref: "hotspot"`）。
+
+操作與計分規則：
+
+| 項目 | 規則 |
+| --- | --- |
+| 操作 | 點左邊一項（亮起）→ 點右邊一項 = 一次配對嘗試；不用拖曳 |
+| 配對正確 | 該組鎖定、上色、畫連線，不能再改 |
+| 配對錯誤 | 兩項輕晃後取消選取；「配錯次數」+1；該左項的錯誤次數 +1 |
+| 同一左項配錯 2 次 | 系統直接顯示該組正解並鎖定（以虛線標示），該題記為「有提示」 |
+| 部分配對 | 題目進行中只有「已鎖定的組」與「未配的組」，**不給部分分數**；全部鎖定才算完成 |
+| 看答案 | 顯示所有未配的組並鎖定；結果固定為 `peeked` |
+| 中途離開 | 未完成的配對題不記錄結果 |
+| 一般「再試一次」 | 不適用（`retry` 欄位忽略）；配對的重試發生在每一組內 |
+
+整題結果（全部鎖定時，只回報一次）：
+
+| 條件（依序判斷） | 結果 |
+| --- | --- |
+| 按過看答案 | `peeked` |
+| 有任何一組由系統顯示正解（有提示） | `wrong` |
+| 配錯 0 次 | `first` |
+| 配錯次數 ≤ 容許次數（`left` ≤ 3 組容許 1 次；4–5 組容許 2 次） | `second` |
+| 其他 | `wrong` |
+
+- 與作答狀態機的關係：配對題在「作答中」狀態內自行處理多次配對，完成時呼叫一次送出，帶 `{ mistakes, assisted, peeked, wrongPairs }`；`judge` 依上表回傳結果，之後一樣進入回饋與下一題。
+- 進錯題本的條件與其他題型相同：`wrong` 或 `peeked`。
+- `wrongPairs`（配錯的左右組合）存在結果明細中，供 P2 家長頁顯示「常配錯」，P1 不使用。
+
+### 5.4 注音題 `zhuyin`（P1）
 
 ```json
 {
@@ -226,20 +252,14 @@ SVG 規則：用 `currentColor` 或 CSS 變數上色（深色模式自動適用�
   "type": "zhuyin",
   "prompt": { "text": "秋" },
   "answer": "ㄑㄧㄡ",
-  "mode": "choice",
   "options": ["ㄑㄧㄡ", "ㄑㄧㄝ", "ㄐㄧㄡ"]
 }
 ```
 
-| `mode` | 說明 | 版本 |
-| --- | --- | --- |
-| `choice` | 看字選注音（選項為注音字串） | V2.0 |
-| `build` | 用注音符號鍵盤拼出注音（聲母、介音、韻母、聲調） | 預留，V2.x |
+- 看字選注音；判斷前經注音正規化（去空白、一聲 `ˉ` 視同無標、輕聲 `˙` 統一）。
+- 「看注音選字」是題幹為注音、選項為字，屬於 `single-choice`，不是本題型。
 
-- 判斷前經 `zhuyin` 服務正規化：去空白、一聲 `ˉ` 視同無標、輕聲 `˙` 統一置前。
-- 一年級「看注音選字」是**題幹為注音、選項為字**，屬於 `single-choice`（由 generator 產生），不是本題型。
-
-### 5.5 文字輸入題 `text-input`
+### 5.5 文字輸入題 `text-input`（P1，三年級造句）
 
 ```json
 {
@@ -247,55 +267,47 @@ SVG 規則：用 `currentColor` 或 CSS 變數上色（深色模式自動適用�
   "type": "text-input",
   "tags": ["sentence"],
   "prompt": { "text": "用「忽然」造一個句子。" },
-  "grading": "self",
   "check": { "mustInclude": ["忽然"], "minLength": 6, "maxLength": 40 },
-  "examples": ["天空忽然下起大雨，我們趕快跑進屋裡。"],
-  "explanation": { "text": "「忽然」表示事情來得很快、沒想到。" }
+  "examples": ["天空忽然下起大雨，我們趕快跑進屋裡。"]
 }
 ```
 
-| 欄位 | 說明 |
-| --- | --- |
-| `grading` | `auto`：與 `answers` 比對；`self`：孩子對照範例自評；`parent`：需家長判斷 |
-| `answers` | `auto` 時必填，可接受的答案清單 |
-| `normalize` | 預設：去頭尾空白、全半形統一、忽略句尾標點 |
-| `check` | `self`／`parent` 時的基本檢查（未通過時提示，不直接判錯） |
-| `examples` | 範例句，按「看答案」或作答後顯示 |
+- 一律自評：送出後顯示範例句，孩子按「我寫好了／再想想」→ `self-ok`／`self-ng`。
+- `check` 未通過時只提示（例如「記得用到：忽然」），不直接判錯。
+- 輸入：iPad 鍵盤或 Apple Pencil 隨手寫（Scribble）。
+- 自動比對答案（`grading: auto`）目前不做，等有實際需要再加。
 
-- 輸入方式：iPad 鍵盤或 Apple Pencil 隨手寫（Scribble）。一年級不使用本題型（改用 `ordering`）。
-
-### 5.6 寫字題 `handwriting`
+### 5.6 寫字題 `handwriting`（P1）
 
 ```json
 {
   "id": "gy.115-1.ny-g3.l12.c-7af9#write-char",
   "type": "handwriting",
   "target": "竹",
-  "prompt": { "text": "＿節蟲常假裝自己是樹枝。", "zhuyin": "ㄓㄨˊ - - - - - - - - - - -", "zhuyinMode": "hint", "blank": 0 },
-  "grading": "self"
+  "prompt": { "text": "＿節蟲常假裝自己是樹枝。", "zhuyin": "ㄓㄨˊ - - - - - - - - - - -", "blank": 0 }
 }
 ```
 
-- 上例單元編號為示意。
+- 上例單元編號為示意。由國語出題規則 `write-char` 產生。
+- 一年級：只顯示注音與發音鈕；三年級：挖空句，空格旁標注音。
 - 範字預設隱藏，「看答案」後淡淡疊在格子下。
-- 一年級：`prompt` 只有注音與發音鈕（不顯示句子）；三年級：挖空句，`blank` 為空格位置，空格旁標注音。
-- 結果一律自評或家長判斷。
+- 一律自評（家長陪練時可由家長按）。
 
-### 5.7 閃卡 `flashcard`
+### 5.7 閃卡 `flashcard`（P0）
 
 ```json
 {
   "id": "zr.115-1.kh-g3.u2.k-root-water",
   "type": "flashcard",
   "front": { "text": "根有什麼功用？", "image": { "emoji": "🌱", "alt": "幼苗" } },
-  "back": { "text": "吸收水分和養分，也讓植物站穩。" },
-  "grading": "self"
+  "back":  { "text": "吸收水分和養分，也讓植物站穩。" }
 }
 ```
 
 - 點一下翻面；翻面後自評「我記住了／還不熟」。
+- 國語「認識生字」也用本題型呈現（由出題規則 `char-card` 產生），但只瀏覽、不自評、不計入進度。
 
-### 5.8 排序題 `ordering`（一年級造句、步驟排序）
+### 5.8 排序題 `ordering`（P1，一年級排句子）
 
 ```json
 {
@@ -304,35 +316,26 @@ SVG 規則：用 `currentColor` 或 CSS 變數上色（深色模式自動適用�
   "tags": ["sentence"],
   "prompt": { "text": "排成一句話", "zhuyin": "ㄆㄞˊ ㄔㄥˊ ㄧ ㄐㄩˋ ㄏㄨㄚˋ" },
   "tokens": [
-    { "id": "t1", "text": "我和朋友" },
-    { "id": "t2", "text": "一起" },
-    { "id": "t3", "text": "玩秋千" }
+    { "id": "t1", "text": "我和朋友", "zhuyin": "ㄨㄛˇ ㄏㄢˋ ㄆㄥˊ ˙ㄧㄡ" },
+    { "id": "t2", "text": "一起", "zhuyin": "ㄧˋ ㄑㄧˇ" },
+    { "id": "t3", "text": "玩秋千", "zhuyin": "ㄨㄢˊ ㄑㄧㄡ ㄑㄧㄢ" }
   ],
   "answers": [["t1", "t2", "t3"]]
 }
 ```
 
-- `answers` 可列多種正確順序。依序點詞卡放入答案列，點答案列的詞卡可退回。
+- 依序點詞卡放入答案列，點答案列的詞卡可退回；全部放好才能按「檢查」。
+- 屬於一般題型：檢查一次 = 一次嘗試，最多 2 次（第 1 次錯時，位置錯的詞卡退回）。
+- `answers` 可列多種正確順序。
 
-### 5.9 閱讀題組 `passage`
+### 5.9 閱讀題組 `passage`（P2）
 
-```json
-{
-  "id": "gy.115-1.ny-g3.l09.q-reading-1",
-  "type": "passage",
-  "passage": { "title": "【待確認：自編短文標題】", "text": "…" },
-  "children": [
-    { "id": "gy.115-1.ny-g3.l09.q-reading-1-a", "type": "single-choice", "prompt": { "text": "…" }, "options": [], "answer": "a" },
-    { "id": "gy.115-1.ny-g3.l09.q-reading-1-b", "type": "true-false", "prompt": { "text": "…" }, "answer": false }
-  ]
-}
-```
+- 結構：`passage`（自編短文）+ `children`（子題，只能是 `single-choice`、`true-false`）。
+- 子題各自有 ID、各自計分；題組本身不計分。
+- 短文一律自行編寫，不改寫或照抄課文段落。
+- 詳細格式到 P2 開發時再補。
 
-- 短文為自編或用自己的話改寫，不整段照抄課文。
-- 子題各自有 ID、各自計分；題組本身只是容器，不計分。
-- 子題只能是 `single-choice`、`true-false`、`text-input`（`grading: auto`）。
-
-## 6. 教材項目（items）與自動出題
+## 6. 教材項目與自動出題
 
 ### 6.1 生字 `kind: "char"`
 
@@ -351,53 +354,63 @@ SVG 規則：用 `currentColor` 或 CSS 變數上色（深色模式自動適用�
 
 | 欄位 | 說明 |
 | --- | --- |
-| `char` / `zhuyin` | 必填；`zhuyin` 依該課讀音 |
-| `words` | 語詞，至少 1 個 |
-| `sentence` | 三年級挖空句用；`blankAt` 為挖空字在句中的位置（從 0 起算） |
-| `distractors` | 干擾字，**人工指定**（避免程式隨機挑到也是正確答案的字）；驗證：不可含正解、不可重複；`sound` 干擾字不可與正解**同音同調**（否則「聽音找字」「看注音選字」會有兩個正確答案） |
-| `speakAs` | 輕聲字等需改唸詞語時填，例如「的」填 `"我的"`；未填時查共用對照表 |
+| `char` / `zhuyin` | 必填；注音依該課讀音 |
+| `words` | 至少 1 個 |
+| `sentence` | 三年級挖空用；自行編寫，`blankAt` 從 0 起算 |
+| `distractors` | 人工指定；不可含正解、不可重複；`sound` 干擾字不可與正解同音同調 |
+| `speakAs` | 輕聲字等需改唸詞語時填（P1） |
 
-### 6.2 國語 generator 對照
+### 6.2 國語出題規則（`subjects/guoyu/generate.js`）
 
-| generator ID | 適用年級 | 產生題型 | 內容 |
+| 規則 ID | 年級 | 產生題型 | 優先 |
 | --- | --- | --- | --- |
-| `char-card` | 1、3 | （瀏覽卡，不計分） | 字、注音、語詞、唸字鈕 |
-| `zhuyin-to-char` | 1 | `single-choice` | 題幹＝注音；選項＝正解 + 2–3 個干擾字 |
-| `listen-to-char` | 1 | `single-choice` | 題幹＝語音（`speakAs` 優先）；選項同上 |
-| `char-to-zhuyin` | 1 | `zhuyin`（choice） | 需要人工指定注音干擾項時才產生 |
-| `write-char` | 1、3 | `handwriting` | 一年級只給注音；三年級用 `sentence` 挖空 |
-| `cloze-pick` | 3 | `single-choice` | 挖空句；選項＝正解 + 形近／同音干擾字 |
+| `char-card` | 1、3 | `flashcard`（只瀏覽） | P0 |
+| `zhuyin-to-char` | 1 | `single-choice`：題幹注音，選項＝正解 + 2–3 個干擾字 | P0 |
+| `cloze-pick` | 3 | `single-choice`：挖空句，選項＝正解 + 形近／同音干擾字 | P0 |
+| `listen-to-char` | 1 | `single-choice`：題幹為語音 | P1 |
+| `write-char` | 1、3 | `handwriting` | P1 |
 
-generator 產生的題目 ID = `項目 ID#generator ID`。缺必要欄位（例如三年級沒有 `sentence`）時該項目不產生該題，並在建置報告列出。
+- 題目 ID = 項目 ID + `#` + 規則 ID；同一輸入永遠產生同一組題目。
+- 缺必要欄位（例如三年級沒有 `sentence`）時不產生該題，並列入建置報告。
+- 自動產生的題目一樣要經過 Lock 檢查。
 
 ### 6.3 其他項目類型
 
-| `kind` | 用途 | 主要欄位 |
+| `kind` | 用途 | 優先 |
 | --- | --- | --- |
-| `word` | 國語語詞 | `text`、`zhuyin`、`meaning`、`example` |
-| `card` | 自然、社會重點卡（直接當閃卡出題） | `front`、`back`、`tags` |
-| `diagram` | 社會圖解 | `image`、`steps[]`（逐步說明 RichText）、`quiz`（題目 ID 清單） |
+| `card` | 自然、社會重點卡（以 `flashcard` 出題） | P0 |
+| `word` | 國語語詞（`text`、`zhuyin`、`meaning`、自編 `example`） | P0 |
+| `diagram` | 社會圖解 | P2 |
 
-## 7. 驗證規則總表
+## 7. 驗證規則
 
 | 規則 | 失敗時 |
 | --- | --- |
-| 符合 JSON Schema | 建置失敗 |
-| ID 格式、全域唯一、與單元 ID 前綴一致 | 建置失敗 |
-| `ids.lock.json` 比對（§2.2） | 建置失敗 |
-| `zhuyin` 組數 = 字數 | 建置失敗 |
-| 一年級題目與介面文字都有注音 | 建置失敗 |
-| 單選 `answer` 在 `options` 中；干擾字不含正解、不重複 | 建置失敗 |
-| 聽音、看注音類題目的干擾字與正解同音同調 | 建置失敗 |
-| 配對 `pairs` 的兩端都存在、左側每項恰好一組 | 建置失敗 |
-| 圖片 `asset` 存在、`alt` 非空、SVG 通過消毒檢查 | 建置失敗 |
-| 單元 `source` 欄位齊全 | 建置失敗 |
-| 教材文字有正楷體缺字 | 建置失敗（需改寫或確認） |
-| `status: pending` 的內容 | 正式建置排除並列入報告 |
+| 符合 JSON Schema | 失敗 |
+| ID 格式、全域唯一、與單元 ID 前綴一致 | 失敗 |
+| Lock 比對（§2.3） | 失敗；提示執行 `update-lock` 或修正題庫 |
+| `zhuyin` 組數 = 字數；一年級題目有注音 | 失敗 |
+| 單選 `answer` 在 `options` 中 | 失敗 |
+| 干擾字不含正解、不重複；聽音、看注音類干擾字不可與正解同音同調 | 失敗 |
+| 配對：每個左項恰好一組、兩端存在、右項數量 = 左項或多 1 | 失敗 |
+| 圖片存在、`alt` 非空、SVG 通過消毒 | 失敗 |
+| 單元 `source` 齊全 | 失敗 |
+| 教材文字有正楷體缺字 | 失敗 |
+| `status: pending` | 正式建置排除並列入報告 |
 | 測驗題缺 `explanation` | 警告 |
 
-## 8. 格式版本演進
+- validate 不修改任何檔案（包括 Lock）。
 
-- `schemaVersion` 變更時，`scripts/` 提供轉換工具，一次轉完 `content/` 下所有檔案，並在 CHANGELOG 記錄。
-- 新增題型：在 `content/schema/question.schema.json` 的 `oneOf` 加入新型別定義，同時在 `core/types/` 新增 logic + view 並註冊；舊題庫不受影響。
-- 進度資料只依賴 questionId，不依賴題目內容格式，因此 schema 升級不影響孩子的進度。
+## 8. 格式版本
+
+- `schemaVersion` 目前為 1。改格式時由 `scripts/` 提供一次性轉換工具，轉完 `content/` 下所有檔案並記錄在 CHANGELOG。
+- 進度資料只依賴 questionId，不依賴題目內容格式；題庫 schema 升級不影響進度。
+- 不處理 V1 題庫格式的相容；V1 教材只作參考，依本格式重新整理。
+
+## 9. 修訂紀錄
+
+| 版本 | 日期 | 內容 |
+| --- | --- | --- |
+| v0.3 | 2026-12-15 | Lock 改為只由 `update-lock` 修改；補齊配對題計分與重試規則；各題型標註優先級；造句改為一律自評；閱讀延到 P2；教材來源與著作權說明 |
+| v0.2 | 2026-12-15 | 版本號更新 |
+| v0.1 | 2026-12-15 | 初稿 |
