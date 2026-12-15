@@ -38,7 +38,7 @@
     <ol class="steps">
       <li>在最上面選好環境（Safari 或 主畫面 PWA）。</li>
       <li>從 App 切換器把 Safari 或 主畫面 PWA 完全關掉，再重新打開這一頁。這樣算一次「冷開啟」。</li>
-      <li>重複到記錄滿 5 次，看「最近 5 次中位數」。</li>
+      <li>未滿 5 次會顯示待測，請勿清除紀錄。滿 5 次後看「最近 5 次中位數」。</li>
       <li>通過標準：檔案 ≤ 6 MB，中位數 ≤ 3,000 ms。也請在備註寫下你自己感覺等了幾秒（系統啟動時間未計入）。</li>
     </ol>
     <div class="vrow"><button type="button" id="btnClearRuns">清除這個環境的紀錄</button></div>
@@ -46,7 +46,7 @@
   </section>
 
   <section>
-    <h2>結果結果</h2>
+    <h2>匯出測試結果</h2>
     <div id="export"></div>
   </section>
 </main>

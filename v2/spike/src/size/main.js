@@ -1,6 +1,6 @@
 // 驗證 #1：檔案大小與開啟速度。
 // 頁面內嵌與四科規模相當的假資料（約 3,000 字的正楷體子集、1,500 題），量測從載入到可點選孩子的時間。
-import { $, ls, esc, now, getEnv, BUILD, setAuto, mountVerdicts, mountEnvPicker, mountExport } from "../shared/report.js";
+import { $, ls, esc, now, getEnv, BUILD, setAuto, setVerdict, results, repaintVerdicts, mountVerdicts, mountEnvPicker, mountExport } from "../shared/report.js";
 
 const LIMIT_MS = 3000;
 const LIMIT_BYTES = 6 * 1024 * 1024;
@@ -52,12 +52,16 @@ async function measure() {
 
 function paint(run) {
   const key = "size:runs:" + (getEnv() || "未選環境");
-  const runs = ls(key) || [];
+  const runs = (ls(key) || []).filter(r => r.commit === BUILD.commit && Number.isFinite(r.shown));
   const last5 = runs.slice(-5).map((r) => r.shown);
   const med = median(last5);
   const bytes = BUILD.bytes || 0;
   const okSize = bytes > 0 && bytes <= LIMIT_BYTES;
-  const okTime = med != null && med <= LIMIT_MS && last5.length >= 5;
+  const okTime = last5.length === 5 ? med <= LIMIT_MS : null;
+  const canPass = okSize && okTime === true;
+  $('[data-v="pass"]').disabled = !canPass;
+  if (!canPass && results()["1"]?.verdict === "pass") setVerdict("1", "");
+  repaintVerdicts();
   $("#now").innerHTML = run ? `
     <div class="big ${run.shown <= LIMIT_MS ? "good" : "bad"}">${run.shown.toLocaleString()} ms</div>
     <div class="muted">這次從載入到可點選孩子（${esc(run.navType || "")}）</div>
@@ -73,10 +77,11 @@ function paint(run) {
       <tr><th>字型子集</th><td>${BUILD.fontChars} 字，woff2 ${(BUILD.fontBytes / 1024 / 1024).toFixed(2)} MB</td></tr>
       <tr><th>題目數</th><td>${content.questions.length.toLocaleString()} 題</td></tr>
       <tr><th>已記錄次數</th><td>${runs.length}（取最近 5 次）</td></tr>
-      <tr><th>最近 5 次中位數</th><td class="${okTime ? "good" : last5.length < 5 ? "" : "bad"}">${med == null ? "—" : med.toLocaleString() + " ms"}${last5.length < 5 ? `（還差 ${5 - last5.length} 次）` : ""}</td></tr>
+      <tr><th>最近 5 次中位數</th><td class="${okTime ? "good" : last5.length < 5 ? "" : "bad"}">${med == null ? "—" : med.toLocaleString() + " ms"}${last5.length < 5 ? `（待測，還差 ${5 - last5.length} 次）` : ""}</td></tr>
     </table>
     <ol class="runs">${runs.slice(-5).map((r) => `<li>${esc(r.at)}　${r.shown.toLocaleString()} ms</li>`).join("")}</ol>`;
-  setAuto("1", { bytes, fontChars: BUILD.fontChars, fontBytes: BUILD.fontBytes, questions: content.questions.length, last5, median: med, passSize: okSize, passTime: okTime });
+  setAuto("1", { bytes, fontChars: BUILD.fontChars, fontBytes: BUILD.fontBytes, questions: content.questions.length, last5, median: med, passSize: okSize, passTime: okTime, sampleCount: last5.length });
+  refresh();
 }
 
 function showQuestions(kidId) {
@@ -93,11 +98,13 @@ document.addEventListener("click", (e) => {
   if (k) showQuestions(k.dataset.kid);
   if (e.target.closest("#btnClearRuns")) {
     ls("size:runs:" + (getEnv() || "未選環境"), null);
+    setVerdict("1", "");
     paint(null);
   }
 });
 
-mountEnvPicker(() => { paint(null); refresh && refresh(); });
+mountEnvPicker(() => paint(null));
 mountVerdicts(() => refresh && refresh());
 const refresh = mountExport("size");
+$('[data-v="pass"]').disabled = true;
 measure();

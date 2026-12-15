@@ -33,3 +33,7 @@ npm test                                  # Chromium 自動化測試，截圖在
 iPad 測試需要經授權的 HTTPS 站點。從 Git checkout 建置，確認版本非 dev。只取 dist 下的 spike-size.html、spike-tools.html、app.webmanifest、icon.svg、pwa.js、sw.js，部署於同一固定子目錄。避免發布測試截圖與報告。安裝入口為 spike-size.html。發布前先確認字型授權標示與現有網站內容。
 
 字型來源為國發會全字庫正楷體（政府資料開放授權條款第 1 版），測試頁使用子集。
+
+## 測速回歸
+
+建置後執行 `python -m playwright install --with-deps chromium webkit` 安裝兩個引擎與系統相依套件，再分別執行 `python scripts/size_test.py chromium` 與 `python scripts/size_test.py webkit`。使用自備執行檔時可指定 CHROMIUM_PATH 或 WEBKIT_PATH。測試使用獨立瀏覽器環境與本機 HTTP，五次導覽只驗證統計流程。未滿五筆時 passTime 為 null。
