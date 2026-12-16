@@ -2,7 +2,7 @@
 
 | 欄位 | 內容 |
 | --- | --- |
-| 狀態 | draft（未核可開工） |
+| 狀態 | in_progress（2026-12-16 核可開工：draft → ready → in_progress） |
 | 軌道 | M1 |
 | 功能優先級 | 不適用（基礎建設，不改產品範圍） |
 | 負責人 | claude（彙整與分析）；ivor（提供只有 repo 擁有者看得到的設定）；muse、chatgpt（各自回報工具能力） |
@@ -10,7 +10,8 @@
 | 核可人 | ivor |
 | 分支 | `docs/MILI-M1-001-readonly-inventory`（開工後建立） |
 | 相關文件 | [INTEGRATION_ROADMAP.md §2](../INTEGRATION_ROADMAP.md)、[SECURITY.md §3、§6–§7](../SECURITY.md)、[ROLES.md §3](../ROLES.md) |
-| 依賴 | MILI-M0-001（已完成） |
+| 依賴 | MILI-M0-001、MILI-M0-002（皆已合併；PR #5 merge commit `a8ab5b5`） |
+| 開工核可 | 2026-12-16。來源有二：① Ivor 於 17:56 在與 Claude 的即時對話中直接要求「正式核可啟動 MILI-M1-001」並列出工作要求（SECURITY.md §6.1 管道 B，對象為執行者 Claude）；② 同一則訊息中 Ivor 表示已在與 ChatGPT 的即時對話中回覆「同意啟動 M1-001」——**此項為 ChatGPT 轉達的來源摘要，Claude 未獨立驗證原始對話**。核可範圍：本任務範圍 1–6 的唯讀盤點，以及在專用文件分支修改 `M1_INVENTORY.md`、本任務檔與 `STATUS.md`；不含建立 Token、GitHub App、帳號、安裝 MCP、修改任何 repo 設定、合併、部署，也不含進入下一階段 |
 | 產出 | `docs/agents/M1_INVENTORY.md`（盤點結果與建議） |
 
 ## 目標
@@ -101,7 +102,7 @@ GitHub 帳號名稱（login）的處理：只在區分操作者時使用，且�
 
 ## 待確認
 
-1. 【待確認】是否核可開工（`draft → ready`）。核可須符合 SECURITY.md §6.1；MILI-M0-002 的開工核可不延伸到本任務。
+1. ~~是否核可開工~~：已於 2026-12-16 核可（見上方「開工核可」）。
 2. 【待確認】Muse（MuseCode）由誰、以什麼方式回報能力：Ivor 轉達，或 Muse 直接在 PR 留言。
 3. 【待確認】ChatGPT 的回報是否也以 PR 留言提供。
 4. 【待確認】盤點報告中的 GitHub 帳號名稱，維持使用已公開的 login，或改用代稱（例如「Ivor 主帳號」「Claude 操作帳號」）。
