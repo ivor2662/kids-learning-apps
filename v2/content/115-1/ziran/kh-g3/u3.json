@@ -1,0 +1,1100 @@
+{
+  "schemaVersion": 1,
+  "unitId": "zr.115-1.kh-g3.u3",
+  "subject": "ziran",
+  "semester": "115-1",
+  "grade": 3,
+  "order": 3,
+  "title": "奇妙的空氣",
+  "note": "重點、題目與解析依上述課程計畫的學習目標與實驗內容，以自己的話編寫；未與課本、習作逐頁比對，也未照抄課本內容。圖片為自繪 SVG 或 emoji。空氣品質指標的 6 個等級與顏色依環境部制度補充，課程計畫沒有寫出分級。",
+  "source": {
+    "schoolYear": 115,
+    "term": 1,
+    "publisher": "康軒",
+    "book": "自然科學 3 上",
+    "lesson": "第三單元 奇妙的空氣（活動一 空氣在哪裡、活動二 空氣還有什麼特性、活動三 乾淨空氣重要嗎）",
+    "refs": [
+      "康軒版國小自然科學 3 上（115 學年度第一學期）單元與活動名稱，依下列 115 學年度學校課程計畫交叉比對，並經家長確認與孩子課本目錄一致（2026-12-16）",
+      "屏東縣 115 學年度三年級自然科學領域教學計畫（康軒）：https://www.cp.ptc.edu.tw/storage/134699/134699_115_B-06_3A.pdf",
+      "彰化縣舊館國小 115 學年度第一學期三年級自然科學課程計畫（康軒版 3 上）：https://curriculum.chc.edu.tw/years/115/plans/1581/views/5-3自然科學.pdf",
+      "彰化縣東和國小 115 學年度第一學期三年級自然科學課程計畫（康軒版 3 上）：https://curriculum.chc.edu.tw/years/115/plans/1549/views/5-3自然科學.pdf",
+      "南投縣敦和國小 115 學年度三年級自然科學領域教學計畫（康軒）：https://dhps.ntct.edu.tw/var/file/61/1061/img/5762/2-5-3-8.pdf",
+      "空氣品質指標 6 等級與顏色（補充，課程計畫只寫「認識空氣品質指標」）：新北市政府環境保護局〈新北市空氣品質指標近十年分析〉https://www.epd.ntpc.gov.tw/UploadFile/Infofreedom/20240812170620776892.pdf"
+    ],
+    "verifiedAt": "2026-12-16",
+    "status": "verified"
+  },
+  "items": [
+    {
+      "id": "zr.115-1.kh-g3.u3.k-air-around",
+      "kind": "card",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "front": {
+        "text": "空氣在哪裡？",
+        "image": {
+          "emoji": "🌬️",
+          "alt": "空氣在哪裡？"
+        }
+      },
+      "back": {
+        "text": "空氣看不見、摸不到，但充滿在我們四周；有縫隙的地方，就可能有空氣。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.k-bag-bubbles",
+      "kind": "card",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "front": {
+        "text": "怎麼知道塑膠袋裡有空氣？",
+        "image": {
+          "emoji": "🫧",
+          "alt": "怎麼知道塑膠袋裡有空氣？"
+        }
+      },
+      "back": {
+        "text": "把裝了空氣的塑膠袋口壓進水裡再擠壓，會冒出氣泡，表示袋子裡有空氣。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.k-air-space",
+      "kind": "card",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "front": {
+        "text": "空氣會占有空間嗎？",
+        "image": {
+          "emoji": "🥤",
+          "alt": "空氣會占有空間嗎？"
+        }
+      },
+      "back": {
+        "text": "會。杯底塞紙團、倒扣直直壓進水裡，紙團不會溼，因為杯子裡的空氣占住空間，水沒有碰到紙團。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.k-gap-air",
+      "kind": "card",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "front": {
+        "text": "海綿、粉筆裡面有空氣嗎？",
+        "image": {
+          "emoji": "🧽",
+          "alt": "海綿、粉筆裡面有空氣嗎？"
+        }
+      },
+      "back": {
+        "text": "有。把它們放進水裡會冒出小氣泡，表示裡面的縫隙有空氣。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.k-no-shape",
+      "kind": "card",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "front": {
+        "text": "空氣有固定的形狀嗎？",
+        "image": {
+          "emoji": "🎈",
+          "alt": "空氣有固定的形狀嗎？"
+        }
+      },
+      "back": {
+        "text": "沒有。空氣會隨著容器改變形狀，充進氣球、游泳圈，就變成氣球和游泳圈的形狀。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.k-wind",
+      "kind": "card",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "front": {
+        "text": "風是怎麼來的？",
+        "image": {
+          "emoji": "🍃",
+          "alt": "風是怎麼來的？"
+        }
+      },
+      "back": {
+        "text": "空氣流動就形成風。推動注射筒讓空氣流出來，旁邊的紙條會擺動。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.k-wind-strength",
+      "kind": "card",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "front": {
+        "text": "怎麼判斷風的大小？",
+        "image": {
+          "emoji": "🎏",
+          "alt": "怎麼判斷風的大小？"
+        }
+      },
+      "back": {
+        "text": "空氣流動越快，風越大。可以看頭髮飄動、風車轉多快、旗子飄得多高來判斷。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.k-compress",
+      "kind": "card",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "front": {
+        "text": "空氣可以被壓縮嗎？",
+        "image": {
+          "emoji": "💉",
+          "alt": "空氣可以被壓縮嗎？"
+        }
+      },
+      "back": {
+        "text": "可以。用橡皮擦堵住注射筒口再壓活塞，活塞壓得下去；放手後，活塞會彈回接近原來的位置。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.k-air-power",
+      "kind": "card",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "front": {
+        "text": "空氣可以推動東西嗎？",
+        "image": {
+          "emoji": "🚀",
+          "alt": "空氣可以推動東西嗎？"
+        }
+      },
+      "back": {
+        "text": "可以。被壓縮的空氣能傳送力量，例如空氣槍把胡蘿蔔片射出去、氣球火箭往前衝。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.k-living-need-air",
+      "kind": "card",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "front": {
+        "text": "誰需要空氣？",
+        "image": {
+          "emoji": "🌳",
+          "alt": "誰需要空氣？"
+        }
+      },
+      "back": {
+        "text": "人、動物和植物都需要空氣才能生存。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.k-air-uses",
+      "kind": "card",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "front": {
+        "text": "空氣還有什麼用途？",
+        "image": {
+          "emoji": "⛵",
+          "alt": "空氣還有什麼用途？"
+        }
+      },
+      "back": {
+        "text": "幫輪胎打氣、讓游泳圈浮在水上、吹動船帆和風箏、推動風車。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.k-pollution-harm",
+      "kind": "card",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "front": {
+        "text": "空氣被汙染會怎樣？",
+        "image": {
+          "emoji": "😷",
+          "alt": "空氣被汙染會怎樣？"
+        }
+      },
+      "back": {
+        "text": "會讓人咳嗽、打噴嚏、過敏、氣喘，甚至生病，也會有難聞的味道。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.k-reduce-pollution",
+      "kind": "card",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "front": {
+        "text": "怎麼減少空氣汙染？",
+        "image": {
+          "emoji": "🚲",
+          "alt": "怎麼減少空氣汙染？"
+        }
+      },
+      "back": {
+        "text": "多搭大眾運輸、短程騎腳踏車或走路、多種樹，使用太陽能或風力等汙染較少的發電方式。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.k-aqi",
+      "kind": "card",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "front": {
+        "text": "空氣品質指標怎麼看？",
+        "image": {
+          "emoji": "🟢",
+          "alt": "空氣品質指標怎麼看？"
+        }
+      },
+      "back": {
+        "text": "用 6 種顏色分等級：綠色代表良好；變成橘色、紅色、紫色時，空氣越來越不健康，要減少戶外活動。"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "zr.115-1.kh-g3.u3.q-air-feature",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "prompt": {
+        "text": "下列哪一個是空氣的特性？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "看不見、摸不到，但到處都有"
+        },
+        {
+          "id": "b",
+          "text": "只有起風的時候才有"
+        },
+        {
+          "id": "c",
+          "text": "只有在戶外才有"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "空氣雖然看不見、摸不到，但充滿在我們四周，室內、室外都有。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-bag-in-water",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "prompt": {
+        "text": "把裝滿空氣的塑膠袋口壓進水裡再擠壓，會看到什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "水變成白色"
+        },
+        {
+          "id": "b",
+          "text": "冒出氣泡"
+        },
+        {
+          "id": "c",
+          "text": "袋子越變越大"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "擠壓時，袋子裡的空氣跑進水裡，就變成一顆顆氣泡。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-paper-dry",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "prompt": {
+        "text": "杯底塞紙團、倒扣直直壓進水裡再拿出來，紙團會怎樣？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "全部溼透"
+        },
+        {
+          "id": "b",
+          "text": "消失不見"
+        },
+        {
+          "id": "c",
+          "text": "不會溼"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "杯子裡的空氣占住了空間，水只能進到杯口一點點，沒有碰到紙團，所以紙團不會溼。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-chalk-bubbles",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "prompt": {
+        "text": "把粉筆放進水裡，粉筆冒出小氣泡，這表示什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "粉筆的縫隙裡有空氣"
+        },
+        {
+          "id": "b",
+          "text": "粉筆會變成水"
+        },
+        {
+          "id": "c",
+          "text": "粉筆在水裡會長大"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "粉筆有很多小縫隙，裡面的空氣被水擠出來，就變成氣泡。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-invisible-not-exist",
+      "type": "true-false",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "prompt": {
+        "text": "空氣看不見，所以空氣不存在。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "空氣雖然看不見，但用塑膠袋、杯子做實驗，就能證明空氣存在。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-gap-has-air",
+      "type": "true-false",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "prompt": {
+        "text": "只要有縫隙，就可能有空氣。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "空氣無所不在，有縫隙的地方就可能有空氣。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-cup-fills",
+      "type": "true-false",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "prompt": {
+        "text": "倒扣的杯子直直壓進水裡，水會馬上把杯子裝滿。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "杯子裡有空氣占住空間，水沒辦法把杯子裝滿。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-prove-bottle",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "弟弟說：「這個空瓶子裡什麼都沒有。」你可以怎麼證明瓶子裡有空氣？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "用眼睛仔細看瓶子裡面"
+        },
+        {
+          "id": "b",
+          "text": "把瓶口朝下壓進水裡，再把瓶子斜放，看有沒有氣泡冒出來"
+        },
+        {
+          "id": "c",
+          "text": "搖一搖瓶子聽聲音"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "瓶子斜放時，裡面的空氣會跑出來變成氣泡，就能證明瓶子裡有空氣。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-paper-wet",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "做「紙團杯」實驗時，杯子壓到一半歪掉了，結果紙團溼了，最可能的原因是什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "紙團塞得太大"
+        },
+        {
+          "id": "b",
+          "text": "水太冰了"
+        },
+        {
+          "id": "c",
+          "text": "杯子歪掉，空氣跑出去，水就跑進杯子裡"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "杯子要直直壓下去，空氣才會留在杯子裡；歪掉時空氣跑走，水就會跑進來。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-cup-parts-match",
+      "type": "matching",
+      "tags": [
+        "lesson-3-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "杯底塞了紙團，倒扣壓進水裡。把圖上的編號和名稱配起來。",
+        "image": {
+          "asset": "zr/air-cup-water.svg",
+          "alt": "倒扣的杯子壓進水箱，杯底有紙團，標上 1 到 3 號",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.5,
+              "y": 0.31
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.5,
+              "y": 0.567
+            },
+            {
+              "id": "h3",
+              "label": "3",
+              "x": 0.225,
+              "y": 0.76
+            }
+          ]
+        }
+      },
+      "left": [
+        {
+          "id": "h1",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h2",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h3",
+          "ref": "hotspot"
+        }
+      ],
+      "right": [
+        {
+          "id": "paper",
+          "text": "紙團"
+        },
+        {
+          "id": "air",
+          "text": "空氣"
+        },
+        {
+          "id": "water",
+          "text": "水"
+        },
+        {
+          "id": "sand",
+          "text": "沙子"
+        }
+      ],
+      "pairs": [
+        [
+          "h1",
+          "paper"
+        ],
+        [
+          "h2",
+          "air"
+        ],
+        [
+          "h3",
+          "water"
+        ]
+      ],
+      "explanation": {
+        "text": "杯子裡的空氣占住空間，把水擋在杯口附近，水沒有碰到杯底的紙團，所以紙團不會溼。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-balloon-shape",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "prompt": {
+        "text": "把空氣吹進長條氣球，空氣會是什麼形狀？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "長條氣球的形狀"
+        },
+        {
+          "id": "b",
+          "text": "圓球的形狀"
+        },
+        {
+          "id": "c",
+          "text": "方塊的形狀"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "空氣沒有固定的形狀，裝進什麼容器，就變成什麼形狀。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-syringe-paper",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "prompt": {
+        "text": "推動注射筒讓空氣衝出來，旁邊的紙條擺動了，這說明什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "紙條自己會動"
+        },
+        {
+          "id": "b",
+          "text": "空氣流動形成了風"
+        },
+        {
+          "id": "c",
+          "text": "注射筒裡有水"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "空氣流動就是風，風吹到紙條，紙條就會擺動。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-faster-wind",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "prompt": {
+        "text": "用注射筒做風，怎麼做紙條會擺得更厲害？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "活塞推得更慢"
+        },
+        {
+          "id": "b",
+          "text": "把注射筒放著不動"
+        },
+        {
+          "id": "c",
+          "text": "活塞推得更快"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "空氣流動越快，風越大，紙條就擺得越厲害。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-release-piston",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "prompt": {
+        "text": "用橡皮擦堵住注射筒口，把活塞往下壓，放手後活塞會怎樣？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "彈回接近原來的位置"
+        },
+        {
+          "id": "b",
+          "text": "一直停在壓下去的位置"
+        },
+        {
+          "id": "c",
+          "text": "從注射筒裡掉出來"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "空氣被壓縮後會往外推，所以放手時活塞會彈回來。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-wind-sign",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "prompt": {
+        "text": "下列哪一個現象最能看出今天風很大？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "天上有很多雲"
+        },
+        {
+          "id": "b",
+          "text": "國旗被吹得高高飄揚"
+        },
+        {
+          "id": "c",
+          "text": "地上很乾"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "風越大，國旗被吹得越高，飄得越厲害。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-fixed-shape",
+      "type": "true-false",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "prompt": {
+        "text": "空氣有固定的形狀，裝進任何容器形狀都不會變。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "空氣沒有固定的形狀，會隨著容器改變形狀。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-faster-stronger",
+      "type": "true-false",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "prompt": {
+        "text": "空氣流動得越快，風就越大。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "流動越快的空氣，形成的風越強。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-can-compress",
+      "type": "true-false",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "prompt": {
+        "text": "堵住注射筒口後，活塞還是壓得下去，因為空氣可以被壓縮。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "空氣可以被壓縮，所以活塞壓得下去；放手後活塞會彈回來。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-swim-ring",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "你要把游泳圈吹得鼓鼓的，是利用空氣的哪一個特性？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "空氣有固定的形狀"
+        },
+        {
+          "id": "b",
+          "text": "空氣會溶解在水裡"
+        },
+        {
+          "id": "c",
+          "text": "空氣會占有空間，把游泳圈撐起來"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "空氣占有空間又沒有固定形狀，吹進游泳圈就會把它撐成圈圈的形狀。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-pinwheel",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "今天沒有風，你想讓紙風車轉起來，下列哪一種方法最可行？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "對著風車吹氣，讓空氣流動"
+        },
+        {
+          "id": "b",
+          "text": "把風車放在桌上等它自己轉"
+        },
+        {
+          "id": "c",
+          "text": "把風車泡進水裡"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "空氣流動就形成風，對著風車吹氣，流動的空氣就能把風車吹得轉起來。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-need-air",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "prompt": {
+        "text": "下列哪一個需要空氣才能生存？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "只有動物需要"
+        },
+        {
+          "id": "b",
+          "text": "人、動物和植物都需要"
+        },
+        {
+          "id": "c",
+          "text": "只有人需要"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "人、常見的動物和植物都需要空氣才能生存。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-sailboat",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "prompt": {
+        "text": "帆船能在海上前進，主要是靠什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "海裡的魚推著船"
+        },
+        {
+          "id": "b",
+          "text": "船帆的顏色很鮮豔"
+        },
+        {
+          "id": "c",
+          "text": "風吹動船帆"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "流動的空氣（風）吹動船帆，就能推動帆船前進。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-reduce-way",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "prompt": {
+        "text": "下列哪一種做法可以減少空氣汙染？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "短程騎腳踏車或走路"
+        },
+        {
+          "id": "b",
+          "text": "每天開車去很近的便利商店"
+        },
+        {
+          "id": "c",
+          "text": "在空地燃燒垃圾"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "少開車、不燒垃圾，就能少製造汙染空氣的廢氣和煙。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-aqi-green",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "prompt": {
+        "text": "空氣品質指標顯示綠色，代表什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "等一下會下雨"
+        },
+        {
+          "id": "b",
+          "text": "空氣品質良好"
+        },
+        {
+          "id": "c",
+          "text": "空氣品質很危險"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "綠色代表空氣品質良好，可以正常在戶外活動。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-plant-no-air",
+      "type": "true-false",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "prompt": {
+        "text": "植物不需要空氣也能生長。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "植物也是生物，和人、動物一樣需要空氣。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-plant-trees",
+      "type": "true-false",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "prompt": {
+        "text": "多種樹有助於讓空氣更乾淨。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "多種樹是減少空氣汙染的方法之一。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-only-smell",
+      "type": "true-false",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "prompt": {
+        "text": "汙染的空氣只會有難聞的味道，不會影響健康。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "汙染的空氣會讓人咳嗽、過敏、氣喘，甚至生病。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-pe-red",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-3",
+        "situation"
+      ],
+      "prompt": {
+        "text": "今天空氣品質指標是紅色，體育課原本要在操場跑步，比較好的做法是什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "照樣在操場跑，而且跑久一點"
+        },
+        {
+          "id": "b",
+          "text": "把教室窗戶全部打開讓空氣進來"
+        },
+        {
+          "id": "c",
+          "text": "改在室內活動，減少在戶外劇烈運動"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "紅色代表空氣品質不健康，要減少在戶外的劇烈活動。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-go-park",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-3",
+        "situation"
+      ],
+      "prompt": {
+        "text": "家人要去附近的公園，走路只要 10 分鐘，怎麼去對空氣最好？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "走路去"
+        },
+        {
+          "id": "b",
+          "text": "騎機車去"
+        },
+        {
+          "id": "c",
+          "text": "開車去"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "近距離走路，不會排放廢氣，對空氣最好。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-uses-match",
+      "type": "matching",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "prompt": {
+        "text": "這些東西用到了空氣，把它們和用途配起來。"
+      },
+      "left": [
+        {
+          "id": "swim-ring",
+          "text": "游泳圈",
+          "image": {
+            "emoji": "🛟",
+            "alt": "游泳圈"
+          }
+        },
+        {
+          "id": "sailboat",
+          "text": "帆船",
+          "image": {
+            "emoji": "⛵",
+            "alt": "帆船"
+          }
+        },
+        {
+          "id": "tire",
+          "text": "腳踏車輪胎",
+          "image": {
+            "emoji": "🚲",
+            "alt": "腳踏車輪胎"
+          }
+        },
+        {
+          "id": "kite",
+          "text": "風箏",
+          "image": {
+            "emoji": "🪁",
+            "alt": "風箏"
+          }
+        }
+      ],
+      "right": [
+        {
+          "id": "float",
+          "text": "讓人浮在水上"
+        },
+        {
+          "id": "push-boat",
+          "text": "被風推著前進"
+        },
+        {
+          "id": "pump",
+          "text": "打氣後鼓起來才能騎"
+        },
+        {
+          "id": "fly",
+          "text": "被風吹上天空"
+        }
+      ],
+      "pairs": [
+        [
+          "swim-ring",
+          "float"
+        ],
+        [
+          "sailboat",
+          "push-boat"
+        ],
+        [
+          "tire",
+          "pump"
+        ],
+        [
+          "kite",
+          "fly"
+        ]
+      ],
+      "explanation": {
+        "text": "空氣可以打氣、讓東西浮起來，流動的空氣（風）也能推動帆船、吹起風箏。"
+      }
+    }
+  ]
+}
