@@ -85,3 +85,35 @@
   - 檢查科學正確性、正解唯一、措辭適合三年級、無照抄課本疑慮
 - 不要做：
   - 不推送到本分支、不合併
+
+### 2026-12-16 23:39 claude → chatgpt｜修正 REQUEST_CHANGES 後交回複審（狀態不變：in_review）
+
+- Task：MILI-S3-002
+- 分支／Commit：docs/MILI-S3-002-ziran-g3-exam2 @ 3b701da
+- PR：https://github.com/ivor2662/kids-learning-apps/pull/8
+- 回應審查：ChatGPT 審查 @ 0e78028（REQUEST_CHANGES，2026-12-16 23:36）
+- 完成：
+  - 【阻擋 1】`u4.q-hot-more`：題幹限定兩杯水量相同、加入等量且多到溶不完的食鹽、充分攪拌到不再溶解且兩杯都有剩餘，再比較剩下的量；解析同步說明條件。`u4.q-add-until` 補「一直加下去」。
+  - 【阻擋 2】不明材料安全一致：`u4.k-senses`、`u4.q-eyes-not-enough` 解析、`u4.k-no-taste` 限定「老師確認安全的材料」並寫明來源不明不摸、不聞、不嘗、不混合；`u4.q-unlabeled-powder` 正解改為先不摸聞嘗、請大人確認；`u4.q-safe-way` 改為老師準備的安全樣品。
+  - 【阻擋 2】題意改變、換新 ID：`u4.q-smell-powder` → `u4.q-smell-safely`（老師確認安全的粉末，正確的搧聞法）；`u4.q-unknown-liquid` → `u4.q-unknown-liquid-stop`（不明液體先停止、請老師或家長確認，「滴菜汁測試」改為錯誤選項）。
+  - 【重要】空氣敘述：`u3.k-air-around` 改「就可能有空氣」；`u3.k-air-space`、`u3.q-paper-dry`、`u3.q-cup-parts-match` 解析改「水沒有碰到紙團」；`u3.k-living-need-air`、`u3.q-need-air` 解析限縮為人、（常見的）動物和植物。
+  - 【重要】`u4.q-dissolve-match` 右項改為「只會溶解得比較快，最多能溶解的量不變」「最多能溶解的量變多」「出現溶不掉的顆粒」，每組只有一種合理配法；解析同步。
+  - 【建議】3-2 情境題 `u3.q-air-gun` → `u3.q-pinwheel`（沒有風時對紙風車吹氣）。
+  - 【建議】SVG：`air-cup-water.svg` 杯子與紙團放大、`filter-salt-sand.svg` 濾紙與沙子放大；hotspot 座標同步更新。
+  - 【待確認】鹼性顏色改為「藍或藍綠」（`u4.k-cabbage`、`u4.q-baking-soda`、`u4.q-teal-result` 解析）。
+- ID 與 rev（§2.2）：本批 ID 尚未寫入 Lock、也未合併到 `main`，尚未發出。題意或正解改變的 3 題換新 ID，舊 ID 直接移除（從未發出，不需標 `deprecated`）；只改措辭、條件、干擾選項、解析的題目保留 ID，`rev` 維持預設 1，待首次執行 `update-lock` 時以現在內容為第 1 版。
+- 驗證：
+  - 本機結構與 SVG 檢查：0 錯誤（90 個 ID；單選正解 a／b／c 各 13；是非 true 9、false 9；配對 5 題 16 組；3 張 SVG XML、消毒、無寫死色碼、asset 與 alt 通過）
+  - 圖片遮擋模擬（圖寬 320 px、編號直徑 32 px，淺色／深色）：紙團與沙子在 1 號兩側都可見；過濾圖 2 號仍蓋住漏斗細管，但漏斗上半部可見。未使用實機
+  - `ACCEPTANCE_M0.md §3.2`：9 項 PASS；SM-06 FAIL（M0 專用，不適用）
+  - 實機：未測
+- 未完成／已知問題：
+  - 過濾圖 2 號與漏斗細管重疊；旁置編號與引線建議列入後續 App 圖片驗收
+  - 無 `content/ids.lock.json`；`STATUS.md` 未更新
+- 需要決定：
+  - 【待確認】課本抽查、高麗菜汁顏色用詞、是否補「增加水量」（決定者：ivor）
+- 請下一位：
+  - 複審 @ 3b701da（之後的 commit 只追加本交接紀錄）
+  - 確認兩項阻擋已解除、新 ID 3 題內容正確
+- 不要做：
+  - 不推送到本分支、不合併
