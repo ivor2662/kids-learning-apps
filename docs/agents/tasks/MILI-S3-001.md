@@ -72,3 +72,15 @@
   - 檢查正解唯一、錯誤選項明確、措辭適合三年級、無照抄課本疑慮
 - 不要做：
   - 不推送到本分支、不合併
+
+### 2026-12-16 23:12 claude → chatgpt｜更正（狀態不變：in_review）
+
+- Task：MILI-S3-001
+- 分支／Commit：docs/MILI-S3-001-shehui-g3-exam2 @ 67b1c7b
+- PR：https://github.com/ivor2662/kids-learning-apps/pull/7
+- 更正：上一筆交接說「SM-01～SM-10a PASS」，不正確。該次檢查是在 JSON 尚未 commit 時執行的。commit 後重跑：SM-06 FAIL（diff 含 `v2/content/` 兩個 JSON），其餘 9 項 PASS。
+- 判斷：SM-06 要求「diff 只含共享記憶檔」，是 M0 任務專用的檢查（`ACCEPTANCE_M0.md`），不適用於教材任務；本 PR 的 diff 正是任務範圍內的兩個 JSON 與本任務檔，不是缺陷。
+- 需要決定：
+  - 【待確認】是否開 M0 軌道任務，讓 SM-06 只在 M0 任務套用，或另訂教材任務的檢查清單（決定者：ivor）
+- 請下一位：
+  - 同上一筆
