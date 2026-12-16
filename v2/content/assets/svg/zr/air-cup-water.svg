@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>杯底塞紙團、倒扣壓進水箱</title>
+  <!-- 水箱裡的水：外框矩形扣掉杯內空氣區（evenodd） -->
+  <path fill-rule="evenodd" style="fill:var(--zr-water,#8ecdf2)" fill-opacity="0.75"
+        d="M62,140 H338 V278 H62 Z M153.4,140 L146.4,215 L253.6,215 L246.6,140 Z"/>
+  <!-- 水面 -->
+  <path d="M62,140 H151 M249,140 H338" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="6 5" stroke-opacity="0.6"/>
+  <path d="M147,215 H253" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="6 5" stroke-opacity="0.6"/>
+  <!-- 杯內空氣：淡淡的底色 -->
+  <path d="M159.8,72 L146.4,215 L253.6,215 L240.2,72 Z" fill="currentColor" fill-opacity="0.06"/>
+  <!-- 水箱 -->
+  <path d="M60,110 V280 H340 V110" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+  <!-- 倒扣的杯子 -->
+  <path d="M145,230 L160,70 H240 L255,230" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- 紙團 -->
+  <path d="M184,76 L196,72 L210,75 L219,82 L216,95 L205,101 L191,100 L181,92 Z"
+        style="fill:var(--zr-paper,#fff4c2)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M189,82 L198,88 L207,80 M196,95 L203,88" fill="none" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.7"/>
+  <!-- 往下壓的箭頭 -->
+  <path d="M200,22 V58 M190,48 L200,60 L210,48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

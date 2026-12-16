@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>三杯水溶液加入紫色高麗菜汁後的顏色</title>
+  <!-- 1 號杯：粉紅色 -->
+  <path d="M44,172 V244 Q44,250 50,250 H110 Q116,250 116,244 V172 Z" style="fill:var(--zr-acid,#e8598f)"/>
+  <!-- 2 號杯：紫色 -->
+  <path d="M164,172 V244 Q164,250 170,250 H230 Q236,250 236,244 V172 Z" style="fill:var(--zr-neutral,#8a5cc7)"/>
+  <!-- 3 號杯：藍綠色 -->
+  <path d="M284,172 V244 Q284,250 290,250 H350 Q356,250 356,244 V172 Z" style="fill:var(--zr-base,#23a596)"/>
+  <!-- 杯子外框 -->
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M36,112 L42,118 V246 Q42,252 48,252 H112 Q118,252 118,246 V112"/>
+    <path d="M156,112 L162,118 V246 Q162,252 168,252 H232 Q238,252 238,246 V112"/>
+    <path d="M276,112 L282,118 V246 Q282,252 288,252 H352 Q358,252 358,246 V112"/>
+  </g>
+  <!-- 刻度 -->
+  <g stroke="currentColor" stroke-width="2" stroke-opacity="0.5">
+    <path d="M100,150 H118 M100,190 H118 M100,230 H118"/>
+    <path d="M220,150 H238 M220,190 H238 M220,230 H238"/>
+    <path d="M340,150 H358 M340,190 H358 M340,230 H358"/>
+  </g>
+  <!-- 滴下的紫色高麗菜汁 -->
+  <g style="fill:var(--zr-neutral,#8a5cc7)" stroke="currentColor" stroke-width="1.5">
+    <path d="M80,62 Q90,78 80,84 Q70,78 80,62 Z"/>
+    <path d="M200,62 Q210,78 200,84 Q190,78 200,62 Z"/>
+    <path d="M320,62 Q330,78 320,84 Q310,78 320,62 Z"/>
+  </g>
+</svg>
