@@ -41,7 +41,7 @@
 | D5 | questionId 人工指定，Lock 只由開發者手動更新 | 依第二輪審查修訂 |
 | D6 | 題目引擎為純邏輯，與畫面分開 | 建議 |
 | D7 | 題型用明確的 `switch` 分派，不建 Registry | 依第二輪審查修訂 |
-| D8 | 進度存 localStorage，帶 V2 格式版本號；P1 加備份 | 依第二輪審查修訂 |
+| D8 | 進度存 localStorage，帶 V2 格式版本號；P0 加備份 | 依第二輪審查修訂 |
 | D9 | 建置以 Node 為主，字型子集用 Python fontTools | 建議 |
 | D10 | 寫字板用 Pointer Events，`pointerType === "pen"` 辨識筆 | 依第二輪審查修訂 |
 | D11 | 事件一律委派（`data-action`），不寫 inline `onclick` | 建議 |
@@ -57,6 +57,8 @@
 - 產物在 iPad Safari 與 主畫面 PWA 能否正常執行，列入階段 1 驗證。
 
 ### D3 一學期一個入口，獨立 PWA
+
+2026-12-16 確認由 GitHub Pages 提供 HTTPS 靜態網站。孩子以主畫面 PWA 為主，Safari 為輔，進度依 D8 儲存，P0 即提供手動備份。
 
 使用固定 HTTPS 來源及子目錄。學期 HTML 可內嵌題庫及字型，manifest、圖示與 Service Worker 分檔。入口上限 6 MiB，冷開啟五次中位數最多 3 秒。超標時先檢查字型與題庫，再評估依年級拆分。
 
@@ -108,7 +110,7 @@ export function judge(q, response) {
 
 - 所有 key 以 `klv2:` 開頭；每份資料帶 `v`（V2 自己的格式版本，從 1 開始）。
 - 之後若 V2 改格式，在 `core/storage/upgrade.js` 加一段「v1 → v2」轉換；**不處理 V1 App 的任何資料**。
-- P1 加入匯出／匯入 JSON 備份。
+- P0 加入匯出／匯入 JSON 備份。
 - 詳細格式見 §5。
 
 ### D9 建置工具
@@ -154,7 +156,7 @@ kids-learning-apps/
    │  ├─ storage/
    │  │  ├─ store.js                localStorage 包裝（try/catch、klv2: 前綴）
    │  │  ├─ upgrade.js              V2 自身格式升級（目前為空）
-   │  │  └─ backup.js               匯出／匯入（P1）
+   │  │  └─ backup.js               匯出／匯入（P0）
    │  ├─ services/
    │  │  ├─ zhuyin.js               直排注音排版、注音比對正規化
    │  │  ├─ speech.js               語音（P1）
@@ -252,7 +254,7 @@ kids-learning-apps/
 | 單一觸點 | 記住第一個開始筆畫的 `pointerId`，其他 `pointerId` 一律忽略，直到 `pointerup`／`pointercancel` |
 | 手掌誤觸 | 觸控筆模式下忽略所有 `pointerType === "touch"`；手掌先碰到不影響之後的筆輸入 |
 | 筆畫不中斷 | `setPointerCapture(e.pointerId)` |
-| 筆壓 | 線寬 = 基準寬 ×（0.4 + `e.pressure`）；`pressure` 為 0 或固定 0.5 時視為不支援，改固定線寬 |
+| 筆壓 | 預設固定線寬。通過輕重筆壓驗證後才提供選配，動態線寬 = 基準寬 ×（0.4 + `e.pressure`）；`pressure` 為 0 或固定 0.5 時視為不支援，改固定線寬 |
 | 平順度 | 支援時使用 `getCoalescedEvents()` 補點，不支援就用一般 `pointermove`【階段 1 驗證】 |
 | 橡皮擦 | 畫面上的工具（第一代 Apple Pencil 沒有橡皮擦端、不支援雙擊切換）；以「擦除筆畫」實作 |
 | 擦掉一筆／全部擦掉 | 筆畫存成座標陣列，重繪即可 |
@@ -264,7 +266,7 @@ kids-learning-apps/
 | 服務 | 優先 | 重點 |
 | --- | --- | --- |
 | `zhuyin` | P0 | 直排注音（聲調在右、輕聲點在上）；注音比對正規化（去空白、一聲 `ˉ` 視同無標、輕聲 `˙` 統一） |
-| `speech` | P1 | 語音挑選順序：家長選過的 → 名稱含「加強版／Enhanced／Premium」的 `zh-TW` → 任一 `zh-TW`；監聽 `voiceschanged`；輕聲字改唸詞語（教材 `speakAs` 優先，其次共用對照表） |
+| `speech` | P1 | 語音挑選順序：家長選過且可用的 → 台灣中文美佳 → 名稱含「加強版／Enhanced／Premium」的 `zh-TW` → 任一 `zh-TW`；監聽 `voiceschanged`；輕聲字改唸詞語（教材 `speakAs` 優先，其次共用對照表） |
 | `parent-gate` | P1 | 長按 2 秒，按住時顯示進度圈，放開即取消 |
 
 ## 5. 資料保存
@@ -275,7 +277,7 @@ kids-learning-apps/
 | --- | --- | --- |
 | `klv2:p:{kidId}:{semester}` | 每題進度、錯題本 | P0（錯題本 P1） |
 | `klv2:settings` | 上次選的孩子、語音、速度、觸控筆模式 | P0（語音相關 P1） |
-| `klv2:meta` | 格式版本、上次備份時間 | P0（備份時間 P1） |
+| `klv2:meta` | 格式版本、上次備份時間 | P0 |
 
 ```json
 // klv2:p:kid-a:115-1
@@ -294,11 +296,11 @@ kids-learning-apps/
 - P2 的統計、星星、最近紀錄需要的欄位（例如每回合紀錄）到 P2 再加，同時把 `v` 升為 2 並在 `upgrade.js` 補轉換。
 - 多孩子隔離靠 key 中的 `kidId`；切換孩子時重新載入對應 key，不共用記憶體中的物件。
 
-### 5.2 備份（P1）
+### 5.2 備份（P0）
 
 - 匯出：`{ "app": "kids-learning-v2", "v": 1, "exportedAt": "…", "data": { "klv2:p:kid-a:115-1": {…}, … } }`，以下載檔案方式提供。
 - 匯入：先檢查格式與版本，先自動匯出一份目前資料，再覆蓋。
-- 匯出、匯入在 主畫面 PWA是否可行（檔案下載、檔案選取）列入階段 1 驗證；不可行時改為「複製備份文字／貼上還原」。
+- 匯出、匯入在 主畫面 PWA 是否可行（檔案下載、檔案選取）列入階段 1 驗證；不可行時改為「複製備份文字／貼上還原」。
 
 ## 6. Build System
 
