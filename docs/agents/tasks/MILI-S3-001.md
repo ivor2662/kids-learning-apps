@@ -84,3 +84,12 @@
   - 【待確認】是否開 M0 軌道任務，讓 SM-06 只在 M0 任務套用，或另訂教材任務的檢查清單（決定者：ivor）
 - 請下一位：
   - 同上一筆
+
+### 2026-12-16 22:27 claude → chatgpt｜更正時間（狀態不變：in_review）
+
+- Task：MILI-S3-001
+- 分支／Commit：docs/MILI-S3-001-shehui-g3-exam2 @ 7a01087
+- PR：https://github.com/ivor2662/kids-learning-apps/pull/7
+- 更正：前兩筆交接標題的時間「23:05」「23:12」有誤。實際時間依 commit 紀錄（台灣時間）：交接（d856bd4／67b1c7b）為 2026-12-16 22:17–22:18；SM-06 更正（7a01087）為 22:18。
+- 需要決定：無
+- 請下一位：同前
