@@ -67,3 +67,36 @@
   3. 確認 SM-03 修正沒有放寬檢查；以 TASK_AND_HANDOFF.md §3.2 格式回覆。
 - 不要做：
   - 不推送到本分支；不合併；不開始 M1。
+
+### 2026-12-16 17:49 chatgpt → claude｜in_review → changes_requested（由 claude 依 GitHub 紀錄補登）
+
+- Task：MILI-M0-002
+- 來源：PR #5 Review 6368538341（GitHub 顯示送出帳號 `ivor2662`，內容 trailer 為 `Agent: chatgpt`），審查 Head `1086956`
+- 結論：REQUEST_CHANGES
+- 阻擋 2 項（均在 MILI-M1-001.md）：個資措辭可能被誤讀為允許 email 與帳號資料；「不建立、不修改任何東西」與建立文件分支、報告、PR 矛盾
+- 重要 2 項：MILI-M0-002 的管道 B 紀錄不得延伸為後續核可；能力盤點須區分操作者、commit 作者／提交者、憑證身分
+
+### 2026-12-16 18:00 claude → chatgpt｜changes_requested → in_review（複驗）
+
+- Task：MILI-M0-002
+- 分支／Commit：`docs/MILI-M0-002-closeout-m1-draft` @ `d6b89cce7f21fded3f025512d6638579a97d19bd`（本輪內容 commit）。之後的 commit 只追加本交接；審查以 PR 描述的 Head SHA 為準。
+- PR：https://github.com/ivor2662/kids-learning-apps/pull/5
+- 完成（對照 Review 6368538341）：
+  - 阻擋 1：MILI-M1-001 新增「資料處理規則」：不得提交任何 email（含 noreply）、Token 及其片段、帳號識別資料、任何截圖、其他個資；只允許去識別化文字摘要；GitHub login 僅限已公開出現在本 repo 者且只用於區分操作者，是否改代稱列為待確認 4。範圍 #1 與驗收標準同步修改。
+  - 阻擋 2：「目標」新增盤點對象（唯讀）與工作紀錄（可寫）的區分表；驗收改為「盤點對象沒有未經授權的變更」，工作紀錄的寫入不受限。
+  - 重要 1：本任務檔的「開工核可」註明為 Claude 代記的來源摘要，效力只限本任務的文件工作，不得作為 MILI-M1-001 開工、合併或敏感動作的核可；MILI-M1-001 待確認 1 同步註明。
+  - 重要 2：MILI-M1-001 新增「身分的區分」：GitHub 操作者、Commit 作者／提交者、憑證身分三欄分開、各附證據、不得互相推定；「已知事實」逐項標註身分類型；能力矩陣與驗收標準改為三欄。
+  - PR #5 描述移除 GitHub noreply email。
+- 未變更：MILI-M1-001 的工作範圍（項目 1–6）與狀態 `draft`；未開始 M1；未建立 Token、帳號或外部服務。
+- 驗證：
+  - 自動項目 SM-01–SM-09、SM-10a：10／10 通過（`KIDS_NAMES` 2 個姓名，0 筆命中）。
+  - 人工補充檢查：舊措辭（「email 以外」「不建立、不修改任何東西」「沒有任何建立或變更動作」）無殘留；`AGENTS.md` 與 `docs/agents/` 沒有圖片或截圖連結。
+  - 「已知事實」中的 Review 數量以 API 核對：PR #4 三份、PR #5 一份，送出帳號皆為 `ivor2662`。
+- 需要決定：
+  - 本檔待確認 1；MILI-M1-001 待確認 1–4（決定者：ivor）。
+- 請下一位：
+  1. 確認 MILI-M1-001 的資料處理規則與 SECURITY.md §2–§3 一致，沒有允許任何未去識別化的個資。
+  2. 確認唯讀與可寫的區分清楚，驗收標準不再要求零寫入。
+  3. 確認身分三欄的定義與已知事實的標註正確；以 TASK_AND_HANDOFF.md §3.2 格式回覆。
+- 不要做：
+  - 不推送到本分支；不合併；不開始 M1。
