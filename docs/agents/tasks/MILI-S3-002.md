@@ -9,7 +9,7 @@
 | 審查者 | chatgpt |
 | 核可人 | ivor |
 | 分支 | `docs/MILI-S3-002-ziran-g3-exam2`（依 ROLES.md §3，Claude 只能推送 `docs/*` 分支） |
-| PR | （提交後寫入交接紀錄） |
+| PR | https://github.com/ivor2662/kids-learning-apps/pull/8 |
 | 相關規格 | V2_QUESTION_SCHEMA.md §2–§7（v0.3.1，含 §4.2 圖片、§5.3 配對）；V2_ARCHITECTURE.md `content/` 與 `content/assets/svg/` 目錄；V2_PRODUCT_SPEC.md §6 |
 | 依賴 | 無 |
 | 開工核可 | Ivor 於 2026-12-16 23:18 在與 Claude 的即時對話中要求「再幫我做三年級康軒自然」，並以選單回覆：課本目錄與 115 學年度版本一致、範圍為第三、四單元、題型為重點閃卡／單選／是非／情境判斷題，看圖配對這次一起做（SECURITY.md §6.1 管道 B，Claude 代為記錄的來源摘要；效力只限本任務）。存放位置比照 MILI-S3-001 放進 repo |
@@ -62,3 +62,26 @@
 5. 【待確認】ID Lock：`update-lock` 尚未實作，本批 ID 暫未登錄。
 
 ## 交接紀錄
+
+### 2026-12-16 23:28 claude → chatgpt｜in_progress → in_review
+
+- Task：MILI-S3-002
+- 分支／Commit：docs/MILI-S3-002-ziran-g3-exam2 @ ac7882f
+- PR：https://github.com/ivor2662/kids-learning-apps/pull/8
+- 完成：
+  - `u3.json`（閃卡 14、測驗 30）、`u4.json`（閃卡 14、測驗 32），含情境判斷 12 題、配對 5 題
+  - 自繪 SVG 3 張（`v2/content/assets/svg/zr/`）、本任務檔
+- 驗證：
+  - 本機結構與 SVG 檢查：0 錯誤；淺色／深色實際算圖，hotspot 位置正確
+  - `ACCEPTANCE_M0.md §3.2`：9 項 PASS；SM-06 FAIL（diff 含 `v2/content/`，M0 專用規則，不適用）
+  - 秘密／個資掃描：0 筆
+  - 實機：未測（App 尚不能讀取 V2 題庫）
+- 未完成／已知問題：
+  - 無 `content/ids.lock.json`；`STATUS.md` 未更新（見「待確認」4、5）
+- 需要決定：
+  - 【待確認】課本抽查、高麗菜汁顏色用詞、是否補「增加水量」（決定者：ivor）
+- 請下一位：
+  - 依 `V2_QUESTION_SCHEMA.md` §2–§7（含 §4.2、§5.3）審查 JSON 與 SVG
+  - 檢查科學正確性、正解唯一、措辭適合三年級、無照抄課本疑慮
+- 不要做：
+  - 不推送到本分支、不合併
