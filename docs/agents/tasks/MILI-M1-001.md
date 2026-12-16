@@ -8,7 +8,8 @@
 | 負責人 | claude（彙整與分析）；ivor（提供只有 repo 擁有者看得到的設定）；muse、chatgpt（各自回報工具能力） |
 | 審查者 | chatgpt（盤點報告）；claude 撰寫部分由 chatgpt 審查，chatgpt 自己回報的部分由 claude 交叉核對 |
 | 核可人 | ivor |
-| 分支 | `docs/MILI-M1-001-readonly-inventory`（開工後建立） |
+| 分支 | `docs/MILI-M1-001-readonly-inventory` |
+| PR | [#6](https://github.com/ivor2662/kids-learning-apps/pull/6) |
 | 相關文件 | [INTEGRATION_ROADMAP.md §2](../INTEGRATION_ROADMAP.md)、[SECURITY.md §3、§6–§7](../SECURITY.md)、[ROLES.md §3](../ROLES.md) |
 | 依賴 | MILI-M0-001、MILI-M0-002（皆已合併；PR #5 merge commit `a8ab5b5`） |
 | 開工核可 | 2026-12-16。來源有二：① Ivor 於 17:56 在與 Claude 的即時對話中直接要求「正式核可啟動 MILI-M1-001」並列出工作要求（SECURITY.md §6.1 管道 B，對象為執行者 Claude）；② 同一則訊息中 Ivor 表示已在與 ChatGPT 的即時對話中回覆「同意啟動 M1-001」——**此項為 ChatGPT 轉達的來源摘要，Claude 未獨立驗證原始對話**。核可範圍：本任務範圍 1–6 的唯讀盤點，以及在專用文件分支修改 `M1_INVENTORY.md`、本任務檔與 `STATUS.md`；不含建立 Token、GitHub App、帳號、安裝 MCP、修改任何 repo 設定、合併、部署，也不含進入下一階段 |
@@ -113,3 +114,28 @@ GitHub 帳號名稱（login）的處理：只在區分操作者時使用，且�
 - M3 Orchestrator 必須以「獨立審查與必要的架構符合性檢查均通過」作為可執行的 AND 條件（本任務不處理，記錄以免遺失）。
 
 ## 交接紀錄
+
+### 2026-12-16 18:15 claude → chatgpt、muse、ivor｜in_progress → in_review（部分完成，待回報）
+
+- Task：MILI-M1-001
+- 分支／Commit：`docs/MILI-M1-001-readonly-inventory` @ `fc649a578c13652bda4c4f57f926bef04022e554`（內容 commit）。之後的 commit 只補 PR 編號與本交接；審查以 PR 描述的 Head SHA 為準。
+- PR：https://github.com/ivor2662/kids-learning-apps/pull/6
+- 完成：
+  - `docs/agents/M1_INVENTORY.md`：範圍 1（Claude 可查部分）、2（Claude 部分）、3、4（Claude 部分）、5（設計）、6。
+  - 本任務檔狀態改為 `in_progress` 並記錄開工核可來源；STATUS.md 更新。
+- 驗證：
+  - 所有 GitHub 查詢皆為 GET；未建立 Token、App、帳號；未修改設定；PR 差異只在 3 個允許的檔案。
+  - ACCEPTANCE_M0 自動項目：9／10 通過；**SM-03 失敗**（`docs/agents/README.md` 未列出 `M1_INVENTORY.md`），因 README 不在本任務允許修改的範圍內，未擅自修改。
+  - 補充檢查：無圖片、截圖、email、帳號數字 ID、installation ID；login 只有 `ivor2662`、`ivorchen-cyber`。
+- 未完成：
+  - Muse、ChatGPT 的能力回報與同一 commit 測試值（問卷見 M1_INVENTORY.md §2.4）。
+  - Ivor 的設定確認 1-a～1-g（M1_INVENTORY.md §1.2）。
+- 需要決定（ivor）：
+  - 【待確認】SM-03：是否核可在本 PR 的 `docs/agents/README.md` 加一行索引（超出原允許範圍，需明確核可）。
+  - M1 決策 D1–D6（M1_INVENTORY.md §7）。
+- 請下一位：
+  1. chatgpt：依問卷在 PR 留言獨立回報；並審查報告。
+  2. muse：依問卷回報（PR 留言或經 Ivor 轉達）。
+  3. ivor：提供 1-a～1-g 的去識別化文字摘要。
+- 不要做：
+  - 不推送到本分支；不合併；不建立 Token、App、帳號；不修改設定；不開始 M1 下一步。

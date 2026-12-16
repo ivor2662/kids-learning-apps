@@ -25,7 +25,7 @@
 | --- | --- | --- | --- |
 | [#2](https://github.com/ivor2662/kids-learning-apps/pull/2) | `v2-spike` → `main` | 階段 1 驗證程式；設計文件 v0.4 草案（獨立 PWA）；CI workflow | 獨立審查、iPad 驗收、Ivor 核可 |
 | [#3](https://github.com/ivor2662/kids-learning-apps/pull/3) | `v2-core` → `v2-spike` | 階段 2 作答引擎、進度、JSON 備份核心 | PR #2 合併後改指 `main`，再審查 |
-| 本 PR | `docs/MILI-M1-001-readonly-inventory` → `main` | M1 唯讀盤點報告 | Muse、ChatGPT 能力回報；Ivor 設定確認；ChatGPT 審查 |
+| [#6](https://github.com/ivor2662/kids-learning-apps/pull/6) | `docs/MILI-M1-001-readonly-inventory` → `main` | M1 唯讀盤點報告 | Muse、ChatGPT 能力回報；Ivor 設定確認；ChatGPT 審查 |
 
 ## 3. 已知事實（影響後續決定）
 
