@@ -12,7 +12,7 @@
 | PR | [#5](https://github.com/ivor2662/kids-learning-apps/pull/5) |
 | 相關規格 | 無（不修改 `docs/V2_*.md`） |
 | 依賴 | MILI-M0-001（已完成） |
-| 開工核可 | Ivor 於 2026-12-16 16:59 在與 Claude 的即時對話中同意「撰寫 MILI-M1-001 唯讀盤點任務檔草稿，連同 M0 收尾一起開一個文件 PR 給 ChatGPT 審查」（SECURITY.md §6.1 管道 B） |
+| 開工核可 | Ivor 於 2026-12-16 16:59 在與 Claude 的即時對話中同意「撰寫 MILI-M1-001 唯讀盤點任務檔草稿，連同 M0 收尾一起開一個文件 PR 給 ChatGPT 審查」（SECURITY.md §6.1 管道 B）。**這是 Claude 代為記錄的來源摘要**，其他 Agent 無法據此獨立驗證原始訊息；效力只限本任務的文件工作，**不得作為 MILI-M1-001 開工、合併或任何敏感動作的核可** |
 
 ## 目標
 
