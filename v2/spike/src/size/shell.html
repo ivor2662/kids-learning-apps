@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>米粒學堂 驗證 1：大小與開啟速度</title>
+<style>/*__FONT_FACE__*/</style>
+<style>/*__CSS__*/</style>
+<style>
+.kids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.kid{padding:22px 10px;border-radius:22px}.kid .face{font-size:52px;display:block;line-height:1.1}.kid b{display:block;font-size:30px}.kid small{color:var(--muted)}
+.q{border-bottom:1px solid var(--line);padding:8px 0}.qp{font-size:22px}.qo{display:flex;gap:10px;flex-wrap:wrap;font-size:26px}.qo span{border:1px solid var(--line);border-radius:10px;padding:2px 12px}
+.runs{font-size:15px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>米粒學堂 驗證 1：大小與開啟速度</h1>
+  <div id="envPicker"></div>
+</header>
+<main>
+  <section>
+    <h2>今天誰要練習？</h2>
+    <div class="kids" id="kids"></div>
+    <div id="sample"></div>
+    <p class="muted">題目都是程式產生的假資料，只用來模擬正式版的檔案大小。</p>
+  </section>
+
+  <section>
+    <h2>本次開啟</h2>
+    <div id="now"></div>
+  </section>
+
+  <section>
+    <h2>結果</h2>
+    <div id="summary"></div>
+    <h3>怎麼測</h3>
+    <ol class="steps">
+      <li>在最上面選好環境（Safari 或 主畫面 PWA）。</li>
+      <li>從 App 切換器把 Safari 或 主畫面 PWA 完全關掉，再重新打開這一頁。這樣算一次「冷開啟」。</li>
+      <li>未滿 5 次會顯示待測，請勿清除紀錄。滿 5 次後看「最近 5 次中位數」。</li>
+      <li>通過標準：檔案 ≤ 6 MB，中位數 ≤ 3,000 ms。也請在備註寫下你自己感覺等了幾秒（系統啟動時間未計入）。</li>
+    </ol>
+    <div class="vrow"><button type="button" id="btnClearRuns">清除這個環境的紀錄</button></div>
+    <div class="verdict" data-id="1"></div>
+  </section>
+
+  <section>
+    <h2>匯出測試結果</h2>
+    <div id="export"></div>
+  </section>
+</main>
+<script type="application/json" id="content">/*__CONTENT__*/</script>
+<script>/*__SCRIPT__*/</script>
+</body>
+</html>

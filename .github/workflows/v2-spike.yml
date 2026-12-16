@@ -1,0 +1,43 @@
+name: V2 spike regression
+on:
+  pull_request:
+    paths:
+      - 'v2/spike/**'
+      - '.github/workflows/v2-spike.yml'
+permissions:
+  contents: read
+jobs:
+  spike:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: v2/spike
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          npm ci
+          python -m pip install playwright==1.62.0 fonttools==4.61.1 brotli==1.2.1
+          python -m playwright install --with-deps chromium webkit
+          npm run fetch-font
+          npm run build
+      - run: npm test
+      - run: python scripts/size_test.py chromium
+      - run: python scripts/size_test.py webkit
+      - run: python scripts/pwa_test.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v2-spike-test-results
+          path: |
+            v2/spike/dist/e2e-result.json
+            v2/spike/dist/shots/*.png
+          retention-days: 7

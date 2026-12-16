@@ -2,8 +2,8 @@
 
 | 項目 | 內容 |
 | --- | --- |
-| 文件狀態 | 第二輪決策已確認，待最終核可 |
-| 版本 | v0.3.1（2026-12-15） |
+| 文件狀態 | 獨立 PWA 修訂草案，待審查 |
+| 版本 | v0.4 草案（2026-12-16） |
 | 相關文件 | [產品規格](V2_PRODUCT_SPEC.md)、[題目格式](V2_QUESTION_SCHEMA.md)、[介面流程](V2_UI_FLOW.md)、[路線圖](V2_ROADMAP.md) |
 
 ## 1. 架構總覽
@@ -12,7 +12,7 @@
  開發                                              發布
  ┌────────────┐  ┌────────────┐  ┌────────────┐     ┌──────────────────────────┐
  │ content/   │  │ subjects/  │  │ core/      │     │ dist/kids-learning-115-1 │
- │ 題庫 JSON   │  │ 各科活動設定 │  │ 題目引擎    │ ──► │  .html（單一檔案）         │
+ │ 題庫 JSON   │  │ 各科活動設定 │  │ 題目引擎    │ ──► │  .html（學期入口）         │
  │ 自繪 SVG    │  │ 國語出題規則 │  │ 共用練習畫面 │ 建置 │  CSS、JS、題庫、SVG、       │
  │ ids.lock   │  │            │  │ 儲存、服務  │     │  正楷體子集全部內嵌          │
  └────────────┘  └────────────┘  └────────────┘     └──────────────────────────┘
@@ -36,12 +36,12 @@
 | --- | --- | --- |
 | D1 | V2 程式放在 repo 的 `v2/` 子目錄 | 已確認（第一輪） |
 | D2 | 開發用 ES Modules，發布用 esbuild 打包 | 建議 |
-| D3 | 一個學期一個 HTML，太大再依年級分檔 | 已確認（第一輪） |
+| D3 | 一學期一個入口，搭配獨立 PWA 資源 | 待實測 |
 | D4 | 題庫 JSON，教材項目與題目分開 | 建議 |
 | D5 | questionId 人工指定，Lock 只由開發者手動更新 | 依第二輪審查修訂 |
 | D6 | 題目引擎為純邏輯，與畫面分開 | 建議 |
 | D7 | 題型用明確的 `switch` 分派，不建 Registry | 依第二輪審查修訂 |
-| D8 | 進度存 localStorage，帶 V2 格式版本號；P1 加備份 | 依第二輪審查修訂 |
+| D8 | 進度存 localStorage，帶 V2 格式版本號；P0 加備份 | 依第二輪審查修訂 |
 | D9 | 建置以 Node 為主，字型子集用 Python fontTools | 建議 |
 | D10 | 寫字板用 Pointer Events，`pointerType === "pen"` 辨識筆 | 依第二輪審查修訂 |
 | D11 | 事件一律委派（`data-action`），不寫 inline `onclick` | 建議 |
@@ -54,11 +54,17 @@
 
 - 原始碼為原生 ES Modules（JavaScript + JSDoc 型別註解），建置時由 esbuild 打包成一段內嵌 `<script>`，目標語法 `es2020`。
 - 理由：共用程式只寫一份；esbuild 單一執行檔、零設定，適合家庭專案；不用 TypeScript 編譯，少一道工具鏈。
-- 產物在 iPad Safari 與 Claude App 能否正常執行，列入階段 1 驗證。
+- 產物在 iPad Safari 與 主畫面 PWA 能否正常執行，列入階段 1 驗證。
 
-### D3 一個學期一個 HTML
+### D3 一學期一個入口，獨立 PWA
 
-每個發布頁面的 localStorage 獨立，合成一頁才能在同一處看到兩個孩子、所有科目的紀錄。檔案大小與開啟速度在階段 1 實測；超過 6 MB 或開啟超過 3 秒，改為依年級分檔。
+2026-12-16 確認由 GitHub Pages 提供 HTTPS 靜態網站。孩子以主畫面 PWA 為主，Safari 為輔，進度依 D8 儲存，P0 即提供手動備份。
+
+使用固定 HTTPS 來源及子目錄。學期 HTML 可內嵌題庫及字型，manifest、圖示與 Service Worker 分檔。入口上限 6 MiB，冷開啟五次中位數最多 3 秒。超標時先檢查字型與題庫，再評估依年級拆分。
+
+- Worker 只預快取本目錄明列的靜態資源。以內容版本區分快取，安裝失敗保留舊版，關閉舊頁後才啟用新版，只清除本應用的舊快取。練習時不強制重載。
+- 同源網頁可能共用 localStorage，路徑無法隔離資料。驗證程式用 klv2spike 前綴。Safari 與主畫面分開測，不承諾共用進度。保留 D8，若實測寫入或容量不足再評估 IndexedDB。儲存被清除仍需外部備份。
+- 先確認離線就緒再測重啟。版本更新以相同來源和路徑驗證，檢查版本變更且兩個孩子筆數不變。回退時重新發布上一版靜態資源，保留學習資料。
 
 ### D4 教材項目與題目分開
 
@@ -104,7 +110,7 @@ export function judge(q, response) {
 
 - 所有 key 以 `klv2:` 開頭；每份資料帶 `v`（V2 自己的格式版本，從 1 開始）。
 - 之後若 V2 改格式，在 `core/storage/upgrade.js` 加一段「v1 → v2」轉換；**不處理 V1 App 的任何資料**。
-- P1 加入匯出／匯入 JSON 備份。
+- P0 加入匯出／匯入 JSON 備份。
 - 詳細格式見 §5。
 
 ### D9 建置工具
@@ -150,7 +156,7 @@ kids-learning-apps/
    │  ├─ storage/
    │  │  ├─ store.js                localStorage 包裝（try/catch、klv2: 前綴）
    │  │  ├─ upgrade.js              V2 自身格式升級（目前為空）
-   │  │  └─ backup.js               匯出／匯入（P1）
+   │  │  └─ backup.js               匯出／匯入（P0）
    │  ├─ services/
    │  │  ├─ zhuyin.js               直排注音排版、注音比對正規化
    │  │  ├─ speech.js               語音（P1）
@@ -248,7 +254,7 @@ kids-learning-apps/
 | 單一觸點 | 記住第一個開始筆畫的 `pointerId`，其他 `pointerId` 一律忽略，直到 `pointerup`／`pointercancel` |
 | 手掌誤觸 | 觸控筆模式下忽略所有 `pointerType === "touch"`；手掌先碰到不影響之後的筆輸入 |
 | 筆畫不中斷 | `setPointerCapture(e.pointerId)` |
-| 筆壓 | 線寬 = 基準寬 ×（0.4 + `e.pressure`）；`pressure` 為 0 或固定 0.5 時視為不支援，改固定線寬 |
+| 筆壓 | 預設固定線寬。通過輕重筆壓驗證後才提供選配，動態線寬 = 基準寬 ×（0.4 + `e.pressure`）；`pressure` 為 0 或固定 0.5 時視為不支援，改固定線寬 |
 | 平順度 | 支援時使用 `getCoalescedEvents()` 補點，不支援就用一般 `pointermove`【階段 1 驗證】 |
 | 橡皮擦 | 畫面上的工具（第一代 Apple Pencil 沒有橡皮擦端、不支援雙擊切換）；以「擦除筆畫」實作 |
 | 擦掉一筆／全部擦掉 | 筆畫存成座標陣列，重繪即可 |
@@ -260,7 +266,7 @@ kids-learning-apps/
 | 服務 | 優先 | 重點 |
 | --- | --- | --- |
 | `zhuyin` | P0 | 直排注音（聲調在右、輕聲點在上）；注音比對正規化（去空白、一聲 `ˉ` 視同無標、輕聲 `˙` 統一） |
-| `speech` | P1 | 語音挑選順序：家長選過的 → 名稱含「加強版／Enhanced／Premium」的 `zh-TW` → 任一 `zh-TW`；監聽 `voiceschanged`；輕聲字改唸詞語（教材 `speakAs` 優先，其次共用對照表） |
+| `speech` | P1 | 語音挑選順序：家長選過且可用的 → 台灣中文美佳 → 名稱含「加強版／Enhanced／Premium」的 `zh-TW` → 任一 `zh-TW`；監聽 `voiceschanged`；輕聲字改唸詞語（教材 `speakAs` 優先，其次共用對照表） |
 | `parent-gate` | P1 | 長按 2 秒，按住時顯示進度圈，放開即取消 |
 
 ## 5. 資料保存
@@ -271,7 +277,7 @@ kids-learning-apps/
 | --- | --- | --- |
 | `klv2:p:{kidId}:{semester}` | 每題進度、錯題本 | P0（錯題本 P1） |
 | `klv2:settings` | 上次選的孩子、語音、速度、觸控筆模式 | P0（語音相關 P1） |
-| `klv2:meta` | 格式版本、上次備份時間 | P0（備份時間 P1） |
+| `klv2:meta` | 格式版本、上次備份時間 | P0 |
 
 ```json
 // klv2:p:kid-a:115-1
@@ -290,11 +296,11 @@ kids-learning-apps/
 - P2 的統計、星星、最近紀錄需要的欄位（例如每回合紀錄）到 P2 再加，同時把 `v` 升為 2 並在 `upgrade.js` 補轉換。
 - 多孩子隔離靠 key 中的 `kidId`；切換孩子時重新載入對應 key，不共用記憶體中的物件。
 
-### 5.2 備份（P1）
+### 5.2 備份（P0）
 
 - 匯出：`{ "app": "kids-learning-v2", "v": 1, "exportedAt": "…", "data": { "klv2:p:kid-a:115-1": {…}, … } }`，以下載檔案方式提供。
 - 匯入：先檢查格式與版本，先自動匯出一份目前資料，再覆蓋。
-- 匯出、匯入在 Claude App 內頁是否可行（檔案下載、檔案選取）列入階段 1 驗證；不可行時改為「複製備份文字／貼上還原」。
+- 匯出、匯入在 主畫面 PWA 是否可行（檔案下載、檔案選取）列入階段 1 驗證；不可行時改為「複製備份文字／貼上還原」。
 
 ## 6. Build System
 
@@ -361,7 +367,7 @@ git diff 檢查 ids.lock.json 的變動 ──► 與題庫修改一起 commit
 | 題庫 | Vitest + Ajv | Schema、ID 格式與唯一、Lock 比對、注音對齊、干擾字、圖片存在、來源欄位、缺字 | 每次改題庫 |
 | 建置 | Vitest（讀 dist） | 產物檢查（§7.3） | 每次建置 |
 | E2E | Playwright WebKit（820×1180、hasTouch） | 完整流程、看答案記錄、換孩子後進度分開、重新整理後進度仍在、攔截網路後可用 | 發布前 |
-| 實機 | iPad Air 3 + 第一代 Apple Pencil | 筆壓、手掌誤觸、語音、Scribble、Claude App 內 localStorage、離線、直橫向 | 每次發布，依 `tests/device/TESTING_V2.md` |
+| 實機 | iPad Air 3 + 第一代 Apple Pencil | 筆壓、手掌誤觸、語音、Scribble、主畫面 PWA 內 localStorage、離線、直橫向 | 每次發布，依 `tests/device/TESTING_V2.md` |
 
 ### 7.1 單元測試重點
 
@@ -407,7 +413,7 @@ git diff 檢查 ids.lock.json 的變動 ──► 與題庫修改一起 commit
 | # | 事項 | 結論 |
 | --- | --- | --- |
 | 1 | V2 程式位置 | `v2/` 子目錄 |
-| 2 | 發布形式 | 一個學期一個 HTML；太大或太慢再依年級分檔，上限暫定 6 MB |
+| 2 | 發布形式 | 一個學期一個入口；太大或太慢再依年級分檔，上限暫定 6 MB |
 | 3 | GitHub repo | 維持公開；教材規則見產品規格 §6 |
 | 4 | 家長門檻 | 長按 2 秒 |
 | 5 | 語音設定 | 只放家長區 |
@@ -430,7 +436,7 @@ git diff 檢查 ids.lock.json 的變動 ──► 與題庫修改一起 commit
 | 2 | 正楷體字型 | 維持 P0 |
 | 3 | 配對容許次數 | 3 組以內容許配錯 1 次、4–5 組容許 2 次；依整題累計配錯次數判斷（最終核對時修正：同一組錯第 3 次才揭露，揭露不另設判斷條件） |
 | 4 | 三年級閱讀 | P2 |
-| 5 | 專案說明的寫字規格 | 改為 Pointer Events 寫法，由家長自行更新 claude.ai 專案說明 |
+| 5 | 專案說明的寫字規格 | 改為 Pointer Events 寫法，以本文件 §4.6 為準 |
 
 ## 10. 修訂紀錄
 
