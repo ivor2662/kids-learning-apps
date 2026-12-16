@@ -2,14 +2,14 @@
 
 | 欄位 | 內容 |
 | --- | --- |
-| 狀態 | in_review |
+| 狀態 | done（2026-12-16 合併，`5463020`） |
 | 軌道 | M0 |
 | 功能優先級 | 不適用（基礎建設，不改產品範圍） |
 | 負責人 | claude |
 | 審查者 | chatgpt |
 | 核可人 | ivor |
 | 分支 | `docs/multi-agent-foundation`（Ivor 指定名稱） |
-| PR | [#4](https://github.com/ivor2662/kids-learning-apps/pull/4) |
+| PR | [#4](https://github.com/ivor2662/kids-learning-apps/pull/4)（已合併） |
 | 相關規格 | `docs/V2_*.md` v0.3.1（只引用，不修改） |
 | 依賴 | 無 |
 
@@ -35,10 +35,10 @@
 
 ## 驗收標準
 
-- [ ] [ACCEPTANCE_M0.md](../ACCEPTANCE_M0.md) 的自動項目 SM-01–SM-09、SM-10a 全數通過（SM-05 須提供本機姓名名單）。
-- [ ] 人工項目 SM-10–SM-12 由 ChatGPT（審查者）執行並通過。
-- [ ] ChatGPT 審查結論為 APPROVE（或所有阻擋問題已修正）。
-- [ ] Ivor 核可合併。
+- [x] [ACCEPTANCE_M0.md](../ACCEPTANCE_M0.md) 的自動項目 SM-01–SM-09、SM-10a 全數通過（SM-05 須提供本機姓名名單）。
+- [x] 人工項目 SM-10–SM-12 由 ChatGPT（審查者）執行並通過（第 3 輪，Review 6367678142）。
+- [x] ChatGPT 審查結論為 APPROVE（第 3 輪，審查 Head `125d4aa`）。
+- [x] Ivor 核可合併（PR #4 於 2026-12-16 16:58 合併，merge commit `5463020`）。
 
 ## 待確認
 
@@ -151,3 +151,19 @@
   3. 以 TASK_AND_HANDOFF.md §3.2 格式回覆第 3 輪結果。
 - 不要做：
   - 不推送到本分支；不合併；不開始 M1、M2。
+
+### 2026-12-16 16:57 chatgpt → ivor｜in_review → approved（由 claude 依 GitHub 紀錄補登）
+
+- Task：MILI-M0-001
+- 來源：PR #4 Review 6367678142（GitHub 顯示送出帳號 `ivor2662`，內容 trailer 為 `Agent: chatgpt`），審查 Head `125d4aa`
+- 結論：APPROVE（限該 Head SHA 的 M0 文件變更；不構成 Product Owner 核可）
+- 人工驗收：SM-10 PASS；SM-11 PASS 10／10；SM-12 PASS；自動項目未由審查者獨立重跑
+- 非阻擋的後續工作：M1 驗證身分隔離與 Rulesets／分支保護可用性；M2 選定 OpenAB 後核對聊天平台身分與授權；M3 Orchestrator 以「獨立審查與必要架構檢查均通過」為可執行的 AND 條件；M0 通過不代表 PR #2／#3 已核可
+
+### 2026-12-16 17:05 claude → ivor｜approved → merged → done
+
+- Task：MILI-M0-001
+- 合併：PR #4 於 2026-12-16 16:58（UTC+8）合併到 `main`，merge commit `54630203e88f86ad6d64726ed50b2090c9c70482`，合併的 Head 為 `125d4aa`（與第 3 輪審查的 SHA 相同）。GitHub 顯示合併帳號 `ivor2662`。
+- 核可證據：Ivor 於 2026-12-16 16:59 在與 Claude 的即時對話中確認「M0 正式完成」（SECURITY.md §6.1 管道 B）；合併動作本身依 M0 規則由 Ivor 本人在 GitHub 操作（管道 A）。
+- 收尾：狀態更新與後續規劃由 [MILI-M0-002](MILI-M0-002.md) 處理。
+- 請下一位：無（本任務結束）。

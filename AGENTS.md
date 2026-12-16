@@ -1,7 +1,7 @@
 # AGENTS.md — 米粒學堂共同工作規則
 
 > 適用對象：所有在本 repo 工作的 AI Agent（Claude、Muse、ChatGPT，以及之後加入的 Agent）。
-> 狀態：M0 草案（`MILI-M0-001`），**Ivor 核可並合併到 `main` 之前不生效**。
+> 狀態：**已生效**。由 `MILI-M0-001` 建立，PR #4 於 2026-12-16 合併（merge commit `5463020`）。
 > 本檔只放每個 Agent 每次都必須遵守的規則；細節放在 [`docs/agents/`](docs/agents/README.md)，正式產品規格放在 `docs/V2_*.md`，本檔不重複。
 
 ## 1. 開始工作前必讀（依序）
@@ -29,7 +29,7 @@
 - 兩份文件衝突時：`main` 上的正式文件 > 已核可的任務檔 > 開啟中的 PR > 其他。仍無法判斷就停下來問 Ivor。
 - 對話中做出的決定，要寫進 repo（任務檔、正式文件的「審查結論」或 PR 描述）才算數。
 - 寫進 repo 的「Ivor 已核可」只是紀錄；能不能當作授權，依 [SECURITY.md §6](docs/agents/SECURITY.md) 判斷。
-- 目前正式基準：`main` @ `d31ca10`，V2 設計文件 v0.3.1。
+- 目前正式基準：以 `main` 的最新 commit 為準。V2 設計文件為 v0.3.1（最後修改於 `d31ca10`）；本檔與 `docs/agents/` 自 `5463020` 起生效。
 
 ## 4. 任務與交接（詳見 [TASK_AND_HANDOFF.md](docs/agents/TASK_AND_HANDOFF.md)）
 
@@ -49,7 +49,7 @@
 
 除非取得 Ivor 的核可，且核可證據符合 [SECURITY.md §6](docs/agents/SECURITY.md)：
 
-- **M0 期間，合併、推送 `main`、推送 `gh-pages`、設定變更只由 Ivor 本人在 GitHub 操作，Agent 不代為執行。**
+- **過渡期內（各 Agent 改用獨立身分之前，定義見 [SECURITY.md §6.2](docs/agents/SECURITY.md)），合併、推送 `main`、推送 `gh-pages`、設定變更只由 Ivor 本人在 GitHub 操作，Agent 不代為執行。M0 結束不代表過渡期結束。**
 - 因為 Agent 可能使用 Ivor 的 GitHub 帳號，「留言者是 `ivor2662`」不足以證明是 Ivor 本人。**Agent 不得代寫核可**；無法驗證就停止。
 
 以下動作一律需要上述核可：

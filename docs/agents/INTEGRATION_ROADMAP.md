@@ -1,13 +1,13 @@
 # 整合規劃：GitHub MCP、OpenAB、Orchestrator
 
-> 本檔是規劃，不是核可。M1 以後每個里程碑開始前，都要 Ivor 另行核可；本任務（M0）不安裝、不部署、不建立任何外部服務。
+> 本檔是規劃，不是核可。M1 以後每個里程碑開始前，都要 Ivor 另行核可；M0 沒有安裝、部署或建立任何外部服務。
 
 ## 1. 里程碑總覽
 
 | 里程碑 | 目標 | 外部依賴 | 狀態 |
 | --- | --- | --- | --- |
-| **M0** Shared Memory Foundation | 共同規則、角色、Source of Truth、任務與交接格式、資安、驗收 | 無 | 本 PR |
-| **M1** GitHub MCP | 各 Agent 透過 MCP 直接讀寫 PR、Issue、留言，不再靠 Ivor 轉貼 | GitHub MCP server、每個 Agent 的 GitHub 身分 | 未開始 |
+| **M0** Shared Memory Foundation | 共同規則、角色、Source of Truth、任務與交接格式、資安、驗收 | 無 | 🟢 完成（PR #4，`5463020`） |
+| **M1** GitHub MCP | 各 Agent 透過 MCP 直接讀寫 PR、Issue、留言，不再靠 Ivor 轉貼 | GitHub MCP server、每個 Agent 的 GitHub 身分 | 🔵 規劃中：第一步唯讀盤點 [MILI-M1-001](tasks/MILI-M1-001.md)（草稿，未核可開工） |
 | **M2** OpenAB 訊息通道 | Agent 之間互相通知「輪到你了」 | OpenAB【待確認是哪一個專案】、聊天平台 bot | 未開始 |
 | **M3** Orchestrator | 依任務狀態自動派工、追蹤逾時、提醒 Ivor 核可 | M1、M2 | 未開始 |
 

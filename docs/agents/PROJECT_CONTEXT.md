@@ -62,6 +62,6 @@ v0.4 草案對已核可的 v0.3.1 有兩項重大變更：交付方式從 Claude
 | --- | --- | --- |
 | 2026-12-15 | Claude 撰寫 V2 設計文件；ChatGPT 擔任審查 | PR #1 |
 | 2026-12-16 凌晨 | Codex 接手開發，Claude 改任審查 | `v2-spike` 上的 V2_HANDOFF.md |
-| 2026-12-16（本提案） | Claude 為 Architect／Planner；Muse 為 Developer／Tester；ChatGPT 為 Independent Reviewer | `MILI-M0-001`，待 Ivor 核可 |
+| 2026-12-16 起 | Claude 為 Architect／Planner；Muse 為 Developer／Tester；ChatGPT 為 Independent Reviewer | `MILI-M0-001`，PR #4 合併（`5463020`），已生效 |
 
-本提案合併後，`v2-spike` 上 V2_HANDOFF.md 的分工段落須由 PR #2 更新以符合 [ROLES.md](ROLES.md)。
+`v2-spike` 上 V2_HANDOFF.md 仍寫 Codex 負責開發，與 [ROLES.md](ROLES.md) 不一致；是否請 PR #2 同步修改【待確認】。
