@@ -9,7 +9,7 @@
 | 審查者 | chatgpt |
 | 核可人 | ivor |
 | 分支 | `docs/multi-agent-foundation`（Ivor 指定名稱） |
-| PR | （提交後填入交接紀錄） |
+| PR | [#4](https://github.com/ivor2662/kids-learning-apps/pull/4) |
 | 相關規格 | `docs/V2_*.md` v0.3.1（只引用，不修改） |
 | 依賴 | 無 |
 
@@ -55,8 +55,8 @@
 ### 2026-12-16 09:20 claude → chatgpt｜in_progress → in_review
 
 - Task：MILI-M0-001
-- 分支／Commit：`docs/multi-agent-foundation`（SHA 見 PR）
-- PR：見 PR 描述
+- 分支／Commit：`docs/multi-agent-foundation` @ `342ed7d`（本紀錄寫入前的最後一個內容 commit）
+- PR：https://github.com/ivor2662/kids-learning-apps/pull/4
 - 完成：
   - 盤點 `main`、10 條遠端分支、PR #1–#3 與既有審查紀錄。
   - 新增 `AGENTS.md`、`CLAUDE.md`、`docs/agents/` 共 11 個檔案（含本任務檔）。
