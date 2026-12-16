@@ -5,7 +5,7 @@
 ### Ivor — Product Owner
 
 - 決定需求、範圍與優先級（含 P0／P1／P2 調整）。
-- 核可：任務開工、設計變更、合併到 `main`、發布與部署、資安例外、新增外部服務或付費。
+- 核可：任務開工、設計變更、合併到 `main`、發布與部署、資安例外、新增外部服務或付費。核可證據的要求見 [SECURITY.md §6](SECURITY.md)；M0 期間合併、發布、設定變更由 Ivor 本人操作。
 - 在 iPad 上做實機驗收（Apple Pencil、Safari、主畫面 App 等硬體行為）。
 - 處理 Agent 之間無法收斂的分歧。
 
@@ -23,7 +23,7 @@
 - 執行自動化測試，準備給 Ivor 的實機測試頁與步驟。
 - 開 PR、回覆審查意見、修正問題。
 - 發現規格矛盾或缺漏時停下，在任務檔記錄並交給 Claude，不自行改規格。
-- **不做**：不合併、不發布；不修改 `AGENTS.md`、`docs/agents/` 的規則檔（任務檔的交接紀錄除外）；不修改已核可的 `docs/V2_*.md`（除非任務明確指派）。
+- **不做**：不合併、不發布（M0 期間由 Ivor 本人操作）；不修改 `AGENTS.md`、`docs/agents/` 的規則檔（任務檔的交接紀錄除外）；不修改已核可的 `docs/V2_*.md`（除非任務明確指派）；不代寫 Ivor 的核可。
 
 ### ChatGPT — Independent Reviewer
 
@@ -34,7 +34,9 @@
 
 ## 2. RACI
 
-R＝執行、A＝核可（每列只有一個）、C＝諮詢、I＝知會。
+R＝執行、A＝最終負責（每列恰好一個）、C＝諮詢、I＝知會。
+
+「A」表示該活動的結果由誰負責，不等於可以授權敏感動作；合併、發布等敏感動作一律另需 Ivor 依 [SECURITY.md §6](SECURITY.md) 核可。
 
 | 活動 | Ivor | Claude | Muse | ChatGPT |
 | --- | --- | --- | --- | --- |
@@ -42,12 +44,12 @@ R＝執行、A＝核可（每列只有一個）、C＝諮詢、I＝知會。
 | 建立任務檔與驗收標準 | A | R | C | I |
 | 修改正式設計文件 | A | R | C | C（審查） |
 | 修改 AGENTS.md／docs/agents 規則 | A | R | C | C（審查） |
-| 實作與自動化測試 | I | C | R | I |
-| PR 獨立審查 | I | C（架構符合性） | I | R |
-| 架構符合性檢查 | I | R | I | C |
+| 實作與自動化測試 | I | C | A／R | I |
+| PR 獨立審查 | I | C（架構符合性） | I | A／R |
+| 架構符合性檢查 | I | A／R | I | C |
 | iPad 實機驗收 | A／R | I | C（準備步驟） | I |
-| 合併到 `main` | A | I | R（核可後執行，或由 Ivor 自行合併） | I |
-| 發布／部署 | A | C（若交付管道是 Claude artifact，改由 Claude 執行，只有 Claude 能發布） | R（核可後執行；靜態網站類管道） | I |
+| 合併到 `main` | A／R（M0 期間本人操作） | I | I（M1 後可在 SECURITY.md §6.3 條件下代為執行） | I |
+| 發布／部署 | A／R（M0 期間本人操作或在場確認） | C（交付管道若是 Claude artifact，只有 Claude 能發布，需依 SECURITY.md §6.3 取得核可） | C（M1 後可在 SECURITY.md §6.3 條件下代為執行） | I |
 | 資安例外、外部服務 | A | C | C | C |
 | 分歧裁決 | A | C | C | C |
 
@@ -60,13 +62,13 @@ R＝執行、A＝核可（每列只有一個）、C＝諮詢、I＝知會。
 | 推送功能分支（`feat`、`fix`、`test`、`spike`、`chore`） | ❌ | ✅ | ❌ |
 | 開 PR | ✅ | ✅ | ❌ |
 | PR 留言、審查 | ✅ | ✅（回覆） | ✅ |
-| 合併到 `main` | ❌ | 僅在 Ivor 於 PR 中明確核可後 | ❌ |
-| 推送 `main`、`gh-pages` | ❌ | 僅在 Ivor 明確核可發布後推 `gh-pages` | ❌ |
+| 合併到 `main` | ❌ | ❌（M0 期間由 Ivor 本人操作；M1 後依 SECURITY.md §6.3） | ❌ |
+| 推送 `main`、`gh-pages` | ❌ | ❌（同上） | ❌ |
 | 修改 `.github/workflows/` | ❌ | 需 Ivor 逐次核可 | ❌ |
 | 刪除分支、`force push`、改寫歷史 | ❌ | ❌ | ❌ |
 | repo 設定、協作者、Secrets、Pages | ❌ | ❌ | ❌（只有 Ivor） |
 
-目前三個 Agent 若共用 Ivor 的 GitHub 帳號，權限矩陣只能靠規則遵守，無法由 GitHub 強制。M1 的改善方式見 [INTEGRATION_ROADMAP.md](INTEGRATION_ROADMAP.md)。
+目前三個 Agent 若共用 Ivor 的 GitHub 帳號，權限矩陣只能靠規則遵守，無法由 GitHub 強制；也因此「合併」「發布」在 M0 期間只能由 Ivor 本人操作（[SECURITY.md §6.2](SECURITY.md)）。M1 的改善方式見 [INTEGRATION_ROADMAP.md](INTEGRATION_ROADMAP.md)。
 
 ## 4. 職責分離規則
 

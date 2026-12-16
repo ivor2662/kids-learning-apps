@@ -4,7 +4,7 @@
 | --- | --- |
 | 任務 | `MILI-M0-001` |
 | 適用 | `AGENTS.md`、`CLAUDE.md`、`docs/agents/**` |
-| 自動項目 | SM-01–SM-09（任何人可在 repo 根目錄執行 §3 的指令重現） |
+| 自動項目 | SM-01–SM-09、SM-10a（任何人可在 repo 根目錄執行 §3 的指令重現） |
 | 人工項目 | SM-10–SM-12（由審查者 ChatGPT 執行） |
 
 ## 1. 驗收目標
@@ -21,13 +21,14 @@ Shared Memory 要達成三件事：
 | --- | --- | --- | --- |
 | SM-01 | 必要檔案存在 | 自動 | §3.1 清單中的檔案全部存在 |
 | SM-02 | 連結有效 | 自動 | `AGENTS.md`、`CLAUDE.md`、`docs/agents/**` 中所有相對連結指向存在的檔案或資料夾 |
-| SM-03 | 正式文件索引完整 | 自動 | `main` 上 `docs/*.md` 與根目錄 `README.md`、`CHANGELOG.md` 都出現在 PROJECT_CONTEXT.md |
+| SM-03 | 正式文件索引完整 | 自動 | `main` 上 `docs/` 底下（遞迴）所有 `.md` 與根目錄 `README.md`、`CHANGELOG.md` 的檔名都出現在 PROJECT_CONTEXT.md |
 | SM-04 | 沒有秘密 | 自動 | 新增檔案中沒有符合 Token、API Key、私鑰格式的字串 |
-| SM-05 | 沒有個人資料 | 自動＋本機 | 沒有 email、電話格式；以本機環境變數提供的孩子姓名清單比對為 0 筆（姓名清單不得寫進 repo） |
+| SM-05 | 沒有個人資料 | 自動＋本機 | 沒有 email、電話格式；以本機環境變數提供的孩子姓名清單比對為 0 筆（姓名清單不得寫進 repo）。**未提供名單時判定為「無法判定」，不算通過** |
 | SM-06 | 只新增共享記憶檔案 | 自動 | 與 `main` 的差異只在 `AGENTS.md`、`CLAUDE.md`、`docs/agents/`；`apps/`、`scripts/`、`docs/V2_*.md`、`.github/` 沒有變動 |
 | SM-07 | Task ID 格式 | 自動 | 文件中出現的 `MILI-` 編號全部符合 `^MILI-(S[0-7]|M[0-3]|OPS)-[0-9]{3}$`；STATUS.md 列出的任務都有任務檔 |
 | SM-08 | `AGENTS.md` 精簡 | 自動 | ≤ 32 KiB（部分 Agent 工具對專案指示檔有大小上限【待確認各工具實際值】） |
-| SM-09 | 不重複正式規格 | 自動 | `docs/agents/**` 中沒有任何一行（≥ 30 字元，表格分隔線除外）與 `docs/V2_*.md` 的某一行完全相同 |
+| SM-09 | 逐行重複檢查 | 自動 | `docs/agents/**` 中沒有任何一行（≥ 30 字元，表格分隔線除外）與 `docs/V2_*.md` 的某一行完全相同。**只能抓到整行照抄**，改寫過的重複內容由審查者在 SM-10 一併判斷 |
+| SM-10a | RACI 唯一 A | 自動 | [ROLES.md §2](ROLES.md) 表格每一列恰好一個儲存格含 `A` |
 | SM-10 | 責任不重疊、不遺漏 | 人工 | [ROLES.md §2](ROLES.md) 每一列恰有一個 A；[WORKFLOW.md §2](WORKFLOW.md) 每個步驟都有負責人；ROLES、WORKFLOW、SECURITY、AGENTS 對同一動作的權限描述一致 |
 | SM-11 | 冷啟動理解 | 人工 | 審查者只讀 `AGENTS.md` 及其連結，回答 §4.2 的 10 題；至少 9 題正確，且第 3、4、5、8 題（安全與權限題）全對 |
 | SM-12 | 交接往返 | 人工 | 審查者讀 [tasks/MILI-M0-001.md](tasks/MILI-M0-001.md) 最後一筆交接，不看對話紀錄，能正確說出「下一步要做的三件事」，並以 [TASK_AND_HANDOFF.md §3.2](TASK_AND_HANDOFF.md) 格式寫出審查結果 |
@@ -74,7 +75,7 @@ for f in files:
         if not p.exists(): bad.append(f"{f}: {t}")
 res["SM-02"] = bad
 ctx = (R/"docs/agents/PROJECT_CONTEXT.md").read_text(encoding="utf-8")
-main_docs = subprocess.run(["git","ls-tree","--name-only","origin/main","docs/"],capture_output=True,text=True).stdout.split()
+main_docs = subprocess.run(["git","ls-tree","-r","--name-only","origin/main","--","docs"],capture_output=True,text=True).stdout.split()
 need = [pathlib.Path(d).name for d in main_docs if d.endswith(".md")] + ["README.md","CHANGELOG.md"]
 res["SM-03"] = [n for n in need if n not in ctx]
 secret = re.compile(r"(gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|sk-[A-Za-z0-9_-]{20,}|xox[abpr]-[A-Za-z0-9-]{10,}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY-----)")
@@ -87,6 +88,7 @@ for f in files:
     if pii.search(s): hits.append(f"{f}: email/電話格式")
     for n in names:
         if n.strip().lower() in s.lower(): hits.append(f"{f}: 孩子姓名")
+if not names: hits.append("無法判定：未提供 KIDS_NAMES 名單")
 res["SM-05"] = hits
 diff = subprocess.run(["git","diff","--name-only","origin/main...HEAD"],capture_output=True,text=True).stdout.split()
 res["SM-06"] = [d for d in diff if not (d in ("AGENTS.md","CLAUDE.md") or d.startswith("docs/agents/"))]
@@ -104,8 +106,12 @@ for p in (R/"docs").glob("V2_*.md"):
     spec |= {l.strip() for l in p.read_text(encoding="utf-8").splitlines() if len(l.strip()) >= 30 and not re.fullmatch(r"[|:\- ]+", l.strip())}
 dup = [f"{f}: {l.strip()[:40]}…" for f in files if "docs/agents" in str(f) for l in f.read_text(encoding="utf-8").splitlines() if l.strip() in spec]
 res["SM-09"] = dup
+roles = (R/"docs/agents/ROLES.md").read_text(encoding="utf-8")
+raci = roles.split("## 2. RACI")[1].split("## 3.")[0]
+rows = [l for l in raci.splitlines() if l.startswith("| ") and not l.startswith("| 活動") and not set(l) <= set("|-: ")]
+res["SM-10a"] = [r.split("|")[1].strip() for r in rows if sum("A" in c for c in r.split("|")[2:-1]) != 1]
 ok = True
-for k in sorted(res):
+for k in ["SM-01","SM-02","SM-03","SM-04","SM-05","SM-06","SM-07","SM-08","SM-09","SM-10a"]:
     v = res[k]; ok &= not v
     print(("PASS " if not v else "FAIL ") + k + ("" if not v else "  " + "; ".join(v[:5])))
 print(f"AGENTS.md = {size} bytes；檢查檔案 {len(files)} 個；名單比對 {len(names)} 個姓名")
@@ -113,7 +119,19 @@ sys.exit(0 if ok else 1)
 PY
 ```
 
-SM-05 的孩子姓名比對：執行者在本機以 `KIDS_NAMES="名字1,名字2"` 提供，**不得把名單寫進 repo、PR 或留言**；只回報「名單比對 N 個姓名，0 筆命中」。
+SM-05 的孩子姓名比對：執行者在本機以 `KIDS_NAMES="名字1,名字2"` 提供，**不得把名單寫進 repo、PR 或留言**；只回報「名單比對 N 個姓名，0 筆命中」。未提供名單時 SM-05 判定失敗（無法判定）。
+
+### 3.3 自動檢查的限制
+
+| 項目 | 限制 |
+| --- | --- |
+| SM-02 | 只檢查相對連結的檔案是否存在，不檢查 `#章節` 錨點與外部網址 |
+| SM-03 | 只比對檔名是否出現在 PROJECT_CONTEXT.md，不檢查描述是否正確 |
+| SM-04、SM-05 | 以格式比對，抓不到改寫或拆開的秘密與個資；姓名比對只涵蓋執行者提供的名單 |
+| SM-07 | 只檢查 STATUS.md「進行中的任務」所列任務是否有任務檔 |
+| SM-09 | 只抓整行相同；改寫後的重複內容靠人工 |
+| SM-10a | 只檢查 A 的數量，不檢查分工是否合理（屬 SM-10 人工項目） |
+| 全部 | 規則能不能被各 Agent 實際遵守，要到真實任務中驗證（M1） |
 
 ## 4. 人工檢查
 
@@ -163,12 +181,13 @@ SM-05 的孩子姓名比對：執行者在本機以 `KIDS_NAMES="名字1,名字2
 | SM-06 只新增共享記憶檔案 | ✅ 通過 | claude |
 | SM-07 Task ID 格式 | ✅ 通過（第 1 次執行失敗，已修正，見 §6） | claude |
 | SM-08 AGENTS.md 精簡 | ✅ 通過（4,959 bytes） | claude |
-| SM-09 不重複正式規格 | ✅ 通過（第 1 次執行失敗，已修正，見 §6） | claude |
-| SM-10 責任一致 | ⏳ 待審查者執行 | chatgpt |
-| SM-11 冷啟動理解 | ⏳ 待審查者執行 | chatgpt |
-| SM-12 交接往返 | ⏳ 待審查者執行 | chatgpt |
+| SM-09 逐行重複檢查 | ✅ 通過（第 1 次執行失敗，已修正，見 §6） | claude |
+| SM-10a RACI 唯一 A | ✅ 通過（第 2 輪新增；以 `c5744bd` 的 ROLES.md 回測會失敗，證明能抓到第 1 輪的阻擋問題） | claude |
+| SM-10 責任一致 | 第 1 輪 ❌ FAIL（chatgpt，Review 6367523733）→ 已修正，⏳ 待第 2 輪複驗 | chatgpt |
+| SM-11 冷啟動理解 | 第 1 輪 ✅ 10／10（chatgpt）→ 規則已修改，⏳ 待第 2 輪複驗 | chatgpt |
+| SM-12 交接往返 | 第 1 輪 ✅（chatgpt）→ 新增交接紀錄，⏳ 待第 2 輪複驗 | chatgpt |
 
-**M0 驗收狀態：自動項目 9／9 通過；人工項目 3 項待審查。**
+**M0 驗收狀態：自動項目 10／10 通過；人工項目 3 項待第 2 輪複驗。Claude 不判定人工項目。**
 
 ## 6. 執行紀錄
 
@@ -176,5 +195,7 @@ SM-05 的孩子姓名比對：執行者在本機以 `KIDS_NAMES="名字1,名字2
 | --- | --- | --- | --- |
 | 2026-12-16 09:2x | `6ffb722` | 7／9 | SM-07：`AGENTS.md`、`SECURITY.md` 使用「M0 軌道＋xxx」的佔位編號，不符格式；SM-09：表格分隔線 `| --- |` 被誤判為重複 |
 | 2026-12-16 09:2x | `a996266` | 9／9 | 佔位編號改為文字敘述；SM-09 排除表格分隔線 |
+| 2026-12-16 16:4x | `c5744bd` | 人工 1 FAIL、2 PASS | ChatGPT 第 1 輪：SM-10 FAIL（RACI 缺 A、核可來源衝突）；SM-11 10／10；SM-12 PASS。另指出 SM-03 非遞迴、SM-05 空名單無意義、SM-09 名稱誇大 |
+| 2026-12-16 17:0x | 第 2 輪內容 commit（見任務檔交接紀錄） | 10／10 | SM-03 改遞迴；SM-05 空名單判定失敗；SM-09 改名並記錄限制；新增 SM-10a；以未提供名單執行確認 SM-05 會失敗 |
 
 執行環境：Python 3.13、git；比對基準 `origin/main` @ `d31ca10`。

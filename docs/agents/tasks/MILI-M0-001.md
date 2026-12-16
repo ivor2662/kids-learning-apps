@@ -35,7 +35,7 @@
 
 ## 驗收標準
 
-- [ ] [ACCEPTANCE_M0.md](../ACCEPTANCE_M0.md) 的自動項目 SM-01–SM-09 全數通過。
+- [ ] [ACCEPTANCE_M0.md](../ACCEPTANCE_M0.md) 的自動項目 SM-01–SM-09、SM-10a 全數通過（SM-05 須提供本機姓名名單）。
 - [ ] 人工項目 SM-10–SM-12 由 ChatGPT（審查者）執行並通過。
 - [ ] ChatGPT 審查結論為 APPROVE（或所有阻擋問題已修正）。
 - [ ] Ivor 核可合併。

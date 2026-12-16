@@ -2,11 +2,11 @@
 
 | 項目 | 內容 |
 | --- | --- |
-| 更新時間 | 2026-12-16 09:20（UTC+8） |
+| 更新時間 | 2026-12-16 17:00（UTC+8） |
 | 更新者 | claude（`MILI-M0-001`） |
 | 正式基準 | `main` @ `d31ca10`（V2 設計文件 v0.3.1） |
 
-> 本檔只放狀態，不放規則。內容改變時以 PR 更新；與 GitHub 實際狀態不同時，以 GitHub 為準並回報。
+> 本檔只放狀態，不放規則，而且**只是快照**。每次開始工作都要到 GitHub 查即時狀態（PR 是否開啟、Head SHA、最新 Review 與留言）；與本檔不同時以 GitHub 為準，並在工作回報中註明差異。
 
 ## 1. 路線圖階段
 
@@ -25,7 +25,7 @@
 | --- | --- | --- | --- |
 | [#2](https://github.com/ivor2662/kids-learning-apps/pull/2) | `v2-spike` → `main` | 階段 1 驗證程式；設計文件 v0.4 草案（獨立 PWA）；CI workflow | 獨立審查、iPad 驗收、Ivor 核可 |
 | [#3](https://github.com/ivor2662/kids-learning-apps/pull/3) | `v2-core` → `v2-spike` | 階段 2 作答引擎、進度、JSON 備份核心 | PR #2 合併後改指 `main`，再審查 |
-| [#4](https://github.com/ivor2662/kids-learning-apps/pull/4) | `docs/multi-agent-foundation` → `main` | M0 Shared Memory Foundation | ChatGPT 審查、Ivor 核可 |
+| [#4](https://github.com/ivor2662/kids-learning-apps/pull/4) | `docs/multi-agent-foundation` → `main` | M0 Shared Memory Foundation | 第 1 輪審查 REQUEST_CHANGES（Review 6367523733）已修正，等待 ChatGPT 第 2 輪審查 |
 
 ## 3. 已知事實（影響後續決定）
 
@@ -35,6 +35,8 @@
 | PR #2 提議改為獨立 PWA（同源靜態檔、主畫面安裝、離線快取） | PR #2 | 提案 |
 | `gh-pages` 分支已有 V2 驗證頁的推送紀錄（2026-12-16） | `gh-pages` @ `6dbdc0c` | 【待確認】Pages 是否啟用、是否為已授權的發布 |
 | 先前由 Claude 發布的 V2 驗證頁（artifact）已停止使用 | `v2-spike` 上的 V2_HANDOFF.md | — |
+| 各 Agent 目前可能共用 `ivor2662` 帳號：PR #4 的 ChatGPT Review 由 `ivor2662` 送出 | PR #4 Review 6367523733 | 因此 GitHub 帳號不能證明是 Ivor 本人，核可規則見 [SECURITY.md §6](SECURITY.md) |
+| `main` 沒有 Ruleset 規則；傳統分支保護 API 回 403，有無設定未確認 | GitHub API（2026-12-16 17:00 查詢） | 需 Ivor 在設定頁確認 |
 
 ## 4. 待 Ivor 決定
 
@@ -50,6 +52,6 @@
 
 | Task ID | 標題 | 負責 | 狀態 |
 | --- | --- | --- | --- |
-| [MILI-M0-001](tasks/MILI-M0-001.md) | Shared Memory Foundation | claude | `in_review` |
+| [MILI-M0-001](tasks/MILI-M0-001.md) | Shared Memory Foundation | claude | `in_review`（第 2 輪） |
 
 M0 之前的工作（PR #2、#3）沒有 Task ID；補編號與否由 Ivor 決定，不影響其審查。

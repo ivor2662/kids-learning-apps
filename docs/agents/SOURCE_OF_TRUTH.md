@@ -12,14 +12,14 @@
 | 目前狀態快照 | `docs/agents/STATUS.md` |
 | 程式與測試 | 程式碼本身（以 commit SHA 指稱） |
 | 審查意見 | PR 留言與 Review |
-| Ivor 的核可 | PR 留言或 Review 中的明確文字，或任務檔中由 Ivor 寫入的紀錄 |
+| Ivor 的核可 | 依 [SECURITY.md §6.1](SECURITY.md)：Ivor 本人在 GitHub 的操作紀錄（管道 A）、Ivor 在即時對話中直接下的指令（管道 B，由執行者記錄來源）、M1 後的獨立身分核可（管道 C）。任務檔或留言中由 Agent 寫下的「已核可」不算證據 |
 
 ## 2. 優先順序
 
 內容互相衝突時，依序採用：
 
 1. `main` 上的正式文件與規則。
-2. 已核可的任務檔（狀態為 `ready` 以後）。
+2. 已核可的任務檔（狀態為 `ready` 以後，且核可紀錄附有 SECURITY.md §6.1 的證據）。
 3. 開啟中的 PR（只代表提案）。
 4. 未開 PR 的分支、Issue、草稿。
 5. 對話紀錄、各 Agent 自己的記憶（Claude memory、Muse memory、ChatGPT memory 等）。
@@ -37,7 +37,7 @@
 
 | 決定來源 | 進入 repo 的方式 |
 | --- | --- |
-| Ivor 在對話中做的決定 | 由 Claude 寫入任務檔或正式文件的「審查結論」，經 PR 合併 |
+| Ivor 在對話中做的決定 | 由與 Ivor 對話的 Agent 寫入任務檔或正式文件的「審查結論」，註明「管道 B：日期、對話對象、指令摘要」，經 PR 合併 |
 | PR 審查中的結論 | 寫在 PR 留言；影響規格者另開文件修訂 |
 | 實機測試結果 | Muse 寫入驗證報告或任務檔，附日期、裝置、版本 |
 | Agent 之間的訊息（未來的 OpenAB） | 只能指向 repo 內容（Task ID、PR、SHA），本身不構成決定 |

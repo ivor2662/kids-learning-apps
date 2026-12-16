@@ -26,7 +26,7 @@ MILI-<軌道>-<三位數流水號>
 | PR 標題 | `[<Task ID>] <中文標題>` | `[MILI-S2-004] P0 單選題作答引擎` |
 | 一個 PR 對應 | 一個任務（大任務可拆子任務，各自有 ID） | — |
 
-所有 Agent 目前可能都以 Ivor 的 GitHub 帳號 commit，`Agent:` trailer 是唯一能分辨作者的方式，不能省略。
+所有 Agent 目前可能都以 Ivor 的 GitHub 帳號 commit，`Agent:` trailer 是唯一能分辨作者的方式，不能省略。**trailer 只用於追蹤，不是身分驗證**：任何人都能寫任何 trailer，核可的判斷依 [SECURITY.md §6](SECURITY.md)。
 
 ## 2. 任務檔
 
@@ -43,12 +43,12 @@ draft → ready → in_progress → in_review ⇄ changes_requested → approved
 | 狀態 | 進入條件 | 由誰改 |
 | --- | --- | --- |
 | `draft` | Claude 建立任務檔 | Claude |
-| `ready` | Ivor 核可開工 | Claude 依 Ivor 的核可更新 |
+| `ready` | Ivor 核可開工 | Claude 依 Ivor 的核可更新，並在任務檔寫明核可證據（SECURITY.md §6.1 的管道與連結或日期） |
 | `in_progress` | 負責人開始工作 | 負責人 |
 | `in_review` | PR 已開、交接給審查者 | 負責人 |
 | `changes_requested` | 審查者要求修改 | 審查者（在 PR）；負責人同步到任務檔 |
-| `approved` | 審查通過、Ivor 核可合併 | 依 Ivor 核可更新 |
-| `merged` | PR 已合併 | 執行合併者 |
+| `approved` | 審查通過、Ivor 決定合併 | M0 期間由 Ivor 本人合併，狀態可直接記為 `merged` |
+| `merged` | PR 已合併 | 任一 Agent 依 GitHub 合併紀錄更新，附合併 commit SHA |
 | `done` | 合併後的驗收（含實機，若需要）完成 | Ivor 確認 |
 | `blocked` | 等待決定、裝置、外部條件 | 任何 Agent，須寫明原因與等誰 |
 | `cancelled` | Ivor 取消 | 依 Ivor 決定更新 |

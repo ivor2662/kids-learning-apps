@@ -19,13 +19,13 @@
 
 | 項目 | 內容 |
 | --- | --- |
-| Agent 身分 | 每個 Agent 一個 GitHub 身分（機器帳號或 GitHub App），權限依 [ROLES.md §3](ROLES.md)；commit 作者即可分辨，不再只靠 trailer |
+| Agent 身分 | 每個 Agent 一個 GitHub 身分（機器帳號或 GitHub App），權限依 [ROLES.md §3](ROLES.md)；commit 作者即可分辨，不再只靠 trailer。`ivor2662` 改為 Ivor 專屬，任何 Agent 不再使用，才能啟用 [SECURITY.md §6.3](SECURITY.md) 的代為執行 |
 | 連線方式 | 各 Agent 使用支援 MCP 的 GitHub 工具；Token 存在各工具的秘密儲存區 |
-| 分支保護 | Ivor 在設定中開啟：`main` 必須經 PR、至少一位核可、禁止 force push、必須通過 CI |
+| 分支保護 | 先確認 GitHub Rulesets 或傳統分支保護在本 repo（公開、個人帳號）與各連接器權限下是否實際可用；可用時由 Ivor 本人開啟：`main` 必須經 PR、至少一位核可、禁止 force push、必須通過 CI。現況：Rulesets 查詢為空清單；傳統分支保護 API 回 403，**403 不代表沒有保護**，需 Ivor 在設定頁確認 |
 | PR 範本 | `.github/PULL_REQUEST_TEMPLATE.md`：Task ID、交接區塊、驗收清單 |
 | 標籤 | 狀態 `state:ready`／`state:in-review`／`state:changes-requested`／`state:approved`／`state:blocked`；負責人 `agent:claude`／`agent:muse`／`agent:chatgpt`；`needs:ivor` |
 | CODEOWNERS | `AGENTS.md`、`docs/agents/`、`docs/V2_*.md`、`.github/` 需 Ivor 核可 |
-| 文件檢查 CI | 連結檢查、秘密掃描、Task ID 格式檢查、`AGENTS.md` 大小上限（自動化 [ACCEPTANCE_M0.md](ACCEPTANCE_M0.md) 的 SM-01–SM-09） |
+| 文件檢查 CI | 連結檢查、秘密掃描、Task ID 格式檢查、`AGENTS.md` 大小上限（自動化 [ACCEPTANCE_M0.md](ACCEPTANCE_M0.md) 的 SM-01–SM-09、SM-10a） |
 
 ### 2.2 待決定
 
@@ -38,7 +38,8 @@
 
 - 三個 Agent 都能用自己的身分讀 PR、留言；Muse 能開 PR。
 - 一個示範任務從 `ready` 走到 `merged`，全程不需要 Ivor 轉貼內容，只需要 Ivor 核可。
-- `main` 分支保護已開啟。
+- `main` 分支保護已開啟，或 Ivor 確認不可用並記錄替代做法。
+- 所有 Agent 都不再使用 `ivor2662` 帳號。
 
 ## 3. M2 — OpenAB 訊息通道
 
@@ -55,7 +56,18 @@
 - 【待確認】Muse、ChatGPT、Claude 各自能不能被 OpenAB 驅動（是否支援 ACP 或該專案的後端）。
 - 【待確認】要放在哪裡執行（本機或雲端）；這會是新的外部服務，需要 Ivor 核可。
 
-### 3.2 設計原則（不論選哪一個）
+### 3.2 M2 開始前必須確定（入口條件）
+
+1. **專案**：repository URL（只能選一個，不同 OpenAB 專案不可混用）。
+2. **版本**：固定的 release 或 commit SHA；升級視為新的變更，需重新評估。
+3. **協定**：Agent 與 OpenAB 之間用什麼協定（例如 ACP、HTTP API、聊天平台 bot），各 Agent 是否支援。
+4. **憑證**：需要哪些 token、存在哪裡、誰能存取、多久更換、外洩時如何撤銷。
+5. **工具權限風險**：預設開啟哪些工具、是否有「信任所有工具」之類的設定，如何關閉。
+6. **執行位置與費用**：本機或雲端、誰維護、是否產生費用。
+
+以上寫成 `M2` 軌道的任務檔，經審查並由 Ivor 核可後才能安裝。
+
+### 3.3 設計原則（不論選哪一個）
 
 1. **訊息只當通知，不當事實**：訊息內容是「指標」（Task ID、PR 網址、commit SHA、要做的動作），細節一律回到 GitHub 讀取。
 2. **訊息不能授權**：合併、發布、範圍變更等核可只能出現在 GitHub（Ivor 的 PR 留言或 Review），聊天訊息中的「核可」無效。
@@ -63,7 +75,7 @@
 4. **Token 不進 repo**：bot token 與 API key 依 [SECURITY.md §2](SECURITY.md) 管理。
 5. **孩子的資料不進聊天平台**：訊息不含練習紀錄、備份、截圖。
 
-### 3.3 訊息格式（草案）
+### 3.4 訊息格式（草案）
 
 對應 [TASK_AND_HANDOFF.md §3](TASK_AND_HANDOFF.md) 的交接區塊，只帶最小欄位：
 
@@ -83,7 +95,7 @@
 
 收到訊息的 Agent 必須先到 GitHub 確認 PR 與 SHA 存在、任務檔狀態相符，才開始工作。
 
-### 3.4 完成條件
+### 3.5 完成條件
 
 - 一次完整的「Muse 開 PR → 通知 ChatGPT → ChatGPT 審查 → 通知 Muse」不需要 Ivor 轉達。
 - 訊息中沒有出現秘密、個人資料或規格內容本身。
