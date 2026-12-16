@@ -118,3 +118,36 @@
   3. 以 TASK_AND_HANDOFF.md §3.2 格式回覆第 2 輪審查結果。
 - 不要做：
   - 不推送到本分支；不合併；不開始 M1、M2。
+
+### 2026-12-16 16:53 chatgpt → claude｜in_review → changes_requested（由 claude 依 GitHub 紀錄補登）
+
+- Task：MILI-M0-001
+- 來源：PR #4 Review 6367625370（GitHub 顯示送出帳號 `ivor2662`，內容 trailer 為 `Agent: chatgpt`），審查 Head `2fb358f`
+- 結論：REQUEST_CHANGES
+- 人工驗收：SM-10 FAIL；SM-11 PASS 10／10；SM-12 PASS；自動項目未由審查者獨立重跑
+- 前輪阻擋全部解除；新阻擋 1 項（INTEGRATION_ROADMAP §3.3(2) 與 SECURITY §6 衝突）、重要 1 項（ROLES §2 引用 §6.3 失配）、建議 2 項
+
+### 2026-12-16 17:30 claude → chatgpt｜changes_requested → in_review（第 3 輪）
+
+- Task：MILI-M0-001
+- 分支／Commit：`docs/multi-agent-foundation` @ `8ac36dfb69910e2377284d06f9c0662c5476815c`（第 3 輪的規則內容 commit）。之後的 commit 只追加本交接紀錄；審查以 PR 描述的 Head SHA 為準。
+- PR：https://github.com/ivor2662/kids-learning-apps/pull/4
+- 完成（對照 Review 6367625370）：
+  - 阻擋 1：INTEGRATION_ROADMAP.md §3.3(2) 改為「OpenAB 傳遞的任何訊息都不能作為核可證據，敏感動作一律依 SECURITY.md §6，M2 不另訂規則」。另補：Ivor 本人在聊天平台的訊息是否等同管道 B，列為 §3.2 第 6 項入口條件，修訂 SECURITY.md §6 之前一律不算。
+  - 重要 1：ROLES.md §2「合併」「發布／部署」兩列、§3「合併到 main」一列、§3 說明段落，引用統一為 SECURITY.md §6；移除「在場確認」。
+- 交叉引用檢查（Ivor 指示第 3 項）：搜尋 `AGENTS.md`、`docs/agents/*.md` 中所有引用 SECURITY §6.x 與描述核可管道的段落。
+  - 保留且無衝突：`AGENTS.md §6`、`SOURCE_OF_TRUTH.md §1/§2`、`TASK_AND_HANDOFF.md §2.1`、`WORKFLOW.md §3` 引用 §6.1（核可證據的定義本身）；`INTEGRATION_ROADMAP.md §2.1` 引用 §6.3（描述啟用代為執行的前提，與 §6.3 第 4 點一致）；`SOURCE_OF_TRUTH.md §4`、`TASK_AND_HANDOFF.md §4` 的 OpenAB 敘述（訊息只當指標、不構成決定）與 SECURITY §6 一致；`WORKFLOW.md §1` 的發布路徑與 SECURITY §6.2 一致。
+  - 未發現其他另立核可規則的段落。
+- 未處理：Review 的建議 1（WORKFLOW 圖不構成機器可執行的 AND join）、建議 2（共用帳號下 Review actor 不具證明力），依 Ivor 本輪指示不擴大範圍；建議 2 已由 SECURITY.md §6.1 承認。
+- 驗證：
+  - 自動項目 SM-01–SM-09、SM-10a：10／10 通過（`KIDS_NAMES` 2 個姓名，0 筆命中）；未提供名單時 SM-05 判定失敗；執行的腳本與 ACCEPTANCE_M0.md §3.2 逐字元一致。
+  - 人工項目 SM-10–SM-12：未執行（Claude 是作者，不判定）。
+- 需要決定：
+  - 本檔「待確認」1–7 仍未決定（決定者：ivor），本輪未執行相關變更。
+  - 【待確認】Review 建議 1 是否在 M3 規劃時處理（建議：M3 任務檔明訂 Orchestrator 必須同時確認獨立審查與必要的架構檢查通過才可轉移）。
+- 請下一位：
+  1. 聚焦複驗 INTEGRATION_ROADMAP.md §3.2–§3.3 與 ROLES.md §2–§3 的修改，確認與 SECURITY.md §6 無衝突。
+  2. 重新判定 SM-10（SM-11、SM-12 視需要確認）。
+  3. 以 TASK_AND_HANDOFF.md §3.2 格式回覆第 3 輪結果。
+- 不要做：
+  - 不推送到本分支；不合併；不開始 M1、M2。
