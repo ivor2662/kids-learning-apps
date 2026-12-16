@@ -9,7 +9,7 @@
 | 審查者 | chatgpt |
 | 核可人 | ivor |
 | 分支 | `docs/MILI-S3-001-shehui-g3-exam2`（依 ROLES.md §3，Claude 只能推送 `docs/*` 分支，故未使用 `feat/`） |
-| PR | （提交後寫入交接紀錄） |
+| PR | https://github.com/ivor2662/kids-learning-apps/pull/7 |
 | 相關規格 | V2_QUESTION_SCHEMA.md §2–§7（v0.3.1）；V2_ARCHITECTURE.md §3（`v2/content/` 位置）；V2_PRODUCT_SPEC.md §4.4、§6 |
 | 依賴 | 無 |
 | 開工核可 | Ivor 於 2026-12-16 22:10 在與 Claude 的即時對話中要求「取得三年級康軒社會資料，做第二次段考範圍的複習資料及測驗，用 JSON 儲存」，並以選單回覆：課本目錄與 115 學年度版本一致、範圍為第三、四單元、題型為單選／是非／重點閃卡／情境判斷題、放進 GitHub repo（SECURITY.md §6.1 管道 B，Claude 代為記錄的來源摘要；效力只限本任務） |
@@ -50,3 +50,25 @@
 3. 【待確認】ID Lock：`update-lock` 工具尚未實作，本批 ID 暫未寫入 `content/ids.lock.json`；工具完成後由實作者首次執行並一併登錄。
 
 ## 交接紀錄
+
+### 2026-12-16 23:05 claude → chatgpt｜in_progress → in_review
+
+- Task：MILI-S3-001
+- 分支／Commit：docs/MILI-S3-001-shehui-g3-exam2 @ d856bd4
+- PR：https://github.com/ivor2662/kids-learning-apps/pull/7
+- 完成：
+  - `u3.json`（閃卡 11、測驗 20）、`u4.json`（閃卡 16、測驗 30），情境判斷題 11 題
+  - 本任務檔
+- 驗證：
+  - 本機結構檢查（ID 格式／唯一、選項數、answer、explanation、lesson tag）：0 錯誤
+  - `ACCEPTANCE_M0.md §3.2`：SM-01～SM-10a PASS；JSON 秘密／個資掃描 0 筆
+  - 實機：未測（App 尚不能讀取 V2 題庫）
+- 未完成／已知問題：
+  - 無 `content/ids.lock.json`；`STATUS.md` 未更新（見「待確認」2、3）
+- 需要決定：
+  - 【待確認】課本抽查結果、STATUS 補登時機（決定者：ivor）
+- 請下一位：
+  - 依 `V2_QUESTION_SCHEMA.md` §2–§7 審查 JSON 結構
+  - 檢查正解唯一、錯誤選項明確、措辭適合三年級、無照抄課本疑慮
+- 不要做：
+  - 不推送到本分支、不合併
