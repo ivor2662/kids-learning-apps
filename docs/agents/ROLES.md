@@ -48,8 +48,8 @@ R＝執行、A＝最終負責（每列恰好一個）、C＝諮詢、I＝知會�
 | PR 獨立審查 | I | C（架構符合性） | I | A／R |
 | 架構符合性檢查 | I | A／R | I | C |
 | iPad 實機驗收 | A／R | I | C（準備步驟） | I |
-| 合併到 `main` | A／R（M0 期間本人操作） | I | I（M1 後可在 SECURITY.md §6.3 條件下代為執行） | I |
-| 發布／部署 | A／R（M0 期間本人操作或在場確認） | C（交付管道若是 Claude artifact，只有 Claude 能發布，需依 SECURITY.md §6.3 取得核可） | C（M1 後可在 SECURITY.md §6.3 條件下代為執行） | I |
+| 合併到 `main` | A／R（核可與執行條件依 SECURITY.md §6） | I | I（能否代為執行依 SECURITY.md §6） | I |
+| 發布／部署 | A／R（核可與執行條件依 SECURITY.md §6） | C（交付管道若是 Claude artifact，只有 Claude 能操作；何時可發布依 SECURITY.md §6） | C（能否代為執行依 SECURITY.md §6） | I |
 | 資安例外、外部服務 | A | C | C | C |
 | 分歧裁決 | A | C | C | C |
 
@@ -62,13 +62,13 @@ R＝執行、A＝最終負責（每列恰好一個）、C＝諮詢、I＝知會�
 | 推送功能分支（`feat`、`fix`、`test`、`spike`、`chore`） | ❌ | ✅ | ❌ |
 | 開 PR | ✅ | ✅ | ❌ |
 | PR 留言、審查 | ✅ | ✅（回覆） | ✅ |
-| 合併到 `main` | ❌ | ❌（M0 期間由 Ivor 本人操作；M1 後依 SECURITY.md §6.3） | ❌ |
+| 合併到 `main` | ❌ | ❌（依 SECURITY.md §6） | ❌ |
 | 推送 `main`、`gh-pages` | ❌ | ❌（同上） | ❌ |
 | 修改 `.github/workflows/` | ❌ | 需 Ivor 逐次核可 | ❌ |
 | 刪除分支、`force push`、改寫歷史 | ❌ | ❌ | ❌ |
 | repo 設定、協作者、Secrets、Pages | ❌ | ❌ | ❌（只有 Ivor） |
 
-目前三個 Agent 若共用 Ivor 的 GitHub 帳號，權限矩陣只能靠規則遵守，無法由 GitHub 強制；也因此「合併」「發布」在 M0 期間只能由 Ivor 本人操作（[SECURITY.md §6.2](SECURITY.md)）。M1 的改善方式見 [INTEGRATION_ROADMAP.md](INTEGRATION_ROADMAP.md)。
+目前三個 Agent 若共用 Ivor 的 GitHub 帳號，權限矩陣只能靠規則遵守，無法由 GitHub 強制；也因此「合併」「發布」由誰執行、需要什麼核可，一律依 [SECURITY.md §6](SECURITY.md)。M1 的改善方式見 [INTEGRATION_ROADMAP.md](INTEGRATION_ROADMAP.md)。
 
 ## 4. 職責分離規則
 
