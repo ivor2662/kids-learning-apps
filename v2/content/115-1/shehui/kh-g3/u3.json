@@ -1,0 +1,700 @@
+{
+  "schemaVersion": 1,
+  "unitId": "sh.115-1.kh-g3.u3",
+  "subject": "shehui",
+  "semester": "115-1",
+  "grade": 3,
+  "order": 3,
+  "title": "班級與我",
+  "note": "重點、題目與解析依上述課程計畫的學習目標，以自己的話編寫；未與課本、習作逐頁比對，也未照抄課本內容。",
+  "source": {
+    "schoolYear": 115,
+    "term": 1,
+    "publisher": "康軒",
+    "book": "社會 3 上",
+    "lesson": "第三單元 班級與我（第 1 課 班級裡的人際關係、第 2 課 班級的自治活動）",
+    "refs": [
+      "康軒版國小社會 3 上（115 學年度第一學期）單元與課名，依下列兩份 115 學年度學校課程計畫交叉比對，並經家長確認與孩子課本目錄一致（2026-12-16）",
+      "屏東縣 115 學年度三年級社會領域教學計畫（康軒）：https://www.cp.ptc.edu.tw/storage/134700/134700_115_B-05_3A.pdf",
+      "彰化縣合興國小 115 學年度第一學期三年級社會課程計畫（康軒版 3 上）：https://curriculum.chc.edu.tw/years/115/plans/1515/views/5-3社會.pdf"
+    ],
+    "verifiedAt": "2026-12-16",
+    "status": "verified"
+  },
+  "items": [
+    {
+      "id": "sh.115-1.kh-g3.u3.k-own-features",
+      "kind": "card",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "front": {
+        "text": "每個人都一樣嗎？",
+        "image": {
+          "emoji": "🌈",
+          "alt": "每個人都一樣嗎？"
+        }
+      },
+      "back": {
+        "text": "每個人都有自己的特色，例如個性、興趣和專長都不同。要欣賞自己，也欣賞同學。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.k-respect-cultures",
+      "kind": "card",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "front": {
+        "text": "同學來自不同的族群或文化時，該怎麼相處？",
+        "image": {
+          "emoji": "🤝",
+          "alt": "同學來自不同的族群或文化時，該怎麼相處？"
+        }
+      },
+      "back": {
+        "text": "尊重彼此的語言、飲食和生活習慣，不嘲笑，也可以互相分享、學習。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.k-six-w",
+      "kind": "card",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "front": {
+        "text": "什麼是「六何法」？",
+        "image": {
+          "emoji": "📝",
+          "alt": "什麼是「六何法」？"
+        }
+      },
+      "back": {
+        "text": "用何人、何事、何時、何地、為何、如何六個問題，把一件事情說清楚。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.k-conflict",
+      "kind": "card",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "front": {
+        "text": "和同學起衝突時怎麼辦？",
+        "image": {
+          "emoji": "🧊",
+          "alt": "和同學起衝突時怎麼辦？"
+        }
+      },
+      "back": {
+        "text": "先冷靜，說出自己的感受，也聽聽對方的想法，再一起想辦法；需要時請老師幫忙。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.k-say-no",
+      "kind": "card",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "front": {
+        "text": "遇到讓你不舒服或不安全的要求呢？",
+        "image": {
+          "emoji": "✋",
+          "alt": "遇到讓你不舒服或不安全的要求呢？"
+        }
+      },
+      "back": {
+        "text": "勇敢說「不」，離開現場，並告訴信任的大人。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.k-protect-others",
+      "kind": "card",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "front": {
+        "text": "看到同學被欺負，可以怎麼做？",
+        "image": {
+          "emoji": "🛡️",
+          "alt": "看到同學被欺負，可以怎麼做？"
+        }
+      },
+      "back": {
+        "text": "不旁觀、不起鬨；可以陪伴被欺負的同學，並告訴老師。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.k-self-govern",
+      "kind": "card",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "front": {
+        "text": "什麼是班級自治？",
+        "image": {
+          "emoji": "🏫",
+          "alt": "什麼是班級自治？"
+        }
+      },
+      "back": {
+        "text": "班上的事情由全班一起討論、一起決定、一起管理。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.k-meeting-roles",
+      "kind": "card",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "front": {
+        "text": "班會裡的主席和紀錄要做什麼？",
+        "image": {
+          "emoji": "🎤",
+          "alt": "班會裡的主席和紀錄要做什麼？"
+        }
+      },
+      "back": {
+        "text": "主席負責主持會議；紀錄負責寫下討論的內容和決議。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.k-majority",
+      "kind": "card",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "front": {
+        "text": "班會表決的原則是什麼？",
+        "image": {
+          "emoji": "🗳️",
+          "alt": "班會表決的原則是什麼？"
+        }
+      },
+      "back": {
+        "text": "少數服從多數，多數也要尊重少數的意見。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.k-cadre",
+      "kind": "card",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "front": {
+        "text": "班級幹部怎麼選？",
+        "image": {
+          "emoji": "🎖️",
+          "alt": "班級幹部怎麼選？"
+        }
+      },
+      "back": {
+        "text": "依照同學的特質和能力選出適合的人，例如細心負責的人適合管理整潔工作。不是只選好朋友。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.k-class-rules",
+      "kind": "card",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "front": {
+        "text": "班級公約是怎麼來的？",
+        "image": {
+          "emoji": "📜",
+          "alt": "班級公約是怎麼來的？"
+        }
+      },
+      "back": {
+        "text": "全班一起討論訂出來，大家都要遵守；如果不合適，可以再經過討論修改。"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "sh.115-1.kh-g3.u3.q-six-w-not",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "prompt": {
+        "text": "下列哪一項「不是」六何法裡的問題？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "多少錢"
+        },
+        {
+          "id": "b",
+          "text": "何地"
+        },
+        {
+          "id": "c",
+          "text": "為何"
+        },
+        {
+          "id": "d",
+          "text": "何時"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "六何法是何人、何事、何時、何地、為何、如何，沒有「多少錢」。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.q-appreciate",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "prompt": {
+        "text": "下列哪一種是「欣賞同學特色」的表現？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "笑小華個子矮"
+        },
+        {
+          "id": "b",
+          "text": "稱讚小明的畫很有創意"
+        },
+        {
+          "id": "c",
+          "text": "幫同學取難聽的綽號"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "欣賞別人的優點、說出稱讚，就是尊重每個人的特色。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.q-after-quarrel",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "prompt": {
+        "text": "和同學吵架以後，比較好的做法是什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "叫其他人都不要跟他玩"
+        },
+        {
+          "id": "b",
+          "text": "到處說他的壞話"
+        },
+        {
+          "id": "c",
+          "text": "冷靜下來，說出自己的感受，也聽對方說"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "冷靜溝通才能真正解決問題；排擠或說壞話只會讓衝突更大。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.q-uncomfortable-secret",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "prompt": {
+        "text": "有人要你保守一個讓你覺得不舒服的祕密，你應該怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "告訴信任的大人"
+        },
+        {
+          "id": "b",
+          "text": "照對方說的做"
+        },
+        {
+          "id": "c",
+          "text": "自己藏在心裡"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "讓你不舒服的祕密不必保守，要告訴家人或老師，請他們幫忙。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.q-cultures-share",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "新住民家庭的同學帶家鄉點心來班上分享，你應該怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "不理他"
+        },
+        {
+          "id": "b",
+          "text": "有禮貌地品嘗並謝謝他"
+        },
+        {
+          "id": "c",
+          "text": "說這東西很奇怪"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "尊重不同文化，對同學的分享表示感謝，是好的相處方式。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.q-different-ok",
+      "type": "true-false",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "prompt": {
+        "text": "每個人都有不同的特色，所以不必和別人一模一樣。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "每個人都是獨特的，不同的特色都值得欣賞。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.q-laugh-language",
+      "type": "true-false",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "prompt": {
+        "text": "同學說的族語或方言和我不一樣，就可以笑他。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "語言是文化的一部分，要尊重，不可以嘲笑。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.q-ignore-bully",
+      "type": "true-false",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "prompt": {
+        "text": "看到同學被欺負時，假裝沒看到是最好的做法。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "可以陪伴同學並告訴老師，不旁觀、不起鬨。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.q-ball-fight",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "下課時，兩位同學為了搶球吵了起來，你可以怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "在旁邊起鬨"
+        },
+        {
+          "id": "b",
+          "text": "把球拿走自己玩"
+        },
+        {
+          "id": "c",
+          "text": "請他們先冷靜，一起想輪流的辦法，必要時請老師幫忙"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "幫忙讓雙方冷靜並找出公平的辦法，比起鬨或搶走更能解決問題。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.q-help-homework",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "小安有一題作業不會，想請你幫忙，而你剛好會，你可以怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "教他解題的方法"
+        },
+        {
+          "id": "b",
+          "text": "直接讓他抄答案"
+        },
+        {
+          "id": "c",
+          "text": "說「自己想」然後不理他"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "教會同學方法才是真正的幫忙；讓他抄答案反而學不會。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.q-chair-role",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "prompt": {
+        "text": "在班會中，負責主持會議的人是誰？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "紀錄"
+        },
+        {
+          "id": "b",
+          "text": "主席"
+        },
+        {
+          "id": "c",
+          "text": "衛生股長"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "主席主持會議；紀錄負責寫下討論內容和決議。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.q-rules-made",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "prompt": {
+        "text": "班級公約應該怎麼產生？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "老師一個人決定"
+        },
+        {
+          "id": "b",
+          "text": "班長自己寫好就好"
+        },
+        {
+          "id": "c",
+          "text": "全班一起討論訂出來"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "班級公約是全班共同討論訂出的，所以大家都要遵守。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.q-minority",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "prompt": {
+        "text": "班會表決後，投反對票的少數同學應該怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "遵守決議，也可以好好表達自己的想法"
+        },
+        {
+          "id": "b",
+          "text": "不用遵守決議"
+        },
+        {
+          "id": "c",
+          "text": "生氣地離開教室"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "表決要少數服從多數；多數也要尊重少數的意見。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.q-elect-cadre",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "prompt": {
+        "text": "選班級幹部時，最適合的做法是什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "只投給自己的好朋友"
+        },
+        {
+          "id": "b",
+          "text": "依照同學的特質和能力投票"
+        },
+        {
+          "id": "c",
+          "text": "誰請客就選誰"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "幹部要為全班服務，所以要選適合、能負責的人。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.q-meeting-topic",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "prompt": {
+        "text": "下列哪一件事最適合拿到班會討論？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "某位同學的作業答案"
+        },
+        {
+          "id": "b",
+          "text": "自己晚餐要吃什麼"
+        },
+        {
+          "id": "c",
+          "text": "班上的打掃工作要怎麼分配"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "班會討論的是和全班有關的公共事務。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.q-follow-rules",
+      "type": "true-false",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "prompt": {
+        "text": "班級公約訂好以後，全班都應該遵守。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "公約是大家一起討論決定的，所以每個人都要遵守。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.q-minority-ignore",
+      "type": "true-false",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "prompt": {
+        "text": "班會表決時，人數少的一方意見不重要，可以不聽。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "要少數服從多數，但多數也要尊重少數的意見。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.q-teacher-decides",
+      "type": "true-false",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "prompt": {
+        "text": "班級自治就是把班上的事情全部交給老師決定。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "班級自治是由全班一起討論、決定和管理班上的事情。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.q-trash-problem",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "班上常常有人下課後把垃圾留在桌上，你可以怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "在班會提出來討論，大家一起訂改善辦法"
+        },
+        {
+          "id": "b",
+          "text": "偷偷把垃圾丟進他的抽屜"
+        },
+        {
+          "id": "c",
+          "text": "覺得不關自己的事"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "班上的問題可以透過班會討論，訂出大家都同意的辦法。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u3.q-cadre-duty",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "你是負責整潔工作的幹部，但有同學不想掃地，你可以怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "什麼都不說，自己全部掃完"
+        },
+        {
+          "id": "b",
+          "text": "好好提醒他，需要時請老師協助"
+        },
+        {
+          "id": "c",
+          "text": "大聲罵他"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "幹部要有禮貌地提醒並負責，遇到困難可以請老師幫忙。"
+      }
+    }
+  ]
+}

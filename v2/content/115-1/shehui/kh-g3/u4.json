@@ -1,0 +1,1020 @@
+{
+  "schemaVersion": 1,
+  "unitId": "sh.115-1.kh-g3.u4",
+  "subject": "shehui",
+  "semester": "115-1",
+  "grade": 3,
+  "order": 4,
+  "title": "學校與我",
+  "note": "重點、題目與解析依上述課程計畫的學習目標，以自己的話編寫；未與課本、習作逐頁比對，也未照抄課本內容。",
+  "source": {
+    "schoolYear": 115,
+    "term": 1,
+    "publisher": "康軒",
+    "book": "社會 3 上",
+    "lesson": "第四單元 學校與我（第 1 課 合作與競爭、第 2 課 平等與尊重、第 3 課 學校是個小社會）",
+    "refs": [
+      "康軒版國小社會 3 上（115 學年度第一學期）單元與課名，依下列兩份 115 學年度學校課程計畫交叉比對，並經家長確認與孩子課本目錄一致（2026-12-16）",
+      "屏東縣 115 學年度三年級社會領域教學計畫（康軒）：https://www.cp.ptc.edu.tw/storage/134700/134700_115_B-05_3A.pdf",
+      "彰化縣合興國小 115 學年度第一學期三年級社會課程計畫（康軒版 3 上）：https://curriculum.chc.edu.tw/years/115/plans/1515/views/5-3社會.pdf"
+    ],
+    "verifiedAt": "2026-12-16",
+    "status": "verified"
+  },
+  "items": [
+    {
+      "id": "sh.115-1.kh-g3.u4.k-cooperate",
+      "kind": "card",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "front": {
+        "text": "什麼是合作？",
+        "image": {
+          "emoji": "🤝",
+          "alt": "什麼是合作？"
+        }
+      },
+      "back": {
+        "text": "大家分工、互相幫忙，一起完成一件事，例如分組打掃或大隊接力。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.k-division",
+      "kind": "card",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "front": {
+        "text": "分工合作時要注意什麼？",
+        "image": {
+          "emoji": "🧩",
+          "alt": "分工合作時要注意什麼？"
+        }
+      },
+      "back": {
+        "text": "尊重每個人負責的工作；意見不同時，好好溝通。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.k-compete-good",
+      "kind": "card",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "front": {
+        "text": "競爭有什麼好處？",
+        "image": {
+          "emoji": "🏃",
+          "alt": "競爭有什麼好處？"
+        }
+      },
+      "back": {
+        "text": "良性的競爭能讓人更努力、更進步。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.k-fair-play",
+      "kind": "card",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "front": {
+        "text": "什麼是公平競爭？",
+        "image": {
+          "emoji": "⚖️",
+          "alt": "什麼是公平競爭？"
+        }
+      },
+      "back": {
+        "text": "遵守規則，不作弊，也不用不正當的方法贏得比賽。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.k-win-lose",
+      "kind": "card",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "front": {
+        "text": "「勝不驕，敗不餒」是什麼意思？",
+        "image": {
+          "emoji": "🏆",
+          "alt": "「勝不驕，敗不餒」是什麼意思？"
+        }
+      },
+      "back": {
+        "text": "贏了不驕傲，輸了不灰心；從失敗中找出原因，下次再努力。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.k-stereotype",
+      "kind": "card",
+      "tags": [
+        "lesson-4-2"
+      ],
+      "front": {
+        "text": "什麼是性別刻板印象？",
+        "image": {
+          "emoji": "🚫",
+          "alt": "什麼是性別刻板印象？"
+        }
+      },
+      "back": {
+        "text": "認為「男生一定要怎樣、女生一定要怎樣」。其實能做什麼事和性別無關。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.k-no-gender-limit",
+      "kind": "card",
+      "tags": [
+        "lesson-4-2"
+      ],
+      "front": {
+        "text": "家事和工作有分男女嗎？",
+        "image": {
+          "emoji": "👩‍🔧",
+          "alt": "家事和工作有分男女嗎？"
+        }
+      },
+      "back": {
+        "text": "不分性別。男生可以煮飯、當護理師，女生也可以修電器、當工程師。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.k-future-job",
+      "kind": "card",
+      "tags": [
+        "lesson-4-2"
+      ],
+      "front": {
+        "text": "未來的工作要怎麼選？",
+        "image": {
+          "emoji": "🔭",
+          "alt": "未來的工作要怎麼選？"
+        }
+      },
+      "back": {
+        "text": "依照自己的興趣和專長來選擇，不分男女，每個人都有公平發展的機會。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.k-privacy",
+      "kind": "card",
+      "tags": [
+        "lesson-4-2"
+      ],
+      "front": {
+        "text": "什麼是隱私權？",
+        "image": {
+          "emoji": "🔒",
+          "alt": "什麼是隱私權？"
+        }
+      },
+      "back": {
+        "text": "日記、信件、手機訊息等私人的東西或祕密，別人不能隨便看或公開。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.k-body-autonomy",
+      "kind": "card",
+      "tags": [
+        "lesson-4-2"
+      ],
+      "front": {
+        "text": "什麼是身體自主權？",
+        "image": {
+          "emoji": "🙅",
+          "alt": "什麼是身體自主權？"
+        }
+      },
+      "back": {
+        "text": "自己的身體自己作主。別人碰觸讓你不舒服時，可以說「不」、離開，並告訴信任的大人。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.k-help-line",
+      "kind": "card",
+      "tags": [
+        "lesson-4-2"
+      ],
+      "front": {
+        "text": "遇到侵犯或傷害時，可以找誰幫忙？",
+        "image": {
+          "emoji": "📞",
+          "alt": "遇到侵犯或傷害時，可以找誰幫忙？"
+        }
+      },
+      "back": {
+        "text": "家人、老師、輔導老師；也可以撥打 113 保護專線。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.k-small-society",
+      "kind": "card",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "front": {
+        "text": "為什麼說學校是個小社會？",
+        "image": {
+          "emoji": "🏫",
+          "alt": "為什麼說學校是個小社會？"
+        }
+      },
+      "back": {
+        "text": "學校裡有很多不同的人、不同的工作，也有大家要共同遵守的規定。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.k-school-staff",
+      "kind": "card",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "front": {
+        "text": "學校裡有哪些人為我們服務？",
+        "image": {
+          "emoji": "👨‍🍳",
+          "alt": "學校裡有哪些人為我們服務？"
+        }
+      },
+      "back": {
+        "text": "校長、主任、老師、護理師、工友、警衛、午餐廚工、志工爸爸媽媽等。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.k-health-center",
+      "kind": "card",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "front": {
+        "text": "受傷或身體不舒服時要去哪裡？",
+        "image": {
+          "emoji": "🩹",
+          "alt": "受傷或身體不舒服時要去哪裡？"
+        }
+      },
+      "back": {
+        "text": "到健康中心，請護理師協助處理。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.k-school-rules",
+      "kind": "card",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "front": {
+        "text": "學校為什麼要訂校規？",
+        "image": {
+          "emoji": "📏",
+          "alt": "學校為什麼要訂校規？"
+        }
+      },
+      "back": {
+        "text": "為了維護大家的安全、秩序和學習環境。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.k-thanks",
+      "kind": "card",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "front": {
+        "text": "怎麼感謝為我們服務的人？",
+        "image": {
+          "emoji": "💌",
+          "alt": "怎麼感謝為我們服務的人？"
+        }
+      },
+      "back": {
+        "text": "說謝謝、寫卡片，愛惜物品、遵守規定，讓他們的工作更輕鬆。"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "sh.115-1.kh-g3.u4.q-need-teamwork",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "prompt": {
+        "text": "下列哪一件事最需要大家分工合作？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "一個人安靜看書"
+        },
+        {
+          "id": "b",
+          "text": "自己寫生字"
+        },
+        {
+          "id": "c",
+          "text": "班級大隊接力比賽"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "大隊接力要全班分工、互相配合交棒，才能完成。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-fair-compete",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "prompt": {
+        "text": "下列哪一種是「公平競爭」的做法？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "遵守比賽規則"
+        },
+        {
+          "id": "b",
+          "text": "偷看別人的答案"
+        },
+        {
+          "id": "c",
+          "text": "故意絆倒對手"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "公平競爭要遵守規則，不能作弊或用不正當的方法。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-different-idea",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "prompt": {
+        "text": "分組做海報時，同學的想法和你不一樣，你應該怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "堅持只照自己的想法做"
+        },
+        {
+          "id": "b",
+          "text": "好好溝通，聽聽對方的理由"
+        },
+        {
+          "id": "c",
+          "text": "生氣退出小組"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "分工合作時，溝通能讓大家找出更好的做法。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-after-lose",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "prompt": {
+        "text": "比賽輸了，比較好的想法是什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "以後都不參加比賽"
+        },
+        {
+          "id": "b",
+          "text": "全部怪隊友"
+        },
+        {
+          "id": "c",
+          "text": "找出輸的原因，下次再努力"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "敗不餒：從失敗中學到經驗，才會進步。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-not-proud",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "prompt": {
+        "text": "「勝不驕」的意思是什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "贏了也不驕傲，並且尊重對手"
+        },
+        {
+          "id": "b",
+          "text": "贏了就可以嘲笑對手"
+        },
+        {
+          "id": "c",
+          "text": "一定要每次都贏"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "就算贏了，也要謙虛並尊重對手。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-compete-bad",
+      "type": "true-false",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "prompt": {
+        "text": "競爭一定是壞事，所以最好都不要比賽。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "良性的競爭能讓人更努力、更進步，重點是要公平。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-all-roles",
+      "type": "true-false",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "prompt": {
+        "text": "合作時，每個人負責的工作不一樣，但都很重要。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "分工時每個角色都有貢獻，要互相尊重。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-change-rules",
+      "type": "true-false",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "prompt": {
+        "text": "為了贏得比賽，可以偷偷改變規則。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "偷偷改變規則就是不公平的競爭。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-slow-runner",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "大隊接力練習時，有位同學跑得比較慢，被大家責怪，你可以怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "跟著一起怪他"
+        },
+        {
+          "id": "b",
+          "text": "鼓勵他，大家一起練習交棒"
+        },
+        {
+          "id": "c",
+          "text": "叫他不要參加"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "合作要互相鼓勵、一起想辦法，責怪只會讓團隊更不團結。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-after-win",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "你們班贏得比賽，你可以怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "到處說對手很差"
+        },
+        {
+          "id": "b",
+          "text": "大聲嘲笑輸的班級"
+        },
+        {
+          "id": "c",
+          "text": "和對手握手，謝謝他們一起比賽"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "勝不驕：贏了也要有風度，尊重對手。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-stereotype-which",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-2"
+      ],
+      "prompt": {
+        "text": "下列哪一句話是「性別刻板印象」？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "男生不可以哭"
+        },
+        {
+          "id": "b",
+          "text": "每個人都可以表達自己的情緒"
+        },
+        {
+          "id": "c",
+          "text": "大家都可以學跳舞"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "認為男生或女生「一定要怎樣」就是刻板印象；表達情緒和性別無關。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-diary",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-2"
+      ],
+      "prompt": {
+        "text": "同學的日記放在桌上，你應該怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "趁他不在偷偷看"
+        },
+        {
+          "id": "b",
+          "text": "不去翻看"
+        },
+        {
+          "id": "c",
+          "text": "拿起來念給大家聽"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "日記是個人的隱私，沒有經過同意不能看。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-touch-no",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-2"
+      ],
+      "prompt": {
+        "text": "有人摸你的身體讓你覺得不舒服，你應該怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "忍耐不說"
+        },
+        {
+          "id": "b",
+          "text": "答應對方保守祕密"
+        },
+        {
+          "id": "c",
+          "text": "說「不」、離開，並告訴信任的大人"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "身體自主權：自己的身體自己作主，要勇敢拒絕並求助。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-choose-job",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-2"
+      ],
+      "prompt": {
+        "text": "選擇未來的工作時，最應該考慮什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "自己的興趣和專長"
+        },
+        {
+          "id": "b",
+          "text": "自己是男生還是女生"
+        },
+        {
+          "id": "c",
+          "text": "別人會不會笑"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "工作不分性別，依自己的興趣和專長選擇最重要。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-respect-privacy",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-2"
+      ],
+      "prompt": {
+        "text": "下列哪一種行為有尊重別人的隱私？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "偷拍同學的照片上傳到網路"
+        },
+        {
+          "id": "b",
+          "text": "借用同學的東西前先詢問"
+        },
+        {
+          "id": "c",
+          "text": "偷看別人手機裡的訊息"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "先詢問、經過同意，就是尊重別人的隱私。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-housework-mom",
+      "type": "true-false",
+      "tags": [
+        "lesson-4-2"
+      ],
+      "prompt": {
+        "text": "煮飯、洗衣服這些家事，應該全部由媽媽來做。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "家事不分性別，家人應該一起分擔。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-open-letter",
+      "type": "true-false",
+      "tags": [
+        "lesson-4-2"
+      ],
+      "prompt": {
+        "text": "沒有經過同意就打開別人的信件來看，是侵犯隱私的行為。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "信件屬於個人隱私，要經過同意才能看。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-family-touch",
+      "type": "true-false",
+      "tags": [
+        "lesson-4-2"
+      ],
+      "prompt": {
+        "text": "就算是認識的人或親人，碰觸讓你不舒服時，也可以說「不」。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "不管對方是誰，你都有權利拒絕讓你不舒服的碰觸。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-cooking-club",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "班上有位男生想參加烹飪社，有人笑他「那是女生的社團」，你可以怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "勸他改參加別的社團"
+        },
+        {
+          "id": "b",
+          "text": "跟著一起笑他"
+        },
+        {
+          "id": "c",
+          "text": "支持他，告訴大家興趣不分性別"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "興趣和專長不分性別，應該支持同學的選擇。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-phone-photo",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "同學想看你手機裡的私人照片，你不想給他看，你可以怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "有禮貌地拒絕"
+        },
+        {
+          "id": "b",
+          "text": "把他的私人照片也拿出來給大家看"
+        },
+        {
+          "id": "c",
+          "text": "不好意思拒絕，只好給他看"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "你有權利保護自己的隱私，可以有禮貌地說「不」。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-where-hurt",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "prompt": {
+        "text": "在學校受傷或身體不舒服時，應該到哪裡請人幫忙？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "操場"
+        },
+        {
+          "id": "b",
+          "text": "健康中心"
+        },
+        {
+          "id": "c",
+          "text": "圖書館"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "健康中心的護理師會協助處理受傷或身體不舒服的同學。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-rules-purpose",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "prompt": {
+        "text": "學校訂定校規，最主要的目的是什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "讓學生覺得不開心"
+        },
+        {
+          "id": "b",
+          "text": "為了處罰學生"
+        },
+        {
+          "id": "c",
+          "text": "維護大家的安全和學習秩序"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "校規是為了保護大家的安全，讓每個人都能好好學習。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-traffic-guard",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "prompt": {
+        "text": "上學和放學時，在學校附近路口幫忙維護交通安全的是誰？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "導護老師和導護志工"
+        },
+        {
+          "id": "b",
+          "text": "午餐廚工"
+        },
+        {
+          "id": "c",
+          "text": "健康中心護理師"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "導護老師和導護志工會在上下學時段守護大家過馬路的安全。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-public-property",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "prompt": {
+        "text": "下列哪一種是「愛護公物」的行為？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "用力甩門"
+        },
+        {
+          "id": "b",
+          "text": "用完的球放回原位"
+        },
+        {
+          "id": "c",
+          "text": "在桌子上亂畫"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "公物是大家一起使用的，要愛惜並放回原位。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-show-thanks",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "prompt": {
+        "text": "下列哪一種是感謝學校服務人員的好方法？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "看到他們也不打招呼"
+        },
+        {
+          "id": "b",
+          "text": "把垃圾留給他們撿"
+        },
+        {
+          "id": "c",
+          "text": "主動說謝謝，並遵守規定"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "說謝謝、遵守規定、不增加他們的負擔，都是表達感謝的方式。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-only-teacher",
+      "type": "true-false",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "prompt": {
+        "text": "學校裡只有老師在為學生服務。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "除了老師，還有校長、主任、護理師、工友、警衛、廚工和志工等人為我們服務。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-noise-learning",
+      "type": "true-false",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "prompt": {
+        "text": "上課時大聲聊天，會影響別人學習的權益。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "每個人都有學習的權利，上課時要保持安靜，尊重別人。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-rules-protect",
+      "type": "true-false",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "prompt": {
+        "text": "校規是全校共同遵守的規定，可以保護大家的安全。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "遵守校規能讓學校更安全、更有秩序。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-lunch-cart",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-3",
+        "situation"
+      ],
+      "prompt": {
+        "text": "午餐時間，你看到廚工阿姨推著很重的餐車走過來，你可以怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "讓路並跟她說謝謝"
+        },
+        {
+          "id": "b",
+          "text": "在餐車旁邊追跑"
+        },
+        {
+          "id": "c",
+          "text": "擋在走廊中間聊天"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "讓路能避免危險，說謝謝則是表達對服務人員的感謝。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u4.q-library-noise",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-3",
+        "situation"
+      ],
+      "prompt": {
+        "text": "在圖書館裡，有同學一直大聲說話，你可以怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "大叫要他閉嘴"
+        },
+        {
+          "id": "b",
+          "text": "小聲提醒他要保持安靜"
+        },
+        {
+          "id": "c",
+          "text": "跟著一起大聲說話"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "小聲提醒能遵守規定，也不會打擾其他人。"
+      }
+    }
+  ]
+}
