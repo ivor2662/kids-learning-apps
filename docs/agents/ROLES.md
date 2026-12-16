@@ -5,7 +5,7 @@
 ### Ivor — Product Owner
 
 - 決定需求、範圍與優先級（含 P0／P1／P2 調整）。
-- 核可：任務開工、設計變更、合併到 `main`、發布與部署、資安例外、新增外部服務或付費。核可證據的要求見 [SECURITY.md §6](SECURITY.md)；M0 期間合併、發布、設定變更由 Ivor 本人操作。
+- 核可：任務開工、設計變更、合併到 `main`、發布與部署、資安例外、新增外部服務或付費。核可證據的要求見 [SECURITY.md §6](SECURITY.md)；過渡期內（SECURITY.md §6.2）合併、發布、設定變更由 Ivor 本人操作。
 - 在 iPad 上做實機驗收（Apple Pencil、Safari、主畫面 App 等硬體行為）。
 - 處理 Agent 之間無法收斂的分歧。
 
@@ -23,7 +23,7 @@
 - 執行自動化測試，準備給 Ivor 的實機測試頁與步驟。
 - 開 PR、回覆審查意見、修正問題。
 - 發現規格矛盾或缺漏時停下，在任務檔記錄並交給 Claude，不自行改規格。
-- **不做**：不合併、不發布（M0 期間由 Ivor 本人操作）；不修改 `AGENTS.md`、`docs/agents/` 的規則檔（任務檔的交接紀錄除外）；不修改已核可的 `docs/V2_*.md`（除非任務明確指派）；不代寫 Ivor 的核可。
+- **不做**：不合併、不發布（過渡期內由 Ivor 本人操作，見 SECURITY.md §6.2）；不修改 `AGENTS.md`、`docs/agents/` 的規則檔（任務檔的交接紀錄除外）；不修改已核可的 `docs/V2_*.md`（除非任務明確指派）；不代寫 Ivor 的核可。
 
 ### ChatGPT — Independent Reviewer
 

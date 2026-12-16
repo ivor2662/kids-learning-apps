@@ -47,7 +47,7 @@ draft → ready → in_progress → in_review ⇄ changes_requested → approved
 | `in_progress` | 負責人開始工作 | 負責人 |
 | `in_review` | PR 已開、交接給審查者 | 負責人 |
 | `changes_requested` | 審查者要求修改 | 審查者（在 PR）；負責人同步到任務檔 |
-| `approved` | 審查通過、Ivor 決定合併 | M0 期間由 Ivor 本人合併，狀態可直接記為 `merged` |
+| `approved` | 審查通過、Ivor 決定合併 | 過渡期內（SECURITY.md §6.2）由 Ivor 本人合併，狀態可直接記為 `merged` |
 | `merged` | PR 已合併 | 任一 Agent 依 GitHub 合併紀錄更新，附合併 commit SHA |
 | `done` | 合併後的驗收（含實機，若需要）完成 | Ivor 確認 |
 | `blocked` | 等待決定、裝置、外部條件 | 任何 Agent，須寫明原因與等誰 |

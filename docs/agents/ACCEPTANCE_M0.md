@@ -21,7 +21,7 @@ Shared Memory 要達成三件事：
 | --- | --- | --- | --- |
 | SM-01 | 必要檔案存在 | 自動 | §3.1 清單中的檔案全部存在 |
 | SM-02 | 連結有效 | 自動 | `AGENTS.md`、`CLAUDE.md`、`docs/agents/**` 中所有相對連結指向存在的檔案或資料夾 |
-| SM-03 | 正式文件索引完整 | 自動 | `main` 上 `docs/` 底下（遞迴）所有 `.md` 與根目錄 `README.md`、`CHANGELOG.md` 的檔名都出現在 PROJECT_CONTEXT.md |
+| SM-03 | 文件索引完整 | 自動 | `main` 上 `docs/` 底下（遞迴）所有 `.md` 與根目錄 `README.md`、`CHANGELOG.md` 的檔名都出現在 PROJECT_CONTEXT.md；但 `docs/agents/` 的規則檔改為必須出現在 `docs/agents/README.md`，`docs/agents/tasks/` 不列入 |
 | SM-04 | 沒有秘密 | 自動 | 新增檔案中沒有符合 Token、API Key、私鑰格式的字串 |
 | SM-05 | 沒有個人資料 | 自動＋本機 | 沒有 email、電話格式；以本機環境變數提供的孩子姓名清單比對為 0 筆（姓名清單不得寫進 repo）。**未提供名單時判定為「無法判定」，不算通過** |
 | SM-06 | 只新增共享記憶檔案 | 自動 | 與 `main` 的差異只在 `AGENTS.md`、`CLAUDE.md`、`docs/agents/`；`apps/`、`scripts/`、`docs/V2_*.md`、`.github/` 沒有變動 |
@@ -75,9 +75,11 @@ for f in files:
         if not p.exists(): bad.append(f"{f}: {t}")
 res["SM-02"] = bad
 ctx = (R/"docs/agents/PROJECT_CONTEXT.md").read_text(encoding="utf-8")
+idx = (R/"docs/agents/README.md").read_text(encoding="utf-8")
 main_docs = subprocess.run(["git","ls-tree","-r","--name-only","origin/main","--","docs"],capture_output=True,text=True).stdout.split()
-need = [pathlib.Path(d).name for d in main_docs if d.endswith(".md")] + ["README.md","CHANGELOG.md"]
-res["SM-03"] = [n for n in need if n not in ctx]
+need = [pathlib.Path(d).name for d in main_docs if d.endswith(".md") and not d.startswith("docs/agents/")] + ["README.md","CHANGELOG.md"]
+rules = [p.name for p in (R/"docs/agents").glob("*.md") if p.name != "README.md"]
+res["SM-03"] = [n for n in need if n not in ctx] + [f"docs/agents/README.md 未列出 {n}" for n in rules if n not in idx]
 secret = re.compile(r"(gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|sk-[A-Za-z0-9_-]{20,}|xox[abpr]-[A-Za-z0-9-]{10,}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY-----)")
 res["SM-04"] = [f"{f}" for f in files if secret.search(f.read_text(encoding="utf-8"))]
 pii = re.compile(r"([A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}|\b09\d{2}-?\d{3}-?\d{3}\b)")
@@ -126,7 +128,7 @@ SM-05 的孩子姓名比對：執行者在本機以 `KIDS_NAMES="名字1,名字2
 | 項目 | 限制 |
 | --- | --- |
 | SM-02 | 只檢查相對連結的檔案是否存在，不檢查 `#章節` 錨點與外部網址 |
-| SM-03 | 只比對檔名是否出現在 PROJECT_CONTEXT.md，不檢查描述是否正確 |
+| SM-03 | 只比對檔名是否出現在對應的索引檔，不檢查描述是否正確 |
 | SM-04、SM-05 | 以格式比對，抓不到改寫或拆開的秘密與個資；姓名比對只涵蓋執行者提供的名單 |
 | SM-07 | 只檢查 STATUS.md「進行中的任務」所列任務是否有任務檔 |
 | SM-09 | 只抓整行相同；改寫後的重複內容靠人工 |
@@ -183,11 +185,13 @@ SM-05 的孩子姓名比對：執行者在本機以 `KIDS_NAMES="名字1,名字2
 | SM-08 AGENTS.md 精簡 | ✅ 通過（4,959 bytes） | claude |
 | SM-09 逐行重複檢查 | ✅ 通過（第 1 次執行失敗，已修正，見 §6） | claude |
 | SM-10a RACI 唯一 A | ✅ 通過（第 2 輪新增；以 `c5744bd` 的 ROLES.md 回測會失敗，證明能抓到第 1 輪的阻擋問題） | claude |
-| SM-10 責任一致 | 第 1 輪 ❌（Review 6367523733）→ 第 2 輪 ❌（Review 6367625370：INTEGRATION_ROADMAP §3.3(2) 與 SECURITY §6 衝突）→ 已修正，⏳ 待第 3 輪複驗 | chatgpt |
-| SM-11 冷啟動理解 | 第 1 輪 ✅ 10／10 → 第 2 輪 ✅ 10／10 → 本輪只改引用，⏳ 待第 3 輪確認 | chatgpt |
-| SM-12 交接往返 | 第 1 輪 ✅ → 第 2 輪 ✅ → 新增第 3 輪交接，⏳ 待第 3 輪確認 | chatgpt |
+| SM-10 責任一致 | 第 1 輪 ❌（Review 6367523733）→ 第 2 輪 ❌（Review 6367625370）→ 第 3 輪 ✅（Review 6367678142） | chatgpt |
+| SM-11 冷啟動理解 | 第 1、2、3 輪 ✅ 10／10 | chatgpt |
+| SM-12 交接往返 | 第 1、2、3 輪 ✅ | chatgpt |
 
-**M0 驗收狀態：自動項目 10／10 通過；人工項目 3 項待第 3 輪複驗。Claude 不判定人工項目。**
+**M0 驗收狀態：✅ 通過。** 自動項目 10／10（Claude 執行，審查者檢查過腳本但未獨立重跑）；人工項目 3／3（ChatGPT 第 3 輪）。PR #4 於 2026-12-16 合併（`5463020`）。
+
+驗收證明的是「規則文件完整、一致、可被理解」，不代表各 Agent 已在實際任務中遵守；後者在 M1 驗證。
 
 ## 6. 執行紀錄
 
@@ -198,6 +202,8 @@ SM-05 的孩子姓名比對：執行者在本機以 `KIDS_NAMES="名字1,名字2
 | 2026-12-16 16:4x | `c5744bd` | 人工 1 FAIL、2 PASS | ChatGPT 第 1 輪：SM-10 FAIL（RACI 缺 A、核可來源衝突）；SM-11 10／10；SM-12 PASS。另指出 SM-03 非遞迴、SM-05 空名單無意義、SM-09 名稱誇大 |
 | 2026-12-16 17:0x | `c699e24` | 10／10 | SM-03 改遞迴；SM-05 空名單判定失敗；SM-09 改名並記錄限制；新增 SM-10a；以未提供名單執行確認 SM-05 會失敗 |
 | 2026-12-16 16:5x | `2fb358f` | 人工 SM-10 FAIL、SM-11／12 PASS | ChatGPT 第 2 輪：前輪問題解除；新阻擋為 INTEGRATION_ROADMAP §3.3(2) 與 SECURITY §6 的授權規則衝突；ROLES §2 引用 §6.3 失配。自動項目未由審查者獨立重跑 |
-| 2026-12-16 第 3 輪 | 第 3 輪內容 commit（見任務檔交接紀錄） | 10／10 | 只修改授權規則的交叉引用 |
+| 2026-12-16 17:3x | `8ac36df` | 10／10 | 只修改授權規則的交叉引用 |
+| 2026-12-16 16:57 | `125d4aa` | 人工 3／3 PASS | ChatGPT 第 3 輪 APPROVE（Review 6367678142） |
+| 2026-12-16 17:2x | `MILI-M0-002`（合併後，基準 `5463020`） | 9／10 → 10／10 | 合併後 `main` 的 `docs/` 多了 `docs/agents/`，SM-03 誤要求它們列在 PROJECT_CONTEXT.md；改為規則檔須列在 `docs/agents/README.md`、任務檔不列入。負向測試：自 README 移除 `WORKFLOW.md` 後 SM-03 失敗，確認仍有效 |
 
 執行環境：Python 3.13、git；比對基準 `origin/main` @ `d31ca10`。

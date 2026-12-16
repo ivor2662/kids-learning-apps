@@ -2,9 +2,9 @@
 
 | 項目 | 內容 |
 | --- | --- |
-| 更新時間 | 2026-12-16 17:00（UTC+8） |
-| 更新者 | claude（`MILI-M0-001`） |
-| 正式基準 | `main` @ `d31ca10`（V2 設計文件 v0.3.1） |
+| 更新時間 | 2026-12-16 17:10（UTC+8） |
+| 更新者 | claude（`MILI-M0-002`） |
+| 正式基準 | `main` @ `5463020`：V2 設計文件 v0.3.1（最後修改於 `d31ca10`）；多 Agent 規則（`AGENTS.md`、`docs/agents/`）自 `5463020` 起生效 |
 
 > 本檔只放狀態，不放規則，而且**只是快照**。每次開始工作都要到 GitHub 查即時狀態（PR 是否開啟、Head SHA、最新 Review 與留言）；與本檔不同時以 GitHub 為準，並在工作回報中註明差異。
 
@@ -25,7 +25,7 @@
 | --- | --- | --- | --- |
 | [#2](https://github.com/ivor2662/kids-learning-apps/pull/2) | `v2-spike` → `main` | 階段 1 驗證程式；設計文件 v0.4 草案（獨立 PWA）；CI workflow | 獨立審查、iPad 驗收、Ivor 核可 |
 | [#3](https://github.com/ivor2662/kids-learning-apps/pull/3) | `v2-core` → `v2-spike` | 階段 2 作答引擎、進度、JSON 備份核心 | PR #2 合併後改指 `main`，再審查 |
-| [#4](https://github.com/ivor2662/kids-learning-apps/pull/4) | `docs/multi-agent-foundation` → `main` | M0 Shared Memory Foundation | 第 2 輪審查 REQUEST_CHANGES（Review 6367625370）已修正，等待 ChatGPT 第 3 輪聚焦審查 |
+| 本 PR | `docs/MILI-M0-002-closeout-m1-draft` → `main` | M0 收尾、M1 第一步任務草稿 | ChatGPT 審查、Ivor 本人合併 |
 
 ## 3. 已知事實（影響後續決定）
 
@@ -46,12 +46,16 @@
 | 2 | 手動備份是否從 P1 提前到 P0（PR #2 的提案；已核可的 v0.3.1 為 P1） | V2_PRODUCT_SPEC §4 |
 | 3 | `gh-pages` 發布是否已授權、是否保留公開 | §3 |
 | 4 | V1 時期分支（`docs/phase1-review`、`docs/phase2-plan`、`phase2/2-0`、`docs/arch-change-proposal`）是否封存 | [PROJECT_CONTEXT.md §4](PROJECT_CONTEXT.md) |
-| 5 | M0 本身的待確認事項 | [tasks/MILI-M0-001.md](tasks/MILI-M0-001.md) |
+| 5 | M0 留下的待確認事項（帳號、Muse 工具、OpenAB、CLAUDE.md 等） | [tasks/MILI-M0-001.md](tasks/MILI-M0-001.md) 待確認 1–7；部分併入 [MILI-M1-001](tasks/MILI-M1-001.md) |
+| 6 | 是否核可 `MILI-M1-001` 開工 | [tasks/MILI-M1-001.md](tasks/MILI-M1-001.md) |
 
 ## 5. 進行中的任務
 
 | Task ID | 標題 | 負責 | 狀態 |
 | --- | --- | --- | --- |
-| [MILI-M0-001](tasks/MILI-M0-001.md) | Shared Memory Foundation | claude | `in_review`（第 3 輪） |
+| [MILI-M0-002](tasks/MILI-M0-002.md) | M0 收尾與 M1 第一步任務草稿 | claude | `in_review` |
+| [MILI-M1-001](tasks/MILI-M1-001.md) | M1 唯讀環境盤點與可行性確認 | claude（規劃）、ivor、muse | `draft`（未核可開工） |
+
+已完成：[MILI-M0-001](tasks/MILI-M0-001.md) Shared Memory Foundation（PR #4 合併，`5463020`）。
 
 M0 之前的工作（PR #2、#3）沒有 Task ID；補編號與否由 Ivor 決定，不影響其審查。

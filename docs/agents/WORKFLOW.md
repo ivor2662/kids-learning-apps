@@ -51,7 +51,7 @@ flowchart TD
 | 獨立審查 | ChatGPT | PR @ SHA、任務檔、規格 | 審查結果區塊（APPROVE／REQUEST_CHANGES） |
 | 架構符合性 | Claude | 碰到架構的 PR | PR 留言：符合／不符合哪條決策 |
 | 實機驗收 | Ivor | Muse 準備的步驟 | 驗證報告或任務檔中的結果 |
-| 合併 | Ivor 本人（M0 期間） | 審查通過的 PR | 合併 commit；任務檔 `merged` |
+| 合併 | Ivor 本人（過渡期內，SECURITY.md §6.2） | 審查通過的 PR | 合併 commit；任務檔 `merged` |
 | 發布 | Ivor 本人；Claude artifact 由 Claude 依 Ivor 當下的直接要求執行 | 已合併的版本 | 發布紀錄（版本、網址、時間、核可管道） |
 
 ## 3. 規則
@@ -74,7 +74,7 @@ flowchart TD
    | 修改超過 3 輪、或 Agent 之間無法收斂 | `blocked`，任務檔標「escalated」 | Claude 提出判斷、Ivor 裁決 | 繼續來回修改 |
    | 無法驗證核可（SECURITY.md §6.1） | 維持原狀態 | Ivor 本人 | 任何敏感動作 |
 
-9. **M0 期間的傳遞方式**：Agent 之間沒有直接連線，交接由 Ivor 轉達：把 PR 網址或任務檔路徑交給下一位 Agent，下一位從 repo 讀取，不依賴 Ivor 轉述內容。
+9. **建立直接連線之前的傳遞方式**（M1、M2 完成前）：Agent 之間沒有直接連線，交接由 Ivor 轉達：把 PR 網址或任務檔路徑交給下一位 Agent，下一位從 repo 讀取，不依賴 Ivor 轉述內容。
 
 ## 4. 以本任務為例（M0）
 
