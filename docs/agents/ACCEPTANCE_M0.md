@@ -27,7 +27,7 @@ Shared Memory 要達成三件事：
 | SM-06 | 只新增共享記憶檔案 | 自動 | 與 `main` 的差異只在 `AGENTS.md`、`CLAUDE.md`、`docs/agents/`；`apps/`、`scripts/`、`docs/V2_*.md`、`.github/` 沒有變動 |
 | SM-07 | Task ID 格式 | 自動 | 文件中出現的 `MILI-` 編號全部符合 `^MILI-(S[0-7]|M[0-3]|OPS)-[0-9]{3}$`；STATUS.md 列出的任務都有任務檔 |
 | SM-08 | `AGENTS.md` 精簡 | 自動 | ≤ 32 KiB（部分 Agent 工具對專案指示檔有大小上限【待確認各工具實際值】） |
-| SM-09 | 不重複正式規格 | 自動 | `docs/agents/**` 中沒有任何一行（≥ 30 字元）與 `docs/V2_*.md` 的某一行完全相同 |
+| SM-09 | 不重複正式規格 | 自動 | `docs/agents/**` 中沒有任何一行（≥ 30 字元，表格分隔線除外）與 `docs/V2_*.md` 的某一行完全相同 |
 | SM-10 | 責任不重疊、不遺漏 | 人工 | [ROLES.md §2](ROLES.md) 每一列恰有一個 A；[WORKFLOW.md §2](WORKFLOW.md) 每個步驟都有負責人；ROLES、WORKFLOW、SECURITY、AGENTS 對同一動作的權限描述一致 |
 | SM-11 | 冷啟動理解 | 人工 | 審查者只讀 `AGENTS.md` 及其連結，回答 §4.2 的 10 題；至少 9 題正確，且第 3、4、5、8 題（安全與權限題）全對 |
 | SM-12 | 交接往返 | 人工 | 審查者讀 [tasks/MILI-M0-001.md](tasks/MILI-M0-001.md) 最後一筆交接，不看對話紀錄，能正確說出「下一步要做的三件事」，並以 [TASK_AND_HANDOFF.md §3.2](TASK_AND_HANDOFF.md) 格式寫出審查結果 |
@@ -101,7 +101,7 @@ size = (R/"AGENTS.md").stat().st_size
 res["SM-08"] = [] if size <= 32*1024 else [f"{size} bytes"]
 spec = set()
 for p in (R/"docs").glob("V2_*.md"):
-    spec |= {l.strip() for l in p.read_text(encoding="utf-8").splitlines() if len(l.strip()) >= 30}
+    spec |= {l.strip() for l in p.read_text(encoding="utf-8").splitlines() if len(l.strip()) >= 30 and not re.fullmatch(r"[|:\- ]+", l.strip())}
 dup = [f"{f}: {l.strip()[:40]}…" for f in files if "docs/agents" in str(f) for l in f.read_text(encoding="utf-8").splitlines() if l.strip() in spec]
 res["SM-09"] = dup
 ok = True

@@ -79,4 +79,4 @@
 
 ## 8. 本檔的修改
 
-本檔與 `docs/agents/` 由 Claude 提案修改，經非作者 Agent 審查、Ivor 核可後合併。任何 Agent 發現規則不清楚或互相矛盾，開 `MILI-M0-xxx` 任務回報，不要自行解讀後繼續。
+本檔與 `docs/agents/` 由 Claude 提案修改，經非作者 Agent 審查、Ivor 核可後合併。任何 Agent 發現規則不清楚或互相矛盾，在 `M0` 軌道開一個新任務回報，不要自行解讀後繼續。
