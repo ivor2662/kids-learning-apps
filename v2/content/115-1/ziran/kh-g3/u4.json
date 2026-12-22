@@ -267,11 +267,12 @@
     {
       "id": "zr.115-1.kh-g3.u4.q-not-dissolve",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-4-1"
       ],
       "prompt": {
-        "text": "下列哪一種放進水裡攪拌後，「不能」完全溶解？"
+        "text": "各取一點點放進一杯水裡充分攪拌，下列哪一種「不能」完全溶解？"
       },
       "options": [
         {
@@ -289,7 +290,7 @@
       ],
       "answer": "b",
       "explanation": {
-        "text": "砂糖和食鹽會完全溶解；黑胡椒粒不能完全溶解，杯底會有沉澱。"
+        "text": "少量的砂糖和食鹽會完全溶解；黑胡椒粒不能完全溶解，杯底會有沉澱。"
       }
     },
     {
@@ -478,12 +479,13 @@
     {
       "id": "zr.115-1.kh-g3.u4.q-unlabeled-powder",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-4-1",
         "situation"
       ],
       "prompt": {
-        "text": "廚房有兩罐沒貼標籤的白色粉末，一罐是食鹽、一罐是砂糖。下列哪一種做法最適當？"
+        "text": "廚房有兩罐沒貼標籤的白色粉末，一罐是食鹽、一罐是小蘇打粉。下列哪一種做法最適當？"
       },
       "options": [
         {
@@ -866,6 +868,7 @@
     {
       "id": "zr.115-1.kh-g3.u4.q-vinegar",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-4-3"
       ],
@@ -888,7 +891,7 @@
       ],
       "answer": "c",
       "explanation": {
-        "text": "醋聞起來酸酸的，是酸性水溶液。"
+        "text": "醋會讓紫色高麗菜汁變紅，是酸性水溶液。"
       }
     },
     {

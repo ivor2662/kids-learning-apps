@@ -246,6 +246,7 @@
     {
       "id": "sh.115-1.kh-g3.u3.q-appreciate",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-3-1"
       ],
@@ -263,7 +264,7 @@
         },
         {
           "id": "c",
-          "text": "幫同學取難聽的綽號"
+          "text": "幫同學取一個難聽的綽號"
         }
       ],
       "answer": "b",
@@ -274,6 +275,7 @@
     {
       "id": "sh.115-1.kh-g3.u3.q-after-quarrel",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-3-1"
       ],
@@ -283,7 +285,7 @@
       "options": [
         {
           "id": "a",
-          "text": "叫其他人都不要跟他玩"
+          "text": "叫班上其他同學都不要跟他玩，也不理他"
         },
         {
           "id": "b",
@@ -302,6 +304,7 @@
     {
       "id": "sh.115-1.kh-g3.u3.q-uncomfortable-secret",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-3-1"
       ],
@@ -315,7 +318,7 @@
         },
         {
           "id": "b",
-          "text": "照對方說的做"
+          "text": "照對方說的話去做"
         },
         {
           "id": "c",
@@ -330,6 +333,7 @@
     {
       "id": "sh.115-1.kh-g3.u3.q-cultures-share",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-3-1",
         "situation"
@@ -348,7 +352,7 @@
         },
         {
           "id": "c",
-          "text": "說這東西很奇怪"
+          "text": "當著他的面說這東西很奇怪"
         }
       ],
       "answer": "b",
@@ -487,6 +491,7 @@
     {
       "id": "sh.115-1.kh-g3.u3.q-rules-made",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-3-2"
       ],
@@ -500,7 +505,7 @@
         },
         {
           "id": "b",
-          "text": "班長自己寫好就好"
+          "text": "班長自己寫好再公布就好"
         },
         {
           "id": "c",
@@ -515,6 +520,7 @@
     {
       "id": "sh.115-1.kh-g3.u3.q-minority",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-3-2"
       ],
@@ -528,7 +534,7 @@
         },
         {
           "id": "b",
-          "text": "不用遵守決議"
+          "text": "既然自己沒有投同意，就不用遵守決議"
         },
         {
           "id": "c",
@@ -543,6 +549,7 @@
     {
       "id": "sh.115-1.kh-g3.u3.q-elect-cadre",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-3-2"
       ],
@@ -560,7 +567,7 @@
         },
         {
           "id": "c",
-          "text": "誰請客就選誰"
+          "text": "誰請全班同學喝飲料就投給誰"
         }
       ],
       "answer": "b",
@@ -571,6 +578,7 @@
     {
       "id": "sh.115-1.kh-g3.u3.q-meeting-topic",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-3-2"
       ],
@@ -580,7 +588,7 @@
       "options": [
         {
           "id": "a",
-          "text": "某位同學的作業答案"
+          "text": "某位同學的數學作業答案是什麼"
         },
         {
           "id": "b",
@@ -641,6 +649,7 @@
     {
       "id": "sh.115-1.kh-g3.u3.q-trash-problem",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-3-2",
         "situation"
@@ -655,7 +664,7 @@
         },
         {
           "id": "b",
-          "text": "偷偷把垃圾丟進他的抽屜"
+          "text": "偷偷把垃圾丟進他的抽屜，讓他自己發現"
         },
         {
           "id": "c",
@@ -670,6 +679,7 @@
     {
       "id": "sh.115-1.kh-g3.u3.q-cadre-duty",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-3-2",
         "situation"
@@ -680,7 +690,7 @@
       "options": [
         {
           "id": "a",
-          "text": "什麼都不說，自己全部掃完"
+          "text": "什麼都不說，自己一個人把地掃完"
         },
         {
           "id": "b",
