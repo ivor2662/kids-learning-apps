@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 1,
+  "unitId": "gy.115-1.kh-g1.l04",
+  "subject": "guoyu",
+  "semester": "115-1",
+  "grade": 1,
+  "order": 4,
+  "title": "大個子，小個子",
+  "titleZhuyin": "ㄉㄚˋ ㄍㄜˋ ˙ㄗ - ㄒㄧㄠˇ ㄍㄜˋ ˙ㄗ",
+  "note": "語詞、易錯字與句子為自行編寫，未照抄課文。注音標實際讀音：「一」「不」標變調，輕聲用 ˙。",
+  "source": {
+    "schoolYear": 115,
+    "term": 1,
+    "publisher": "康軒",
+    "book": "國語 1 上",
+    "lesson": "第四課",
+    "refs": [
+      "康軒國小國語 1 上（115 學年度）生字表，依下列兩份整理資料逐字比對一致",
+      "Boba Chinese Classroom〈適用康軒國語的生字表〉（上學期依 115 學年度課次；字表整理自教育部教育百科・生字詞彙表）https://classroom.bbchinese.com/zh-TW/textbooks/kangxuan",
+      "slddq237-eng 共用教材 lessons-k1.js（依出版社「國小國語1上生字表」整理）https://github.com/slddq237-eng/Educational-Assessment-system-for-6-12-students-with-special-needs",
+      "第 2–4 課生字另經家長先前確認",
+      "注音：教育部《重編國語辭典修訂本》讀音（g0v moedict-data），破音字依語詞選讀音"
+    ],
+    "verifiedAt": "2026-12-23",
+    "status": "verified"
+  },
+  "items": [
+    {
+      "id": "gy.115-1.kh-g1.l04.c-5b50",
+      "kind": "char",
+      "char": "子",
+      "zhuyin": "ㄗˇ",
+      "words": [
+        {
+          "text": "王子",
+          "zhuyin": "ㄨㄤˊ ㄗˇ"
+        },
+        {
+          "text": "子女",
+          "zhuyin": "ㄗˇ ㄋㄩˇ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "了",
+          "好"
+        ],
+        "sound": [
+          "字"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l04.c-5c0f",
+      "kind": "char",
+      "char": "小",
+      "zhuyin": "ㄒㄧㄠˇ",
+      "words": [
+        {
+          "text": "小心",
+          "zhuyin": "ㄒㄧㄠˇ ㄒㄧㄣ"
+        },
+        {
+          "text": "大小",
+          "zhuyin": "ㄉㄚˋ ㄒㄧㄠˇ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "少",
+          "水"
+        ],
+        "sound": [
+          "笑"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l04.c-8ab2",
+      "kind": "char",
+      "char": "課",
+      "zhuyin": "ㄎㄜˋ",
+      "words": [
+        {
+          "text": "上課",
+          "zhuyin": "ㄕㄤˋ ㄎㄜˋ"
+        },
+        {
+          "text": "下課",
+          "zhuyin": "ㄒㄧㄚˋ ㄎㄜˋ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "誰",
+          "果"
+        ],
+        "sound": [
+          "渴"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l04.c-5169",
+      "kind": "char",
+      "char": "兩",
+      "zhuyin": "ㄌㄧㄤˇ",
+      "words": [
+        {
+          "text": "兩個",
+          "zhuyin": "ㄌㄧㄤˇ ˙ㄍㄜ"
+        },
+        {
+          "text": "兩隻",
+          "zhuyin": "ㄌㄧㄤˇ ㄓ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "雨",
+          "用"
+        ],
+        "sound": [
+          "亮"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l04.c-4eba",
+      "kind": "char",
+      "char": "人",
+      "zhuyin": "ㄖㄣˊ",
+      "words": [
+        {
+          "text": "大人",
+          "zhuyin": "ㄉㄚˋ ㄖㄣˊ"
+        },
+        {
+          "text": "好人",
+          "zhuyin": "ㄏㄠˇ ㄖㄣˊ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "入",
+          "大"
+        ],
+        "sound": [
+          "認"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l04.c-62c9",
+      "kind": "char",
+      "char": "拉",
+      "zhuyin": "ㄌㄚ",
+      "words": [
+        {
+          "text": "拉手",
+          "zhuyin": "ㄌㄚ ㄕㄡˇ"
+        },
+        {
+          "text": "拉開",
+          "zhuyin": "ㄌㄚ ㄎㄞ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "位",
+          "拍"
+        ],
+        "sound": [
+          "辣"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l04.c-770b",
+      "kind": "char",
+      "char": "看",
+      "zhuyin": "ㄎㄢˋ",
+      "words": [
+        {
+          "text": "看見",
+          "zhuyin": "ㄎㄢˋ ㄐㄧㄢˋ"
+        },
+        {
+          "text": "好看",
+          "zhuyin": "ㄏㄠˇ ㄎㄢˋ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "春",
+          "拿"
+        ],
+        "sound": [
+          "砍"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l04.c-627e",
+      "kind": "char",
+      "char": "找",
+      "zhuyin": "ㄓㄠˇ",
+      "words": [
+        {
+          "text": "找到",
+          "zhuyin": "ㄓㄠˇ ㄉㄠˋ"
+        },
+        {
+          "text": "找人",
+          "zhuyin": "ㄓㄠˇ ㄖㄣˊ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "我",
+          "打"
+        ],
+        "sound": [
+          "照"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l04.c-96bb",
+      "kind": "char",
+      "char": "隻",
+      "zhuyin": "ㄓ",
+      "words": [
+        {
+          "text": "一隻",
+          "zhuyin": "ㄧˋ ㄓ"
+        },
+        {
+          "text": "兩隻",
+          "zhuyin": "ㄌㄧㄤˇ ㄓ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "雙",
+          "誰"
+        ],
+        "sound": [
+          "紙"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l04.c-9752",
+      "kind": "char",
+      "char": "青",
+      "zhuyin": "ㄑㄧㄥ",
+      "words": [
+        {
+          "text": "青山",
+          "zhuyin": "ㄑㄧㄥ ㄕㄢ"
+        },
+        {
+          "text": "青蛙",
+          "zhuyin": "ㄑㄧㄥ ㄨㄚ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "責",
+          "春"
+        ],
+        "sound": [
+          "情"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l04.c-86d9",
+      "kind": "char",
+      "char": "蛙",
+      "zhuyin": "ㄨㄚ",
+      "words": [
+        {
+          "text": "青蛙",
+          "zhuyin": "ㄑㄧㄥ ㄨㄚ"
+        },
+        {
+          "text": "牛蛙",
+          "zhuyin": "ㄋㄧㄡˊ ㄨㄚ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "蛋",
+          "虹"
+        ],
+        "sound": [
+          "娃"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l04.c-958b",
+      "kind": "char",
+      "char": "開",
+      "zhuyin": "ㄎㄞ",
+      "words": [
+        {
+          "text": "開心",
+          "zhuyin": "ㄎㄞ ㄒㄧㄣ"
+        },
+        {
+          "text": "開門",
+          "zhuyin": "ㄎㄞ ㄇㄣˊ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "問",
+          "門"
+        ],
+        "sound": [
+          "該"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l04.c-5fc3",
+      "kind": "char",
+      "char": "心",
+      "zhuyin": "ㄒㄧㄣ",
+      "words": [
+        {
+          "text": "開心",
+          "zhuyin": "ㄎㄞ ㄒㄧㄣ"
+        },
+        {
+          "text": "小心",
+          "zhuyin": "ㄒㄧㄠˇ ㄒㄧㄣ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "必",
+          "小"
+        ],
+        "sound": [
+          "信"
+        ]
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "gy.115-1.kh-g1.l04.q-order-two-frogs",
+      "type": "ordering",
+      "tags": [
+        "sentence"
+      ],
+      "prompt": {
+        "text": "排成一句話",
+        "zhuyin": "ㄆㄞˊ ㄔㄥˊ ㄧˊ ㄐㄩˋ ㄏㄨㄚˋ"
+      },
+      "tokens": [
+        {
+          "id": "t2",
+          "text": "在",
+          "zhuyin": "ㄗㄞˋ"
+        },
+        {
+          "id": "t3",
+          "text": "唱歌",
+          "zhuyin": "ㄔㄤˋ ㄍㄜ"
+        },
+        {
+          "id": "t1",
+          "text": "兩隻青蛙",
+          "zhuyin": "ㄌㄧㄤˇ ㄓ ㄑㄧㄥ ㄨㄚ"
+        }
+      ],
+      "answers": [
+        [
+          "t1",
+          "t2",
+          "t3"
+        ]
+      ],
+      "explanation": {
+        "text": "兩隻青蛙在唱歌。",
+        "zhuyin": "ㄌㄧㄤˇ ㄓ ㄑㄧㄥ ㄨㄚ ㄗㄞˋ ㄔㄤˋ ㄍㄜ -"
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l04.q-order-happy-clap",
+      "type": "ordering",
+      "tags": [
+        "sentence"
+      ],
+      "prompt": {
+        "text": "排成一句話",
+        "zhuyin": "ㄆㄞˊ ㄔㄥˊ ㄧˊ ㄐㄩˋ ㄏㄨㄚˋ"
+      },
+      "tokens": [
+        {
+          "id": "t2",
+          "text": "開心地",
+          "zhuyin": "ㄎㄞ ㄒㄧㄣ ˙ㄉㄜ"
+        },
+        {
+          "id": "t3",
+          "text": "拍手",
+          "zhuyin": "ㄆㄞ ㄕㄡˇ"
+        },
+        {
+          "id": "t1",
+          "text": "弟弟",
+          "zhuyin": "ㄉㄧˋ ˙ㄉㄧ"
+        }
+      ],
+      "answers": [
+        [
+          "t1",
+          "t2",
+          "t3"
+        ]
+      ],
+      "explanation": {
+        "text": "弟弟開心地拍手。",
+        "zhuyin": "ㄉㄧˋ ˙ㄉㄧ ㄎㄞ ㄒㄧㄣ ˙ㄉㄜ ㄆㄞ ㄕㄡˇ -"
+      }
+    }
+  ]
+}

@@ -1,0 +1,463 @@
+{
+  "schemaVersion": 1,
+  "unitId": "gy.115-1.kh-g1.l05",
+  "subject": "guoyu",
+  "semester": "115-1",
+  "grade": 1,
+  "order": 5,
+  "title": "比一比",
+  "titleZhuyin": "ㄅㄧˇ ㄧˋ ㄅㄧˇ",
+  "note": "語詞、易錯字與句子為自行編寫，未照抄課文。注音標實際讀音：「一」「不」標變調，輕聲用 ˙。",
+  "source": {
+    "schoolYear": 115,
+    "term": 1,
+    "publisher": "康軒",
+    "book": "國語 1 上",
+    "lesson": "第五課",
+    "refs": [
+      "康軒國小國語 1 上（115 學年度）生字表，依下列兩份整理資料逐字比對一致",
+      "Boba Chinese Classroom〈適用康軒國語的生字表〉（上學期依 115 學年度課次；字表整理自教育部教育百科・生字詞彙表）https://classroom.bbchinese.com/zh-TW/textbooks/kangxuan",
+      "slddq237-eng 共用教材 lessons-k1.js（依出版社「國小國語1上生字表」整理）https://github.com/slddq237-eng/Educational-Assessment-system-for-6-12-students-with-special-needs",
+      "注音：教育部《重編國語辭典修訂本》讀音（g0v moedict-data），破音字依語詞選讀音"
+    ],
+    "verifiedAt": "2026-12-23",
+    "status": "verified"
+  },
+  "items": [
+    {
+      "id": "gy.115-1.kh-g1.l05.c-6bd4",
+      "kind": "char",
+      "char": "比",
+      "zhuyin": "ㄅㄧˇ",
+      "words": [
+        {
+          "text": "比一比",
+          "zhuyin": "ㄅㄧˇ ㄧˋ ㄅㄧˇ"
+        },
+        {
+          "text": "比大小",
+          "zhuyin": "ㄅㄧˇ ㄉㄚˋ ㄒㄧㄠˇ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "北",
+          "此"
+        ],
+        "sound": [
+          "鼻"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l05.c-9580",
+      "kind": "char",
+      "char": "門",
+      "zhuyin": "ㄇㄣˊ",
+      "words": [
+        {
+          "text": "開門",
+          "zhuyin": "ㄎㄞ ㄇㄣˊ"
+        },
+        {
+          "text": "大門",
+          "zhuyin": "ㄉㄚˋ ㄇㄣˊ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "問",
+          "開"
+        ],
+        "sound": [
+          "悶"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l05.c-88e1",
+      "kind": "char",
+      "char": "裡",
+      "zhuyin": "ㄌㄧˇ",
+      "words": [
+        {
+          "text": "這裡",
+          "zhuyin": "ㄓㄜˋ ㄌㄧˇ"
+        },
+        {
+          "text": "心裡",
+          "zhuyin": "ㄒㄧㄣ ㄌㄧˇ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "袖",
+          "被"
+        ],
+        "sound": [
+          "力"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l05.c-5916",
+      "kind": "char",
+      "char": "外",
+      "zhuyin": "ㄨㄞˋ",
+      "words": [
+        {
+          "text": "外面",
+          "zhuyin": "ㄨㄞˋ ㄇㄧㄢˋ"
+        },
+        {
+          "text": "門外",
+          "zhuyin": "ㄇㄣˊ ㄨㄞˋ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "多",
+          "名"
+        ],
+        "sound": [
+          "歪"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l05.c-6709",
+      "kind": "char",
+      "char": "有",
+      "zhuyin": "ㄧㄡˇ",
+      "words": [
+        {
+          "text": "有人",
+          "zhuyin": "ㄧㄡˇ ㄖㄣˊ"
+        },
+        {
+          "text": "沒有",
+          "zhuyin": "ㄇㄟˊ ㄧㄡˇ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "右",
+          "月"
+        ],
+        "sound": [
+          "又"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l05.c-4ec0",
+      "kind": "char",
+      "char": "什",
+      "zhuyin": "ㄕㄣˊ",
+      "words": [
+        {
+          "text": "什麼",
+          "zhuyin": "ㄕㄣˊ ˙ㄇㄜ"
+        },
+        {
+          "text": "為什麼",
+          "zhuyin": "ㄨㄟˋ ㄕㄣˊ ˙ㄇㄜ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "他",
+          "計"
+        ],
+        "sound": [
+          "身"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l05.c-9ebc",
+      "kind": "char",
+      "char": "麼",
+      "zhuyin": "˙ㄇㄜ",
+      "words": [
+        {
+          "text": "什麼",
+          "zhuyin": "ㄕㄣˊ ˙ㄇㄜ"
+        },
+        {
+          "text": "這麼",
+          "zhuyin": "ㄓㄜˋ ˙ㄇㄜ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "麻",
+          "廣"
+        ],
+        "sound": [
+          "們"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l05.c-4e0d",
+      "kind": "char",
+      "char": "不",
+      "zhuyin": "ㄅㄨˋ",
+      "words": [
+        {
+          "text": "不同",
+          "zhuyin": "ㄅㄨˋ ㄊㄨㄥˊ"
+        },
+        {
+          "text": "不好",
+          "zhuyin": "ㄅㄨˋ ㄏㄠˇ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "下",
+          "木"
+        ],
+        "sound": [
+          "補"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l05.c-540c",
+      "kind": "char",
+      "char": "同",
+      "zhuyin": "ㄊㄨㄥˊ",
+      "words": [
+        {
+          "text": "同學",
+          "zhuyin": "ㄊㄨㄥˊ ㄒㄩㄝˊ"
+        },
+        {
+          "text": "不同",
+          "zhuyin": "ㄅㄨˋ ㄊㄨㄥˊ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "周",
+          "回"
+        ],
+        "sound": [
+          "痛"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l05.c-65e9",
+      "kind": "char",
+      "char": "早",
+      "zhuyin": "ㄗㄠˇ",
+      "words": [
+        {
+          "text": "早安",
+          "zhuyin": "ㄗㄠˇ ㄢ"
+        },
+        {
+          "text": "早起",
+          "zhuyin": "ㄗㄠˇ ㄑㄧˇ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "旱",
+          "是"
+        ],
+        "sound": [
+          "找"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l05.c-665a",
+      "kind": "char",
+      "char": "晚",
+      "zhuyin": "ㄨㄢˇ",
+      "words": [
+        {
+          "text": "晚安",
+          "zhuyin": "ㄨㄢˇ ㄢ"
+        },
+        {
+          "text": "夜晚",
+          "zhuyin": "ㄧㄝˋ ㄨㄢˇ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "兔",
+          "明"
+        ],
+        "sound": [
+          "萬"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l05.c-738b",
+      "kind": "char",
+      "char": "王",
+      "zhuyin": "ㄨㄤˊ",
+      "words": [
+        {
+          "text": "王子",
+          "zhuyin": "ㄨㄤˊ ㄗˇ"
+        },
+        {
+          "text": "國王",
+          "zhuyin": "ㄍㄨㄛˊ ㄨㄤˊ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "主",
+          "玉"
+        ],
+        "sound": [
+          "網"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l05.c-4e3b",
+      "kind": "char",
+      "char": "主",
+      "zhuyin": "ㄓㄨˇ",
+      "words": [
+        {
+          "text": "主人",
+          "zhuyin": "ㄓㄨˇ ㄖㄣˊ"
+        },
+        {
+          "text": "主動",
+          "zhuyin": "ㄓㄨˇ ㄉㄨㄥˋ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "王",
+          "住"
+        ],
+        "sound": [
+          "豬"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l05.c-53c8",
+      "kind": "char",
+      "char": "又",
+      "zhuyin": "ㄧㄡˋ",
+      "words": [
+        {
+          "text": "又高又大",
+          "zhuyin": "ㄧㄡˋ ㄍㄠ ㄧㄡˋ ㄉㄚˋ"
+        },
+        {
+          "text": "又來了",
+          "zhuyin": "ㄧㄡˋ ㄌㄞˊ ˙ㄌㄜ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "叉",
+          "友"
+        ],
+        "sound": [
+          "油"
+        ]
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "gy.115-1.kh-g1.l05.q-order-dog-outside",
+      "type": "ordering",
+      "tags": [
+        "sentence"
+      ],
+      "prompt": {
+        "text": "排成一句話",
+        "zhuyin": "ㄆㄞˊ ㄔㄥˊ ㄧˊ ㄐㄩˋ ㄏㄨㄚˋ"
+      },
+      "tokens": [
+        {
+          "id": "t2",
+          "text": "有",
+          "zhuyin": "ㄧㄡˇ"
+        },
+        {
+          "id": "t3",
+          "text": "一隻小狗",
+          "zhuyin": "ㄧˋ ㄓ ㄒㄧㄠˇ ㄍㄡˇ"
+        },
+        {
+          "id": "t1",
+          "text": "門外",
+          "zhuyin": "ㄇㄣˊ ㄨㄞˋ"
+        }
+      ],
+      "answers": [
+        [
+          "t1",
+          "t2",
+          "t3"
+        ]
+      ],
+      "explanation": {
+        "text": "門外有一隻小狗。",
+        "zhuyin": "ㄇㄣˊ ㄨㄞˋ ㄧㄡˇ ㄧˋ ㄓ ㄒㄧㄠˇ ㄍㄡˇ -"
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l05.q-order-go-to-school",
+      "type": "ordering",
+      "tags": [
+        "sentence"
+      ],
+      "prompt": {
+        "text": "排成一句話",
+        "zhuyin": "ㄆㄞˊ ㄔㄥˊ ㄧˊ ㄐㄩˋ ㄏㄨㄚˋ"
+      },
+      "tokens": [
+        {
+          "id": "t2",
+          "text": "我",
+          "zhuyin": "ㄨㄛˇ"
+        },
+        {
+          "id": "t3",
+          "text": "去上學",
+          "zhuyin": "ㄑㄩˋ ㄕㄤˋ ㄒㄩㄝˊ"
+        },
+        {
+          "id": "t1",
+          "text": "今天",
+          "zhuyin": "ㄐㄧㄣ ㄊㄧㄢ"
+        }
+      ],
+      "answers": [
+        [
+          "t1",
+          "t2",
+          "t3"
+        ],
+        [
+          "t2",
+          "t1",
+          "t3"
+        ]
+      ],
+      "explanation": {
+        "text": "今天我去上學。",
+        "zhuyin": "ㄐㄧㄣ ㄊㄧㄢ ㄨㄛˇ ㄑㄩˋ ㄕㄤˋ ㄒㄩㄝˊ -"
+      }
+    }
+  ]
+}

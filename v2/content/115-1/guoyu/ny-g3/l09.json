@@ -1,0 +1,849 @@
+{
+  "schemaVersion": 1,
+  "unitId": "gy.115-1.ny-g3.l09",
+  "subject": "guoyu",
+  "semester": "115-1",
+  "grade": 3,
+  "order": 9,
+  "title": "穿白袍的醫生伯伯",
+  "note": "例句、語詞解釋、題目與易錯字為自行編寫，未照抄課文、習作或出版社語詞解釋。",
+  "source": {
+    "schoolYear": 115,
+    "term": 1,
+    "publisher": "南一",
+    "book": "國語 3 上",
+    "lesson": "第九課",
+    "refs": [
+      "南一國小國語 3 上（115 學年度）：課名依南投縣敦和國小 115 學年度三年級國語課程計畫 https://dhps.ntct.edu.tw/var/file/61/1061/img/5762/2-5-3-1.pdf",
+      "生字：slddq237-eng 共用教材 lessons-n3.js（依出版社「國語3上(第五冊)各課生字表」整理）https://github.com/slddq237-eng/Educational-Assessment-system-for-6-12-students-with-special-needs",
+      "新舊版差異字（第 7 課淘、第 8 課店誤數、第 9 課溫乖、第 12 課免）經家長翻課本生字表確認為新版（2026-12-23）",
+      "注音：教育部《重編國語辭典修訂本》讀音（g0v moedict-data），破音字依語詞選讀音"
+    ],
+    "verifiedAt": "2026-12-23",
+    "status": "verified"
+  },
+  "items": [
+    {
+      "id": "gy.115-1.ny-g3.l09.c-91ab",
+      "kind": "char",
+      "char": "醫",
+      "zhuyin": "ㄧ",
+      "words": [
+        {
+          "text": "醫生",
+          "zhuyin": "ㄧ ㄕㄥ"
+        },
+        {
+          "text": "醫院",
+          "zhuyin": "ㄧ ㄩㄢˋ"
+        }
+      ],
+      "sentence": {
+        "text": "奶奶感冒了，爸爸帶她去看醫生。",
+        "blankAt": 12
+      },
+      "distractors": {
+        "shape": [
+          "酸",
+          "醬"
+        ],
+        "sound": [
+          "蟻",
+          "姨"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.c-7a7f",
+      "kind": "char",
+      "char": "穿",
+      "zhuyin": "ㄔㄨㄢ",
+      "words": [
+        {
+          "text": "穿鞋",
+          "zhuyin": "ㄔㄨㄢ ㄒㄧㄝˊ"
+        },
+        {
+          "text": "穿衣服",
+          "zhuyin": "ㄔㄨㄢ ㄧ ˙ㄈㄨ"
+        }
+      ],
+      "sentence": {
+        "text": "天氣冷，出門要多穿一件外套。",
+        "blankAt": 8
+      },
+      "distractors": {
+        "shape": [
+          "窗",
+          "空"
+        ],
+        "sound": [
+          "船",
+          "串"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.c-888d",
+      "kind": "char",
+      "char": "袍",
+      "zhuyin": "ㄆㄠˊ",
+      "words": [
+        {
+          "text": "長袍",
+          "zhuyin": "ㄔㄤˊ ㄆㄠˊ"
+        },
+        {
+          "text": "白袍",
+          "zhuyin": "ㄅㄞˊ ㄆㄠˊ"
+        }
+      ],
+      "sentence": {
+        "text": "國王披著一件長長的紅色袍子。",
+        "blankAt": 11
+      },
+      "distractors": {
+        "shape": [
+          "抱",
+          "被"
+        ],
+        "sound": [
+          "泡",
+          "拋"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.c-6234",
+      "kind": "char",
+      "char": "戴",
+      "zhuyin": "ㄉㄞˋ",
+      "words": [
+        {
+          "text": "戴帽子",
+          "zhuyin": "ㄉㄞˋ ㄇㄠˋ ˙ㄗ"
+        },
+        {
+          "text": "穿戴",
+          "zhuyin": "ㄔㄨㄢ ㄉㄞˋ"
+        }
+      ],
+      "sentence": {
+        "text": "騎腳踏車要戴安全帽。",
+        "blankAt": 5
+      },
+      "distractors": {
+        "shape": [
+          "裁",
+          "截"
+        ],
+        "sound": [
+          "呆",
+          "太"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.c-7b52",
+      "kind": "char",
+      "char": "筒",
+      "zhuyin": "ㄊㄨㄥˇ",
+      "words": [
+        {
+          "text": "筆筒",
+          "zhuyin": "ㄅㄧˇ ㄊㄨㄥˇ"
+        },
+        {
+          "text": "聽筒",
+          "zhuyin": "ㄊㄧㄥ ㄊㄨㄥˇ"
+        }
+      ],
+      "sentence": {
+        "text": "我把鉛筆插進筆筒裡。",
+        "blankAt": 7
+      },
+      "distractors": {
+        "shape": [
+          "筷",
+          "答"
+        ],
+        "sound": [
+          "同",
+          "痛"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.c-5544",
+      "kind": "char",
+      "char": "啄",
+      "zhuyin": "ㄓㄨㄛˊ",
+      "words": [
+        {
+          "text": "啄木鳥",
+          "zhuyin": "ㄓㄨㄛˊ ㄇㄨˋ ㄋㄧㄠˇ"
+        },
+        {
+          "text": "啄食",
+          "zhuyin": "ㄓㄨㄛˊ ㄕˊ"
+        }
+      ],
+      "sentence": {
+        "text": "小雞低著頭啄地上的米。",
+        "blankAt": 5
+      },
+      "distractors": {
+        "shape": [
+          "喝",
+          "咬"
+        ],
+        "sound": [
+          "桌",
+          "做"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.c-5099",
+      "kind": "char",
+      "char": "備",
+      "zhuyin": "ㄅㄟˋ",
+      "words": [
+        {
+          "text": "準備",
+          "zhuyin": "ㄓㄨㄣˇ ㄅㄟˋ"
+        },
+        {
+          "text": "備用",
+          "zhuyin": "ㄅㄟˋ ㄩㄥˋ"
+        }
+      ],
+      "sentence": {
+        "text": "明天要遠足，我先準備好水壺。",
+        "blankAt": 9
+      },
+      "distractors": {
+        "shape": [
+          "補",
+          "傳"
+        ],
+        "sound": [
+          "杯",
+          "飛"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.c-5e79",
+      "kind": "char",
+      "char": "幹",
+      "zhuyin": "ㄍㄢˋ",
+      "words": [
+        {
+          "text": "樹幹",
+          "zhuyin": "ㄕㄨˋ ㄍㄢˋ"
+        },
+        {
+          "text": "能幹",
+          "zhuyin": "ㄋㄥˊ ㄍㄢˋ"
+        }
+      ],
+      "sentence": {
+        "text": "松鼠沿著樹幹往上爬。",
+        "blankAt": 5
+      },
+      "distractors": {
+        "shape": [
+          "朝",
+          "韓"
+        ],
+        "sound": [
+          "趕",
+          "甘"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.c-6572",
+      "kind": "char",
+      "char": "敲",
+      "zhuyin": "ㄑㄧㄠ",
+      "words": [
+        {
+          "text": "敲門",
+          "zhuyin": "ㄑㄧㄠ ㄇㄣˊ"
+        },
+        {
+          "text": "敲打",
+          "zhuyin": "ㄑㄧㄠ ㄉㄚˇ"
+        }
+      ],
+      "sentence": {
+        "text": "進房間以前，要先敲門。",
+        "blankAt": 8
+      },
+      "distractors": {
+        "shape": [
+          "高",
+          "鼓"
+        ],
+        "sound": [
+          "橋",
+          "巧"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.c-6bd2",
+      "kind": "char",
+      "char": "毒",
+      "zhuyin": "ㄉㄨˊ",
+      "words": [
+        {
+          "text": "病毒",
+          "zhuyin": "ㄅㄧㄥˋ ㄉㄨˊ"
+        },
+        {
+          "text": "中毒",
+          "zhuyin": "ㄓㄨㄥˋ ㄉㄨˊ"
+        }
+      ],
+      "sentence": {
+        "text": "認真洗手，可以洗掉手上的病毒。",
+        "blankAt": 13
+      },
+      "distractors": {
+        "shape": [
+          "每",
+          "青"
+        ],
+        "sound": [
+          "賭",
+          "度"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.c-860b",
+      "kind": "char",
+      "char": "蘋",
+      "zhuyin": "ㄆㄧㄥˊ",
+      "words": [
+        {
+          "text": "蘋果",
+          "zhuyin": "ㄆㄧㄥˊ ㄍㄨㄛˇ"
+        },
+        {
+          "text": "蘋果汁",
+          "zhuyin": "ㄆㄧㄥˊ ㄍㄨㄛˇ ㄓ"
+        }
+      ],
+      "sentence": {
+        "text": "我最愛吃又脆又甜的蘋果。",
+        "blankAt": 9
+      },
+      "distractors": {
+        "shape": [
+          "蘇",
+          "頻"
+        ],
+        "sound": [
+          "拼",
+          "病"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.c-822c",
+      "kind": "char",
+      "char": "般",
+      "zhuyin": "ㄅㄢ",
+      "words": [
+        {
+          "text": "一般",
+          "zhuyin": "ㄧˋ ㄅㄢ"
+        },
+        {
+          "text": "百般",
+          "zhuyin": "ㄅㄞˇ ㄅㄢ"
+        }
+      ],
+      "sentence": {
+        "text": "月亮像圓盤般掛在天上。",
+        "blankAt": 5
+      },
+      "distractors": {
+        "shape": [
+          "船",
+          "航"
+        ],
+        "sound": [
+          "板",
+          "半"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.c-6eab",
+      "kind": "char",
+      "char": "溫",
+      "zhuyin": "ㄨㄣ",
+      "words": [
+        {
+          "text": "溫暖",
+          "zhuyin": "ㄨㄣ ㄋㄨㄢˇ"
+        },
+        {
+          "text": "溫水",
+          "zhuyin": "ㄨㄣ ㄕㄨㄟˇ"
+        }
+      ],
+      "sentence": {
+        "text": "冬天喝一杯溫熱的牛奶，真舒服。",
+        "blankAt": 5
+      },
+      "distractors": {
+        "shape": [
+          "淺",
+          "混"
+        ],
+        "sound": [
+          "問",
+          "文"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.c-4e56",
+      "kind": "char",
+      "char": "乖",
+      "zhuyin": "ㄍㄨㄞ",
+      "words": [
+        {
+          "text": "乖巧",
+          "zhuyin": "ㄍㄨㄞ ㄑㄧㄠˇ"
+        },
+        {
+          "text": "乖乖",
+          "zhuyin": "ㄍㄨㄞ ㄍㄨㄞ"
+        }
+      ],
+      "sentence": {
+        "text": "妹妹很乖，自己把玩具收好。",
+        "blankAt": 3
+      },
+      "distractors": {
+        "shape": [
+          "乘",
+          "重"
+        ],
+        "sound": [
+          "怪",
+          "拐"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.c-85e5",
+      "kind": "char",
+      "char": "藥",
+      "zhuyin": "ㄧㄠˋ",
+      "words": [
+        {
+          "text": "吃藥",
+          "zhuyin": "ㄔ ㄧㄠˋ"
+        },
+        {
+          "text": "藥水",
+          "zhuyin": "ㄧㄠˋ ㄕㄨㄟˇ"
+        }
+      ],
+      "sentence": {
+        "text": "生病了，要按時吃藥。",
+        "blankAt": 8
+      },
+      "distractors": {
+        "shape": [
+          "葉",
+          "菜"
+        ],
+        "sound": [
+          "咬",
+          "腰"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.w-6eab-6696",
+      "kind": "word",
+      "text": "溫暖",
+      "zhuyin": "ㄨㄣ ㄋㄨㄢˇ",
+      "meaning": "暖和，讓人覺得舒服",
+      "example": "冬天的太陽照在身上，好溫暖。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.w-6e96-5099",
+      "kind": "word",
+      "text": "準備",
+      "zhuyin": "ㄓㄨㄣˇ ㄅㄟˋ",
+      "meaning": "事情開始以前先安排好",
+      "example": "明天要考試，我正在準備。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.w-80fd-5e79",
+      "kind": "word",
+      "text": "能幹",
+      "zhuyin": "ㄋㄥˊ ㄍㄢˋ",
+      "meaning": "很會做事",
+      "example": "姐姐很能幹，會煮飯也會修東西。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.w-75c5-6bd2",
+      "kind": "word",
+      "text": "病毒",
+      "zhuyin": "ㄅㄧㄥˋ ㄉㄨˊ",
+      "meaning": "會讓人生病的微小東西",
+      "example": "戴口罩可以減少病毒傳給別人。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.w-4e56-5de7",
+      "kind": "word",
+      "text": "乖巧",
+      "zhuyin": "ㄍㄨㄞ ㄑㄧㄠˇ",
+      "meaning": "聽話又懂事",
+      "example": "表妹很乖巧，會幫忙收拾碗筷。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.w-5544-6728-9ce5",
+      "kind": "word",
+      "text": "啄木鳥",
+      "zhuyin": "ㄓㄨㄛˊ ㄇㄨˋ ㄋㄧㄠˇ",
+      "meaning": "會用尖嘴敲樹找蟲吃的鳥",
+      "example": "啄木鳥用尖尖的嘴在樹上找蟲吃。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.w-807d-7b52",
+      "kind": "word",
+      "text": "聽筒",
+      "zhuyin": "ㄊㄧㄥ ㄊㄨㄥˇ",
+      "meaning": "醫生用來聽身體裡聲音的工具",
+      "example": "醫生用聽筒聽我的心跳。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.w-6a39-5e79",
+      "kind": "word",
+      "text": "樹幹",
+      "zhuyin": "ㄕㄨˋ ㄍㄢˋ",
+      "meaning": "樹木中間最粗的部分",
+      "example": "這棵大樹的樹幹很粗，要三個人才抱得住。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.w-6572-9580",
+      "kind": "word",
+      "text": "敲門",
+      "zhuyin": "ㄑㄧㄠ ㄇㄣˊ",
+      "meaning": "用手輕輕打門，讓裡面的人知道",
+      "example": "進別人的房間以前，要先敲門。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.w-85e5-6c34",
+      "kind": "word",
+      "text": "藥水",
+      "zhuyin": "ㄧㄠˋ ㄕㄨㄟˇ",
+      "meaning": "液體的藥",
+      "example": "感冒的時候，醫生要我按時喝藥水。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "gy.115-1.ny-g3.l09.q-mean-6eab-6696",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「溫暖」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "非常寒冷"
+        },
+        {
+          "id": "b",
+          "text": "又溼又滑，很容易跌倒"
+        },
+        {
+          "id": "c",
+          "text": "暖和，讓人覺得舒服"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "「溫暖」的意思是「暖和，讓人覺得舒服」。例如：冬天的太陽照在身上，好溫暖。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.q-mean-6e96-5099",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「準備」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "事情開始以前先安排好"
+        },
+        {
+          "id": "b",
+          "text": "事情做完以後才開始休息"
+        },
+        {
+          "id": "c",
+          "text": "忘了要做的事"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "「準備」的意思是「事情開始以前先安排好」。例如：明天要考試，我正在準備。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.q-mean-80fd-5e79",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「能幹」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "很會睡覺"
+        },
+        {
+          "id": "b",
+          "text": "很會做事"
+        },
+        {
+          "id": "c",
+          "text": "什麼事都不想做"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "「能幹」的意思是「很會做事」。例如：姐姐很能幹，會煮飯也會修東西。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.q-mean-75c5-6bd2",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「病毒」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "可以把生病的人治好的藥"
+        },
+        {
+          "id": "b",
+          "text": "身體需要的營養"
+        },
+        {
+          "id": "c",
+          "text": "會讓人生病的微小東西"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "「病毒」的意思是「會讓人生病的微小東西」。例如：戴口罩可以減少病毒傳給別人。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.q-mean-4e56-5de7",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「乖巧」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "聽話又懂事"
+        },
+        {
+          "id": "b",
+          "text": "又吵又鬧"
+        },
+        {
+          "id": "c",
+          "text": "動作非常慢"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "「乖巧」的意思是「聽話又懂事」。例如：表妹很乖巧，會幫忙收拾碗筷。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.q-fill-5544-6728-9ce5",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：（　　）用尖尖的嘴在樹上找蟲吃。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "小金魚"
+        },
+        {
+          "id": "b",
+          "text": "啄木鳥"
+        },
+        {
+          "id": "c",
+          "text": "北極熊"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "「啄木鳥」的意思是「會用尖嘴敲樹找蟲吃的鳥」，放進句子裡最通順。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.q-fill-807d-7b52",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：醫生用（　　）聽我的心跳。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "筆筒"
+        },
+        {
+          "id": "b",
+          "text": "蘋果"
+        },
+        {
+          "id": "c",
+          "text": "聽筒"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "「聽筒」的意思是「醫生用來聽身體裡聲音的工具」，放進句子裡最通順。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.q-fill-6a39-5e79",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：這棵大樹的（　　）很粗，要三個人才抱得住。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "樹幹"
+        },
+        {
+          "id": "b",
+          "text": "葉子"
+        },
+        {
+          "id": "c",
+          "text": "蘋果"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "「樹幹」的意思是「樹木中間最粗的部分」，放進句子裡最通順。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.q-fill-6572-9580",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：進別人的房間以前，要先（　　）。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "唱歌"
+        },
+        {
+          "id": "b",
+          "text": "敲門"
+        },
+        {
+          "id": "c",
+          "text": "吃藥"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "「敲門」的意思是「用手輕輕打門，讓裡面的人知道」，放進句子裡最通順。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l09.q-fill-85e5-6c34",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：感冒的時候，醫生要我按時喝（　　）。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "汽水"
+        },
+        {
+          "id": "b",
+          "text": "墨水"
+        },
+        {
+          "id": "c",
+          "text": "藥水"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "「藥水」的意思是「液體的藥」，放進句子裡最通順。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+{
+  "schemaVersion": 1,
+  "unitId": "gy.115-1.kh-g1.l02",
+  "subject": "guoyu",
+  "semester": "115-1",
+  "grade": 1,
+  "order": 2,
+  "title": "這是誰的？",
+  "titleZhuyin": "ㄓㄜˋ ㄕˋ ㄕㄟˊ ˙ㄉㄜ -",
+  "note": "語詞、易錯字與句子為自行編寫，未照抄課文。注音標實際讀音：「一」「不」標變調，輕聲用 ˙。",
+  "source": {
+    "schoolYear": 115,
+    "term": 1,
+    "publisher": "康軒",
+    "book": "國語 1 上",
+    "lesson": "第二課",
+    "refs": [
+      "康軒國小國語 1 上（115 學年度）生字表，依下列兩份整理資料逐字比對一致",
+      "Boba Chinese Classroom〈適用康軒國語的生字表〉（上學期依 115 學年度課次；字表整理自教育部教育百科・生字詞彙表）https://classroom.bbchinese.com/zh-TW/textbooks/kangxuan",
+      "slddq237-eng 共用教材 lessons-k1.js（依出版社「國小國語1上生字表」整理）https://github.com/slddq237-eng/Educational-Assessment-system-for-6-12-students-with-special-needs",
+      "第 2–4 課生字另經家長先前確認",
+      "注音：教育部《重編國語辭典修訂本》讀音（g0v moedict-data），破音字依語詞選讀音"
+    ],
+    "verifiedAt": "2026-12-23",
+    "status": "verified"
+  },
+  "items": [
+    {
+      "id": "gy.115-1.kh-g1.l02.c-9019",
+      "kind": "char",
+      "char": "這",
+      "zhuyin": "ㄓㄜˋ",
+      "words": [
+        {
+          "text": "這是",
+          "zhuyin": "ㄓㄜˋ ㄕˋ"
+        },
+        {
+          "text": "這裡",
+          "zhuyin": "ㄓㄜˋ ㄌㄧˇ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "過",
+          "道"
+        ],
+        "sound": [
+          "車"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l02.c-662f",
+      "kind": "char",
+      "char": "是",
+      "zhuyin": "ㄕˋ",
+      "words": [
+        {
+          "text": "也是",
+          "zhuyin": "ㄧㄝˇ ㄕˋ"
+        },
+        {
+          "text": "不是",
+          "zhuyin": "ㄅㄨˊ ㄕˋ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "早",
+          "足"
+        ],
+        "sound": [
+          "十"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l02.c-8ab0",
+      "kind": "char",
+      "char": "誰",
+      "zhuyin": "ㄕㄟˊ",
+      "words": [
+        {
+          "text": "誰的",
+          "zhuyin": "ㄕㄟˊ ˙ㄉㄜ"
+        },
+        {
+          "text": "是誰",
+          "zhuyin": "ㄕˋ ㄕㄟˊ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "推",
+          "課"
+        ],
+        "sound": [
+          "水"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l02.c-7684",
+      "kind": "char",
+      "char": "的",
+      "zhuyin": "˙ㄉㄜ",
+      "words": [
+        {
+          "text": "我的",
+          "zhuyin": "ㄨㄛˇ ˙ㄉㄜ"
+        },
+        {
+          "text": "你的",
+          "zhuyin": "ㄋㄧˇ ˙ㄉㄜ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "約",
+          "白"
+        ],
+        "sound": [
+          "大"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l02.c-6211",
+      "kind": "char",
+      "char": "我",
+      "zhuyin": "ㄨㄛˇ",
+      "words": [
+        {
+          "text": "我的",
+          "zhuyin": "ㄨㄛˇ ˙ㄉㄜ"
+        },
+        {
+          "text": "我們",
+          "zhuyin": "ㄨㄛˇ ˙ㄇㄣ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "找",
+          "成"
+        ],
+        "sound": [
+          "窩"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l02.c-5206",
+      "kind": "char",
+      "char": "分",
+      "zhuyin": "ㄈㄣ",
+      "words": [
+        {
+          "text": "分開",
+          "zhuyin": "ㄈㄣ ㄎㄞ"
+        },
+        {
+          "text": "平分",
+          "zhuyin": "ㄆㄧㄥˊ ㄈㄣ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "公",
+          "八"
+        ],
+        "sound": [
+          "粉"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l02.c-597d",
+      "kind": "char",
+      "char": "好",
+      "zhuyin": "ㄏㄠˇ",
+      "words": [
+        {
+          "text": "好人",
+          "zhuyin": "ㄏㄠˇ ㄖㄣˊ"
+        },
+        {
+          "text": "很好",
+          "zhuyin": "ㄏㄣˇ ㄏㄠˇ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "她",
+          "如"
+        ],
+        "sound": [
+          "號"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l02.c-4e86",
+      "kind": "char",
+      "char": "了",
+      "zhuyin": "˙ㄌㄜ",
+      "words": [
+        {
+          "text": "好了",
+          "zhuyin": "ㄏㄠˇ ˙ㄌㄜ"
+        },
+        {
+          "text": "到了",
+          "zhuyin": "ㄉㄠˋ ˙ㄌㄜ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "子",
+          "丁"
+        ],
+        "sound": [
+          "樂"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l02.c-554a",
+      "kind": "char",
+      "char": "啊",
+      "zhuyin": "˙ㄚ",
+      "words": [
+        {
+          "text": "好啊",
+          "zhuyin": "ㄏㄠˇ ˙ㄚ"
+        },
+        {
+          "text": "對啊",
+          "zhuyin": "ㄉㄨㄟˋ ˙ㄚ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "呵",
+          "何"
+        ],
+        "sound": [
+          "大"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l02.c-591a",
+      "kind": "char",
+      "char": "多",
+      "zhuyin": "ㄉㄨㄛ",
+      "words": [
+        {
+          "text": "好多",
+          "zhuyin": "ㄏㄠˇ ㄉㄨㄛ"
+        },
+        {
+          "text": "多少",
+          "zhuyin": "ㄉㄨㄛ ㄕㄠˇ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "名",
+          "夕"
+        ],
+        "sound": [
+          "朵"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l02.c-500b",
+      "kind": "char",
+      "char": "個",
+      "zhuyin": "ㄍㄜˋ",
+      "words": [
+        {
+          "text": "個子",
+          "zhuyin": "ㄍㄜˋ ˙ㄗ"
+        },
+        {
+          "text": "個人",
+          "zhuyin": "ㄍㄜˋ ㄖㄣˊ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "們",
+          "回"
+        ],
+        "sound": [
+          "歌"
+        ]
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "gy.115-1.kh-g1.l02.q-order-whose-book",
+      "type": "ordering",
+      "tags": [
+        "sentence"
+      ],
+      "prompt": {
+        "text": "排成一句話",
+        "zhuyin": "ㄆㄞˊ ㄔㄥˊ ㄧˊ ㄐㄩˋ ㄏㄨㄚˋ"
+      },
+      "tokens": [
+        {
+          "id": "t2",
+          "text": "是",
+          "zhuyin": "ㄕˋ"
+        },
+        {
+          "id": "t3",
+          "text": "誰的",
+          "zhuyin": "ㄕㄟˊ ˙ㄉㄜ"
+        },
+        {
+          "id": "t1",
+          "text": "這本書",
+          "zhuyin": "ㄓㄜˋ ㄅㄣˇ ㄕㄨ"
+        }
+      ],
+      "answers": [
+        [
+          "t1",
+          "t2",
+          "t3"
+        ]
+      ],
+      "explanation": {
+        "text": "這本書是誰的？",
+        "zhuyin": "ㄓㄜˋ ㄅㄣˇ ㄕㄨ ㄕˋ ㄕㄟˊ ˙ㄉㄜ -"
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l02.q-order-cake-shared",
+      "type": "ordering",
+      "tags": [
+        "sentence"
+      ],
+      "prompt": {
+        "text": "排成一句話",
+        "zhuyin": "ㄆㄞˊ ㄔㄥˊ ㄧˊ ㄐㄩˋ ㄏㄨㄚˋ"
+      },
+      "tokens": [
+        {
+          "id": "t3",
+          "text": "了",
+          "zhuyin": "˙ㄌㄜ"
+        },
+        {
+          "id": "t1",
+          "text": "蛋糕",
+          "zhuyin": "ㄉㄢˋ ㄍㄠ"
+        },
+        {
+          "id": "t2",
+          "text": "分好",
+          "zhuyin": "ㄈㄣ ㄏㄠˇ"
+        }
+      ],
+      "answers": [
+        [
+          "t1",
+          "t2",
+          "t3"
+        ],
+        [
+          "t2",
+          "t3",
+          "t1"
+        ]
+      ],
+      "explanation": {
+        "text": "蛋糕分好了。",
+        "zhuyin": "ㄉㄢˋ ㄍㄠ ㄈㄣ ㄏㄠˇ ˙ㄌㄜ -"
+      }
+    }
+  ]
+}

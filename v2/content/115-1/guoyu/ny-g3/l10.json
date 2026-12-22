@@ -1,0 +1,849 @@
+{
+  "schemaVersion": 1,
+  "unitId": "gy.115-1.ny-g3.l10",
+  "subject": "guoyu",
+  "semester": "115-1",
+  "grade": 3,
+  "order": 10,
+  "title": "唉呀！誤會大了",
+  "note": "例句、語詞解釋、題目與易錯字為自行編寫，未照抄課文、習作或出版社語詞解釋。",
+  "source": {
+    "schoolYear": 115,
+    "term": 1,
+    "publisher": "南一",
+    "book": "國語 3 上",
+    "lesson": "第十課",
+    "refs": [
+      "南一國小國語 3 上（115 學年度）：課名依南投縣敦和國小 115 學年度三年級國語課程計畫 https://dhps.ntct.edu.tw/var/file/61/1061/img/5762/2-5-3-1.pdf",
+      "生字：slddq237-eng 共用教材 lessons-n3.js（依出版社「國語3上(第五冊)各課生字表」整理）https://github.com/slddq237-eng/Educational-Assessment-system-for-6-12-students-with-special-needs",
+      "新舊版差異字（第 7 課淘、第 8 課店誤數、第 9 課溫乖、第 12 課免）經家長翻課本生字表確認為新版（2026-12-23）",
+      "注音：教育部《重編國語辭典修訂本》讀音（g0v moedict-data），破音字依語詞選讀音"
+    ],
+    "verifiedAt": "2026-12-23",
+    "status": "verified"
+  },
+  "items": [
+    {
+      "id": "gy.115-1.ny-g3.l10.c-6975",
+      "kind": "char",
+      "char": "極",
+      "zhuyin": "ㄐㄧˊ",
+      "words": [
+        {
+          "text": "北極",
+          "zhuyin": "ㄅㄟˇ ㄐㄧˊ"
+        },
+        {
+          "text": "極少",
+          "zhuyin": "ㄐㄧˊ ㄕㄠˇ"
+        }
+      ],
+      "sentence": {
+        "text": "北極熊住在很冷的地方。",
+        "blankAt": 1
+      },
+      "distractors": {
+        "shape": [
+          "柳",
+          "桂"
+        ],
+        "sound": [
+          "雞",
+          "記"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.c-718a",
+      "kind": "char",
+      "char": "熊",
+      "zhuyin": "ㄒㄩㄥˊ",
+      "words": [
+        {
+          "text": "北極熊",
+          "zhuyin": "ㄅㄟˇ ㄐㄧˊ ㄒㄩㄥˊ"
+        },
+        {
+          "text": "小熊",
+          "zhuyin": "ㄒㄧㄠˇ ㄒㄩㄥˊ"
+        }
+      ],
+      "sentence": {
+        "text": "動物園裡的黑熊正在睡午覺。",
+        "blankAt": 6
+      },
+      "distractors": {
+        "shape": [
+          "能",
+          "態"
+        ],
+        "sound": [
+          "兄",
+          "胸"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.c-96ea",
+      "kind": "char",
+      "char": "雪",
+      "zhuyin": "ㄒㄩㄝˇ",
+      "words": [
+        {
+          "text": "下雪",
+          "zhuyin": "ㄒㄧㄚˋ ㄒㄩㄝˇ"
+        },
+        {
+          "text": "雪人",
+          "zhuyin": "ㄒㄩㄝˇ ㄖㄣˊ"
+        }
+      ],
+      "sentence": {
+        "text": "山上下雪了，到處一片白。",
+        "blankAt": 3
+      },
+      "distractors": {
+        "shape": [
+          "雷",
+          "雲"
+        ],
+        "sound": [
+          "學",
+          "靴"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.c-8166",
+      "kind": "char",
+      "char": "腦",
+      "zhuyin": "ㄋㄠˇ",
+      "words": [
+        {
+          "text": "電腦",
+          "zhuyin": "ㄉㄧㄢˋ ㄋㄠˇ"
+        },
+        {
+          "text": "頭腦",
+          "zhuyin": "ㄊㄡˊ ㄋㄠˇ"
+        }
+      ],
+      "sentence": {
+        "text": "爸爸用電腦寫信。",
+        "blankAt": 4
+      },
+      "distractors": {
+        "shape": [
+          "胸",
+          "膽"
+        ],
+        "sound": [
+          "鬧",
+          "老"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.c-5be6",
+      "kind": "char",
+      "char": "實",
+      "zhuyin": "ㄕˊ",
+      "words": [
+        {
+          "text": "其實",
+          "zhuyin": "ㄑㄧˊ ㄕˊ"
+        },
+        {
+          "text": "老實",
+          "zhuyin": "ㄌㄠˇ ㄕˊ"
+        }
+      ],
+      "sentence": {
+        "text": "他看起來很兇，其實很溫柔。",
+        "blankAt": 8
+      },
+      "distractors": {
+        "shape": [
+          "寶",
+          "賓"
+        ],
+        "sound": [
+          "師",
+          "是"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.c-6839",
+      "kind": "char",
+      "char": "根",
+      "zhuyin": "ㄍㄣ",
+      "words": [
+        {
+          "text": "樹根",
+          "zhuyin": "ㄕㄨˋ ㄍㄣ"
+        },
+        {
+          "text": "根本",
+          "zhuyin": "ㄍㄣ ㄅㄣˇ"
+        }
+      ],
+      "sentence": {
+        "text": "大樹的根長在泥土裡。",
+        "blankAt": 3
+      },
+      "distractors": {
+        "shape": [
+          "銀",
+          "板"
+        ],
+        "sound": [
+          "剛",
+          "恨"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.c-53cd",
+      "kind": "char",
+      "char": "反",
+      "zhuyin": "ㄈㄢˇ",
+      "words": [
+        {
+          "text": "相反",
+          "zhuyin": "ㄒㄧㄤ ㄈㄢˇ"
+        },
+        {
+          "text": "反面",
+          "zhuyin": "ㄈㄢˇ ㄇㄧㄢˋ"
+        }
+      ],
+      "sentence": {
+        "text": "冷和熱的意思剛好相反。",
+        "blankAt": 9
+      },
+      "distractors": {
+        "shape": [
+          "友",
+          "皮"
+        ],
+        "sound": [
+          "飯",
+          "凡"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.c-5c04",
+      "kind": "char",
+      "char": "射",
+      "zhuyin": "ㄕㄜˋ",
+      "words": [
+        {
+          "text": "發射",
+          "zhuyin": "ㄈㄚ ㄕㄜˋ"
+        },
+        {
+          "text": "射箭",
+          "zhuyin": "ㄕㄜˋ ㄐㄧㄢˋ"
+        }
+      ],
+      "sentence": {
+        "text": "太空船準備發射，大家都很緊張。",
+        "blankAt": 6
+      },
+      "distractors": {
+        "shape": [
+          "謝",
+          "躺"
+        ],
+        "sound": [
+          "蛇",
+          "捨"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.c-819a",
+      "kind": "char",
+      "char": "膚",
+      "zhuyin": "ㄈㄨ",
+      "words": [
+        {
+          "text": "皮膚",
+          "zhuyin": "ㄆㄧˊ ㄈㄨ"
+        },
+        {
+          "text": "膚色",
+          "zhuyin": "ㄈㄨ ㄙㄜˋ"
+        }
+      ],
+      "sentence": {
+        "text": "夏天要擦防晒乳保護皮膚。",
+        "blankAt": 10
+      },
+      "distractors": {
+        "shape": [
+          "虎",
+          "盧"
+        ],
+        "sound": [
+          "福",
+          "父"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.c-8c6c",
+      "kind": "char",
+      "char": "豬",
+      "zhuyin": "ㄓㄨ",
+      "words": [
+        {
+          "text": "小豬",
+          "zhuyin": "ㄒㄧㄠˇ ㄓㄨ"
+        },
+        {
+          "text": "豬肉",
+          "zhuyin": "ㄓㄨ ㄖㄡˋ"
+        }
+      ],
+      "sentence": {
+        "text": "農場裡的小豬吃得圓滾滾的。",
+        "blankAt": 5
+      },
+      "distractors": {
+        "shape": [
+          "貓",
+          "都"
+        ],
+        "sound": [
+          "竹",
+          "主"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.c-5446",
+      "kind": "char",
+      "char": "呆",
+      "zhuyin": "ㄉㄞ",
+      "words": [
+        {
+          "text": "發呆",
+          "zhuyin": "ㄈㄚ ㄉㄞ"
+        },
+        {
+          "text": "呆住",
+          "zhuyin": "ㄉㄞ ㄓㄨˋ"
+        }
+      ],
+      "sentence": {
+        "text": "上課不要看著窗外發呆。",
+        "blankAt": 9
+      },
+      "distractors": {
+        "shape": [
+          "杏",
+          "吞"
+        ],
+        "sound": [
+          "帶",
+          "歹"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.c-5370",
+      "kind": "char",
+      "char": "印",
+      "zhuyin": "ㄧㄣˋ",
+      "words": [
+        {
+          "text": "腳印",
+          "zhuyin": "ㄐㄧㄠˇ ㄧㄣˋ"
+        },
+        {
+          "text": "印象",
+          "zhuyin": "ㄧㄣˋ ㄒㄧㄤˋ"
+        }
+      ],
+      "sentence": {
+        "text": "沙灘上留下一排小小的腳印。",
+        "blankAt": 11
+      },
+      "distractors": {
+        "shape": [
+          "即",
+          "卵"
+        ],
+        "sound": [
+          "因",
+          "引"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.c-8c61",
+      "kind": "char",
+      "char": "象",
+      "zhuyin": "ㄒㄧㄤˋ",
+      "words": [
+        {
+          "text": "大象",
+          "zhuyin": "ㄉㄚˋ ㄒㄧㄤˋ"
+        },
+        {
+          "text": "印象",
+          "zhuyin": "ㄧㄣˋ ㄒㄧㄤˋ"
+        }
+      ],
+      "sentence": {
+        "text": "大象用長長的鼻子喝水。",
+        "blankAt": 1
+      },
+      "distractors": {
+        "shape": [
+          "家",
+          "豪"
+        ],
+        "sound": [
+          "想",
+          "香"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.c-61b6",
+      "kind": "char",
+      "char": "憶",
+      "zhuyin": "ㄧˋ",
+      "words": [
+        {
+          "text": "記憶",
+          "zhuyin": "ㄐㄧˋ ㄧˋ"
+        },
+        {
+          "text": "回憶",
+          "zhuyin": "ㄏㄨㄟˊ ㄧˋ"
+        }
+      ],
+      "sentence": {
+        "text": "看著照片，我想起美好的回憶。",
+        "blankAt": 12
+      },
+      "distractors": {
+        "shape": [
+          "懷",
+          "情"
+        ],
+        "sound": [
+          "姨",
+          "椅"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.c-6efe",
+      "kind": "char",
+      "char": "滾",
+      "zhuyin": "ㄍㄨㄣˇ",
+      "words": [
+        {
+          "text": "打滾",
+          "zhuyin": "ㄉㄚˇ ㄍㄨㄣˇ"
+        },
+        {
+          "text": "滾動",
+          "zhuyin": "ㄍㄨㄣˇ ㄉㄨㄥˋ"
+        }
+      ],
+      "sentence": {
+        "text": "皮球從斜坡上滾下來。",
+        "blankAt": 6
+      },
+      "distractors": {
+        "shape": [
+          "液",
+          "深"
+        ],
+        "sound": [
+          "棍",
+          "昆"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.w-5176-5be6",
+      "kind": "word",
+      "text": "其實",
+      "zhuyin": "ㄑㄧˊ ㄕˊ",
+      "meaning": "事情真正的情況是這樣",
+      "example": "他看起來很冷靜，其實心裡很緊張。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.w-53cd-5c04",
+      "kind": "word",
+      "text": "反射",
+      "zhuyin": "ㄈㄢˇ ㄕㄜˋ",
+      "meaning": "光線碰到物體以後折回來",
+      "example": "鏡子能反射光線。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.w-5370-8c61",
+      "kind": "word",
+      "text": "印象",
+      "zhuyin": "ㄧㄣˋ ㄒㄧㄤˋ",
+      "meaning": "看過或聽過以後，留在心裡的樣子",
+      "example": "這部電影讓我印象很深。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.w-8a18-61b6",
+      "kind": "word",
+      "text": "記憶",
+      "zhuyin": "ㄐㄧˋ ㄧˋ",
+      "meaning": "記在心裡的事情",
+      "example": "那次露營是我最快樂的記憶。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.w-767c-5446",
+      "kind": "word",
+      "text": "發呆",
+      "zhuyin": "ㄈㄚ ㄉㄞ",
+      "meaning": "愣愣的，沒有注意身邊的事",
+      "example": "他坐在窗邊發呆，沒聽到我叫他。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.w-76ae-819a",
+      "kind": "word",
+      "text": "皮膚",
+      "zhuyin": "ㄆㄧˊ ㄈㄨ",
+      "meaning": "包在身體最外面的部分",
+      "example": "太陽很大，要擦防晒乳保護皮膚。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.w-96fb-8166",
+      "kind": "word",
+      "text": "電腦",
+      "zhuyin": "ㄉㄧㄢˋ ㄋㄠˇ",
+      "meaning": "可以打字、查資料的機器",
+      "example": "爸爸用電腦寫報告。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.w-6253-6efe",
+      "kind": "word",
+      "text": "打滾",
+      "zhuyin": "ㄉㄚˇ ㄍㄨㄣˇ",
+      "meaning": "躺著轉來轉去",
+      "example": "小狗在草地上開心地打滾。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.w-96ea-767d",
+      "kind": "word",
+      "text": "雪白",
+      "zhuyin": "ㄒㄩㄝˇ ㄅㄞˊ",
+      "meaning": "像雪一樣白",
+      "example": "這隻小兔子全身雪白，像一團棉花。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.w-8070-660e",
+      "kind": "word",
+      "text": "聰明",
+      "zhuyin": "ㄘㄨㄥ ㄇㄧㄥˊ",
+      "meaning": "學得快、頭腦好",
+      "example": "小猴子很聰明，學一次就會了。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "gy.115-1.ny-g3.l10.q-mean-5176-5be6",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「其實」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "事情真正的情況是這樣"
+        },
+        {
+          "id": "b",
+          "text": "事情還沒有開始就結束了"
+        },
+        {
+          "id": "c",
+          "text": "一定不會發生"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "「其實」的意思是「事情真正的情況是這樣」。例如：他看起來很冷靜，其實心裡很緊張。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.q-mean-53cd-5c04",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「反射」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "水慢慢結成冰"
+        },
+        {
+          "id": "b",
+          "text": "光線碰到物體以後折回來"
+        },
+        {
+          "id": "c",
+          "text": "光線碰到物體以後完全消失"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "「反射」的意思是「光線碰到物體以後折回來」。例如：鏡子能反射光線。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.q-mean-5370-8c61",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「印象」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "貼在牆上的圖畫"
+        },
+        {
+          "id": "b",
+          "text": "從來沒有看過，也沒有聽過的東西"
+        },
+        {
+          "id": "c",
+          "text": "看過或聽過以後，留在心裡的樣子"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "「印象」的意思是「看過或聽過以後，留在心裡的樣子」。例如：這部電影讓我印象很深。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.q-mean-8a18-61b6",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「記憶」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "記在心裡的事情"
+        },
+        {
+          "id": "b",
+          "text": "還沒有做的事情"
+        },
+        {
+          "id": "c",
+          "text": "完全忘掉的東西"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "「記憶」的意思是「記在心裡的事情」。例如：那次露營是我最快樂的記憶。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.q-mean-767c-5446",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「發呆」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "很認真地聽別人說話，還做筆記"
+        },
+        {
+          "id": "b",
+          "text": "愣愣的，沒有注意身邊的事"
+        },
+        {
+          "id": "c",
+          "text": "跑得非常快"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "「發呆」的意思是「愣愣的，沒有注意身邊的事」。例如：他坐在窗邊發呆，沒聽到我叫他。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.q-fill-76ae-819a",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：太陽很大，要擦防晒乳保護（　　）。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "樹根"
+        },
+        {
+          "id": "b",
+          "text": "電腦"
+        },
+        {
+          "id": "c",
+          "text": "皮膚"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "「皮膚」的意思是「包在身體最外面的部分」，放進句子裡最通順。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.q-fill-96fb-8166",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：爸爸用（　　）寫報告。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "電腦"
+        },
+        {
+          "id": "b",
+          "text": "雨傘"
+        },
+        {
+          "id": "c",
+          "text": "冰箱"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "「電腦」的意思是「可以打字、查資料的機器」，放進句子裡最通順。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.q-fill-6253-6efe",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：小狗在草地上開心地（　　）。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "下雪"
+        },
+        {
+          "id": "b",
+          "text": "打滾"
+        },
+        {
+          "id": "c",
+          "text": "開花"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "「打滾」的意思是「躺著轉來轉去」，放進句子裡最通順。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.q-fill-96ea-767d",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：這隻小兔子全身（　　），像一團棉花。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "漆黑"
+        },
+        {
+          "id": "b",
+          "text": "火紅"
+        },
+        {
+          "id": "c",
+          "text": "雪白"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "「雪白」的意思是「像雪一樣白」，放進句子裡最通順。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l10.q-fill-8070-660e",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：小猴子很（　　），學一次就會了。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "聰明"
+        },
+        {
+          "id": "b",
+          "text": "雪白"
+        },
+        {
+          "id": "c",
+          "text": "糊塗"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "「聰明」的意思是「學得快、頭腦好」，放進句子裡最通順。"
+      }
+    }
+  ]
+}

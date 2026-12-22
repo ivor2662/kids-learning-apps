@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 1,
+  "unitId": "gy.115-1.kh-g1.l01",
+  "subject": "guoyu",
+  "semester": "115-1",
+  "grade": 1,
+  "order": 1,
+  "title": "拍拍手",
+  "titleZhuyin": "ㄆㄞ ㄆㄞ ㄕㄡˇ",
+  "note": "語詞、易錯字與句子為自行編寫，未照抄課文。注音標實際讀音：「一」「不」標變調，輕聲用 ˙。",
+  "source": {
+    "schoolYear": 115,
+    "term": 1,
+    "publisher": "康軒",
+    "book": "國語 1 上",
+    "lesson": "第一課",
+    "refs": [
+      "康軒國小國語 1 上（115 學年度）生字表，依下列兩份整理資料逐字比對一致",
+      "Boba Chinese Classroom〈適用康軒國語的生字表〉（上學期依 115 學年度課次；字表整理自教育部教育百科・生字詞彙表）https://classroom.bbchinese.com/zh-TW/textbooks/kangxuan",
+      "slddq237-eng 共用教材 lessons-k1.js（依出版社「國小國語1上生字表」整理）https://github.com/slddq237-eng/Educational-Assessment-system-for-6-12-students-with-special-needs",
+      "注音：教育部《重編國語辭典修訂本》讀音（g0v moedict-data），破音字依語詞選讀音"
+    ],
+    "verifiedAt": "2026-12-23",
+    "status": "verified"
+  },
+  "items": [
+    {
+      "id": "gy.115-1.kh-g1.l01.c-62cd",
+      "kind": "char",
+      "char": "拍",
+      "zhuyin": "ㄆㄞ",
+      "words": [
+        {
+          "text": "拍手",
+          "zhuyin": "ㄆㄞ ㄕㄡˇ"
+        },
+        {
+          "text": "拍球",
+          "zhuyin": "ㄆㄞ ㄑㄧㄡˊ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "抱",
+          "打"
+        ],
+        "sound": [
+          "牌"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l01.c-624b",
+      "kind": "char",
+      "char": "手",
+      "zhuyin": "ㄕㄡˇ",
+      "words": [
+        {
+          "text": "小手",
+          "zhuyin": "ㄒㄧㄠˇ ㄕㄡˇ"
+        },
+        {
+          "text": "拍手",
+          "zhuyin": "ㄆㄞ ㄕㄡˇ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "毛",
+          "牛"
+        ],
+        "sound": [
+          "收"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l01.c-5de6",
+      "kind": "char",
+      "char": "左",
+      "zhuyin": "ㄗㄨㄛˇ",
+      "words": [
+        {
+          "text": "左手",
+          "zhuyin": "ㄗㄨㄛˇ ㄕㄡˇ"
+        },
+        {
+          "text": "左邊",
+          "zhuyin": "ㄗㄨㄛˇ ㄅㄧㄢ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "在",
+          "右"
+        ],
+        "sound": [
+          "做"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l01.c-53f3",
+      "kind": "char",
+      "char": "右",
+      "zhuyin": "ㄧㄡˋ",
+      "words": [
+        {
+          "text": "右手",
+          "zhuyin": "ㄧㄡˋ ㄕㄡˇ"
+        },
+        {
+          "text": "右邊",
+          "zhuyin": "ㄧㄡˋ ㄅㄧㄢ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "石",
+          "左"
+        ],
+        "sound": [
+          "油"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l01.c-4f60",
+      "kind": "char",
+      "char": "你",
+      "zhuyin": "ㄋㄧˇ",
+      "words": [
+        {
+          "text": "你好",
+          "zhuyin": "ㄋㄧˇ ㄏㄠˇ"
+        },
+        {
+          "text": "你們",
+          "zhuyin": "ㄋㄧˇ ˙ㄇㄣ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "他",
+          "好"
+        ],
+        "sound": [
+          "泥"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l01.c-4ed6",
+      "kind": "char",
+      "char": "他",
+      "zhuyin": "ㄊㄚ",
+      "words": [
+        {
+          "text": "他們",
+          "zhuyin": "ㄊㄚ ˙ㄇㄣ"
+        },
+        {
+          "text": "他的",
+          "zhuyin": "ㄊㄚ ˙ㄉㄜ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "你",
+          "也"
+        ],
+        "sound": [
+          "打"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l01.c-4e5f",
+      "kind": "char",
+      "char": "也",
+      "zhuyin": "ㄧㄝˇ",
+      "words": [
+        {
+          "text": "也是",
+          "zhuyin": "ㄧㄝˇ ㄕˋ"
+        },
+        {
+          "text": "也好",
+          "zhuyin": "ㄧㄝˇ ㄏㄠˇ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "他",
+          "巴"
+        ],
+        "sound": [
+          "夜"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l01.c-4e0a",
+      "kind": "char",
+      "char": "上",
+      "zhuyin": "ㄕㄤˋ",
+      "words": [
+        {
+          "text": "上山",
+          "zhuyin": "ㄕㄤˋ ㄕㄢ"
+        },
+        {
+          "text": "上學",
+          "zhuyin": "ㄕㄤˋ ㄒㄩㄝˊ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "下",
+          "土"
+        ],
+        "sound": [
+          "傷"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l01.c-4e0b",
+      "kind": "char",
+      "char": "下",
+      "zhuyin": "ㄒㄧㄚˋ",
+      "words": [
+        {
+          "text": "下山",
+          "zhuyin": "ㄒㄧㄚˋ ㄕㄢ"
+        },
+        {
+          "text": "下課",
+          "zhuyin": "ㄒㄧㄚˋ ㄎㄜˋ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "上",
+          "不"
+        ],
+        "sound": [
+          "蝦"
+        ]
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "gy.115-1.kh-g1.l01.q-order-he-claps",
+      "type": "ordering",
+      "tags": [
+        "sentence"
+      ],
+      "prompt": {
+        "text": "排成一句話",
+        "zhuyin": "ㄆㄞˊ ㄔㄥˊ ㄧˊ ㄐㄩˋ ㄏㄨㄚˋ"
+      },
+      "tokens": [
+        {
+          "id": "t2",
+          "text": "也",
+          "zhuyin": "ㄧㄝˇ"
+        },
+        {
+          "id": "t3",
+          "text": "拍手",
+          "zhuyin": "ㄆㄞ ㄕㄡˇ"
+        },
+        {
+          "id": "t1",
+          "text": "他",
+          "zhuyin": "ㄊㄚ"
+        }
+      ],
+      "answers": [
+        [
+          "t1",
+          "t2",
+          "t3"
+        ]
+      ],
+      "explanation": {
+        "text": "他也拍手。",
+        "zhuyin": "ㄊㄚ ㄧㄝˇ ㄆㄞ ㄕㄡˇ -"
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l01.q-order-raise-right-hand",
+      "type": "ordering",
+      "tags": [
+        "sentence"
+      ],
+      "prompt": {
+        "text": "排成一句話",
+        "zhuyin": "ㄆㄞˊ ㄔㄥˊ ㄧˊ ㄐㄩˋ ㄏㄨㄚˋ"
+      },
+      "tokens": [
+        {
+          "id": "t2",
+          "text": "舉起",
+          "zhuyin": "ㄐㄩˇ ㄑㄧˇ"
+        },
+        {
+          "id": "t3",
+          "text": "右手",
+          "zhuyin": "ㄧㄡˋ ㄕㄡˇ"
+        },
+        {
+          "id": "t1",
+          "text": "你",
+          "zhuyin": "ㄋㄧˇ"
+        }
+      ],
+      "answers": [
+        [
+          "t1",
+          "t2",
+          "t3"
+        ]
+      ],
+      "explanation": {
+        "text": "你舉起右手。",
+        "zhuyin": "ㄋㄧˇ ㄐㄩˇ ㄑㄧˇ ㄧㄡˋ ㄕㄡˇ -"
+      }
+    }
+  ]
+}
