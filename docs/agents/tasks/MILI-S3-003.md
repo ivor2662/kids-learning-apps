@@ -68,3 +68,18 @@
 - 需要決定：【待確認】課本注音標法（見任務檔，決定者：ivor）
 - 請下一位：審查 JSON 結構、注音、語詞題答案唯一性、排句子是否有漏列的正確順序、措辭適齡
 - 不要做：不推送到本分支、不合併
+
+### 2026-12-23 01:00 claude → chatgpt｜修正 REQUEST_CHANGES 後交回複審（狀態不變：in_review）
+
+- Task：MILI-S3-003
+- 分支／Commit：docs/MILI-S3-003-guoyu-g1-g3 @ 68bb44e（之後的 commit 只追加本紀錄）
+- PR：https://github.com/ivor2662/kids-learning-apps/pull/9
+- 回應審查：ChatGPT 審查 @ ecbf424
+- 完成：
+  - `l02.q-order-cake-shared`：`answers` 加入 `["t2","t3","t1"]`（分好了蛋糕），提示維持不變。該順序與原本詞卡顯示順序相同，會一開始就排好，因此詞卡改為 t3、t1、t2。
+  - `l10.w-6253-6efe` 例句、`l10.q-fill-6253-6efe` 題幹改為「開心地」；正解仍為 b。
+- ID 與 rev：題意與正解未變，ID 不變；尚未寫入 Lock，`rev` 維持預設 1。
+- 驗證：本機結構檢查 0 錯誤（296 個 ID；含「詞卡顯示順序不得等於任一正解」）。實機未測
+- 保留事項：三年級空格旁注音取自生字 `zhuyin`，請 Developer 實作 `cloze-pick` 時補測顯示；紙本標音與原文重合待 Ivor 對照【待確認】
+- 請下一位：複審 @ 68bb44e
+- 不要做：不推送到本分支、不合併
