@@ -1,0 +1,849 @@
+{
+  "schemaVersion": 1,
+  "unitId": "gy.115-1.ny-g3.l08",
+  "subject": "guoyu",
+  "semester": "115-1",
+  "grade": 3,
+  "order": 8,
+  "title": "魔「髮」哥哥",
+  "note": "例句、語詞解釋、題目與易錯字為自行編寫，未照抄課文、習作或出版社語詞解釋。",
+  "source": {
+    "schoolYear": 115,
+    "term": 1,
+    "publisher": "南一",
+    "book": "國語 3 上",
+    "lesson": "第八課",
+    "refs": [
+      "南一國小國語 3 上（115 學年度）：課名依南投縣敦和國小 115 學年度三年級國語課程計畫 https://dhps.ntct.edu.tw/var/file/61/1061/img/5762/2-5-3-1.pdf",
+      "生字：slddq237-eng 共用教材 lessons-n3.js（依出版社「國語3上(第五冊)各課生字表」整理）https://github.com/slddq237-eng/Educational-Assessment-system-for-6-12-students-with-special-needs",
+      "新舊版差異字（第 7 課淘、第 8 課店誤數、第 9 課溫乖、第 12 課免）經家長翻課本生字表確認為新版（2026-12-23）",
+      "注音：教育部《重編國語辭典修訂本》讀音（g0v moedict-data），破音字依語詞選讀音"
+    ],
+    "verifiedAt": "2026-12-23",
+    "status": "verified"
+  },
+  "items": [
+    {
+      "id": "gy.115-1.ny-g3.l08.c-5e97",
+      "kind": "char",
+      "char": "店",
+      "zhuyin": "ㄉㄧㄢˋ",
+      "words": [
+        {
+          "text": "書店",
+          "zhuyin": "ㄕㄨ ㄉㄧㄢˋ"
+        },
+        {
+          "text": "商店",
+          "zhuyin": "ㄕㄤ ㄉㄧㄢˋ"
+        }
+      ],
+      "sentence": {
+        "text": "巷口新開了一家麵包店。",
+        "blankAt": 9
+      },
+      "distractors": {
+        "shape": [
+          "床",
+          "座"
+        ],
+        "sound": [
+          "點",
+          "添"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.c-9b54",
+      "kind": "char",
+      "char": "魔",
+      "zhuyin": "ㄇㄛˊ",
+      "words": [
+        {
+          "text": "魔術",
+          "zhuyin": "ㄇㄛˊ ㄕㄨˋ"
+        },
+        {
+          "text": "魔法",
+          "zhuyin": "ㄇㄛˊ ㄈㄚˇ"
+        }
+      ],
+      "sentence": {
+        "text": "故事裡的仙女用魔法變出一輛馬車。",
+        "blankAt": 7
+      },
+      "distractors": {
+        "shape": [
+          "麻",
+          "鬼"
+        ],
+        "sound": [
+          "墨",
+          "末"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.c-570d",
+      "kind": "char",
+      "char": "圍",
+      "zhuyin": "ㄨㄟˊ",
+      "words": [
+        {
+          "text": "圍巾",
+          "zhuyin": "ㄨㄟˊ ㄐㄧㄣ"
+        },
+        {
+          "text": "周圍",
+          "zhuyin": "ㄓㄡ ㄨㄟˊ"
+        }
+      ],
+      "sentence": {
+        "text": "大家圍成一個圓圈坐下來。",
+        "blankAt": 2
+      },
+      "distractors": {
+        "shape": [
+          "團",
+          "園"
+        ],
+        "sound": [
+          "位",
+          "偉"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.c-5dfe",
+      "kind": "char",
+      "char": "巾",
+      "zhuyin": "ㄐㄧㄣ",
+      "words": [
+        {
+          "text": "毛巾",
+          "zhuyin": "ㄇㄠˊ ㄐㄧㄣ"
+        },
+        {
+          "text": "圍巾",
+          "zhuyin": "ㄨㄟˊ ㄐㄧㄣ"
+        }
+      ],
+      "sentence": {
+        "text": "游泳完，我用毛巾擦乾身體。",
+        "blankAt": 7
+      },
+      "distractors": {
+        "shape": [
+          "中",
+          "市"
+        ],
+        "sound": [
+          "緊",
+          "近"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.c-8996",
+      "kind": "char",
+      "char": "視",
+      "zhuyin": "ㄕˋ",
+      "words": [
+        {
+          "text": "電視",
+          "zhuyin": "ㄉㄧㄢˋ ㄕˋ"
+        },
+        {
+          "text": "近視",
+          "zhuyin": "ㄐㄧㄣˋ ㄕˋ"
+        }
+      ],
+      "sentence": {
+        "text": "看書看太久要休息，才不會近視。",
+        "blankAt": 13
+      },
+      "distractors": {
+        "shape": [
+          "現",
+          "祝"
+        ],
+        "sound": [
+          "師",
+          "石"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.c-6846",
+      "kind": "char",
+      "char": "框",
+      "zhuyin": "ㄎㄨㄤ",
+      "words": [
+        {
+          "text": "相框",
+          "zhuyin": "ㄒㄧㄤˋ ㄎㄨㄤ"
+        },
+        {
+          "text": "門框",
+          "zhuyin": "ㄇㄣˊ ㄎㄨㄤ"
+        }
+      ],
+      "sentence": {
+        "text": "我把全家的合照放進相框裡。",
+        "blankAt": 10
+      },
+      "distractors": {
+        "shape": [
+          "根",
+          "柱"
+        ],
+        "sound": [
+          "狂",
+          "況"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.c-8aa4",
+      "kind": "char",
+      "char": "誤",
+      "zhuyin": "ㄨˋ",
+      "words": [
+        {
+          "text": "錯誤",
+          "zhuyin": "ㄘㄨㄛˋ ㄨˋ"
+        },
+        {
+          "text": "誤會",
+          "zhuyin": "ㄨˋ ㄏㄨㄟˋ"
+        }
+      ],
+      "sentence": {
+        "text": "這題算錯了，我把錯誤改過來。",
+        "blankAt": 9
+      },
+      "distractors": {
+        "shape": [
+          "設",
+          "談"
+        ],
+        "sound": [
+          "五",
+          "烏"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.c-6109",
+      "kind": "char",
+      "char": "愉",
+      "zhuyin": "ㄩˊ",
+      "words": [
+        {
+          "text": "愉快",
+          "zhuyin": "ㄩˊ ㄎㄨㄞˋ"
+        },
+        {
+          "text": "歡愉",
+          "zhuyin": "ㄏㄨㄢ ㄩˊ"
+        }
+      ],
+      "sentence": {
+        "text": "放假去海邊玩，大家都很愉快。",
+        "blankAt": 11
+      },
+      "distractors": {
+        "shape": [
+          "輸",
+          "偷"
+        ],
+        "sound": [
+          "雨",
+          "玉"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.c-6578",
+      "kind": "char",
+      "char": "數",
+      "zhuyin": "ㄕㄨˋ",
+      "words": [
+        {
+          "text": "數字",
+          "zhuyin": "ㄕㄨˋ ㄗˋ"
+        },
+        {
+          "text": "數學",
+          "zhuyin": "ㄕㄨˋ ㄒㄩㄝˊ"
+        }
+      ],
+      "sentence": {
+        "text": "日曆上的數字是今天的日期。",
+        "blankAt": 4
+      },
+      "distractors": {
+        "shape": [
+          "樓",
+          "教"
+        ],
+        "sound": [
+          "叔",
+          "鼠"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.c-6876",
+      "kind": "char",
+      "char": "桶",
+      "zhuyin": "ㄊㄨㄥˇ",
+      "words": [
+        {
+          "text": "水桶",
+          "zhuyin": "ㄕㄨㄟˇ ㄊㄨㄥˇ"
+        },
+        {
+          "text": "垃圾桶",
+          "zhuyin": "ㄌㄜˋ ㄙㄜˋ ㄊㄨㄥˇ"
+        }
+      ],
+      "sentence": {
+        "text": "把香蕉皮丟進垃圾桶。",
+        "blankAt": 8
+      },
+      "distractors": {
+        "shape": [
+          "梯",
+          "桃"
+        ],
+        "sound": [
+          "通",
+          "痛"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.c-5200",
+      "kind": "char",
+      "char": "刀",
+      "zhuyin": "ㄉㄠ",
+      "words": [
+        {
+          "text": "剪刀",
+          "zhuyin": "ㄐㄧㄢˇ ㄉㄠ"
+        },
+        {
+          "text": "刀子",
+          "zhuyin": "ㄉㄠ ˙ㄗ"
+        }
+      ],
+      "sentence": {
+        "text": "切水果的時候，要小心拿刀子。",
+        "blankAt": 11
+      },
+      "distractors": {
+        "shape": [
+          "力",
+          "刃"
+        ],
+        "sound": [
+          "倒",
+          "到"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.c-66fe",
+      "kind": "char",
+      "char": "曾",
+      "zhuyin": "ㄘㄥˊ",
+      "words": [
+        {
+          "text": "曾經",
+          "zhuyin": "ㄘㄥˊ ㄐㄧㄥ"
+        },
+        {
+          "text": "未曾",
+          "zhuyin": "ㄨㄟˋ ㄘㄥˊ"
+        }
+      ],
+      "sentence": {
+        "text": "我曾經在山上看過螢火蟲。",
+        "blankAt": 1
+      },
+      "distractors": {
+        "shape": [
+          "會",
+          "增"
+        ],
+        "sound": [
+          "城",
+          "撐"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.c-6a5f",
+      "kind": "char",
+      "char": "機",
+      "zhuyin": "ㄐㄧ",
+      "words": [
+        {
+          "text": "飛機",
+          "zhuyin": "ㄈㄟ ㄐㄧ"
+        },
+        {
+          "text": "機會",
+          "zhuyin": "ㄐㄧ ㄏㄨㄟˋ"
+        }
+      ],
+      "sentence": {
+        "text": "我們搭飛機去旅行。",
+        "blankAt": 4
+      },
+      "distractors": {
+        "shape": [
+          "橋",
+          "樹"
+        ],
+        "sound": [
+          "急",
+          "記"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.c-93e1",
+      "kind": "char",
+      "char": "鏡",
+      "zhuyin": "ㄐㄧㄥˋ",
+      "words": [
+        {
+          "text": "鏡子",
+          "zhuyin": "ㄐㄧㄥˋ ˙ㄗ"
+        },
+        {
+          "text": "眼鏡",
+          "zhuyin": "ㄧㄢˇ ㄐㄧㄥˋ"
+        }
+      ],
+      "sentence": {
+        "text": "刷完牙，弟弟對著鏡子檢查牙齒。",
+        "blankAt": 8
+      },
+      "distractors": {
+        "shape": [
+          "鐘",
+          "錢"
+        ],
+        "sound": [
+          "井",
+          "京"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.c-9f4a",
+      "kind": "char",
+      "char": "齊",
+      "zhuyin": "ㄑㄧˊ",
+      "words": [
+        {
+          "text": "整齊",
+          "zhuyin": "ㄓㄥˇ ㄑㄧˊ"
+        },
+        {
+          "text": "一齊",
+          "zhuyin": "ㄧˋ ㄑㄧˊ"
+        }
+      ],
+      "sentence": {
+        "text": "同學把椅子排得很整齊。",
+        "blankAt": 9
+      },
+      "distractors": {
+        "shape": [
+          "齋",
+          "齒"
+        ],
+        "sound": [
+          "起",
+          "氣"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.w-8fd1-8996",
+      "kind": "word",
+      "text": "近視",
+      "zhuyin": "ㄐㄧㄣˋ ㄕˋ",
+      "meaning": "看不清楚遠的東西",
+      "example": "我有近視，要戴眼鏡才看得清楚黑板。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.w-8aa4-6703",
+      "kind": "word",
+      "text": "誤會",
+      "zhuyin": "ㄨˋ ㄏㄨㄟˋ",
+      "meaning": "弄錯了別人的意思",
+      "example": "原來是誤會，他不是故意不理我的。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.w-6109-5feb",
+      "kind": "word",
+      "text": "愉快",
+      "zhuyin": "ㄩˊ ㄎㄨㄞˋ",
+      "meaning": "心情很好、很高興",
+      "example": "聽到好消息，大家的心情都很愉快。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.w-66fe-7d93",
+      "kind": "word",
+      "text": "曾經",
+      "zhuyin": "ㄘㄥˊ ㄐㄧㄥ",
+      "meaning": "以前有過",
+      "example": "我曾經養過一隻烏龜。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.w-6574-9f4a",
+      "kind": "word",
+      "text": "整齊",
+      "zhuyin": "ㄓㄥˇ ㄑㄧˊ",
+      "meaning": "排得有順序，不雜亂",
+      "example": "書架上的書排得很整齊。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.w-570d-5dfe",
+      "kind": "word",
+      "text": "圍巾",
+      "zhuyin": "ㄨㄟˊ ㄐㄧㄣ",
+      "meaning": "圍在脖子上保暖的東西",
+      "example": "天氣很冷，出門記得戴上手套和圍巾。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.w-9b54-6cd5",
+      "kind": "word",
+      "text": "魔法",
+      "zhuyin": "ㄇㄛˊ ㄈㄚˇ",
+      "meaning": "故事裡神奇的力量",
+      "example": "仙女用魔法把南瓜變成馬車。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.w-6a5f-6703",
+      "kind": "word",
+      "text": "機會",
+      "zhuyin": "ㄐㄧ ㄏㄨㄟˋ",
+      "meaning": "可以做某件事的好時機",
+      "example": "這次沒有得獎沒關係，下次還有機會。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.w-93e1-5b50",
+      "kind": "word",
+      "text": "鏡子",
+      "zhuyin": "ㄐㄧㄥˋ ˙ㄗ",
+      "meaning": "可以照出自己樣子的東西",
+      "example": "洗完臉，我對著鏡子梳頭髮。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.w-7406-9aee-5e97",
+      "kind": "word",
+      "text": "理髮店",
+      "zhuyin": "ㄌㄧˇ ㄈㄚˇ ㄉㄧㄢˋ",
+      "meaning": "幫人剪頭髮的店",
+      "example": "頭髮太長了，爸爸帶我去理髮店剪頭髮。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "gy.115-1.ny-g3.l08.q-mean-8fd1-8996",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「近視」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "聽不清楚別人的聲音"
+        },
+        {
+          "id": "b",
+          "text": "看不清楚遠的東西"
+        },
+        {
+          "id": "c",
+          "text": "走路走得很慢"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "「近視」的意思是「看不清楚遠的東西」。例如：我有近視，要戴眼鏡才看得清楚黑板。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.q-mean-8aa4-6703",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「誤會」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "很了解別人的想法"
+        },
+        {
+          "id": "b",
+          "text": "和別人約好時間見面"
+        },
+        {
+          "id": "c",
+          "text": "弄錯了別人的意思"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "「誤會」的意思是「弄錯了別人的意思」。例如：原來是誤會，他不是故意不理我的。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.q-mean-6109-5feb",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「愉快」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "心情很好、很高興"
+        },
+        {
+          "id": "b",
+          "text": "身體很不舒服"
+        },
+        {
+          "id": "c",
+          "text": "心裡非常生氣"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "「愉快」的意思是「心情很好、很高興」。例如：聽到好消息，大家的心情都很愉快。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.q-mean-66fe-7d93",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「曾經」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "現在正在進行"
+        },
+        {
+          "id": "b",
+          "text": "以前有過"
+        },
+        {
+          "id": "c",
+          "text": "以後才會發生"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "「曾經」的意思是「以前有過」。例如：我曾經養過一隻烏龜。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.q-mean-6574-9f4a",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「整齊」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "東西丟得到處都是"
+        },
+        {
+          "id": "b",
+          "text": "數量非常多"
+        },
+        {
+          "id": "c",
+          "text": "排得有順序，不雜亂"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "「整齊」的意思是「排得有順序，不雜亂」。例如：書架上的書排得很整齊。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.q-fill-570d-5dfe",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：天氣很冷，出門記得戴上手套和（　　）。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "圍巾"
+        },
+        {
+          "id": "b",
+          "text": "水桶"
+        },
+        {
+          "id": "c",
+          "text": "剪刀"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "「圍巾」的意思是「圍在脖子上保暖的東西」，放進句子裡最通順。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.q-fill-9b54-6cd5",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：仙女用（　　）把南瓜變成馬車。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "數字"
+        },
+        {
+          "id": "b",
+          "text": "魔法"
+        },
+        {
+          "id": "c",
+          "text": "門框"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "「魔法」的意思是「故事裡神奇的力量」，放進句子裡最通順。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.q-fill-6a5f-6703",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：這次沒有得獎沒關係，下次還有（　　）。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "門框"
+        },
+        {
+          "id": "b",
+          "text": "數字"
+        },
+        {
+          "id": "c",
+          "text": "機會"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "「機會」的意思是「可以做某件事的好時機」，放進句子裡最通順。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.q-fill-93e1-5b50",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：洗完臉，我對著（　　）梳頭髮。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "鏡子"
+        },
+        {
+          "id": "b",
+          "text": "毛巾"
+        },
+        {
+          "id": "c",
+          "text": "水桶"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "「鏡子」的意思是「可以照出自己樣子的東西」，放進句子裡最通順。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l08.q-fill-7406-9aee-5e97",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：頭髮太長了，爸爸帶我去（　　）剪頭髮。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "水果店"
+        },
+        {
+          "id": "b",
+          "text": "理髮店"
+        },
+        {
+          "id": "c",
+          "text": "麵包店"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "「理髮店」的意思是「幫人剪頭髮的店」，放進句子裡最通順。"
+      }
+    }
+  ]
+}

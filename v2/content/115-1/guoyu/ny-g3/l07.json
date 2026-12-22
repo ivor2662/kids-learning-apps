@@ -1,0 +1,849 @@
+{
+  "schemaVersion": 1,
+  "unitId": "gy.115-1.ny-g3.l07",
+  "subject": "guoyu",
+  "semester": "115-1",
+  "grade": 3,
+  "order": 7,
+  "title": "最年輕的奶奶",
+  "note": "例句、語詞解釋、題目與易錯字為自行編寫，未照抄課文、習作或出版社語詞解釋。",
+  "source": {
+    "schoolYear": 115,
+    "term": 1,
+    "publisher": "南一",
+    "book": "國語 3 上",
+    "lesson": "第七課",
+    "refs": [
+      "南一國小國語 3 上（115 學年度）：課名依南投縣敦和國小 115 學年度三年級國語課程計畫 https://dhps.ntct.edu.tw/var/file/61/1061/img/5762/2-5-3-1.pdf",
+      "生字：slddq237-eng 共用教材 lessons-n3.js（依出版社「國語3上(第五冊)各課生字表」整理）https://github.com/slddq237-eng/Educational-Assessment-system-for-6-12-students-with-special-needs",
+      "新舊版差異字（第 7 課淘、第 8 課店誤數、第 9 課溫乖、第 12 課免）經家長翻課本生字表確認為新版（2026-12-23）",
+      "注音：教育部《重編國語辭典修訂本》讀音（g0v moedict-data），破音字依語詞選讀音"
+    ],
+    "verifiedAt": "2026-12-23",
+    "status": "verified"
+  },
+  "items": [
+    {
+      "id": "gy.115-1.ny-g3.l07.c-80cc",
+      "kind": "char",
+      "char": "背",
+      "zhuyin": "ㄅㄟˋ",
+      "words": [
+        {
+          "text": "手背",
+          "zhuyin": "ㄕㄡˇ ㄅㄟˋ"
+        },
+        {
+          "text": "背後",
+          "zhuyin": "ㄅㄟˋ ㄏㄡˋ"
+        }
+      ],
+      "sentence": {
+        "text": "蚊子叮了我的手背，好癢。",
+        "blankAt": 7
+      },
+      "distractors": {
+        "shape": [
+          "胃",
+          "肯"
+        ],
+        "sound": [
+          "杯",
+          "飛"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.c-6591",
+      "kind": "char",
+      "char": "斑",
+      "zhuyin": "ㄅㄢ",
+      "words": [
+        {
+          "text": "斑點",
+          "zhuyin": "ㄅㄢ ㄉㄧㄢˇ"
+        },
+        {
+          "text": "斑馬",
+          "zhuyin": "ㄅㄢ ㄇㄚˇ"
+        }
+      ],
+      "sentence": {
+        "text": "斑馬身上有黑白相間的條紋。",
+        "blankAt": 0
+      },
+      "distractors": {
+        "shape": [
+          "現",
+          "理"
+        ],
+        "sound": [
+          "板",
+          "半"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.c-76ba",
+      "kind": "char",
+      "char": "皺",
+      "zhuyin": "ㄓㄡˋ",
+      "words": [
+        {
+          "text": "皺紋",
+          "zhuyin": "ㄓㄡˋ ㄨㄣˊ"
+        },
+        {
+          "text": "皺眉",
+          "zhuyin": "ㄓㄡˋ ㄇㄟˊ"
+        }
+      ],
+      "sentence": {
+        "text": "衣服沒有摺好，全都皺成一團了。",
+        "blankAt": 9
+      },
+      "distractors": {
+        "shape": [
+          "雛",
+          "破"
+        ],
+        "sound": [
+          "周",
+          "州"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.c-6dd8",
+      "kind": "char",
+      "char": "淘",
+      "zhuyin": "ㄊㄠˊ",
+      "words": [
+        {
+          "text": "淘氣",
+          "zhuyin": "ㄊㄠˊ ㄑㄧˋ"
+        },
+        {
+          "text": "淘金",
+          "zhuyin": "ㄊㄠˊ ㄐㄧㄣ"
+        }
+      ],
+      "sentence": {
+        "text": "弟弟很淘氣，常躲在門後嚇人。",
+        "blankAt": 3
+      },
+      "distractors": {
+        "shape": [
+          "海",
+          "清"
+        ],
+        "sound": [
+          "討",
+          "套"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.c-61c2",
+      "kind": "char",
+      "char": "懂",
+      "zhuyin": "ㄉㄨㄥˇ",
+      "words": [
+        {
+          "text": "看懂",
+          "zhuyin": "ㄎㄢˋ ㄉㄨㄥˇ"
+        },
+        {
+          "text": "懂事",
+          "zhuyin": "ㄉㄨㄥˇ ㄕˋ"
+        }
+      ],
+      "sentence": {
+        "text": "這題數學，老師講了兩次我就懂了。",
+        "blankAt": 13
+      },
+      "distractors": {
+        "shape": [
+          "種",
+          "懶"
+        ],
+        "sound": [
+          "東",
+          "洞"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.c-51e1",
+      "kind": "char",
+      "char": "凡",
+      "zhuyin": "ㄈㄢˊ",
+      "words": [
+        {
+          "text": "平凡",
+          "zhuyin": "ㄆㄧㄥˊ ㄈㄢˊ"
+        },
+        {
+          "text": "凡是",
+          "zhuyin": "ㄈㄢˊ ㄕˋ"
+        }
+      ],
+      "sentence": {
+        "text": "凡是努力過的人，都值得大家鼓掌。",
+        "blankAt": 0
+      },
+      "distractors": {
+        "shape": [
+          "丸",
+          "九"
+        ],
+        "sound": [
+          "飯",
+          "反"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.c-68b3",
+      "kind": "char",
+      "char": "梳",
+      "zhuyin": "ㄕㄨ",
+      "words": [
+        {
+          "text": "梳子",
+          "zhuyin": "ㄕㄨ ˙ㄗ"
+        },
+        {
+          "text": "梳頭",
+          "zhuyin": "ㄕㄨ ㄊㄡˊ"
+        }
+      ],
+      "sentence": {
+        "text": "媽媽每天出門前，都會幫妹妹梳頭髮。",
+        "blankAt": 13
+      },
+      "distractors": {
+        "shape": [
+          "流",
+          "桃"
+        ],
+        "sound": [
+          "鼠",
+          "樹"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.c-593e",
+      "kind": "char",
+      "char": "夾",
+      "zhuyin": "ㄐㄧㄚˊ",
+      "words": [
+        {
+          "text": "夾子",
+          "zhuyin": "ㄐㄧㄚˊ ˙ㄗ"
+        },
+        {
+          "text": "髮夾",
+          "zhuyin": "ㄈㄚˇ ㄐㄧㄚˊ"
+        }
+      ],
+      "sentence": {
+        "text": "我用筷子夾起一塊豆腐。",
+        "blankAt": 4
+      },
+      "distractors": {
+        "shape": [
+          "來",
+          "爽"
+        ],
+        "sound": [
+          "家",
+          "假"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.c-85cf",
+      "kind": "char",
+      "char": "藏",
+      "zhuyin": "ㄘㄤˊ",
+      "words": [
+        {
+          "text": "收藏",
+          "zhuyin": "ㄕㄡ ㄘㄤˊ"
+        },
+        {
+          "text": "躲藏",
+          "zhuyin": "ㄉㄨㄛˇ ㄘㄤˊ"
+        }
+      ],
+      "sentence": {
+        "text": "小貓把玩具藏在沙發底下。",
+        "blankAt": 5
+      },
+      "distractors": {
+        "shape": [
+          "茂",
+          "菜"
+        ],
+        "sound": [
+          "倉",
+          "唱"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.c-634f",
+      "kind": "char",
+      "char": "捏",
+      "zhuyin": "ㄋㄧㄝ",
+      "words": [
+        {
+          "text": "捏麵人",
+          "zhuyin": "ㄋㄧㄝ ㄇㄧㄢˋ ㄖㄣˊ"
+        },
+        {
+          "text": "捏陶",
+          "zhuyin": "ㄋㄧㄝ ㄊㄠˊ"
+        }
+      ],
+      "sentence": {
+        "text": "黏土軟軟的，可以捏成小動物。",
+        "blankAt": 8
+      },
+      "distractors": {
+        "shape": [
+          "提",
+          "程"
+        ],
+        "sound": [
+          "姐",
+          "切"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.c-647a",
+      "kind": "char",
+      "char": "摺",
+      "zhuyin": "ㄓㄜˊ",
+      "words": [
+        {
+          "text": "摺紙",
+          "zhuyin": "ㄓㄜˊ ㄓˇ"
+        },
+        {
+          "text": "摺疊",
+          "zhuyin": "ㄓㄜˊ ㄉㄧㄝˊ"
+        }
+      ],
+      "sentence": {
+        "text": "我用色紙摺了一隻紙鶴。",
+        "blankAt": 4
+      },
+      "distractors": {
+        "shape": [
+          "習",
+          "拍"
+        ],
+        "sound": [
+          "這",
+          "車"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.c-4ed4",
+      "kind": "char",
+      "char": "仔",
+      "zhuyin": "ㄗˇ",
+      "words": [
+        {
+          "text": "仔細",
+          "zhuyin": "ㄗˇ ㄒㄧˋ"
+        },
+        {
+          "text": "仔仔細細",
+          "zhuyin": "ㄗˇ ㄗˇ ㄒㄧˋ ㄒㄧˋ"
+        }
+      ],
+      "sentence": {
+        "text": "過馬路前，要仔細看左右來車。",
+        "blankAt": 6
+      },
+      "distractors": {
+        "shape": [
+          "好",
+          "存"
+        ],
+        "sound": [
+          "字",
+          "資"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.c-85dd",
+      "kind": "char",
+      "char": "藝",
+      "zhuyin": "ㄧˋ",
+      "words": [
+        {
+          "text": "藝術",
+          "zhuyin": "ㄧˋ ㄕㄨˋ"
+        },
+        {
+          "text": "才藝",
+          "zhuyin": "ㄘㄞˊ ㄧˋ"
+        }
+      ],
+      "sentence": {
+        "text": "姐姐的才藝是彈鋼琴。",
+        "blankAt": 4
+      },
+      "distractors": {
+        "shape": [
+          "熱",
+          "勢"
+        ],
+        "sound": [
+          "椅",
+          "姨"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.c-8853",
+      "kind": "char",
+      "char": "術",
+      "zhuyin": "ㄕㄨˋ",
+      "words": [
+        {
+          "text": "美術",
+          "zhuyin": "ㄇㄟˇ ㄕㄨˋ"
+        },
+        {
+          "text": "魔術",
+          "zhuyin": "ㄇㄛˊ ㄕㄨˋ"
+        }
+      ],
+      "sentence": {
+        "text": "美術課的時候，我們畫了自己的臉。",
+        "blankAt": 1
+      },
+      "distractors": {
+        "shape": [
+          "街",
+          "衛"
+        ],
+        "sound": [
+          "書",
+          "鼠"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.c-5275",
+      "kind": "char",
+      "char": "創",
+      "zhuyin": "ㄔㄨㄤˋ",
+      "words": [
+        {
+          "text": "創意",
+          "zhuyin": "ㄔㄨㄤˋ ㄧˋ"
+        },
+        {
+          "text": "創造",
+          "zhuyin": "ㄔㄨㄤˋ ㄗㄠˋ"
+        }
+      ],
+      "sentence": {
+        "text": "他用紙箱做機器人，真有創意。",
+        "blankAt": 11
+      },
+      "distractors": {
+        "shape": [
+          "槍",
+          "倉"
+        ],
+        "sound": [
+          "窗",
+          "床"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.w-76ba-7d0b",
+      "kind": "word",
+      "text": "皺紋",
+      "zhuyin": "ㄓㄡˋ ㄨㄣˊ",
+      "meaning": "皮膚上一條一條的紋路",
+      "example": "爺爺笑起來，眼角有好多皺紋。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.w-5947-7279",
+      "kind": "word",
+      "text": "奇特",
+      "zhuyin": "ㄑㄧˊ ㄊㄜˋ",
+      "meaning": "很特別，和平常看到的不一樣",
+      "example": "這朵花的形狀很奇特，像一隻小鳥。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.w-5e73-51e1",
+      "kind": "word",
+      "text": "平凡",
+      "zhuyin": "ㄆㄧㄥˊ ㄈㄢˊ",
+      "meaning": "很普通，沒有特別的地方",
+      "example": "他過著平凡又快樂的日子。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.w-5275-610f",
+      "kind": "word",
+      "text": "創意",
+      "zhuyin": "ㄔㄨㄤˋ ㄧˋ",
+      "meaning": "和別人不一樣的新想法",
+      "example": "妹妹用樹葉拼成蝴蝶，很有創意。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.w-6d3b-529b",
+      "kind": "word",
+      "text": "活力",
+      "zhuyin": "ㄏㄨㄛˊ ㄌㄧˋ",
+      "meaning": "很有精神、充滿力量的樣子",
+      "example": "小狗充滿活力，在草地上跑來跑去。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.w-6591-9ede",
+      "kind": "word",
+      "text": "斑點",
+      "zhuyin": "ㄅㄢ ㄉㄧㄢˇ",
+      "meaning": "一點一點、顏色不同的記號",
+      "example": "小瓢蟲的背上有黑色的斑點。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.w-4ed4-7d30",
+      "kind": "word",
+      "text": "仔細",
+      "zhuyin": "ㄗˇ ㄒㄧˋ",
+      "meaning": "很小心、很認真的樣子",
+      "example": "寫完作業，要仔細檢查一遍。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.w-6536-85cf",
+      "kind": "word",
+      "text": "收藏",
+      "zhuyin": "ㄕㄡ ㄘㄤˊ",
+      "meaning": "把喜歡的東西收集、保存起來",
+      "example": "哥哥收藏了許多漂亮的郵票。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.w-647a-7d19",
+      "kind": "word",
+      "text": "摺紙",
+      "zhuyin": "ㄓㄜˊ ㄓˇ",
+      "meaning": "把紙摺成各種形狀",
+      "example": "我拿出色紙，跟著老師學摺紙。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.w-6dd8-6c23",
+      "kind": "word",
+      "text": "淘氣",
+      "zhuyin": "ㄊㄠˊ ㄑㄧˋ",
+      "meaning": "調皮、愛玩鬧",
+      "example": "弟弟很淘氣，總是把玩具丟得到處都是。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "gy.115-1.ny-g3.l07.q-mean-76ba-7d0b",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「皺紋」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "皮膚上一條一條的紋路"
+        },
+        {
+          "id": "b",
+          "text": "戴在手上的飾品"
+        },
+        {
+          "id": "c",
+          "text": "臉上開心的表情"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "「皺紋」的意思是「皮膚上一條一條的紋路」。例如：爺爺笑起來，眼角有好多皺紋。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.q-mean-5947-7279",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「奇特」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "很普通，到處都看得到"
+        },
+        {
+          "id": "b",
+          "text": "很特別，和平常看到的不一樣"
+        },
+        {
+          "id": "c",
+          "text": "價錢非常便宜"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "「奇特」的意思是「很特別，和平常看到的不一樣」。例如：這朵花的形狀很奇特，像一隻小鳥。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.q-mean-5e73-51e1",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「平凡」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "非常有名，大家都認識"
+        },
+        {
+          "id": "b",
+          "text": "十分危險，要小心"
+        },
+        {
+          "id": "c",
+          "text": "很普通，沒有特別的地方"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "「平凡」的意思是「很普通，沒有特別的地方」。例如：他過著平凡又快樂的日子。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.q-mean-5275-610f",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「創意」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "和別人不一樣的新想法"
+        },
+        {
+          "id": "b",
+          "text": "很久以前發生的事"
+        },
+        {
+          "id": "c",
+          "text": "照著別人的樣子做"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "「創意」的意思是「和別人不一樣的新想法」。例如：妹妹用樹葉拼成蝴蝶，很有創意。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.q-mean-6d3b-529b",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「活力」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "很累、想睡覺的樣子"
+        },
+        {
+          "id": "b",
+          "text": "很有精神、充滿力量的樣子"
+        },
+        {
+          "id": "c",
+          "text": "安安靜靜不動的樣子"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "「活力」的意思是「很有精神、充滿力量的樣子」。例如：小狗充滿活力，在草地上跑來跑去。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.q-fill-6591-9ede",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：小瓢蟲的背上有黑色的（　　）。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "藝術"
+        },
+        {
+          "id": "b",
+          "text": "路線"
+        },
+        {
+          "id": "c",
+          "text": "斑點"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "「斑點」的意思是「一點一點、顏色不同的記號」，放進句子裡最通順。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.q-fill-4ed4-7d30",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：寫完作業，要（　　）檢查一遍。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "仔細"
+        },
+        {
+          "id": "b",
+          "text": "淘氣"
+        },
+        {
+          "id": "c",
+          "text": "年輕"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "「仔細」的意思是「很小心、很認真的樣子」，放進句子裡最通順。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.q-fill-6536-85cf",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：哥哥（　　）了許多漂亮的郵票。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "聊天"
+        },
+        {
+          "id": "b",
+          "text": "收藏"
+        },
+        {
+          "id": "c",
+          "text": "梳頭"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "「收藏」的意思是「把喜歡的東西收集、保存起來」，放進句子裡最通順。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.q-fill-647a-7d19",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：我拿出色紙，跟著老師學（　　）。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "游泳"
+        },
+        {
+          "id": "b",
+          "text": "跑步"
+        },
+        {
+          "id": "c",
+          "text": "摺紙"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "「摺紙」的意思是「把紙摺成各種形狀」，放進句子裡最通順。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l07.q-fill-6dd8-6c23",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：弟弟很（　　），總是把玩具丟得到處都是。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "淘氣"
+        },
+        {
+          "id": "b",
+          "text": "安靜"
+        },
+        {
+          "id": "c",
+          "text": "仔細"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "「淘氣」的意思是「調皮、愛玩鬧」，放進句子裡最通順。"
+      }
+    }
+  ]
+}

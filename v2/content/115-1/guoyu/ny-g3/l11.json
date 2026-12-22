@@ -1,0 +1,849 @@
+{
+  "schemaVersion": 1,
+  "unitId": "gy.115-1.ny-g3.l11",
+  "subject": "guoyu",
+  "semester": "115-1",
+  "grade": 3,
+  "order": 11,
+  "title": "石虎的告白",
+  "note": "例句、語詞解釋、題目與易錯字為自行編寫，未照抄課文、習作或出版社語詞解釋。",
+  "source": {
+    "schoolYear": 115,
+    "term": 1,
+    "publisher": "南一",
+    "book": "國語 3 上",
+    "lesson": "第十一課",
+    "refs": [
+      "南一國小國語 3 上（115 學年度）：課名依南投縣敦和國小 115 學年度三年級國語課程計畫 https://dhps.ntct.edu.tw/var/file/61/1061/img/5762/2-5-3-1.pdf",
+      "生字：slddq237-eng 共用教材 lessons-n3.js（依出版社「國語3上(第五冊)各課生字表」整理）https://github.com/slddq237-eng/Educational-Assessment-system-for-6-12-students-with-special-needs",
+      "新舊版差異字（第 7 課淘、第 8 課店誤數、第 9 課溫乖、第 12 課免）經家長翻課本生字表確認為新版（2026-12-23）",
+      "注音：教育部《重編國語辭典修訂本》讀音（g0v moedict-data），破音字依語詞選讀音"
+    ],
+    "verifiedAt": "2026-12-23",
+    "status": "verified"
+  },
+  "items": [
+    {
+      "id": "gy.115-1.ny-g3.l11.c-984d",
+      "kind": "char",
+      "char": "額",
+      "zhuyin": "ㄜˊ",
+      "words": [
+        {
+          "text": "額頭",
+          "zhuyin": "ㄜˊ ˙ㄊㄡ"
+        },
+        {
+          "text": "前額",
+          "zhuyin": "ㄑㄧㄢˊ ㄜˊ"
+        }
+      ],
+      "sentence": {
+        "text": "弟弟發燒了，額頭好燙。",
+        "blankAt": 6
+      },
+      "distractors": {
+        "shape": [
+          "頓",
+          "顏"
+        ],
+        "sound": [
+          "餓",
+          "惡"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.c-864e",
+      "kind": "char",
+      "char": "虎",
+      "zhuyin": "ㄏㄨˇ",
+      "words": [
+        {
+          "text": "老虎",
+          "zhuyin": "ㄌㄠˇ ㄏㄨˇ"
+        },
+        {
+          "text": "石虎",
+          "zhuyin": "ㄕˊ ㄏㄨˇ"
+        }
+      ],
+      "sentence": {
+        "text": "老虎的身上有黑色的條紋。",
+        "blankAt": 1
+      },
+      "distractors": {
+        "shape": [
+          "處",
+          "虛"
+        ],
+        "sound": [
+          "胡",
+          "戶"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.c-8c93",
+      "kind": "char",
+      "char": "貓",
+      "zhuyin": "ㄇㄠ",
+      "words": [
+        {
+          "text": "小貓",
+          "zhuyin": "ㄒㄧㄠˇ ㄇㄠ"
+        },
+        {
+          "text": "貓咪",
+          "zhuyin": "ㄇㄠ ㄇㄧ"
+        }
+      ],
+      "sentence": {
+        "text": "我家的小貓喜歡玩毛線球。",
+        "blankAt": 4
+      },
+      "distractors": {
+        "shape": [
+          "猜",
+          "描"
+        ],
+        "sound": [
+          "毛",
+          "帽"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.c-81fa",
+      "kind": "char",
+      "char": "臺",
+      "zhuyin": "ㄊㄞˊ",
+      "words": [
+        {
+          "text": "臺灣",
+          "zhuyin": "ㄊㄞˊ ㄨㄢ"
+        },
+        {
+          "text": "舞臺",
+          "zhuyin": "ㄨˇ ㄊㄞˊ"
+        }
+      ],
+      "sentence": {
+        "text": "小朋友站上舞臺表演唱歌。",
+        "blankAt": 6
+      },
+      "distractors": {
+        "shape": [
+          "室",
+          "喜"
+        ],
+        "sound": [
+          "太",
+          "胎"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.c-7063",
+      "kind": "char",
+      "char": "灣",
+      "zhuyin": "ㄨㄢ",
+      "words": [
+        {
+          "text": "臺灣",
+          "zhuyin": "ㄊㄞˊ ㄨㄢ"
+        },
+        {
+          "text": "海灣",
+          "zhuyin": "ㄏㄞˇ ㄨㄢ"
+        }
+      ],
+      "sentence": {
+        "text": "臺灣的四面都是海。",
+        "blankAt": 1
+      },
+      "distractors": {
+        "shape": [
+          "變",
+          "濃"
+        ],
+        "sound": [
+          "完",
+          "晚"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.c-7368",
+      "kind": "char",
+      "char": "獨",
+      "zhuyin": "ㄉㄨˊ",
+      "words": [
+        {
+          "text": "獨自",
+          "zhuyin": "ㄉㄨˊ ㄗˋ"
+        },
+        {
+          "text": "單獨",
+          "zhuyin": "ㄉㄢ ㄉㄨˊ"
+        }
+      ],
+      "sentence": {
+        "text": "今天哥哥獨自走路去上學。",
+        "blankAt": 4
+      },
+      "distractors": {
+        "shape": [
+          "燭",
+          "蜀"
+        ],
+        "sound": [
+          "肚",
+          "都"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.c-842c",
+      "kind": "char",
+      "char": "萬",
+      "zhuyin": "ㄨㄢˋ",
+      "words": [
+        {
+          "text": "一萬",
+          "zhuyin": "ㄧˊ ㄨㄢˋ"
+        },
+        {
+          "text": "萬一",
+          "zhuyin": "ㄨㄢˋ ㄧ"
+        }
+      ],
+      "sentence": {
+        "text": "這座體育館可以坐一萬人。",
+        "blankAt": 9
+      },
+      "distractors": {
+        "shape": [
+          "邁",
+          "葉"
+        ],
+        "sound": [
+          "灣",
+          "碗"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.c-7956",
+      "kind": "char",
+      "char": "祖",
+      "zhuyin": "ㄗㄨˇ",
+      "words": [
+        {
+          "text": "祖先",
+          "zhuyin": "ㄗㄨˇ ㄒㄧㄢ"
+        },
+        {
+          "text": "祖父",
+          "zhuyin": "ㄗㄨˇ ㄈㄨˋ"
+        }
+      ],
+      "sentence": {
+        "text": "清明節，我們去掃祖先的墓。",
+        "blankAt": 8
+      },
+      "distractors": {
+        "shape": [
+          "祝",
+          "租"
+        ],
+        "sound": [
+          "足",
+          "族"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.c-86d9",
+      "kind": "char",
+      "char": "蛙",
+      "zhuyin": "ㄨㄚ",
+      "words": [
+        {
+          "text": "青蛙",
+          "zhuyin": "ㄑㄧㄥ ㄨㄚ"
+        },
+        {
+          "text": "牛蛙",
+          "zhuyin": "ㄋㄧㄡˊ ㄨㄚ"
+        }
+      ],
+      "sentence": {
+        "text": "池塘邊的青蛙呱呱叫。",
+        "blankAt": 5
+      },
+      "distractors": {
+        "shape": [
+          "蚊",
+          "虹"
+        ],
+        "sound": [
+          "娃",
+          "瓦"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.c-6349",
+      "kind": "char",
+      "char": "捉",
+      "zhuyin": "ㄓㄨㄛ",
+      "words": [
+        {
+          "text": "捉住",
+          "zhuyin": "ㄓㄨㄛ ㄓㄨˋ"
+        },
+        {
+          "text": "捉迷藏",
+          "zhuyin": "ㄓㄨㄛ ㄇㄧˊ ㄘㄤˊ"
+        }
+      ],
+      "sentence": {
+        "text": "下課時，我們在操場玩捉迷藏。",
+        "blankAt": 10
+      },
+      "distractors": {
+        "shape": [
+          "促",
+          "提"
+        ],
+        "sound": [
+          "啄",
+          "做"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.c-985e",
+      "kind": "char",
+      "char": "類",
+      "zhuyin": "ㄌㄟˋ",
+      "words": [
+        {
+          "text": "種類",
+          "zhuyin": "ㄓㄨㄥˇ ㄌㄟˋ"
+        },
+        {
+          "text": "人類",
+          "zhuyin": "ㄖㄣˊ ㄌㄟˋ"
+        }
+      ],
+      "sentence": {
+        "text": "圖書館裡的書種類很多。",
+        "blankAt": 7
+      },
+      "distractors": {
+        "shape": [
+          "頻",
+          "顆"
+        ],
+        "sound": [
+          "雷",
+          "壘"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.c-5360",
+      "kind": "char",
+      "char": "占",
+      "zhuyin": "ㄓㄢˋ",
+      "words": [
+        {
+          "text": "占有",
+          "zhuyin": "ㄓㄢˋ ㄧㄡˇ"
+        },
+        {
+          "text": "占領",
+          "zhuyin": "ㄓㄢˋ ㄌㄧㄥˇ"
+        }
+      ],
+      "sentence": {
+        "text": "他的書包占了兩個座位。",
+        "blankAt": 4
+      },
+      "distractors": {
+        "shape": [
+          "古",
+          "卡"
+        ],
+        "sound": [
+          "沾",
+          "展"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.c-96de",
+      "kind": "char",
+      "char": "雞",
+      "zhuyin": "ㄐㄧ",
+      "words": [
+        {
+          "text": "雞蛋",
+          "zhuyin": "ㄐㄧ ㄉㄢˋ"
+        },
+        {
+          "text": "公雞",
+          "zhuyin": "ㄍㄨㄥ ㄐㄧ"
+        }
+      ],
+      "sentence": {
+        "text": "天剛亮，公雞就喔喔叫。",
+        "blankAt": 5
+      },
+      "distractors": {
+        "shape": [
+          "鳴",
+          "難"
+        ],
+        "sound": [
+          "急",
+          "擠"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.c-8089",
+      "kind": "char",
+      "char": "肉",
+      "zhuyin": "ㄖㄡˋ",
+      "words": [
+        {
+          "text": "雞肉",
+          "zhuyin": "ㄐㄧ ㄖㄡˋ"
+        },
+        {
+          "text": "牛肉",
+          "zhuyin": "ㄋㄧㄡˊ ㄖㄡˋ"
+        }
+      ],
+      "sentence": {
+        "text": "晚餐有青菜、魚和牛肉。",
+        "blankAt": 9
+      },
+      "distractors": {
+        "shape": [
+          "內",
+          "丙"
+        ],
+        "sound": [
+          "柔",
+          "揉"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.c-5a01",
+      "kind": "char",
+      "char": "威",
+      "zhuyin": "ㄨㄟ",
+      "words": [
+        {
+          "text": "威風",
+          "zhuyin": "ㄨㄟ ㄈㄥ"
+        },
+        {
+          "text": "威力",
+          "zhuyin": "ㄨㄟ ㄌㄧˋ"
+        }
+      ],
+      "sentence": {
+        "text": "獅子站在大石頭上，看起來好威風。",
+        "blankAt": 13
+      },
+      "distractors": {
+        "shape": [
+          "成",
+          "咸"
+        ],
+        "sound": [
+          "圍",
+          "胃"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.w-7368-81ea",
+      "kind": "word",
+      "text": "獨自",
+      "zhuyin": "ㄉㄨˊ ㄗˋ",
+      "meaning": "自己一個人",
+      "example": "哥哥獨自在房間裡看書。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.w-7956-5148",
+      "kind": "word",
+      "text": "祖先",
+      "zhuyin": "ㄗㄨˇ ㄒㄧㄢ",
+      "meaning": "家族裡很久以前的長輩",
+      "example": "過年時，我們會祭拜祖先。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.w-5a01-98a8",
+      "kind": "word",
+      "text": "威風",
+      "zhuyin": "ㄨㄟ ㄈㄥ",
+      "meaning": "很有氣勢的樣子",
+      "example": "警察騎著馬，看起來好威風。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.w-5360-70ba-5df1-6709",
+      "kind": "word",
+      "text": "占為己有",
+      "zhuyin": "ㄓㄢˋ ㄨㄟˊ ㄐㄧˇ ㄧㄡˇ",
+      "meaning": "把不是自己的東西變成自己的",
+      "example": "撿到東西要交給老師，不能占為己有。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.w-7a2e-985e",
+      "kind": "word",
+      "text": "種類",
+      "zhuyin": "ㄓㄨㄥˇ ㄌㄟˋ",
+      "meaning": "依照特點分成的不同類別",
+      "example": "水果的種類很多，有甜的也有酸的。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.w-984d-982d",
+      "kind": "word",
+      "text": "額頭",
+      "zhuyin": "ㄜˊ ˙ㄊㄡ",
+      "meaning": "眉毛上面到頭髮的部分",
+      "example": "弟弟發燒了，媽媽摸摸他的額頭。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.w-6349-8ff7-85cf",
+      "kind": "word",
+      "text": "捉迷藏",
+      "zhuyin": "ㄓㄨㄛ ㄇㄧˊ ㄘㄤˊ",
+      "meaning": "一個人找、其他人躲起來的遊戲",
+      "example": "下課時，我們躲在樹後面玩捉迷藏。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.w-81fa-7063",
+      "kind": "word",
+      "text": "臺灣",
+      "zhuyin": "ㄊㄞˊ ㄨㄢ",
+      "meaning": "我們居住的島",
+      "example": "臺灣是一座四面都是海的島。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.w-9752-86d9",
+      "kind": "word",
+      "text": "青蛙",
+      "zhuyin": "ㄑㄧㄥ ㄨㄚ",
+      "meaning": "會跳、會呱呱叫的動物",
+      "example": "下雨以後，池塘裡的青蛙呱呱叫。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.w-96de-8089",
+      "kind": "word",
+      "text": "雞肉",
+      "zhuyin": "ㄐㄧ ㄖㄡˋ",
+      "meaning": "雞的肉，可以做成料理",
+      "example": "媽媽把雞肉切成小塊，煮成咖哩。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "gy.115-1.ny-g3.l11.q-mean-7368-81ea",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「獨自」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "兩個人輪流"
+        },
+        {
+          "id": "b",
+          "text": "自己一個人"
+        },
+        {
+          "id": "c",
+          "text": "和大家一起"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "「獨自」的意思是「自己一個人」。例如：哥哥獨自在房間裡看書。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.q-mean-7956-5148",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「祖先」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "剛出生的小寶寶"
+        },
+        {
+          "id": "b",
+          "text": "住在隔壁的人"
+        },
+        {
+          "id": "c",
+          "text": "家族裡很久以前的長輩"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "「祖先」的意思是「家族裡很久以前的長輩」。例如：過年時，我們會祭拜祖先。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.q-mean-5a01-98a8",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「威風」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "很有氣勢的樣子"
+        },
+        {
+          "id": "b",
+          "text": "很害怕的樣子"
+        },
+        {
+          "id": "c",
+          "text": "很傷心的樣子"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "「威風」的意思是「很有氣勢的樣子」。例如：警察騎著馬，看起來好威風。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.q-mean-5360-70ba-5df1-6709",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「占為己有」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "把自己的東西借給別人"
+        },
+        {
+          "id": "b",
+          "text": "把不是自己的東西變成自己的"
+        },
+        {
+          "id": "c",
+          "text": "把東西還給主人"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "「占為己有」的意思是「把不是自己的東西變成自己的」。例如：撿到東西要交給老師，不能占為己有。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.q-mean-7a2e-985e",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「種類」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "東西的價錢"
+        },
+        {
+          "id": "b",
+          "text": "東西的重量"
+        },
+        {
+          "id": "c",
+          "text": "依照特點分成的不同類別"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "「種類」的意思是「依照特點分成的不同類別」。例如：水果的種類很多，有甜的也有酸的。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.q-fill-984d-982d",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：弟弟發燒了，媽媽摸摸他的（　　）。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "額頭"
+        },
+        {
+          "id": "b",
+          "text": "舞臺"
+        },
+        {
+          "id": "c",
+          "text": "祖先"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "「額頭」的意思是「眉毛上面到頭髮的部分」，放進句子裡最通順。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.q-fill-6349-8ff7-85cf",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：下課時，我們躲在樹後面玩（　　）。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "下棋"
+        },
+        {
+          "id": "b",
+          "text": "捉迷藏"
+        },
+        {
+          "id": "c",
+          "text": "寫字"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "「捉迷藏」的意思是「一個人找、其他人躲起來的遊戲」，放進句子裡最通順。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.q-fill-81fa-7063",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：（　　）是一座四面都是海的島。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "額頭"
+        },
+        {
+          "id": "b",
+          "text": "老虎"
+        },
+        {
+          "id": "c",
+          "text": "臺灣"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "「臺灣」的意思是「我們居住的島」，放進句子裡最通順。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.q-fill-9752-86d9",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：下雨以後，池塘裡的（　　）呱呱叫。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "青蛙"
+        },
+        {
+          "id": "b",
+          "text": "石頭"
+        },
+        {
+          "id": "c",
+          "text": "老虎"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "「青蛙」的意思是「會跳、會呱呱叫的動物」，放進句子裡最通順。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l11.q-fill-96de-8089",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：媽媽把（　　）切成小塊，煮成咖哩。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "額頭"
+        },
+        {
+          "id": "b",
+          "text": "雞肉"
+        },
+        {
+          "id": "c",
+          "text": "舞臺"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "「雞肉」的意思是「雞的肉，可以做成料理」，放進句子裡最通順。"
+      }
+    }
+  ]
+}

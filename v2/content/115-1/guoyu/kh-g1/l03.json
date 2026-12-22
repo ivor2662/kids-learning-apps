@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "unitId": "gy.115-1.kh-g1.l03",
+  "subject": "guoyu",
+  "semester": "115-1",
+  "grade": 1,
+  "order": 3,
+  "title": "秋千",
+  "titleZhuyin": "ㄑㄧㄡ ㄑㄧㄢ",
+  "note": "語詞、易錯字與句子為自行編寫，未照抄課文。注音標實際讀音：「一」「不」標變調，輕聲用 ˙。",
+  "source": {
+    "schoolYear": 115,
+    "term": 1,
+    "publisher": "康軒",
+    "book": "國語 1 上",
+    "lesson": "第三課",
+    "refs": [
+      "康軒國小國語 1 上（115 學年度）生字表，依下列兩份整理資料逐字比對一致",
+      "Boba Chinese Classroom〈適用康軒國語的生字表〉（上學期依 115 學年度課次；字表整理自教育部教育百科・生字詞彙表）https://classroom.bbchinese.com/zh-TW/textbooks/kangxuan",
+      "slddq237-eng 共用教材 lessons-k1.js（依出版社「國小國語1上生字表」整理）https://github.com/slddq237-eng/Educational-Assessment-system-for-6-12-students-with-special-needs",
+      "第 2–4 課生字另經家長先前確認",
+      "注音：教育部《重編國語辭典修訂本》讀音（g0v moedict-data），破音字依語詞選讀音"
+    ],
+    "verifiedAt": "2026-12-23",
+    "status": "verified"
+  },
+  "items": [
+    {
+      "id": "gy.115-1.kh-g1.l03.c-79cb",
+      "kind": "char",
+      "char": "秋",
+      "zhuyin": "ㄑㄧㄡ",
+      "words": [
+        {
+          "text": "秋天",
+          "zhuyin": "ㄑㄧㄡ ㄊㄧㄢ"
+        },
+        {
+          "text": "秋千",
+          "zhuyin": "ㄑㄧㄡ ㄑㄧㄢ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "和",
+          "秒"
+        ],
+        "sound": [
+          "球"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l03.c-5343",
+      "kind": "char",
+      "char": "千",
+      "zhuyin": "ㄑㄧㄢ",
+      "words": [
+        {
+          "text": "秋千",
+          "zhuyin": "ㄑㄧㄡ ㄑㄧㄢ"
+        },
+        {
+          "text": "一千",
+          "zhuyin": "ㄧˋ ㄑㄧㄢ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "干",
+          "十"
+        ],
+        "sound": [
+          "前"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l03.c-548c",
+      "kind": "char",
+      "char": "和",
+      "zhuyin": "ㄏㄢˋ",
+      "words": [
+        {
+          "text": "我和你",
+          "zhuyin": "ㄨㄛˇ ㄏㄢˋ ㄋㄧˇ"
+        },
+        {
+          "text": "山和海",
+          "zhuyin": "ㄕㄢ ㄏㄢˋ ㄏㄞˇ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "秋",
+          "知"
+        ],
+        "sound": [
+          "喊"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l03.c-73a9",
+      "kind": "char",
+      "char": "玩",
+      "zhuyin": "ㄨㄢˊ",
+      "words": [
+        {
+          "text": "好玩",
+          "zhuyin": "ㄏㄠˇ ㄨㄢˊ"
+        },
+        {
+          "text": "玩具",
+          "zhuyin": "ㄨㄢˊ ㄐㄩˋ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "元",
+          "現"
+        ],
+        "sound": [
+          "晚"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l03.c-966a",
+      "kind": "char",
+      "char": "陪",
+      "zhuyin": "ㄆㄟˊ",
+      "words": [
+        {
+          "text": "陪我",
+          "zhuyin": "ㄆㄟˊ ㄨㄛˇ"
+        },
+        {
+          "text": "陪伴",
+          "zhuyin": "ㄆㄟˊ ㄅㄢˋ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "部",
+          "倍"
+        ],
+        "sound": [
+          "配"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l03.c-9ad8",
+      "kind": "char",
+      "char": "高",
+      "zhuyin": "ㄍㄠ",
+      "words": [
+        {
+          "text": "高山",
+          "zhuyin": "ㄍㄠ ㄕㄢ"
+        },
+        {
+          "text": "高大",
+          "zhuyin": "ㄍㄠ ㄉㄚˋ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "喜",
+          "亮"
+        ],
+        "sound": [
+          "告"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l03.c-5c71",
+      "kind": "char",
+      "char": "山",
+      "zhuyin": "ㄕㄢ",
+      "words": [
+        {
+          "text": "高山",
+          "zhuyin": "ㄍㄠ ㄕㄢ"
+        },
+        {
+          "text": "上山",
+          "zhuyin": "ㄕㄤˋ ㄕㄢ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "出",
+          "小"
+        ],
+        "sound": [
+          "傘"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l03.c-5230",
+      "kind": "char",
+      "char": "到",
+      "zhuyin": "ㄉㄠˋ",
+      "words": [
+        {
+          "text": "到了",
+          "zhuyin": "ㄉㄠˋ ˙ㄌㄜ"
+        },
+        {
+          "text": "看到",
+          "zhuyin": "ㄎㄢˋ ㄉㄠˋ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "別",
+          "刻"
+        ],
+        "sound": [
+          "刀"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l03.c-5927",
+      "kind": "char",
+      "char": "大",
+      "zhuyin": "ㄉㄚˋ",
+      "words": [
+        {
+          "text": "大海",
+          "zhuyin": "ㄉㄚˋ ㄏㄞˇ"
+        },
+        {
+          "text": "大人",
+          "zhuyin": "ㄉㄚˋ ㄖㄣˊ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "太",
+          "天"
+        ],
+        "sound": [
+          "打"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l03.c-6d77",
+      "kind": "char",
+      "char": "海",
+      "zhuyin": "ㄏㄞˇ",
+      "words": [
+        {
+          "text": "大海",
+          "zhuyin": "ㄉㄚˋ ㄏㄞˇ"
+        },
+        {
+          "text": "海水",
+          "zhuyin": "ㄏㄞˇ ㄕㄨㄟˇ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "每",
+          "河"
+        ],
+        "sound": [
+          "還"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l03.c-670b",
+      "kind": "char",
+      "char": "朋",
+      "zhuyin": "ㄆㄥˊ",
+      "words": [
+        {
+          "text": "朋友",
+          "zhuyin": "ㄆㄥˊ ㄧㄡˇ"
+        },
+        {
+          "text": "小朋友",
+          "zhuyin": "ㄒㄧㄠˇ ㄆㄥˊ ㄧㄡˇ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "明",
+          "月"
+        ],
+        "sound": [
+          "碰"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l03.c-53cb",
+      "kind": "char",
+      "char": "友",
+      "zhuyin": "ㄧㄡˇ",
+      "words": [
+        {
+          "text": "朋友",
+          "zhuyin": "ㄆㄥˊ ㄧㄡˇ"
+        },
+        {
+          "text": "好友",
+          "zhuyin": "ㄏㄠˇ ㄧㄡˇ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "左",
+          "反"
+        ],
+        "sound": [
+          "油"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l03.c-5011",
+      "kind": "char",
+      "char": "們",
+      "zhuyin": "˙ㄇㄣ",
+      "words": [
+        {
+          "text": "我們",
+          "zhuyin": "ㄨㄛˇ ˙ㄇㄣ"
+        },
+        {
+          "text": "你們",
+          "zhuyin": "ㄋㄧˇ ˙ㄇㄣ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "問",
+          "個"
+        ],
+        "sound": [
+          "悶"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l03.c-8d77",
+      "kind": "char",
+      "char": "起",
+      "zhuyin": "ㄑㄧˇ",
+      "words": [
+        {
+          "text": "一起",
+          "zhuyin": "ㄧˋ ㄑㄧˇ"
+        },
+        {
+          "text": "起來",
+          "zhuyin": "ㄑㄧˇ ㄌㄞˊ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "走",
+          "超"
+        ],
+        "sound": [
+          "七"
+        ]
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "gy.115-1.kh-g1.l03.q-order-play-ball",
+      "type": "ordering",
+      "tags": [
+        "sentence"
+      ],
+      "prompt": {
+        "text": "排成一句話",
+        "zhuyin": "ㄆㄞˊ ㄔㄥˊ ㄧˊ ㄐㄩˋ ㄏㄨㄚˋ"
+      },
+      "tokens": [
+        {
+          "id": "t2",
+          "text": "陪妹妹",
+          "zhuyin": "ㄆㄟˊ ㄇㄟˋ ˙ㄇㄟ"
+        },
+        {
+          "id": "t3",
+          "text": "玩球",
+          "zhuyin": "ㄨㄢˊ ㄑㄧㄡˊ"
+        },
+        {
+          "id": "t1",
+          "text": "我",
+          "zhuyin": "ㄨㄛˇ"
+        }
+      ],
+      "answers": [
+        [
+          "t1",
+          "t2",
+          "t3"
+        ]
+      ],
+      "explanation": {
+        "text": "我陪妹妹玩球。",
+        "zhuyin": "ㄨㄛˇ ㄆㄟˊ ㄇㄟˋ ˙ㄇㄟ ㄨㄢˊ ㄑㄧㄡˊ -"
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l03.q-order-climb-mountain",
+      "type": "ordering",
+      "tags": [
+        "sentence"
+      ],
+      "prompt": {
+        "text": "排成一句話",
+        "zhuyin": "ㄆㄞˊ ㄔㄥˊ ㄧˊ ㄐㄩˋ ㄏㄨㄚˋ"
+      },
+      "tokens": [
+        {
+          "id": "t2",
+          "text": "一起",
+          "zhuyin": "ㄧˋ ㄑㄧˇ"
+        },
+        {
+          "id": "t3",
+          "text": "爬高山",
+          "zhuyin": "ㄆㄚˊ ㄍㄠ ㄕㄢ"
+        },
+        {
+          "id": "t1",
+          "text": "我們",
+          "zhuyin": "ㄨㄛˇ ˙ㄇㄣ"
+        }
+      ],
+      "answers": [
+        [
+          "t1",
+          "t2",
+          "t3"
+        ]
+      ],
+      "explanation": {
+        "text": "我們一起爬高山。",
+        "zhuyin": "ㄨㄛˇ ˙ㄇㄣ ㄧˋ ㄑㄧˇ ㄆㄚˊ ㄍㄠ ㄕㄢ -"
+      }
+    }
+  ]
+}

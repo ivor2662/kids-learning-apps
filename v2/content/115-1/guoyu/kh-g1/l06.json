@@ -1,0 +1,433 @@
+{
+  "schemaVersion": 1,
+  "unitId": "gy.115-1.kh-g1.l06",
+  "subject": "guoyu",
+  "semester": "115-1",
+  "grade": 1,
+  "order": 6,
+  "title": "小路",
+  "titleZhuyin": "ㄒㄧㄠˇ ㄌㄨˋ",
+  "note": "語詞、易錯字與句子為自行編寫，未照抄課文。注音標實際讀音：「一」「不」標變調，輕聲用 ˙。",
+  "source": {
+    "schoolYear": 115,
+    "term": 1,
+    "publisher": "康軒",
+    "book": "國語 1 上",
+    "lesson": "第六課",
+    "refs": [
+      "康軒國小國語 1 上（115 學年度）生字表，依下列兩份整理資料逐字比對一致",
+      "Boba Chinese Classroom〈適用康軒國語的生字表〉（上學期依 115 學年度課次；字表整理自教育部教育百科・生字詞彙表）https://classroom.bbchinese.com/zh-TW/textbooks/kangxuan",
+      "slddq237-eng 共用教材 lessons-k1.js（依出版社「國小國語1上生字表」整理）https://github.com/slddq237-eng/Educational-Assessment-system-for-6-12-students-with-special-needs",
+      "注音：教育部《重編國語辭典修訂本》讀音（g0v moedict-data），破音字依語詞選讀音"
+    ],
+    "verifiedAt": "2026-12-23",
+    "status": "verified"
+  },
+  "items": [
+    {
+      "id": "gy.115-1.kh-g1.l06.c-8def",
+      "kind": "char",
+      "char": "路",
+      "zhuyin": "ㄌㄨˋ",
+      "words": [
+        {
+          "text": "小路",
+          "zhuyin": "ㄒㄧㄠˇ ㄌㄨˋ"
+        },
+        {
+          "text": "馬路",
+          "zhuyin": "ㄇㄚˇ ㄌㄨˋ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "跑",
+          "跳"
+        ],
+        "sound": [
+          "爐"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l06.c-9577",
+      "kind": "char",
+      "char": "長",
+      "zhuyin": "ㄔㄤˊ",
+      "words": [
+        {
+          "text": "長長的",
+          "zhuyin": "ㄔㄤˊ ㄔㄤˊ ˙ㄉㄜ"
+        },
+        {
+          "text": "很長",
+          "zhuyin": "ㄏㄣˇ ㄔㄤˊ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "馬",
+          "髮"
+        ],
+        "sound": [
+          "唱"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l06.c-767d",
+      "kind": "char",
+      "char": "白",
+      "zhuyin": "ㄅㄞˊ",
+      "words": [
+        {
+          "text": "白花",
+          "zhuyin": "ㄅㄞˊ ㄏㄨㄚ"
+        },
+        {
+          "text": "白天",
+          "zhuyin": "ㄅㄞˊ ㄊㄧㄢ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "百",
+          "自"
+        ],
+        "sound": [
+          "拜"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l06.c-82b1",
+      "kind": "char",
+      "char": "花",
+      "zhuyin": "ㄏㄨㄚ",
+      "words": [
+        {
+          "text": "花朵",
+          "zhuyin": "ㄏㄨㄚ ㄉㄨㄛˇ"
+        },
+        {
+          "text": "開花",
+          "zhuyin": "ㄎㄞ ㄏㄨㄚ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "草",
+          "茶"
+        ],
+        "sound": [
+          "話"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l06.c-7d05",
+      "kind": "char",
+      "char": "紅",
+      "zhuyin": "ㄏㄨㄥˊ",
+      "words": [
+        {
+          "text": "紅花",
+          "zhuyin": "ㄏㄨㄥˊ ㄏㄨㄚ"
+        },
+        {
+          "text": "紅色",
+          "zhuyin": "ㄏㄨㄥˊ ㄙㄜˋ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "江",
+          "給"
+        ],
+        "sound": [
+          "轟"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l06.c-8d70",
+      "kind": "char",
+      "char": "走",
+      "zhuyin": "ㄗㄡˇ",
+      "words": [
+        {
+          "text": "走路",
+          "zhuyin": "ㄗㄡˇ ㄌㄨˋ"
+        },
+        {
+          "text": "走開",
+          "zhuyin": "ㄗㄡˇ ㄎㄞ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "足",
+          "起"
+        ],
+        "sound": [
+          "奏"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l06.c-5728",
+      "kind": "char",
+      "char": "在",
+      "zhuyin": "ㄗㄞˋ",
+      "words": [
+        {
+          "text": "現在",
+          "zhuyin": "ㄒㄧㄢˋ ㄗㄞˋ"
+        },
+        {
+          "text": "在家",
+          "zhuyin": "ㄗㄞˋ ㄐㄧㄚ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "左",
+          "存"
+        ],
+        "sound": [
+          "栽"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l06.c-5411",
+      "kind": "char",
+      "char": "向",
+      "zhuyin": "ㄒㄧㄤˋ",
+      "words": [
+        {
+          "text": "方向",
+          "zhuyin": "ㄈㄤ ㄒㄧㄤˋ"
+        },
+        {
+          "text": "向前走",
+          "zhuyin": "ㄒㄧㄤˋ ㄑㄧㄢˊ ㄗㄡˇ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "同",
+          "回"
+        ],
+        "sound": [
+          "想"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l06.c-8aaa",
+      "kind": "char",
+      "char": "說",
+      "zhuyin": "ㄕㄨㄛ",
+      "words": [
+        {
+          "text": "說話",
+          "zhuyin": "ㄕㄨㄛ ㄏㄨㄚˋ"
+        },
+        {
+          "text": "聽說",
+          "zhuyin": "ㄊㄧㄥ ㄕㄨㄛ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "話",
+          "誰"
+        ],
+        "sound": [
+          "所"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l06.c-6735",
+      "kind": "char",
+      "char": "朵",
+      "zhuyin": "ㄉㄨㄛˇ",
+      "words": [
+        {
+          "text": "花朵",
+          "zhuyin": "ㄏㄨㄚ ㄉㄨㄛˇ"
+        },
+        {
+          "text": "一朵",
+          "zhuyin": "ㄧˋ ㄉㄨㄛˇ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "果",
+          "朋"
+        ],
+        "sound": [
+          "多"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l06.c-5f9e",
+      "kind": "char",
+      "char": "從",
+      "zhuyin": "ㄘㄨㄥˊ",
+      "words": [
+        {
+          "text": "從前",
+          "zhuyin": "ㄘㄨㄥˊ ㄑㄧㄢˊ"
+        },
+        {
+          "text": "從來",
+          "zhuyin": "ㄘㄨㄥˊ ㄌㄞˊ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "往",
+          "徒"
+        ],
+        "sound": [
+          "聰"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l06.c-982d",
+      "kind": "char",
+      "char": "頭",
+      "zhuyin": "ㄊㄡˊ",
+      "words": [
+        {
+          "text": "頭髮",
+          "zhuyin": "ㄊㄡˊ ㄈㄚˇ"
+        },
+        {
+          "text": "點頭",
+          "zhuyin": "ㄉㄧㄢˇ ㄊㄡˊ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "頂",
+          "豆"
+        ],
+        "sound": [
+          "偷"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l06.c-90a3",
+      "kind": "char",
+      "char": "那",
+      "zhuyin": "ㄋㄚˋ",
+      "words": [
+        {
+          "text": "那裡",
+          "zhuyin": "ㄋㄚˋ ㄌㄧˇ"
+        },
+        {
+          "text": "那麼",
+          "zhuyin": "ㄋㄚˋ ˙ㄇㄜ"
+        }
+      ],
+      "distractors": {
+        "shape": [
+          "哪",
+          "郵"
+        ],
+        "sound": [
+          "拿"
+        ]
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "gy.115-1.kh-g1.l06.q-order-flowers-smell",
+      "type": "ordering",
+      "tags": [
+        "sentence"
+      ],
+      "prompt": {
+        "text": "排成一句話",
+        "zhuyin": "ㄆㄞˊ ㄔㄥˊ ㄧˊ ㄐㄩˋ ㄏㄨㄚˋ"
+      },
+      "tokens": [
+        {
+          "id": "t2",
+          "text": "說",
+          "zhuyin": "ㄕㄨㄛ"
+        },
+        {
+          "id": "t3",
+          "text": "花很香",
+          "zhuyin": "ㄏㄨㄚ ㄏㄣˇ ㄒㄧㄤ"
+        },
+        {
+          "id": "t1",
+          "text": "妹妹",
+          "zhuyin": "ㄇㄟˋ ˙ㄇㄟ"
+        }
+      ],
+      "answers": [
+        [
+          "t1",
+          "t2",
+          "t3"
+        ]
+      ],
+      "explanation": {
+        "text": "妹妹說花很香。",
+        "zhuyin": "ㄇㄟˋ ˙ㄇㄟ ㄕㄨㄛ ㄏㄨㄚ ㄏㄣˇ ㄒㄧㄤ -"
+      }
+    },
+    {
+      "id": "gy.115-1.kh-g1.l06.q-order-greet-teacher",
+      "type": "ordering",
+      "tags": [
+        "sentence"
+      ],
+      "prompt": {
+        "text": "排成一句話",
+        "zhuyin": "ㄆㄞˊ ㄔㄥˊ ㄧˊ ㄐㄩˋ ㄏㄨㄚˋ"
+      },
+      "tokens": [
+        {
+          "id": "t2",
+          "text": "向老師",
+          "zhuyin": "ㄒㄧㄤˋ ㄌㄠˇ ㄕ"
+        },
+        {
+          "id": "t3",
+          "text": "問好",
+          "zhuyin": "ㄨㄣˋ ㄏㄠˇ"
+        },
+        {
+          "id": "t1",
+          "text": "我",
+          "zhuyin": "ㄨㄛˇ"
+        }
+      ],
+      "answers": [
+        [
+          "t1",
+          "t2",
+          "t3"
+        ]
+      ],
+      "explanation": {
+        "text": "我向老師問好。",
+        "zhuyin": "ㄨㄛˇ ㄒㄧㄤˋ ㄌㄠˇ ㄕ ㄨㄣˋ ㄏㄠˇ -"
+      }
+    }
+  ]
+}

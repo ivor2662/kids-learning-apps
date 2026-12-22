@@ -1,0 +1,849 @@
+{
+  "schemaVersion": 1,
+  "unitId": "gy.115-1.ny-g3.l12",
+  "subject": "guoyu",
+  "semester": "115-1",
+  "grade": 3,
+  "order": 12,
+  "title": "昆蟲的保命妙招",
+  "note": "例句、語詞解釋、題目與易錯字為自行編寫，未照抄課文、習作或出版社語詞解釋。",
+  "source": {
+    "schoolYear": 115,
+    "term": 1,
+    "publisher": "南一",
+    "book": "國語 3 上",
+    "lesson": "第十二課",
+    "refs": [
+      "南一國小國語 3 上（115 學年度）：課名依南投縣敦和國小 115 學年度三年級國語課程計畫 https://dhps.ntct.edu.tw/var/file/61/1061/img/5762/2-5-3-1.pdf",
+      "生字：slddq237-eng 共用教材 lessons-n3.js（依出版社「國語3上(第五冊)各課生字表」整理）https://github.com/slddq237-eng/Educational-Assessment-system-for-6-12-students-with-special-needs",
+      "新舊版差異字（第 7 課淘、第 8 課店誤數、第 9 課溫乖、第 12 課免）經家長翻課本生字表確認為新版（2026-12-23）",
+      "注音：教育部《重編國語辭典修訂本》讀音（g0v moedict-data），破音字依語詞選讀音"
+    ],
+    "verifiedAt": "2026-12-23",
+    "status": "verified"
+  },
+  "items": [
+    {
+      "id": "gy.115-1.ny-g3.l12.c-6606",
+      "kind": "char",
+      "char": "昆",
+      "zhuyin": "ㄎㄨㄣ",
+      "words": [
+        {
+          "text": "昆蟲",
+          "zhuyin": "ㄎㄨㄣ ㄔㄨㄥˊ"
+        },
+        {
+          "text": "昆蟲館",
+          "zhuyin": "ㄎㄨㄣ ㄔㄨㄥˊ ㄍㄨㄢˇ"
+        }
+      ],
+      "sentence": {
+        "text": "螞蟻和蝴蝶都是昆蟲。",
+        "blankAt": 7
+      },
+      "distractors": {
+        "shape": [
+          "皆",
+          "星"
+        ],
+        "sound": [
+          "捆",
+          "困"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.c-653b",
+      "kind": "char",
+      "char": "攻",
+      "zhuyin": "ㄍㄨㄥ",
+      "words": [
+        {
+          "text": "攻擊",
+          "zhuyin": "ㄍㄨㄥ ㄐㄧˊ"
+        },
+        {
+          "text": "進攻",
+          "zhuyin": "ㄐㄧㄣˋ ㄍㄨㄥ"
+        }
+      ],
+      "sentence": {
+        "text": "球在我們手上，輪到我們進攻了。",
+        "blankAt": 12
+      },
+      "distractors": {
+        "shape": [
+          "改",
+          "收"
+        ],
+        "sound": [
+          "孔",
+          "拱"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.c-64ca",
+      "kind": "char",
+      "char": "擊",
+      "zhuyin": "ㄐㄧˊ",
+      "words": [
+        {
+          "text": "攻擊",
+          "zhuyin": "ㄍㄨㄥ ㄐㄧˊ"
+        },
+        {
+          "text": "打擊",
+          "zhuyin": "ㄉㄚˇ ㄐㄧˊ"
+        }
+      ],
+      "sentence": {
+        "text": "蜜蜂受到驚嚇，才會攻擊人。",
+        "blankAt": 10
+      },
+      "distractors": {
+        "shape": [
+          "繫",
+          "拳"
+        ],
+        "sound": [
+          "雞",
+          "記"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.c-6f14",
+      "kind": "char",
+      "char": "演",
+      "zhuyin": "ㄧㄢˇ",
+      "words": [
+        {
+          "text": "表演",
+          "zhuyin": "ㄅㄧㄠˇ ㄧㄢˇ"
+        },
+        {
+          "text": "演戲",
+          "zhuyin": "ㄧㄢˇ ㄒㄧˋ"
+        }
+      ],
+      "sentence": {
+        "text": "同學在臺上表演魔術。",
+        "blankAt": 6
+      },
+      "distractors": {
+        "shape": [
+          "黃",
+          "漢"
+        ],
+        "sound": [
+          "煙",
+          "燕"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.c-4fdd",
+      "kind": "char",
+      "char": "保",
+      "zhuyin": "ㄅㄠˇ",
+      "words": [
+        {
+          "text": "保護",
+          "zhuyin": "ㄅㄠˇ ㄏㄨˋ"
+        },
+        {
+          "text": "保命",
+          "zhuyin": "ㄅㄠˇ ㄇㄧㄥˋ"
+        }
+      ],
+      "sentence": {
+        "text": "我們要好好保護地球。",
+        "blankAt": 5
+      },
+      "distractors": {
+        "shape": [
+          "呆",
+          "促"
+        ],
+        "sound": [
+          "包",
+          "抱"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.c-547d",
+      "kind": "char",
+      "char": "命",
+      "zhuyin": "ㄇㄧㄥˋ",
+      "words": [
+        {
+          "text": "生命",
+          "zhuyin": "ㄕㄥ ㄇㄧㄥˋ"
+        },
+        {
+          "text": "救命",
+          "zhuyin": "ㄐㄧㄡˋ ㄇㄧㄥˋ"
+        }
+      ],
+      "sentence": {
+        "text": "每一個小生命都值得愛惜。",
+        "blankAt": 5
+      },
+      "distractors": {
+        "shape": [
+          "今",
+          "合"
+        ],
+        "sound": [
+          "明",
+          "名"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.c-7fc5",
+      "kind": "char",
+      "char": "翅",
+      "zhuyin": "ㄔˋ",
+      "words": [
+        {
+          "text": "翅膀",
+          "zhuyin": "ㄔˋ ㄅㄤˇ"
+        },
+        {
+          "text": "展翅",
+          "zhuyin": "ㄓㄢˇ ㄔˋ"
+        }
+      ],
+      "sentence": {
+        "text": "小鳥張開翅膀飛走了。",
+        "blankAt": 4
+      },
+      "distractors": {
+        "shape": [
+          "超",
+          "起"
+        ],
+        "sound": [
+          "吃",
+          "尺"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.c-6575",
+      "kind": "char",
+      "char": "敵",
+      "zhuyin": "ㄉㄧˊ",
+      "words": [
+        {
+          "text": "敵人",
+          "zhuyin": "ㄉㄧˊ ㄖㄣˊ"
+        },
+        {
+          "text": "無敵",
+          "zhuyin": "ㄨˊ ㄉㄧˊ"
+        }
+      ],
+      "sentence": {
+        "text": "小烏龜遇到敵人，就把頭縮進殼裡。",
+        "blankAt": 5
+      },
+      "distractors": {
+        "shape": [
+          "敲",
+          "敗"
+        ],
+        "sound": [
+          "低",
+          "弟"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.c-5468",
+      "kind": "char",
+      "char": "周",
+      "zhuyin": "ㄓㄡ",
+      "words": [
+        {
+          "text": "四周",
+          "zhuyin": "ㄙˋ ㄓㄡ"
+        },
+        {
+          "text": "周圍",
+          "zhuyin": "ㄓㄡ ㄨㄟˊ"
+        }
+      ],
+      "sentence": {
+        "text": "我們家的四周都是稻田。",
+        "blankAt": 5
+      },
+      "distractors": {
+        "shape": [
+          "同",
+          "用"
+        ],
+        "sound": [
+          "皺",
+          "肘"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.c-514d",
+      "kind": "char",
+      "char": "免",
+      "zhuyin": "ㄇㄧㄢˇ",
+      "words": [
+        {
+          "text": "免費",
+          "zhuyin": "ㄇㄧㄢˇ ㄈㄟˋ"
+        },
+        {
+          "text": "避免",
+          "zhuyin": "ㄅㄧˋ ㄇㄧㄢˇ"
+        }
+      ],
+      "sentence": {
+        "text": "這個展覽可以免費參觀。",
+        "blankAt": 6
+      },
+      "distractors": {
+        "shape": [
+          "兔",
+          "晚"
+        ],
+        "sound": [
+          "棉",
+          "麵"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.c-7af9",
+      "kind": "char",
+      "char": "竹",
+      "zhuyin": "ㄓㄨˊ",
+      "words": [
+        {
+          "text": "竹子",
+          "zhuyin": "ㄓㄨˊ ˙ㄗ"
+        },
+        {
+          "text": "竹節蟲",
+          "zhuyin": "ㄓㄨˊ ㄐㄧㄝˊ ㄔㄨㄥˊ"
+        }
+      ],
+      "sentence": {
+        "text": "貓熊最愛吃竹子。",
+        "blankAt": 5
+      },
+      "distractors": {
+        "shape": [
+          "付",
+          "行"
+        ],
+        "sound": [
+          "豬",
+          "主"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.c-7bc0",
+      "kind": "char",
+      "char": "節",
+      "zhuyin": "ㄐㄧㄝˊ",
+      "words": [
+        {
+          "text": "竹節蟲",
+          "zhuyin": "ㄓㄨˊ ㄐㄧㄝˊ ㄔㄨㄥˊ"
+        },
+        {
+          "text": "節日",
+          "zhuyin": "ㄐㄧㄝˊ ㄖˋ"
+        }
+      ],
+      "sentence": {
+        "text": "中秋節是全家團圓的日子。",
+        "blankAt": 2
+      },
+      "distractors": {
+        "shape": [
+          "筋",
+          "笛"
+        ],
+        "sound": [
+          "街",
+          "姐"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.c-6280",
+      "kind": "char",
+      "char": "技",
+      "zhuyin": "ㄐㄧˋ",
+      "words": [
+        {
+          "text": "技巧",
+          "zhuyin": "ㄐㄧˋ ㄑㄧㄠˇ"
+        },
+        {
+          "text": "演技",
+          "zhuyin": "ㄧㄢˇ ㄐㄧˋ"
+        }
+      ],
+      "sentence": {
+        "text": "多練習，溜冰的技巧就會進步。",
+        "blankAt": 7
+      },
+      "distractors": {
+        "shape": [
+          "枝",
+          "抓"
+        ],
+        "sound": [
+          "機",
+          "急"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.c-9000",
+      "kind": "char",
+      "char": "退",
+      "zhuyin": "ㄊㄨㄟˋ",
+      "words": [
+        {
+          "text": "後退",
+          "zhuyin": "ㄏㄡˋ ㄊㄨㄟˋ"
+        },
+        {
+          "text": "退步",
+          "zhuyin": "ㄊㄨㄟˋ ㄅㄨˋ"
+        }
+      ],
+      "sentence": {
+        "text": "大浪打來，大家趕快往後退。",
+        "blankAt": 11
+      },
+      "distractors": {
+        "shape": [
+          "追",
+          "迷"
+        ],
+        "sound": [
+          "推",
+          "腿"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.c-5c41",
+      "kind": "char",
+      "char": "屁",
+      "zhuyin": "ㄆㄧˋ",
+      "words": [
+        {
+          "text": "放屁",
+          "zhuyin": "ㄈㄤˋ ㄆㄧˋ"
+        },
+        {
+          "text": "屁股",
+          "zhuyin": "ㄆㄧˋ ˙ㄍㄨ"
+        }
+      ],
+      "sentence": {
+        "text": "弟弟放了一個好臭的屁。",
+        "blankAt": 9
+      },
+      "distractors": {
+        "shape": [
+          "屋",
+          "尾"
+        ],
+        "sound": [
+          "批",
+          "皮"
+        ]
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.w-5999-62db",
+      "kind": "word",
+      "text": "妙招",
+      "zhuyin": "ㄇㄧㄠˋ ㄓㄠ",
+      "meaning": "很巧妙的好方法",
+      "example": "哥哥教我記生字的妙招。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.w-653b-64ca",
+      "kind": "word",
+      "text": "攻擊",
+      "zhuyin": "ㄍㄨㄥ ㄐㄧˊ",
+      "meaning": "主動去打或傷害對方",
+      "example": "虎頭蜂覺得危險時，會攻擊靠近的人。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.w-56db-5468",
+      "kind": "word",
+      "text": "四周",
+      "zhuyin": "ㄙˋ ㄓㄡ",
+      "meaning": "周圍的各個地方",
+      "example": "公園的四周種滿了大樹。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.w-907f-514d",
+      "kind": "word",
+      "text": "避免",
+      "zhuyin": "ㄅㄧˋ ㄇㄧㄢˇ",
+      "meaning": "想辦法不讓事情發生",
+      "example": "走路不看手機，可以避免跌倒。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.w-6f14-6280",
+      "kind": "word",
+      "text": "演技",
+      "zhuyin": "ㄧㄢˇ ㄐㄧˋ",
+      "meaning": "表演的本領",
+      "example": "這位演員的演技很好，讓我感動得哭了。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.w-6606-87f2",
+      "kind": "word",
+      "text": "昆蟲",
+      "zhuyin": "ㄎㄨㄣ ㄔㄨㄥˊ",
+      "meaning": "有六隻腳的小動物",
+      "example": "蝴蝶和螞蟻都是昆蟲。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.w-7fc5-8180",
+      "kind": "word",
+      "text": "翅膀",
+      "zhuyin": "ㄔˋ ㄅㄤˇ",
+      "meaning": "鳥和昆蟲用來飛的部分",
+      "example": "老鷹張開翅膀，飛上天空。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.w-6575-4eba",
+      "kind": "word",
+      "text": "敵人",
+      "zhuyin": "ㄉㄧˊ ㄖㄣˊ",
+      "meaning": "會傷害自己的對手",
+      "example": "小烏龜遇到敵人，就躲進殼裡。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.w-4fdd-8b77",
+      "kind": "word",
+      "text": "保護",
+      "zhuyin": "ㄅㄠˇ ㄏㄨˋ",
+      "meaning": "照顧好，不讓它受到傷害",
+      "example": "騎車戴安全帽，可以保護頭部。"
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.w-5f8c-9000",
+      "kind": "word",
+      "text": "後退",
+      "zhuyin": "ㄏㄡˋ ㄊㄨㄟˋ",
+      "meaning": "往後面走",
+      "example": "大浪打過來，我們趕快後退。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "gy.115-1.ny-g3.l12.q-mean-5999-62db",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「妙招」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "很危險的地方"
+        },
+        {
+          "id": "b",
+          "text": "很難吃的食物"
+        },
+        {
+          "id": "c",
+          "text": "很巧妙的好方法"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "「妙招」的意思是「很巧妙的好方法」。例如：哥哥教我記生字的妙招。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.q-mean-653b-64ca",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「攻擊」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "主動去打或傷害對方"
+        },
+        {
+          "id": "b",
+          "text": "用心照顧對方"
+        },
+        {
+          "id": "c",
+          "text": "和對方一起玩"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "「攻擊」的意思是「主動去打或傷害對方」。例如：虎頭蜂覺得危險時，會攻擊靠近的人。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.q-mean-56db-5468",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「四周」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "非常遠的地方"
+        },
+        {
+          "id": "b",
+          "text": "周圍的各個地方"
+        },
+        {
+          "id": "c",
+          "text": "最中間的地方"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "「四周」的意思是「周圍的各個地方」。例如：公園的四周種滿了大樹。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.q-mean-907f-514d",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「避免」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "讓事情快一點發生"
+        },
+        {
+          "id": "b",
+          "text": "把事情告訴大家"
+        },
+        {
+          "id": "c",
+          "text": "想辦法不讓事情發生"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "「避免」的意思是「想辦法不讓事情發生」。例如：走路不看手機，可以避免跌倒。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.q-mean-6f14-6280",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "meaning"
+      ],
+      "prompt": {
+        "text": "「演技」是什麼意思？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "表演的本領"
+        },
+        {
+          "id": "b",
+          "text": "打球的本領"
+        },
+        {
+          "id": "c",
+          "text": "寫字的速度"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "「演技」的意思是「表演的本領」。例如：這位演員的演技很好，讓我感動得哭了。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.q-fill-6606-87f2",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：蝴蝶和螞蟻都是（　　）。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "竹子"
+        },
+        {
+          "id": "b",
+          "text": "昆蟲"
+        },
+        {
+          "id": "c",
+          "text": "敵人"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "「昆蟲」的意思是「有六隻腳的小動物」，放進句子裡最通順。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.q-fill-7fc5-8180",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：老鷹張開（　　），飛上天空。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "屁股"
+        },
+        {
+          "id": "b",
+          "text": "竹子"
+        },
+        {
+          "id": "c",
+          "text": "翅膀"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "「翅膀」的意思是「鳥和昆蟲用來飛的部分」，放進句子裡最通順。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.q-fill-6575-4eba",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：小烏龜遇到（　　），就躲進殼裡。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "敵人"
+        },
+        {
+          "id": "b",
+          "text": "表演"
+        },
+        {
+          "id": "c",
+          "text": "翅膀"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "「敵人」的意思是「會傷害自己的對手」，放進句子裡最通順。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.q-fill-4fdd-8b77",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：騎車戴安全帽，可以（　　）頭部。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "攻擊"
+        },
+        {
+          "id": "b",
+          "text": "保護"
+        },
+        {
+          "id": "c",
+          "text": "打擾"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "「保護」的意思是「照顧好，不讓它受到傷害」，放進句子裡最通順。"
+      }
+    },
+    {
+      "id": "gy.115-1.ny-g3.l12.q-fill-5f8c-9000",
+      "type": "single-choice",
+      "tags": [
+        "words",
+        "fill"
+      ],
+      "prompt": {
+        "text": "選出最適合填進空格的語詞：大浪打過來，我們趕快（　　）。"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "睡覺"
+        },
+        {
+          "id": "b",
+          "text": "表演"
+        },
+        {
+          "id": "c",
+          "text": "後退"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "「後退」的意思是「往後面走」，放進句子裡最通順。"
+      }
+    }
+  ]
+}
