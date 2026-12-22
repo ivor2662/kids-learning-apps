@@ -299,6 +299,7 @@
     {
       "id": "sh.115-1.kh-g3.u4.q-need-teamwork",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-4-1"
       ],
@@ -308,7 +309,7 @@
       "options": [
         {
           "id": "a",
-          "text": "一個人安靜看書"
+          "text": "一個人安靜地看故事書"
         },
         {
           "id": "b",
@@ -355,6 +356,7 @@
     {
       "id": "sh.115-1.kh-g3.u4.q-different-idea",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-4-1"
       ],
@@ -364,7 +366,7 @@
       "options": [
         {
           "id": "a",
-          "text": "堅持只照自己的想法做"
+          "text": "堅持只照自己的想法做，不聽別人說"
         },
         {
           "id": "b",
@@ -383,6 +385,7 @@
     {
       "id": "sh.115-1.kh-g3.u4.q-after-lose",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-4-1"
       ],
@@ -396,7 +399,7 @@
         },
         {
           "id": "b",
-          "text": "全部怪隊友"
+          "text": "都是隊友的錯，跟我沒有關係"
         },
         {
           "id": "c",
@@ -411,6 +414,7 @@
     {
       "id": "sh.115-1.kh-g3.u4.q-not-proud",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-4-1"
       ],
@@ -424,7 +428,7 @@
         },
         {
           "id": "b",
-          "text": "贏了就可以嘲笑對手"
+          "text": "只要贏了比賽，就可以嘲笑對手"
         },
         {
           "id": "c",
@@ -481,6 +485,7 @@
     {
       "id": "sh.115-1.kh-g3.u4.q-slow-runner",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-4-1",
         "situation"
@@ -499,7 +504,7 @@
         },
         {
           "id": "c",
-          "text": "叫他不要參加"
+          "text": "叫他不要參加，換跑得快的人上場"
         }
       ],
       "answer": "b",
@@ -510,6 +515,7 @@
     {
       "id": "sh.115-1.kh-g3.u4.q-after-win",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-4-1",
         "situation"
@@ -524,7 +530,7 @@
         },
         {
           "id": "b",
-          "text": "大聲嘲笑輸的班級"
+          "text": "在輸的班級前面大聲歡呼、嘲笑他們"
         },
         {
           "id": "c",
@@ -595,6 +601,7 @@
     {
       "id": "sh.115-1.kh-g3.u4.q-touch-no",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-4-2"
       ],
@@ -604,7 +611,7 @@
       "options": [
         {
           "id": "a",
-          "text": "忍耐不說"
+          "text": "怕對方不高興，所以忍耐著不說出來"
         },
         {
           "id": "b",
@@ -651,6 +658,7 @@
     {
       "id": "sh.115-1.kh-g3.u4.q-respect-privacy",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-4-2"
       ],
@@ -664,7 +672,7 @@
         },
         {
           "id": "b",
-          "text": "借用同學的東西前先詢問"
+          "text": "想看同學的相簿，先問過他"
         },
         {
           "id": "c",
@@ -673,7 +681,7 @@
       ],
       "answer": "b",
       "explanation": {
-        "text": "先詢問、經過同意，就是尊重別人的隱私。"
+        "text": "相簿是私人的東西，先詢問、經過同意才看，就是尊重別人的隱私。"
       }
     },
     {
@@ -721,6 +729,7 @@
     {
       "id": "sh.115-1.kh-g3.u4.q-cooking-club",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-4-2",
         "situation"
@@ -731,7 +740,7 @@
       "options": [
         {
           "id": "a",
-          "text": "勸他改參加別的社團"
+          "text": "勸他改參加別的社團，免得被人笑"
         },
         {
           "id": "b",
@@ -807,6 +816,7 @@
     {
       "id": "sh.115-1.kh-g3.u4.q-rules-purpose",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-4-3"
       ],
@@ -816,7 +826,7 @@
       "options": [
         {
           "id": "a",
-          "text": "讓學生覺得不開心"
+          "text": "讓學生每天都覺得不開心又緊張"
         },
         {
           "id": "b",
@@ -835,6 +845,7 @@
     {
       "id": "sh.115-1.kh-g3.u4.q-traffic-guard",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-4-3"
       ],
@@ -852,7 +863,7 @@
         },
         {
           "id": "c",
-          "text": "健康中心護理師"
+          "text": "健康中心的護理師和工友"
         }
       ],
       "answer": "a",
@@ -863,6 +874,7 @@
     {
       "id": "sh.115-1.kh-g3.u4.q-public-property",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-4-3"
       ],
@@ -880,7 +892,7 @@
         },
         {
           "id": "c",
-          "text": "在桌子上亂畫"
+          "text": "在教室的桌子上隨便亂畫"
         }
       ],
       "answer": "b",
@@ -891,6 +903,7 @@
     {
       "id": "sh.115-1.kh-g3.u4.q-show-thanks",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-4-3"
       ],
@@ -900,7 +913,7 @@
       "options": [
         {
           "id": "a",
-          "text": "看到他們也不打招呼"
+          "text": "看到他們也裝作沒看到，不打招呼"
         },
         {
           "id": "b",
@@ -961,17 +974,18 @@
     {
       "id": "sh.115-1.kh-g3.u4.q-lunch-cart",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-4-3",
         "situation"
       ],
       "prompt": {
-        "text": "午餐時間，你看到廚工阿姨推著很重的餐車走過來，你可以怎麼做？"
+        "text": "午餐時間，你看到廚工推著很重的餐車走過來，你可以怎麼做？"
       },
       "options": [
         {
           "id": "a",
-          "text": "讓路並跟她說謝謝"
+          "text": "讓路並跟廚工說謝謝"
         },
         {
           "id": "b",
@@ -979,7 +993,7 @@
         },
         {
           "id": "c",
-          "text": "擋在走廊中間聊天"
+          "text": "擋在走廊中間和同學聊天"
         }
       ],
       "answer": "a",
@@ -990,6 +1004,7 @@
     {
       "id": "sh.115-1.kh-g3.u4.q-library-noise",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-4-3",
         "situation"
@@ -1008,7 +1023,7 @@
         },
         {
           "id": "c",
-          "text": "跟著一起大聲說話"
+          "text": "跟著他一起大聲說話聊天"
         }
       ],
       "answer": "b",
