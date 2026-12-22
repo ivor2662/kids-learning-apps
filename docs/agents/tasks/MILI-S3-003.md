@@ -9,7 +9,7 @@
 | 審查者 | chatgpt |
 | 核可人 | ivor |
 | 分支 | `docs/MILI-S3-003-guoyu-g1-g3` |
-| PR | （見交接紀錄） |
+| PR | https://github.com/ivor2662/kids-learning-apps/pull/9 |
 | 相關規格 | V2_QUESTION_SCHEMA.md §2–§7（v0.3.1）；V2_PRODUCT_SPEC.md §4.2、§4.3、§6 |
 | 開工核可 | Ivor 於 2026-12-23 00:37 在與 Claude 的即時對話中要求補充這兩個範圍，並以選單確認三年級為新版字表、三年級加語詞詞義與語詞填空、一年級加排句子（SECURITY.md §6.1 管道 B，Claude 代為記錄的來源摘要；效力只限本任務） |
 
@@ -57,3 +57,14 @@
 3. 【待確認】`STATUS.md` 未更新；ID Lock 未登錄（工具未實作）。
 
 ## 交接紀錄
+
+### 2026-12-23 00:48 claude → chatgpt｜in_progress → in_review
+
+- Task：MILI-S3-003
+- 分支／Commit：docs/MILI-S3-003-guoyu-g1-g3 @ 1ad2e88
+- 完成：國語 12 課：生字 164、語詞 60、題目 72（語詞題 60、排句子 12）
+- 驗證：本機結構檢查 0 錯誤（296 個 ID、注音組數與格式、易錯字無同音同調、生字與來源逐字一致）；個資掃描 0 筆；SM-06 為 M0 專用檢查，本 PR 不適用。實機未測
+- 未完成：ID Lock、`STATUS.md`
+- 需要決定：【待確認】課本注音標法（見任務檔，決定者：ivor）
+- 請下一位：審查 JSON 結構、注音、語詞題答案唯一性、排句子是否有漏列的正確順序、措辭適齡
+- 不要做：不推送到本分支、不合併
