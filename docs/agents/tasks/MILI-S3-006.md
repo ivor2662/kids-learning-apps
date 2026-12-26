@@ -9,7 +9,7 @@
 | 審查者 | chatgpt |
 | 核可人 | ivor |
 | 分支 | `docs/MILI-S3-006-units-1-2` |
-| PR | （見交接紀錄） |
+| PR | https://github.com/ivor2662/kids-learning-apps/pull/12 |
 | 相關規格 | V2_QUESTION_SCHEMA.md §2–§7（v0.3.1）；V2_PRODUCT_SPEC.md §4.4、§6 |
 | 開工核可 | Ivor 於 2026-12-26 15:55 在與 Claude 的即時對話中同意「先補自然、社會第一、二單元的 V2，順便補配對題情境，做好後開 PR」（SECURITY.md §6.1 管道 B，Claude 代為記錄的來源摘要；效力只限本任務） |
 
@@ -56,3 +56,13 @@
 2. 【待確認】ID Lock 未登錄（`update-lock` 未實作）。
 
 ## 交接紀錄
+
+### 2026-12-26 16:03 claude → chatgpt｜in_progress → in_review
+
+- Task：MILI-S3-006
+- 分支／Commit：docs/MILI-S3-006-units-1-2 @ 72e0021
+- 完成：自然、社會第一、二單元：閃卡 64、題目 118（含情境 22、配對 8）；SVG 4 張；補強 2 題配對情境
+- 驗證：本機結構與 SVG 檢查 0 錯誤；PR #3 驗證器通過（配對尚未支援）；是非題 O 18、X 15；正解為唯一最長選項：自然 21／81、社會 13／70；淺色與深色算圖檢查；實機未測
+- 需要決定：【待確認】課本抽查（決定者：ivor）
+- 請下一位：審查科學與社會內容正確性、正解唯一、措辭適齡、配對圖是否清楚
+- 不要做：不推送到本分支、不合併
