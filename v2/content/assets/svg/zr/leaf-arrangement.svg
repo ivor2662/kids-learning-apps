@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>三種葉子在莖上的排列方式</title>
+  <path d="M70,238 V48" fill="none" style="stroke:var(--zr-stem,#4f8f46)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M200,238 V48" fill="none" style="stroke:var(--zr-stem,#4f8f46)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M330,238 V48" fill="none" style="stroke:var(--zr-stem,#4f8f46)" stroke-width="7" stroke-linecap="round"/>
+  <path transform="translate(70,200) rotate(-28)" d="M0,0 C16.2,-15 37.8,-15 54,0 C37.8,15 16.2,15 0,0 Z M0,0 H43.2" style="fill:var(--zr-leaf,#6fb35c)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path transform="translate(70,200) rotate(208)" d="M0,0 C16.2,-15 37.8,-15 54,0 C37.8,15 16.2,15 0,0 Z M0,0 H43.2" style="fill:var(--zr-leaf,#6fb35c)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path transform="translate(70,150) rotate(-28)" d="M0,0 C16.2,-15 37.8,-15 54,0 C37.8,15 16.2,15 0,0 Z M0,0 H43.2" style="fill:var(--zr-leaf,#6fb35c)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path transform="translate(70,150) rotate(208)" d="M0,0 C16.2,-15 37.8,-15 54,0 C37.8,15 16.2,15 0,0 Z M0,0 H43.2" style="fill:var(--zr-leaf,#6fb35c)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path transform="translate(70,100) rotate(-28)" d="M0,0 C16.2,-15 37.8,-15 54,0 C37.8,15 16.2,15 0,0 Z M0,0 H43.2" style="fill:var(--zr-leaf,#6fb35c)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path transform="translate(70,100) rotate(208)" d="M0,0 C16.2,-15 37.8,-15 54,0 C37.8,15 16.2,15 0,0 Z M0,0 H43.2" style="fill:var(--zr-leaf,#6fb35c)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path transform="translate(70,52) rotate(-90)" d="M0,0 C10.2,-11 23.799999999999997,-11 34,0 C23.799999999999997,11 10.2,11 0,0 Z M0,0 H27.200000000000003" style="fill:var(--zr-leaf,#6fb35c)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path transform="translate(200,210) rotate(208)" d="M0,0 C16.2,-15 37.8,-15 54,0 C37.8,15 16.2,15 0,0 Z M0,0 H43.2" style="fill:var(--zr-leaf,#6fb35c)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path transform="translate(200,174) rotate(-28)" d="M0,0 C16.2,-15 37.8,-15 54,0 C37.8,15 16.2,15 0,0 Z M0,0 H43.2" style="fill:var(--zr-leaf,#6fb35c)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path transform="translate(200,138) rotate(208)" d="M0,0 C16.2,-15 37.8,-15 54,0 C37.8,15 16.2,15 0,0 Z M0,0 H43.2" style="fill:var(--zr-leaf,#6fb35c)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path transform="translate(200,102) rotate(-28)" d="M0,0 C16.2,-15 37.8,-15 54,0 C37.8,15 16.2,15 0,0 Z M0,0 H43.2" style="fill:var(--zr-leaf,#6fb35c)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path transform="translate(200,66) rotate(208)" d="M0,0 C16.2,-15 37.8,-15 54,0 C37.8,15 16.2,15 0,0 Z M0,0 H43.2" style="fill:var(--zr-leaf,#6fb35c)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path transform="translate(330,190) rotate(-160)" d="M0,0 C15.0,-12 35.0,-12 50,0 C35.0,12 15.0,12 0,0 Z M0,0 H40.0" style="fill:var(--zr-leaf,#6fb35c)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path transform="translate(330,190) rotate(-115)" d="M0,0 C15.0,-12 35.0,-12 50,0 C35.0,12 15.0,12 0,0 Z M0,0 H40.0" style="fill:var(--zr-leaf,#6fb35c)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path transform="translate(330,190) rotate(-65)" d="M0,0 C15.0,-12 35.0,-12 50,0 C35.0,12 15.0,12 0,0 Z M0,0 H40.0" style="fill:var(--zr-leaf,#6fb35c)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path transform="translate(330,190) rotate(-20)" d="M0,0 C15.0,-12 35.0,-12 50,0 C35.0,12 15.0,12 0,0 Z M0,0 H40.0" style="fill:var(--zr-leaf,#6fb35c)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="330" cy="190" r="4" fill="currentColor"/>
+  <path transform="translate(330,110) rotate(-160)" d="M0,0 C15.0,-12 35.0,-12 50,0 C35.0,12 15.0,12 0,0 Z M0,0 H40.0" style="fill:var(--zr-leaf,#6fb35c)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path transform="translate(330,110) rotate(-115)" d="M0,0 C15.0,-12 35.0,-12 50,0 C35.0,12 15.0,12 0,0 Z M0,0 H40.0" style="fill:var(--zr-leaf,#6fb35c)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path transform="translate(330,110) rotate(-65)" d="M0,0 C15.0,-12 35.0,-12 50,0 C35.0,12 15.0,12 0,0 Z M0,0 H40.0" style="fill:var(--zr-leaf,#6fb35c)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path transform="translate(330,110) rotate(-20)" d="M0,0 C15.0,-12 35.0,-12 50,0 C35.0,12 15.0,12 0,0 Z M0,0 H40.0" style="fill:var(--zr-leaf,#6fb35c)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="330" cy="110" r="4" fill="currentColor"/>
+</svg>

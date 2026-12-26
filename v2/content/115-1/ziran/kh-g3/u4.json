@@ -801,35 +801,36 @@
     {
       "id": "zr.115-1.kh-g3.u4.q-dissolve-match",
       "type": "matching",
+      "rev": 2,
       "tags": [
         "lesson-4-2"
       ],
       "prompt": {
-        "text": "把做法和結果配起來。"
+        "text": "用食鹽和一樣多的水做實驗。把做法和結果配起來。"
       },
       "left": [
         {
           "id": "stir",
-          "text": "攪拌",
+          "text": "水溫不變，用力攪拌",
           "image": {
             "emoji": "🥄",
-            "alt": "攪拌"
+            "alt": "水溫不變，用力攪拌"
           }
         },
         {
           "id": "heat",
-          "text": "用熱水",
+          "text": "換成熱水",
           "image": {
             "emoji": "♨️",
-            "alt": "用熱水"
+            "alt": "換成熱水"
           }
         },
         {
           "id": "too-much",
-          "text": "加太多食鹽",
+          "text": "水溫不變，加太多食鹽",
           "image": {
             "emoji": "🧂",
-            "alt": "加太多食鹽"
+            "alt": "水溫不變，加太多食鹽"
           }
         }
       ],

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>一朵花的構造剖面圖</title>
+  <path d="M192,232 H208 V296 H192 Z" style="fill:var(--zr-stem,#4f8f46)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M190,222 C120,214 78,150 92,62 C140,82 182,140 194,220 Z" style="fill:var(--zr-petal,#f2a1c4)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M210,222 C280,214 322,150 308,62 C260,82 218,140 206,220 Z" style="fill:var(--zr-petal,#f2a1c4)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M186,236 C150,238 124,222 112,196 C146,196 176,208 194,228 Z" style="fill:var(--zr-leaf,#6fb35c)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M214,236 C250,238 276,222 288,196 C254,196 224,208 206,228 Z" style="fill:var(--zr-leaf,#6fb35c)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M184,220 C178,180 172,150 164,112 M216,220 C222,180 228,150 236,112" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="163" cy="102" rx="9" ry="15" style="fill:var(--zr-pollen,#f5c542)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="237" cy="102" rx="9" ry="15" style="fill:var(--zr-pollen,#f5c542)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M196,104 H204 V170 C222,186 222,226 200,232 C178,226 178,186 196,170 Z" style="fill:var(--zr-pistil,#a9cf7a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="200" cy="98" rx="15" ry="8" style="fill:var(--zr-pistil,#a9cf7a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4" stroke-opacity="0.75"><path d="M104,104 L46,84"/><path d="M126,204 L46,226"/><path d="M246,100 L354,56"/><path d="M212,96 L250,34"/></g>
+</svg>

@@ -1,0 +1,1331 @@
+{
+  "schemaVersion": 1,
+  "unitId": "zr.115-1.kh-g3.u1",
+  "subject": "ziran",
+  "semester": "115-1",
+  "grade": 3,
+  "order": 1,
+  "title": "多采多姿的植物",
+  "note": "重點、題目與解析依上述課程計畫的學習目標與活動內容，以自己的話編寫；未與課本、習作逐頁比對，也未照抄課本內容。圖片為自繪 SVG 或 emoji。",
+  "source": {
+    "schoolYear": 115,
+    "term": 1,
+    "publisher": "康軒",
+    "book": "自然科學 3 上",
+    "lesson": "第一單元 多采多姿的植物（活動一 植物是什麼、活動二 植物如何獲取陽光和水、活動三 花、果實和種子有什麼功能）",
+    "refs": [
+      "康軒版國小自然科學 3 上（115 學年度第一學期）單元與活動名稱經家長確認與孩子課本目錄一致（2026-12-16）",
+      "彰化縣東和國小 115 學年度第一學期三年級自然科學課程計畫（康軒版 3 上）：https://curriculum.chc.edu.tw/years/115/plans/1549/views/5-3自然科學.pdf",
+      "屏東縣 115 學年度三年級自然科學領域教學計畫（康軒）：https://www.cp.ptc.edu.tw/storage/134699/134699_115_B-06_3A.pdf"
+    ],
+    "verifiedAt": "2026-12-26",
+    "status": "verified"
+  },
+  "items": [
+    {
+      "id": "zr.115-1.kh-g3.u1.k-living",
+      "kind": "card",
+      "tags": [
+        "lesson-1-1"
+      ],
+      "front": {
+        "text": "怎麼分辨生物和非生物？",
+        "image": {
+          "emoji": "🌱",
+          "alt": "怎麼分辨生物和非生物？"
+        }
+      },
+      "back": {
+        "text": "生物有生命，會長大、會繁殖，也會死亡；石頭、桌子沒有生命，是非生物。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.k-same-needs",
+      "kind": "card",
+      "tags": [
+        "lesson-1-1"
+      ],
+      "front": {
+        "text": "動物和植物有什麼相同的地方？",
+        "image": {
+          "emoji": "🦋",
+          "alt": "動物和植物有什麼相同的地方？"
+        }
+      },
+      "back": {
+        "text": "都是生物，都需要水和空氣，會長大，也會繁殖。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.k-plant-parts",
+      "kind": "card",
+      "tags": [
+        "lesson-1-1"
+      ],
+      "front": {
+        "text": "大部分植物的身體有哪些部分？",
+        "image": {
+          "emoji": "🌻",
+          "alt": "大部分植物的身體有哪些部分？"
+        }
+      },
+      "back": {
+        "text": "根、莖、葉、花、果實和種子。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.k-look-different",
+      "kind": "card",
+      "tags": [
+        "lesson-1-1"
+      ],
+      "front": {
+        "text": "每一種植物都長得一樣嗎？",
+        "image": {
+          "emoji": "🌳",
+          "alt": "每一種植物都長得一樣嗎？"
+        }
+      },
+      "back": {
+        "text": "不一樣。例如榕樹的莖又粗又硬，牽牛花的莖又細又軟。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.k-observe-leaf",
+      "kind": "card",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "front": {
+        "text": "觀察葉子時，可以看哪些特徵？",
+        "image": {
+          "emoji": "🍃",
+          "alt": "觀察葉子時，可以看哪些特徵？"
+        }
+      },
+      "back": {
+        "text": "大小、形狀、葉緣和葉脈。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.k-leaf-order",
+      "kind": "card",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "front": {
+        "text": "什麼是葉序？",
+        "image": {
+          "emoji": "🌿",
+          "alt": "什麼是葉序？"
+        }
+      },
+      "back": {
+        "text": "葉子在莖上的排列方式，有互生、對生和輪生。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.k-why-arrange",
+      "kind": "card",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "front": {
+        "text": "葉子有不同的排列方式，對植物有什麼幫助？",
+        "image": {
+          "emoji": "☀️",
+          "alt": "葉子有不同的排列方式，對植物有什麼幫助？"
+        }
+      },
+      "back": {
+        "text": "減少葉子互相遮住，得到比較多的陽光。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.k-stem-types",
+      "kind": "card",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "front": {
+        "text": "莖有哪幾種？",
+        "image": {
+          "emoji": "🪴",
+          "alt": "莖有哪幾種？"
+        }
+      },
+      "back": {
+        "text": "木本莖粗壯，能長得很高；草本莖比較細，也能直立；藤本莖柔軟，要攀附別的東西往上爬。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.k-stem-use",
+      "kind": "card",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "front": {
+        "text": "莖對植物有什麼幫助？",
+        "image": {
+          "emoji": "🎋",
+          "alt": "莖對植物有什麼幫助？"
+        }
+      },
+      "back": {
+        "text": "支撐植物的身體，讓葉子得到陽光。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.k-root-types",
+      "kind": "card",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "front": {
+        "text": "根有哪幾種？",
+        "image": {
+          "emoji": "🥬",
+          "alt": "根有哪幾種？"
+        }
+      },
+      "back": {
+        "text": "軸根有一條比較粗的主根，例如小白菜；鬚根又細又多，像鬍鬚，例如蔥。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.k-root-use",
+      "kind": "card",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "front": {
+        "text": "根對植物有什麼幫助？",
+        "image": {
+          "emoji": "💧",
+          "alt": "根對植物有什麼幫助？"
+        }
+      },
+      "back": {
+        "text": "吸收水分，也能抓住土壤，固定植物。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.k-flower-parts",
+      "kind": "card",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "front": {
+        "text": "花有哪些構造？",
+        "image": {
+          "emoji": "🌸",
+          "alt": "花有哪些構造？"
+        }
+      },
+      "back": {
+        "text": "花萼、花瓣、雄蕊和雌蕊。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.k-flower-attract",
+      "kind": "card",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "front": {
+        "text": "花為什麼常有鮮豔的顏色、花蜜或香味？",
+        "image": {
+          "emoji": "🐝",
+          "alt": "花為什麼常有鮮豔的顏色、花蜜或香味？"
+        }
+      },
+      "back": {
+        "text": "吸引昆蟲等動物來，幫忙傳播花粉，讓植物能繁殖。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.k-fruit-use",
+      "kind": "card",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "front": {
+        "text": "果實對種子有什麼幫助？",
+        "image": {
+          "emoji": "🍎",
+          "alt": "果實對種子有什麼幫助？"
+        }
+      },
+      "back": {
+        "text": "保護種子，也幫助種子傳播出去。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.k-seed",
+      "kind": "card",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "front": {
+        "text": "種子有什麼功能？",
+        "image": {
+          "emoji": "🌰",
+          "alt": "種子有什麼功能？"
+        }
+      },
+      "back": {
+        "text": "在適合的地方會發芽，長成新的植物。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.k-seed-travel",
+      "kind": "card",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "front": {
+        "text": "種子怎麼傳播到別的地方？",
+        "image": {
+          "emoji": "🌬️",
+          "alt": "種子怎麼傳播到別的地方？"
+        }
+      },
+      "back": {
+        "text": "有的靠風吹，有的黏在動物身上，有的被動物吃下後帶走，有的順著水漂流。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.k-plants-in-life",
+      "kind": "card",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "front": {
+        "text": "植物和我們的生活有什麼關係？",
+        "image": {
+          "emoji": "🪺",
+          "alt": "植物和我們的生活有什麼關係？"
+        }
+      },
+      "back": {
+        "text": "食、衣、住、行、育、樂都用得到植物；植物也是動物的食物和家，例如鳥在樹上築巢。"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "zr.115-1.kh-g3.u1.q-which-living",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-1"
+      ],
+      "prompt": {
+        "text": "下列哪一個是生物？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "牽牛花"
+        },
+        {
+          "id": "b",
+          "text": "鉛筆盒"
+        },
+        {
+          "id": "c",
+          "text": "石頭"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "牽牛花有生命，會長大、會繁殖，所以是生物。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-living-feature",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-1"
+      ],
+      "prompt": {
+        "text": "下列哪一項是生物的特徵？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "有固定的顏色，永遠不會改變"
+        },
+        {
+          "id": "b",
+          "text": "會長大，也會繁殖後代"
+        },
+        {
+          "id": "c",
+          "text": "可以拿在手上，也可以放在桌上"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "生物有生命，會長大、會繁殖，也會死亡。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-butterfly-banyan",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-1"
+      ],
+      "prompt": {
+        "text": "蝴蝶和榕樹有什麼相同的地方？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "都會飛來飛去"
+        },
+        {
+          "id": "b",
+          "text": "都有根、莖和葉子"
+        },
+        {
+          "id": "c",
+          "text": "都需要水和空氣"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "蝴蝶是動物，榕樹是植物，都是生物，都需要水和空氣。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-part-of-plant",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-1"
+      ],
+      "prompt": {
+        "text": "下列哪一個是植物身體的部分？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "莖"
+        },
+        {
+          "id": "b",
+          "text": "翅膀"
+        },
+        {
+          "id": "c",
+          "text": "羽毛"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "植物的身體大多可以分成根、莖、葉、花、果實和種子。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-touch-stem",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-1"
+      ],
+      "prompt": {
+        "text": "榕樹和牽牛花的莖，摸起來有什麼不同？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "牽牛花的比較硬，榕樹的比較軟"
+        },
+        {
+          "id": "b",
+          "text": "榕樹的比較硬，牽牛花的比較軟"
+        },
+        {
+          "id": "c",
+          "text": "兩種一樣硬，沒有什麼不同"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "榕樹的莖粗壯堅硬，牽牛花的莖細長柔軟。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-plant-not-living",
+      "type": "true-false",
+      "tags": [
+        "lesson-1-1"
+      ],
+      "prompt": {
+        "text": "植物不會走路，所以植物不是生物。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "植物有生命，會長大、會繁殖，是生物。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-stone-nonliving",
+      "type": "true-false",
+      "tags": [
+        "lesson-1-1"
+      ],
+      "prompt": {
+        "text": "石頭不會長大，也不會繁殖，是非生物。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "石頭沒有生命，所以是非生物。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-both-need-water",
+      "type": "true-false",
+      "tags": [
+        "lesson-1-1"
+      ],
+      "prompt": {
+        "text": "動物和植物都需要水和空氣。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "動物和植物都是生物，都需要水和空氣才能生存。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-tree-alive",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "弟弟說：「校園的大樹都不會走路，所以沒有生命。」你可以怎麼跟他說明？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "大樹長得又高又大，所以才有生命"
+        },
+        {
+          "id": "b",
+          "text": "大樹真的不會走路，所以沒有生命"
+        },
+        {
+          "id": "c",
+          "text": "大樹會長大、會開花結果，所以有生命"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "有沒有生命，要看會不會長大、繁殖，不是看會不會走路或長得多高。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-observe-campus",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "老師帶大家在校園觀察植物，下列哪一種做法最適當？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "仔細看並畫下來，不隨便摘"
+        },
+        {
+          "id": "b",
+          "text": "每一種葉子都咬一口試試看"
+        },
+        {
+          "id": "c",
+          "text": "看到喜歡的花就全部摘回家"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "觀察時要愛護植物；不認識的植物可能有毒，不可以放進嘴巴。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-opposite",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "prompt": {
+        "text": "莖的同一個地方，左右各長出一片葉子，這是哪一種葉序？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "互生"
+        },
+        {
+          "id": "b",
+          "text": "對生"
+        },
+        {
+          "id": "c",
+          "text": "輪生"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "兩片葉子長在同一個節上，左右相對，叫作對生。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-vine",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "prompt": {
+        "text": "牽牛花的莖很柔軟，怎麼得到比較多的陽光？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "躲在大樹底下的陰影裡面"
+        },
+        {
+          "id": "b",
+          "text": "長出粗壯堅硬的樹幹來支撐"
+        },
+        {
+          "id": "c",
+          "text": "攀附在別的東西上往上爬"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "藤本莖柔軟，要攀附其他東西往上爬，才能得到陽光。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-tap-root",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "prompt": {
+        "text": "小白菜的根有一條比較粗的主根，這是哪一種根？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "軸根"
+        },
+        {
+          "id": "b",
+          "text": "藤本莖"
+        },
+        {
+          "id": "c",
+          "text": "鬚根"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "有一條明顯主根的是軸根。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-fibrous-root",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "prompt": {
+        "text": "蔥的根又細又多，像鬍鬚一樣，這是哪一種根？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "木本莖"
+        },
+        {
+          "id": "b",
+          "text": "鬚根"
+        },
+        {
+          "id": "c",
+          "text": "軸根"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "許多粗細差不多的細根，叫作鬚根。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-water-level",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "prompt": {
+        "text": "把植物的根泡在水裡，封住瓶口。過了幾天，水位下降了，最主要是因為什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "水被玻璃瓶子吸收了"
+        },
+        {
+          "id": "b",
+          "text": "水全部變成泥土了"
+        },
+        {
+          "id": "c",
+          "text": "水被植物的根吸收了"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "瓶口封住了，水不容易跑到空氣中，水位下降表示根會吸收水分。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-order-sunlight",
+      "type": "true-false",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "prompt": {
+        "text": "不同的葉序，都能幫助葉子得到陽光。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "葉子用不同方式排列，可以減少互相遮住。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-vine-hard",
+      "type": "true-false",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "prompt": {
+        "text": "藤本莖粗壯堅硬，可以自己直直地長高。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "藤本莖很柔軟，要攀附其他東西往上爬；粗壯堅硬的是木本莖。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-root-absorb",
+      "type": "true-false",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "prompt": {
+        "text": "植物需要的水分，主要由根來吸收。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "根會吸收土壤中的水分。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-droopy-plant",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "教室的盆栽葉子下垂，摸摸看，土壤很乾，你可以怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "在土壤裡澆適量的水"
+        },
+        {
+          "id": "b",
+          "text": "把下垂的葉子全部剪掉"
+        },
+        {
+          "id": "c",
+          "text": "把盆栽搬進黑暗的櫃子裡"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "植物缺水時葉子會下垂，在土壤澆水，根吸收水分後就可能恢復。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-seal-bottle",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "做「根會不會吸水」的實驗時，要用膠泥封住瓶口，最主要的原因是什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "讓植物的根完全不能碰到水"
+        },
+        {
+          "id": "b",
+          "text": "避免水跑到空氣中，影響實驗結果"
+        },
+        {
+          "id": "c",
+          "text": "讓瓶子看起來比較漂亮、比較可愛"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "水也會慢慢跑到空氣中。封住瓶口，才能確定水位下降是因為根吸了水。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-pollen",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "prompt": {
+        "text": "花粉是由花的哪一個構造產生的？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "花萼"
+        },
+        {
+          "id": "b",
+          "text": "花瓣"
+        },
+        {
+          "id": "c",
+          "text": "雄蕊"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "雄蕊會產生花粉。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-bright-flower",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "prompt": {
+        "text": "許多花有鮮豔的顏色和花蜜，對植物有什麼幫助？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "吸引昆蟲來，幫忙傳播花粉"
+        },
+        {
+          "id": "b",
+          "text": "讓植物不需要陽光和水"
+        },
+        {
+          "id": "c",
+          "text": "讓花瓣永遠都不會掉下來"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "昆蟲來採花蜜時，會幫忙傳播花粉，植物就能繁殖。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-fruit-help",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "prompt": {
+        "text": "果實對種子有什麼幫助？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "讓種子永遠都不會發芽"
+        },
+        {
+          "id": "b",
+          "text": "保護種子，也幫助種子傳播"
+        },
+        {
+          "id": "c",
+          "text": "把種子變成花瓣和葉子"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "果實包住種子，也能幫助種子到別的地方去。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-seed-grow",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "prompt": {
+        "text": "種子落在適合的地方，可能會怎樣？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "長成一隻新的小昆蟲"
+        },
+        {
+          "id": "b",
+          "text": "慢慢變成一顆小石頭"
+        },
+        {
+          "id": "c",
+          "text": "發芽，長成新的植物"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "種子在適合的環境裡會發芽，長成新的植物。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-use-plant",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "prompt": {
+        "text": "下列哪一個是利用植物做成的？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "木頭椅子"
+        },
+        {
+          "id": "b",
+          "text": "玻璃杯"
+        },
+        {
+          "id": "c",
+          "text": "鐵釘"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "木頭來自樹木的莖，可以做成桌椅。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-fruit-has-seed",
+      "type": "true-false",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "prompt": {
+        "text": "切開水果，常常可以看到裡面的種子。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "果實裡面有種子，果實能保護種子。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-flower-useless",
+      "type": "true-false",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "prompt": {
+        "text": "花只是長得好看，對植物沒有幫助。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "花能幫助植物繁殖後代。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-same-travel",
+      "type": "true-false",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "prompt": {
+        "text": "所有植物的種子，都用一樣的方法傳播。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "不同植物的種子有不同的傳播方法，例如靠風、靠動物或靠水。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-sticky-fruit",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-3",
+        "situation"
+      ],
+      "prompt": {
+        "text": "散步回家後，你發現褲子上黏了很多鬼針草的果實。這對鬼針草有什麼幫助？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "讓種子一直留在原來的地方"
+        },
+        {
+          "id": "b",
+          "text": "讓種子被帶到別的地方"
+        },
+        {
+          "id": "c",
+          "text": "讓種子不用發芽就能長大"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "鬼針草的果實會黏在人或動物身上，讓種子被帶到別的地方。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-papaya",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-3",
+        "situation"
+      ],
+      "prompt": {
+        "text": "媽媽切開一顆木瓜，裡面有很多黑色的小顆粒。這些小顆粒是什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "花萼"
+        },
+        {
+          "id": "b",
+          "text": "花粉"
+        },
+        {
+          "id": "c",
+          "text": "種子"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "木瓜是果實，裡面的黑色小顆粒是種子。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-plant-parts-match",
+      "type": "matching",
+      "tags": [
+        "lesson-1-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看看這株植物，把圖上的編號和名稱配起來。",
+        "image": {
+          "asset": "zr/plant-parts.svg",
+          "alt": "一株植物，標上 1 到 5 號：1 號在最上面，2 號在左邊，3 號在中間直立的部分，4 號在右邊，5 號在土裡",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.83,
+              "y": 0.12
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.12,
+              "y": 0.33
+            },
+            {
+              "id": "h3",
+              "label": "3",
+              "x": 0.2,
+              "y": 0.62
+            },
+            {
+              "id": "h4",
+              "label": "4",
+              "x": 0.88,
+              "y": 0.46
+            },
+            {
+              "id": "h5",
+              "label": "5",
+              "x": 0.83,
+              "y": 0.84
+            }
+          ]
+        }
+      },
+      "left": [
+        {
+          "id": "h1",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h2",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h3",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h4",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h5",
+          "ref": "hotspot"
+        }
+      ],
+      "right": [
+        {
+          "id": "root",
+          "text": "根"
+        },
+        {
+          "id": "leaf",
+          "text": "葉"
+        },
+        {
+          "id": "flower",
+          "text": "花"
+        },
+        {
+          "id": "stem",
+          "text": "莖"
+        },
+        {
+          "id": "fruit",
+          "text": "果實"
+        }
+      ],
+      "pairs": [
+        [
+          "h1",
+          "flower"
+        ],
+        [
+          "h2",
+          "leaf"
+        ],
+        [
+          "h3",
+          "stem"
+        ],
+        [
+          "h4",
+          "fruit"
+        ],
+        [
+          "h5",
+          "root"
+        ]
+      ],
+      "explanation": {
+        "text": "花在上面，葉長在莖上，果實裡有種子，根長在土壤裡。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-leaf-order-match",
+      "type": "matching",
+      "tags": [
+        "lesson-1-2",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看看葉子長在莖上的樣子，把編號和葉序配起來。",
+        "image": {
+          "asset": "zr/leaf-arrangement.svg",
+          "alt": "三枝莖，標上 1 到 3 號：1 號每個節長兩片葉子，2 號每個節長一片葉子，3 號每個節長四片葉子",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.175,
+              "y": 0.9
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.5,
+              "y": 0.9
+            },
+            {
+              "id": "h3",
+              "label": "3",
+              "x": 0.825,
+              "y": 0.9
+            }
+          ]
+        }
+      },
+      "left": [
+        {
+          "id": "h1",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h2",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h3",
+          "ref": "hotspot"
+        }
+      ],
+      "right": [
+        {
+          "id": "alternate",
+          "text": "互生"
+        },
+        {
+          "id": "whorled",
+          "text": "輪生"
+        },
+        {
+          "id": "opposite",
+          "text": "對生"
+        }
+      ],
+      "pairs": [
+        [
+          "h1",
+          "opposite"
+        ],
+        [
+          "h2",
+          "alternate"
+        ],
+        [
+          "h3",
+          "whorled"
+        ]
+      ],
+      "explanation": {
+        "text": "同一個節長兩片是對生，只長一片、左右交錯是互生，長三片以上、圍成一圈是輪生。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u1.q-flower-parts-match",
+      "type": "matching",
+      "tags": [
+        "lesson-1-3",
+        "picture"
+      ],
+      "prompt": {
+        "text": "這是一朵花切開後的樣子。把圖上的編號和名稱配起來。",
+        "image": {
+          "asset": "zr/flower-parts.svg",
+          "alt": "一朵花的剖面圖，標上 1 到 4 號：1 號是大片的部分，2 號在花的下方外側，3 號是細長、頂端有黃色顆粒的部分，4 號在正中間",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.08,
+              "y": 0.26
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.08,
+              "y": 0.77
+            },
+            {
+              "id": "h3",
+              "label": "3",
+              "x": 0.92,
+              "y": 0.17
+            },
+            {
+              "id": "h4",
+              "label": "4",
+              "x": 0.65,
+              "y": 0.09
+            }
+          ]
+        }
+      },
+      "left": [
+        {
+          "id": "h1",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h2",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h3",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h4",
+          "ref": "hotspot"
+        }
+      ],
+      "right": [
+        {
+          "id": "sepal",
+          "text": "花萼"
+        },
+        {
+          "id": "pistil",
+          "text": "雌蕊"
+        },
+        {
+          "id": "petal",
+          "text": "花瓣"
+        },
+        {
+          "id": "stamen",
+          "text": "雄蕊"
+        }
+      ],
+      "pairs": [
+        [
+          "h1",
+          "petal"
+        ],
+        [
+          "h2",
+          "sepal"
+        ],
+        [
+          "h3",
+          "stamen"
+        ],
+        [
+          "h4",
+          "pistil"
+        ]
+      ],
+      "explanation": {
+        "text": "花瓣最大、最顯眼；花萼在花瓣下面；雄蕊頂端有花粉；雌蕊在花的正中間。"
+      }
+    }
+  ]
+}

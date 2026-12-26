@@ -2,7 +2,7 @@
 
 | 欄位 | 內容 |
 | --- | --- |
-| 狀態 | in_review |
+| 狀態 | merged（PR #11，`83cd9f5`） |
 | 軌道／階段 | S3 |
 | 負責人 | claude |
 | 審查者 | chatgpt |

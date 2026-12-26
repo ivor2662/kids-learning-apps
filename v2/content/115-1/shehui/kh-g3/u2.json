@@ -1,0 +1,712 @@
+{
+  "schemaVersion": 1,
+  "unitId": "sh.115-1.kh-g3.u2",
+  "subject": "shehui",
+  "semester": "115-1",
+  "grade": 3,
+  "order": 2,
+  "title": "學習與成長",
+  "note": "重點、題目與解析依上述課程計畫的學習目標與活動內容，以自己的話編寫；未與課本、習作逐頁比對，也未照抄課本內容。圖片為自繪 SVG 或 emoji。",
+  "source": {
+    "schoolYear": 115,
+    "term": 1,
+    "publisher": "康軒",
+    "book": "社會 3 上",
+    "lesson": "第二單元 學習與成長（第 1 課 學習的方法、第 2 課 多元的學習）",
+    "refs": [
+      "康軒版國小社會 3 上（115 學年度第一學期）單元與課名經家長確認與孩子課本目錄一致（2026-12-16）",
+      "彰化縣合興國小 115 學年度第一學期三年級社會課程計畫（康軒版 3 上）：https://curriculum.chc.edu.tw/years/115/plans/1515/views/5-3社會.pdf",
+      "屏東縣 115 學年度三年級社會領域教學計畫（康軒）：https://www.cp.ptc.edu.tw/storage/134700/134700_115_B-05_3A.pdf"
+    ],
+    "verifiedAt": "2026-12-26",
+    "status": "verified"
+  },
+  "items": [
+    {
+      "id": "sh.115-1.kh-g3.u2.k-new-subjects",
+      "kind": "card",
+      "tags": [
+        "lesson-2-1"
+      ],
+      "front": {
+        "text": "三年級的學習和低年級有什麼不同？",
+        "image": {
+          "emoji": "📚",
+          "alt": "三年級的學習和低年級有什麼不同？"
+        }
+      },
+      "back": {
+        "text": "多了自然、社會等新的科目，內容也更豐富。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.k-difficulty",
+      "kind": "card",
+      "tags": [
+        "lesson-2-1"
+      ],
+      "front": {
+        "text": "遇到學習困難時怎麼辦？",
+        "image": {
+          "emoji": "🤔",
+          "alt": "遇到學習困難時怎麼辦？"
+        }
+      },
+      "back": {
+        "text": "先找出原因，再想辦法改進，也可以請教老師、家人或同學。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.k-methods",
+      "kind": "card",
+      "tags": [
+        "lesson-2-1"
+      ],
+      "front": {
+        "text": "有哪些有效的學習方法？",
+        "image": {
+          "emoji": "📝",
+          "alt": "有哪些有效的學習方法？"
+        }
+      },
+      "back": {
+        "text": "規畫時間、專心上課、複習、整理重點。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.k-learning-right",
+      "kind": "card",
+      "tags": [
+        "lesson-2-1"
+      ],
+      "front": {
+        "text": "什麼是學習權？",
+        "image": {
+          "emoji": "🏫",
+          "alt": "什麼是學習權？"
+        }
+      },
+      "back": {
+        "text": "每個人都有學習的權利。上課不吵鬧，就是尊重別人的學習權。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.k-time-plan",
+      "kind": "card",
+      "tags": [
+        "lesson-2-1"
+      ],
+      "front": {
+        "text": "放學後和假日的時間怎麼安排？",
+        "image": {
+          "emoji": "🗓️",
+          "alt": "放學後和假日的時間怎麼安排？"
+        }
+      },
+      "back": {
+        "text": "先想好要做的事，功課、休息、運動和興趣都安排進去，再檢查哪裡可以改進。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.k-responsible",
+      "kind": "card",
+      "tags": [
+        "lesson-2-1"
+      ],
+      "front": {
+        "text": "怎麼為自己的學習負責？",
+        "image": {
+          "emoji": "🎒",
+          "alt": "怎麼為自己的學習負責？"
+        }
+      },
+      "back": {
+        "text": "自己準備學用品、按時完成作業，做不好的地方就改進。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.k-activities",
+      "kind": "card",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "front": {
+        "text": "學校會舉辦哪些活動？",
+        "image": {
+          "emoji": "🎪",
+          "alt": "學校會舉辦哪些活動？"
+        }
+      },
+      "back": {
+        "text": "例如運動會、園遊會、社團活動和戶外教育。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.k-club",
+      "kind": "card",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "front": {
+        "text": "參加社團有什麼好處？",
+        "image": {
+          "emoji": "🎻",
+          "alt": "參加社團有什麼好處？"
+        }
+      },
+      "back": {
+        "text": "培養興趣、學習新的本領，也能認識新朋友。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.k-outdoor",
+      "kind": "card",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "front": {
+        "text": "戶外教育可以學到什麼？",
+        "image": {
+          "emoji": "🚌",
+          "alt": "戶外教育可以學到什麼？"
+        }
+      },
+      "back": {
+        "text": "走出教室實際觀察和體驗，學到課本以外的知識。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.k-outdoor-manner",
+      "kind": "card",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "front": {
+        "text": "參加戶外教育時要注意什麼？",
+        "image": {
+          "emoji": "👂",
+          "alt": "參加戶外教育時要注意什麼？"
+        }
+      },
+      "back": {
+        "text": "專心聆聽、和同伴合作，並遵守規定、注意安全。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.k-take-chance",
+      "kind": "card",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "front": {
+        "text": "有想參加的學習活動時，可以怎麼做？",
+        "image": {
+          "emoji": "🙋",
+          "alt": "有想參加的學習活動時，可以怎麼做？"
+        }
+      },
+      "back": {
+        "text": "主動詢問、主動報名，爭取學習的機會。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.k-team-plan",
+      "kind": "card",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "front": {
+        "text": "怎麼一起完成團隊活動？",
+        "image": {
+          "emoji": "🤝",
+          "alt": "怎麼一起完成團隊活動？"
+        }
+      },
+      "back": {
+        "text": "先討論要做的事，再分工合作；遇到困難時，一起修改計畫。"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "sh.115-1.kh-g3.u2.q-what-is-new",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-1"
+      ],
+      "prompt": {
+        "text": "和低年級比起來，三年級的學習有什麼改變？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "多了自然、社會等新的科目"
+        },
+        {
+          "id": "b",
+          "text": "只剩下國語一個科目要學"
+        },
+        {
+          "id": "c",
+          "text": "每天都不用再寫任何作業"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "三年級增加了新的科目，學習內容也變多。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.q-math-stuck",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-1"
+      ],
+      "prompt": {
+        "text": "數學題目一直算不出來，比較好的做法是什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "直接把同學的答案抄到作業簿上"
+        },
+        {
+          "id": "b",
+          "text": "找出不懂的地方，請教老師或同學"
+        },
+        {
+          "id": "c",
+          "text": "把題目跳過，假裝已經寫完了"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "找出原因、請教別人，才能真的學會。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.q-good-method",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-1"
+      ],
+      "prompt": {
+        "text": "下列哪一個是有效的學習方法？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "一邊看電視，一邊寫功課"
+        },
+        {
+          "id": "b",
+          "text": "考試前一天才打開課本"
+        },
+        {
+          "id": "c",
+          "text": "每天複習，並整理重點"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "常常複習和整理重點，學過的內容才記得住。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.q-disturb-right",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-1"
+      ],
+      "prompt": {
+        "text": "下列哪一種行為，會影響別人的學習權？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "上課時大聲聊天"
+        },
+        {
+          "id": "b",
+          "text": "安靜聽老師說話"
+        },
+        {
+          "id": "c",
+          "text": "舉手以後再發言"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "上課大聲聊天，會讓別人聽不清楚老師說的話。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.q-holiday-plan",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-1"
+      ],
+      "prompt": {
+        "text": "下列哪一種假日安排比較適當？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "從早到晚一直看電視和玩手機"
+        },
+        {
+          "id": "b",
+          "text": "功課、休息和運動都安排時間"
+        },
+        {
+          "id": "c",
+          "text": "把作業全部留到最後一天晚上"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "妥善安排時間，學習和休息都能兼顧。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.q-record-learning",
+      "type": "true-false",
+      "tags": [
+        "lesson-2-1"
+      ],
+      "prompt": {
+        "text": "把自己的學習情形記錄下來，可以幫助自己改進。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "看看紀錄，就能知道哪裡做得好、哪裡要改進。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.q-blame-family",
+      "type": "true-false",
+      "tags": [
+        "lesson-2-1"
+      ],
+      "prompt": {
+        "text": "作業忘了帶，都是家人的錯。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "整理書包是自己的責任，要為自己的學習負責。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.q-everyone-right",
+      "type": "true-false",
+      "tags": [
+        "lesson-2-1"
+      ],
+      "prompt": {
+        "text": "每個人都有學習的權利。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "學習權是每個人都有的，要尊重自己和別人的學習權。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.q-chatty-neighbor",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "上課時，隔壁的同學一直找你聊天，你可以怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "和他一起聊到下課為止"
+        },
+        {
+          "id": "b",
+          "text": "站起來大聲罵他很吵"
+        },
+        {
+          "id": "c",
+          "text": "小聲提醒他，下課再聊"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "小聲提醒，能保護自己的學習權，也不會打擾其他人。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.q-after-school",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "放學後，你有作業要寫，也想出去玩，可以怎麼安排？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "先想好要做的事，再分配時間"
+        },
+        {
+          "id": "b",
+          "text": "請家人幫忙把作業全部寫完"
+        },
+        {
+          "id": "c",
+          "text": "先玩到睡覺前，作業再隨便寫"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "先規畫時間，就能完成作業，也有時間玩。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.q-club-good",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "prompt": {
+        "text": "參加社團有什麼好處？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "可以不用再寫學校的作業"
+        },
+        {
+          "id": "b",
+          "text": "可以培養興趣，認識新朋友"
+        },
+        {
+          "id": "c",
+          "text": "可以不用遵守學校的規定"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "社團能讓我們培養興趣，也能認識興趣相同的朋友。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.q-why-outdoor",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "prompt": {
+        "text": "學校舉辦戶外教育，最主要的目的是什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "出門買很多零食和玩具"
+        },
+        {
+          "id": "b",
+          "text": "可以不用學習，到處亂跑"
+        },
+        {
+          "id": "c",
+          "text": "走出教室，實際觀察和體驗"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "戶外教育讓我們實際觀察，學到不同的經驗。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.q-school-event",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "prompt": {
+        "text": "下列哪一個是學校舉辦的活動？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "運動會"
+        },
+        {
+          "id": "b",
+          "text": "親戚的婚禮"
+        },
+        {
+          "id": "c",
+          "text": "百貨公司的週年慶"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "運動會是學校舉辦的活動，能鍛鍊身體，也學習合作。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.q-relay-plan",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "prompt": {
+        "text": "班上要準備大隊接力，下列哪一種做法最好？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "只讓跑最快的一個人練習"
+        },
+        {
+          "id": "b",
+          "text": "一起討論，分配棒次和工作"
+        },
+        {
+          "id": "c",
+          "text": "比賽當天才決定由誰來跑"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "團隊活動要先討論、分工，再一起練習。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.q-join-choir",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "prompt": {
+        "text": "你很想參加學校的合唱團，可以怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "等別人來幫自己報名"
+        },
+        {
+          "id": "b",
+          "text": "放在心裡，不告訴別人"
+        },
+        {
+          "id": "c",
+          "text": "主動問老師怎麼報名"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "主動詢問和報名，才能爭取到學習的機會。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.q-only-textbook",
+      "type": "true-false",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "prompt": {
+        "text": "參加社團只能學到課本裡的知識。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "社團能學到課本以外的本領，也能培養興趣。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.q-listen-guide",
+      "type": "true-false",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "prompt": {
+        "text": "戶外教育時專心聽解說，可以學到更多。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "專心聆聽、仔細觀察，學習的收穫會更多。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.q-wait-invite",
+      "type": "true-false",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "prompt": {
+        "text": "想參加的活動，一定要等別人來邀請，不能自己報名。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "可以主動詢問、主動報名，爭取學習的機會。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.q-museum",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "參觀博物館時，導覽員正在介紹，你有一個地方聽不懂，可以怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "等適當的時候舉手發問"
+        },
+        {
+          "id": "b",
+          "text": "不聽了，跑去別的地方玩"
+        },
+        {
+          "id": "c",
+          "text": "馬上大聲打斷導覽員說話"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "專心聆聽，不懂的地方有禮貌地發問，可以學到更多。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u2.q-change-plan",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "小組練習接力時，發現原本安排的棒次常常掉棒，可以怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "不想練習了，直接放棄比賽"
+        },
+        {
+          "id": "b",
+          "text": "一起討論原因，調整安排"
+        },
+        {
+          "id": "c",
+          "text": "責怪掉棒的人，不讓他跑"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "遇到困難時，一起討論、修改計畫，團隊才會進步。"
+      }
+    }
+  ]
+}

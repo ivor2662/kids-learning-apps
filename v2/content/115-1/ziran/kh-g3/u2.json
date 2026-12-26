@@ -1,0 +1,1242 @@
+{
+  "schemaVersion": 1,
+  "unitId": "zr.115-1.kh-g3.u2",
+  "subject": "ziran",
+  "semester": "115-1",
+  "grade": 3,
+  "order": 2,
+  "title": "生活中的力",
+  "note": "重點、題目與解析依上述課程計畫的學習目標與活動內容，以自己的話編寫；未與課本、習作逐頁比對，也未照抄課本內容。圖片為自繪 SVG 或 emoji。",
+  "source": {
+    "schoolYear": 115,
+    "term": 1,
+    "publisher": "康軒",
+    "book": "自然科學 3 上",
+    "lesson": "第二單元 生活中的力（活動一 力的現象有哪些、活動二 磁力有什麼特性、活動三 還有什麼不一樣的力）",
+    "refs": [
+      "康軒版國小自然科學 3 上（115 學年度第一學期）單元與活動名稱經家長確認與孩子課本目錄一致（2026-12-16）",
+      "彰化縣東和國小 115 學年度第一學期三年級自然科學課程計畫（康軒版 3 上）：https://curriculum.chc.edu.tw/years/115/plans/1549/views/5-3自然科學.pdf",
+      "屏東縣 115 學年度三年級自然科學領域教學計畫（康軒）：https://www.cp.ptc.edu.tw/storage/134699/134699_115_B-06_3A.pdf"
+    ],
+    "verifiedAt": "2026-12-26",
+    "status": "verified"
+  },
+  "items": [
+    {
+      "id": "zr.115-1.kh-g3.u2.k-effects",
+      "kind": "card",
+      "tags": [
+        "lesson-2-1"
+      ],
+      "front": {
+        "text": "物體受力後，可能有什麼改變？",
+        "image": {
+          "emoji": "⚽",
+          "alt": "物體受力後，可能有什麼改變？"
+        }
+      },
+      "back": {
+        "text": "形狀可能改變；運動情形也可能改變，例如變快、變慢、停下來或改變方向。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.k-recover",
+      "kind": "card",
+      "tags": [
+        "lesson-2-1"
+      ],
+      "front": {
+        "text": "物體受力變形後，都會恢復原狀嗎？",
+        "image": {
+          "emoji": "🪀",
+          "alt": "物體受力變形後，都會恢復原狀嗎？"
+        }
+      },
+      "back": {
+        "text": "不一定。橡皮筋放開後會恢復，膠泥壓扁後就不會恢復。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.k-elements",
+      "kind": "card",
+      "tags": [
+        "lesson-2-1"
+      ],
+      "front": {
+        "text": "力的三要素是什麼？",
+        "image": {
+          "emoji": "3️⃣",
+          "alt": "力的三要素是什麼？"
+        }
+      },
+      "back": {
+        "text": "力的大小、方向和作用點。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.k-arrow",
+      "kind": "card",
+      "tags": [
+        "lesson-2-1"
+      ],
+      "front": {
+        "text": "怎麼用箭頭表示力？",
+        "image": {
+          "emoji": "➡️",
+          "alt": "怎麼用箭頭表示力？"
+        }
+      },
+      "back": {
+        "text": "箭頭的起點是作用點，箭頭指的是方向，箭頭越長表示力越大。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.k-attract",
+      "kind": "card",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "front": {
+        "text": "磁鐵可以吸住什麼東西？",
+        "image": {
+          "emoji": "🧲",
+          "alt": "磁鐵可以吸住什麼東西？"
+        }
+      },
+      "back": {
+        "text": "鐵做的或含有鐵的物品。木頭、紙和塑膠都吸不住。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.k-poles",
+      "kind": "card",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "front": {
+        "text": "磁鐵的兩端叫什麼？",
+        "image": {
+          "emoji": "↔️",
+          "alt": "磁鐵的兩端叫什麼？"
+        }
+      },
+      "back": {
+        "text": "磁極，分別是 N 極和 S 極。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.k-strongest",
+      "kind": "card",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "front": {
+        "text": "磁鐵的哪裡磁力最強？",
+        "image": {
+          "emoji": "💪",
+          "alt": "磁鐵的哪裡磁力最強？"
+        }
+      },
+      "back": {
+        "text": "兩端的磁力最強，中間比較弱。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.k-compare",
+      "kind": "card",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "front": {
+        "text": "怎麼比較磁力的強弱？",
+        "image": {
+          "emoji": "📎",
+          "alt": "怎麼比較磁力的強弱？"
+        }
+      },
+      "back": {
+        "text": "看看能吸起幾個迴紋針。吸得越多，磁力越強。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.k-interact",
+      "kind": "card",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "front": {
+        "text": "兩個磁鐵互相靠近會怎樣？",
+        "image": {
+          "emoji": "🔄",
+          "alt": "兩個磁鐵互相靠近會怎樣？"
+        }
+      },
+      "back": {
+        "text": "相同的磁極會互相推開，不同的磁極會互相吸引。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.k-magnet-use",
+      "kind": "card",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "front": {
+        "text": "生活中哪裡用到磁鐵？",
+        "image": {
+          "emoji": "🚪",
+          "alt": "生活中哪裡用到磁鐵？"
+        }
+      },
+      "back": {
+        "text": "冰箱貼、門擋、鉛筆盒的磁扣、白板磁鐵等。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.k-elastic",
+      "kind": "card",
+      "tags": [
+        "lesson-2-3"
+      ],
+      "front": {
+        "text": "什麼是彈力？",
+        "image": {
+          "emoji": "🖊️",
+          "alt": "什麼是彈力？"
+        }
+      },
+      "back": {
+        "text": "物體變形後想恢復原狀所產生的力，例如原子筆裡的彈簧、橡皮筋。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.k-wind-power",
+      "kind": "card",
+      "tags": [
+        "lesson-2-3"
+      ],
+      "front": {
+        "text": "風力可以做什麼？",
+        "image": {
+          "emoji": "🪁",
+          "alt": "風力可以做什麼？"
+        }
+      },
+      "back": {
+        "text": "讓風車轉動、讓風箏飛上天空。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.k-buoyancy",
+      "kind": "card",
+      "tags": [
+        "lesson-2-3"
+      ],
+      "front": {
+        "text": "什麼是浮力？",
+        "image": {
+          "emoji": "🛟",
+          "alt": "什麼是浮力？"
+        }
+      },
+      "back": {
+        "text": "物體在水中受到向上的力，叫作浮力。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.k-sink-too",
+      "kind": "card",
+      "tags": [
+        "lesson-2-3"
+      ],
+      "front": {
+        "text": "沉在水底的東西有受到浮力嗎？",
+        "image": {
+          "emoji": "🪨",
+          "alt": "沉在水底的東西有受到浮力嗎？"
+        }
+      },
+      "back": {
+        "text": "有。沉在水中的物體也會受到浮力。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.k-clay-float",
+      "kind": "card",
+      "tags": [
+        "lesson-2-3"
+      ],
+      "front": {
+        "text": "怎麼讓會沉的膠泥浮起來？",
+        "image": {
+          "emoji": "⛵",
+          "alt": "怎麼讓會沉的膠泥浮起來？"
+        }
+      },
+      "back": {
+        "text": "捏成像小船或碗的形狀。物體能不能浮起來，和材質、形狀都有關。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.k-water-power",
+      "kind": "card",
+      "tags": [
+        "lesson-2-3"
+      ],
+      "front": {
+        "text": "水除了讓東西浮起來，還可以做什麼？",
+        "image": {
+          "emoji": "🌊",
+          "alt": "水除了讓東西浮起來，還可以做什麼？"
+        }
+      },
+      "back": {
+        "text": "推動物品、傳送動力，例如讓水車轉動。"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "zr.115-1.kh-g3.u2.q-press-clay",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-1"
+      ],
+      "prompt": {
+        "text": "用手把膠泥壓扁，放手以後會怎樣？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "一直是扁的"
+        },
+        {
+          "id": "b",
+          "text": "彈回原來的樣子"
+        },
+        {
+          "id": "c",
+          "text": "變得越來越大塊"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "膠泥受力變形後，不會自己恢復原狀。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-rubber-band",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-1"
+      ],
+      "prompt": {
+        "text": "輕輕拉長橡皮筋，再慢慢放鬆，橡皮筋會怎樣？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "一直維持拉長的樣子"
+        },
+        {
+          "id": "b",
+          "text": "恢復原來的樣子"
+        },
+        {
+          "id": "c",
+          "text": "變成另外一種顏色"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "橡皮筋受力變形，不再用力時會恢復原狀。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-kick-ball",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-1"
+      ],
+      "prompt": {
+        "text": "足球停在地上，用腳一踢就滾出去了。這表示力可以改變什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "物體原來的顏色"
+        },
+        {
+          "id": "b",
+          "text": "物體原來的名稱"
+        },
+        {
+          "id": "c",
+          "text": "物體的運動情形"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "球從停止變成滾動，表示力可以改變物體的運動情形。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-long-arrow",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-1"
+      ],
+      "prompt": {
+        "text": "用箭頭表示力的時候，箭頭畫得比較長，代表什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "力比較大"
+        },
+        {
+          "id": "b",
+          "text": "力的方向相反"
+        },
+        {
+          "id": "c",
+          "text": "力比較小"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "箭頭越長，表示力越大。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-not-element",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-1"
+      ],
+      "prompt": {
+        "text": "下列哪一個「不是」力的三要素？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "方向"
+        },
+        {
+          "id": "b",
+          "text": "顏色"
+        },
+        {
+          "id": "c",
+          "text": "作用點"
+        },
+        {
+          "id": "d",
+          "text": "大小"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "力的三要素是大小、方向和作用點。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-all-recover",
+      "type": "true-false",
+      "tags": [
+        "lesson-2-1"
+      ],
+      "prompt": {
+        "text": "所有東西受力變形後，都能恢復原狀。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "有的能恢復，例如橡皮筋；有的不能，例如膠泥。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-kick-direction",
+      "type": "true-false",
+      "tags": [
+        "lesson-2-1"
+      ],
+      "prompt": {
+        "text": "用不同的方向踢球，球滾動的方向也會不同。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "力的方向不同，物體運動的方向也會不同。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-force-stop",
+      "type": "true-false",
+      "tags": [
+        "lesson-2-1"
+      ],
+      "prompt": {
+        "text": "力可以讓正在滾動的球停下來。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "用手或腳擋住滾動的球，球受力後就會停下來。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-kick-far",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "踢足球時，你想讓球往同一個方向滾得更遠，可以怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "用更小的力踢球"
+        },
+        {
+          "id": "b",
+          "text": "站在旁邊看著球"
+        },
+        {
+          "id": "c",
+          "text": "用更大的力踢球"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "方向不變時，用的力越大，球通常滾得越遠。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-stop-car",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "弟弟的玩具車一直往前滾，快要撞到花瓶了，怎麼用力才能讓車子停下來？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "用手在車子前面擋住"
+        },
+        {
+          "id": "b",
+          "text": "在旁邊大聲叫車子停下"
+        },
+        {
+          "id": "c",
+          "text": "從車子後面再推一下"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "用手擋住車子，給它和前進方向相反的力，車子就會停下來。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-which-attract",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "prompt": {
+        "text": "下列哪一個可以被磁鐵吸住？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "木頭做的積木"
+        },
+        {
+          "id": "b",
+          "text": "鐵做的迴紋針"
+        },
+        {
+          "id": "c",
+          "text": "塑膠做的直尺"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "磁鐵能吸住鐵做的東西，吸不住木頭和塑膠。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-strong-part",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "prompt": {
+        "text": "長條形磁鐵的哪裡磁力最強？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "每個地方都一樣"
+        },
+        {
+          "id": "b",
+          "text": "中間"
+        },
+        {
+          "id": "c",
+          "text": "兩端"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "磁鐵兩端的磁力最強，叫作磁極。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-same-pole",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "prompt": {
+        "text": "把兩個磁鐵的 N 極互相靠近，會怎樣？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "互相推開"
+        },
+        {
+          "id": "b",
+          "text": "沒有任何變化"
+        },
+        {
+          "id": "c",
+          "text": "互相吸引"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "相同的磁極靠近時，會互相推開。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-different-pole",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "prompt": {
+        "text": "把一個磁鐵的 N 極靠近另一個磁鐵的 S 極，會怎樣？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "互相推開"
+        },
+        {
+          "id": "b",
+          "text": "互相吸引"
+        },
+        {
+          "id": "c",
+          "text": "沒有任何變化"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "不同的磁極靠近時，會互相吸引。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-compare-power",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "prompt": {
+        "text": "想知道兩個磁鐵哪一個磁力比較強，可以怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "比比看誰摸起來比較冰冷"
+        },
+        {
+          "id": "b",
+          "text": "比比看誰的顏色比較鮮豔"
+        },
+        {
+          "id": "c",
+          "text": "比比看誰吸起的迴紋針多"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "能吸起越多迴紋針，表示磁力越強。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-all-metal",
+      "type": "true-false",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "prompt": {
+        "text": "只要是金屬，磁鐵都吸得住。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "磁鐵能吸住鐵，但是吸不住鋁、銅等金屬。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-s-attract-s",
+      "type": "true-false",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "prompt": {
+        "text": "兩個磁鐵的 S 極靠近，會互相吸引。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "S 極和 S 極是相同的磁極，會互相推開。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-poles-name",
+      "type": "true-false",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "prompt": {
+        "text": "磁鐵磁力最強的兩端，叫作磁極。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "磁鐵的兩端是磁極，分別叫 N 極和 S 極。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-iron-powder",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "你想用磁鐵收集沙子裡的鐵粉，又不想讓鐵粉黏滿磁鐵，可以怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "先把磁鐵裝進塑膠袋，再去吸鐵粉"
+        },
+        {
+          "id": "b",
+          "text": "不用磁鐵，用手一粒一粒慢慢撿"
+        },
+        {
+          "id": "c",
+          "text": "先把磁鐵泡在水裡，再去吸鐵粉"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "隔著塑膠袋也能吸住鐵粉，再把袋子反過來包住，鐵粉就收集好了。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-flip-magnet",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "你想把兩個磁鐵接在一起，可是它們一直互相推開，可以怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "在兩個磁鐵中間放一張紙"
+        },
+        {
+          "id": "b",
+          "text": "把其中一個磁鐵轉過來"
+        },
+        {
+          "id": "c",
+          "text": "把兩個磁鐵都擦乾淨再試"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "互相推開表示是相同的磁極，把其中一個轉過來，變成不同的磁極就會相吸。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-spring",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-3"
+      ],
+      "prompt": {
+        "text": "原子筆的彈簧能讓筆心彈出來、縮回去，是利用哪一種力？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "風力"
+        },
+        {
+          "id": "b",
+          "text": "磁力"
+        },
+        {
+          "id": "c",
+          "text": "彈力"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "彈簧被壓縮後會想恢復原狀，產生彈力。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-kickboard",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-3"
+      ],
+      "prompt": {
+        "text": "浮板能浮在水面上，是因為受到哪一種力？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "浮力"
+        },
+        {
+          "id": "b",
+          "text": "磁力"
+        },
+        {
+          "id": "c",
+          "text": "彈力"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "水會給浮板向上的力，叫作浮力。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-waterwheel",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-3"
+      ],
+      "prompt": {
+        "text": "水流讓水車轉動，這說明了什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "水可以改變顏色"
+        },
+        {
+          "id": "b",
+          "text": "水可以傳送動力"
+        },
+        {
+          "id": "c",
+          "text": "水可以變成磁鐵"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "流動的水能推動水車，把動力傳送出去。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-boat-shape",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-3"
+      ],
+      "prompt": {
+        "text": "一塊會沉到水裡的膠泥，改成哪一種形狀比較容易浮起來？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "一根實心的長棍子"
+        },
+        {
+          "id": "b",
+          "text": "一顆實心的大圓球"
+        },
+        {
+          "id": "c",
+          "text": "像小船一樣的形狀"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "捏成像小船的容器形狀，膠泥就比較容易浮起來。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-float-factor",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-3"
+      ],
+      "prompt": {
+        "text": "物體能不能浮在水面上，和什麼有關？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "材質和形狀"
+        },
+        {
+          "id": "b",
+          "text": "顏色和氣味"
+        },
+        {
+          "id": "c",
+          "text": "價錢和名字"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "不同的材質和形狀，都會影響物體在水中的浮沉。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-sink-no-force",
+      "type": "true-false",
+      "tags": [
+        "lesson-2-3"
+      ],
+      "prompt": {
+        "text": "沉在水底的石頭，沒有受到浮力。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "沉在水中的物體也會受到浮力，只是浮力不夠大，沒辦法讓它浮起來。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-air-power",
+      "type": "true-false",
+      "tags": [
+        "lesson-2-3"
+      ],
+      "prompt": {
+        "text": "流動的空氣可以推動風車，所以空氣也能傳送動力。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "水和空氣都可以傳送動力，讓物體移動。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-spring-back",
+      "type": "true-false",
+      "tags": [
+        "lesson-2-3"
+      ],
+      "prompt": {
+        "text": "壓住彈簧再放開，彈簧會恢復原來的形狀。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "彈簧有彈力，不再受力時會恢復原狀。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-fair-clay",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-3",
+        "situation"
+      ],
+      "prompt": {
+        "text": "小組想知道膠泥的形狀會不會影響浮沉，比較時膠泥的什麼要一樣？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "什麼都不用一樣"
+        },
+        {
+          "id": "b",
+          "text": "重量"
+        },
+        {
+          "id": "c",
+          "text": "形狀"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "要比較的是形狀，所以膠泥的重量要一樣，這樣比較才公平。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-kite-falls",
+      "type": "single-choice",
+      "tags": [
+        "lesson-2-3",
+        "situation"
+      ],
+      "prompt": {
+        "text": "你正在放風箏，風突然停了，風箏慢慢掉下來。最主要的原因是什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "風箏的顏色太淡了"
+        },
+        {
+          "id": "b",
+          "text": "風箏身上的磁力消失了"
+        },
+        {
+          "id": "c",
+          "text": "沒有風力推動風箏"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "風箏要靠流動的空氣才能飛在天空，風停了，風箏就會掉下來。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-force-arrow-match",
+      "type": "matching",
+      "tags": [
+        "lesson-2-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "圖中用箭頭表示拉球的力。把編號和代表的意思配起來。",
+        "image": {
+          "asset": "zr/force-arrow.svg",
+          "alt": "一個箭頭從球的右邊往右畫，標上 1 到 3 號：1 號是箭頭開始的地方，2 號是箭頭的尖端，3 號標出箭頭的長度",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.42,
+              "y": 0.89
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.86,
+              "y": 0.88
+            },
+            {
+              "id": "h3",
+              "label": "3",
+              "x": 0.6325,
+              "y": 0.13
+            }
+          ]
+        }
+      },
+      "left": [
+        {
+          "id": "h1",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h2",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h3",
+          "ref": "hotspot"
+        }
+      ],
+      "right": [
+        {
+          "id": "direction",
+          "text": "力的方向"
+        },
+        {
+          "id": "size",
+          "text": "力的大小"
+        },
+        {
+          "id": "point",
+          "text": "力的作用點"
+        }
+      ],
+      "pairs": [
+        [
+          "h1",
+          "point"
+        ],
+        [
+          "h2",
+          "direction"
+        ],
+        [
+          "h3",
+          "size"
+        ]
+      ],
+      "explanation": {
+        "text": "箭頭的起點是作用點，尖端指的是方向，箭頭的長度表示力的大小。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-magnet-near-match",
+      "type": "matching",
+      "tags": [
+        "lesson-2-2"
+      ],
+      "prompt": {
+        "text": "拿一個磁鐵的 N 極去靠近下面的東西，會發生什麼事？配起來。"
+      },
+      "left": [
+        {
+          "id": "n-pole",
+          "text": "另一個磁鐵的 N 極"
+        },
+        {
+          "id": "s-pole",
+          "text": "另一個磁鐵的 S 極"
+        },
+        {
+          "id": "wood",
+          "text": "木頭積木"
+        }
+      ],
+      "right": [
+        {
+          "id": "nothing",
+          "text": "沒有變化"
+        },
+        {
+          "id": "repel",
+          "text": "互相推開"
+        },
+        {
+          "id": "attract",
+          "text": "互相吸引"
+        }
+      ],
+      "pairs": [
+        [
+          "n-pole",
+          "repel"
+        ],
+        [
+          "s-pole",
+          "attract"
+        ],
+        [
+          "wood",
+          "nothing"
+        ]
+      ],
+      "explanation": {
+        "text": "相同的磁極互相推開，不同的磁極互相吸引；木頭不會被磁鐵吸住。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u2.q-forces-match",
+      "type": "matching",
+      "tags": [
+        "lesson-2-3"
+      ],
+      "prompt": {
+        "text": "這些東西主要利用哪一種力？配起來。"
+      },
+      "left": [
+        {
+          "id": "kite",
+          "text": "風箏飛上天空",
+          "image": {
+            "emoji": "🪁",
+            "alt": "風箏飛上天空"
+          }
+        },
+        {
+          "id": "pen",
+          "text": "原子筆的彈簧",
+          "image": {
+            "emoji": "🖊️",
+            "alt": "原子筆的彈簧"
+          }
+        },
+        {
+          "id": "ring",
+          "text": "游泳圈浮在水面",
+          "image": {
+            "emoji": "🛟",
+            "alt": "游泳圈浮在水面"
+          }
+        },
+        {
+          "id": "board",
+          "text": "白板磁鐵吸在白板上",
+          "image": {
+            "emoji": "🧲",
+            "alt": "白板磁鐵吸在白板上"
+          }
+        }
+      ],
+      "right": [
+        {
+          "id": "buoyancy",
+          "text": "浮力"
+        },
+        {
+          "id": "wind",
+          "text": "風力"
+        },
+        {
+          "id": "magnetic",
+          "text": "磁力"
+        },
+        {
+          "id": "elastic",
+          "text": "彈力"
+        }
+      ],
+      "pairs": [
+        [
+          "kite",
+          "wind"
+        ],
+        [
+          "pen",
+          "elastic"
+        ],
+        [
+          "ring",
+          "buoyancy"
+        ],
+        [
+          "board",
+          "magnetic"
+        ]
+      ],
+      "explanation": {
+        "text": "風箏靠風力，彈簧有彈力，游泳圈靠水的浮力，白板磁鐵靠磁力。"
+      }
+    }
+  ]
+}
