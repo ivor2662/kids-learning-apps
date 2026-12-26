@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>一株植物的各個部分</title>
+  <path d="M20,205 H380" fill="none" stroke="currentColor" stroke-width="3" stroke-opacity="0.45"/>
+  <path d="M20,206 H380 V292 H20 Z" style="fill:var(--zr-soil,#b98a5a)" fill-opacity="0.35"/>
+  <path d="M194,206 C196,160 194,120 198,78 L206,78 C206,120 206,160 208,206 Z" style="fill:var(--zr-stem,#4f8f46)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M203,130 C222,122 236,118 252,122" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="262" cy="136" r="17" style="fill:var(--zr-fruit,#e0564a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path transform="translate(198,160) rotate(205)" d="M0,0 C24.599999999999998,-20 57.4,-20 82,0 C57.4,20 24.599999999999998,20 0,0 Z M0,0 H65.60000000000001" style="fill:var(--zr-leaf,#6fb35c)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path transform="translate(206,172) rotate(-20)" d="M0,0 C21.599999999999998,-18 50.4,-18 72,0 C50.4,18 21.599999999999998,18 0,0 Z M0,0 H57.6" style="fill:var(--zr-leaf,#6fb35c)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="202.0" cy="39.0" r="13" style="fill:var(--zr-petal,#f2a1c4)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="218.5" cy="48.5" r="13" style="fill:var(--zr-petal,#f2a1c4)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="218.5" cy="67.5" r="13" style="fill:var(--zr-petal,#f2a1c4)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="202.0" cy="77.0" r="13" style="fill:var(--zr-petal,#f2a1c4)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="185.5" cy="67.5" r="13" style="fill:var(--zr-petal,#f2a1c4)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="185.5" cy="48.5" r="13" style="fill:var(--zr-petal,#f2a1c4)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="202" cy="58" r="10" style="fill:var(--zr-pollen,#f5c542)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><path d="M201,206 V272"/><path d="M201,216 C186,228 176,236 168,254 M201,216 C216,228 226,236 234,254 M201,238 C192,248 188,256 186,270 M201,238 C210,248 214,256 216,270"/></g>
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4" stroke-opacity="0.75"><path d="M228,50 L318,40"/><path d="M148,136 L62,108"/><path d="M196,192 L96,186"/><path d="M281,138 L338,138"/><path d="M222,236 L318,250"/></g>
+</svg>

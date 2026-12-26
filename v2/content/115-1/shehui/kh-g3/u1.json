@@ -1,0 +1,1209 @@
+{
+  "schemaVersion": 1,
+  "unitId": "sh.115-1.kh-g3.u1",
+  "subject": "shehui",
+  "semester": "115-1",
+  "grade": 3,
+  "order": 1,
+  "title": "我的家庭",
+  "note": "重點、題目與解析依上述課程計畫的學習目標與活動內容，以自己的話編寫；未與課本、習作逐頁比對，也未照抄課本內容。圖片為自繪 SVG 或 emoji。",
+  "source": {
+    "schoolYear": 115,
+    "term": 1,
+    "publisher": "康軒",
+    "book": "社會 3 上",
+    "lesson": "第一單元 我的家庭（第 1 課 家庭的組成、第 2 課 家庭的功能、第 3 課 親人的往來）",
+    "refs": [
+      "康軒版國小社會 3 上（115 學年度第一學期）單元與課名經家長確認與孩子課本目錄一致（2026-12-16）",
+      "彰化縣合興國小 115 學年度第一學期三年級社會課程計畫（康軒版 3 上）：https://curriculum.chc.edu.tw/years/115/plans/1515/views/5-3社會.pdf",
+      "屏東縣 115 學年度三年級社會領域教學計畫（康軒）：https://www.cp.ptc.edu.tw/storage/134700/134700_115_B-05_3A.pdf"
+    ],
+    "verifiedAt": "2026-12-26",
+    "status": "verified"
+  },
+  "items": [
+    {
+      "id": "sh.115-1.kh-g3.u1.k-members",
+      "kind": "card",
+      "tags": [
+        "lesson-1-1"
+      ],
+      "front": {
+        "text": "每個家庭的成員都一樣嗎？",
+        "image": {
+          "emoji": "👨‍👩‍👧‍👦",
+          "alt": "每個家庭的成員都一樣嗎？"
+        }
+      },
+      "back": {
+        "text": "不一定。有的和爸媽住，有的和爸爸或媽媽住，有的和爺爺奶奶住，每一種家庭都值得尊重。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.k-change",
+      "kind": "card",
+      "tags": [
+        "lesson-1-1"
+      ],
+      "front": {
+        "text": "家庭成員為什麼會改變？",
+        "image": {
+          "emoji": "🏠",
+          "alt": "家庭成員為什麼會改變？"
+        }
+      },
+      "back": {
+        "text": "例如弟弟妹妹出生、家人結婚、搬到別的地方，或是親人過世。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.k-cherish",
+      "kind": "card",
+      "tags": [
+        "lesson-1-1"
+      ],
+      "front": {
+        "text": "家庭成員改變時，我們可以怎麼做？",
+        "image": {
+          "emoji": "💞",
+          "alt": "家庭成員改變時，我們可以怎麼做？"
+        }
+      },
+      "back": {
+        "text": "珍惜和家人相處的時間，互相關心。難過時可以告訴家人或老師。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.k-name-origin",
+      "kind": "card",
+      "tags": [
+        "lesson-1-1"
+      ],
+      "front": {
+        "text": "怎麼知道自己名字的由來？",
+        "image": {
+          "emoji": "📛",
+          "alt": "怎麼知道自己名字的由來？"
+        }
+      },
+      "back": {
+        "text": "訪問爸媽或家中長輩。名字裡常有家人的祝福和期望。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.k-surname",
+      "kind": "card",
+      "tags": [
+        "lesson-1-1"
+      ],
+      "front": {
+        "text": "孩子的姓從哪裡來？",
+        "image": {
+          "emoji": "✍️",
+          "alt": "孩子的姓從哪裡來？"
+        }
+      },
+      "back": {
+        "text": "可以跟爸爸姓，也可以跟媽媽姓。不同族群也有不同的命名方式。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.k-respect-name",
+      "kind": "card",
+      "tags": [
+        "lesson-1-1"
+      ],
+      "front": {
+        "text": "對別人的名字要注意什麼？",
+        "image": {
+          "emoji": "🙂",
+          "alt": "對別人的名字要注意什麼？"
+        }
+      },
+      "back": {
+        "text": "認真念對，不取笑，也不亂取綽號。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.k-care",
+      "kind": "card",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "front": {
+        "text": "家庭怎麼照顧我們？",
+        "image": {
+          "emoji": "🍲",
+          "alt": "家庭怎麼照顧我們？"
+        }
+      },
+      "back": {
+        "text": "讓我們吃得飽、穿得暖，生病時照顧我們，難過時安慰我們。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.k-protect",
+      "kind": "card",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "front": {
+        "text": "在家裡受到傷害時，可以怎麼求助？",
+        "image": {
+          "emoji": "📞",
+          "alt": "在家裡受到傷害時，可以怎麼求助？"
+        }
+      },
+      "back": {
+        "text": "告訴老師或信任的大人，也可以打 113 保護專線；情況緊急時打 110。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.k-teach",
+      "kind": "card",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "front": {
+        "text": "家庭會教我們什麼？",
+        "image": {
+          "emoji": "📖",
+          "alt": "家庭會教我們什麼？"
+        }
+      },
+      "back": {
+        "text": "好的生活習慣、禮貌，還有做人做事的道理。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.k-housework",
+      "kind": "card",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "front": {
+        "text": "為什麼家人要一起做家事？",
+        "image": {
+          "emoji": "🧹",
+          "alt": "為什麼家人要一起做家事？"
+        }
+      },
+      "back": {
+        "text": "家是大家的，一起分擔可以減輕家人的負擔。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.k-income-spend",
+      "kind": "card",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "front": {
+        "text": "什麼是收入和消費？",
+        "image": {
+          "emoji": "💰",
+          "alt": "什麼是收入和消費？"
+        }
+      },
+      "back": {
+        "text": "工作賺到的錢是收入；花錢買東西或服務是消費。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.k-saving",
+      "kind": "card",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "front": {
+        "text": "儲蓄有什麼好處？",
+        "image": {
+          "emoji": "🐷",
+          "alt": "儲蓄有什麼好處？"
+        }
+      },
+      "back": {
+        "text": "把錢存起來，需要用的時候就有錢可以用。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.k-father-side",
+      "kind": "card",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "front": {
+        "text": "爸爸的兄弟姊妹怎麼稱呼？",
+        "image": {
+          "emoji": "👨",
+          "alt": "爸爸的兄弟姊妹怎麼稱呼？"
+        }
+      },
+      "back": {
+        "text": "爸爸的哥哥叫伯伯，弟弟叫叔叔，姊妹叫姑姑。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.k-mother-side",
+      "kind": "card",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "front": {
+        "text": "媽媽的兄弟姊妹怎麼稱呼？",
+        "image": {
+          "emoji": "👩",
+          "alt": "媽媽的兄弟姊妹怎麼稱呼？"
+        }
+      },
+      "back": {
+        "text": "媽媽的兄弟叫舅舅，姊妹叫阿姨。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.k-grandparents",
+      "kind": "card",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "front": {
+        "text": "爸媽的父母怎麼稱呼？",
+        "image": {
+          "emoji": "👵",
+          "alt": "爸媽的父母怎麼稱呼？"
+        }
+      },
+      "back": {
+        "text": "爸爸的父母叫爺爺、奶奶；媽媽的父母叫外公、外婆。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.k-ethnic-call",
+      "kind": "card",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "front": {
+        "text": "不同族群對親人的稱呼都一樣嗎？",
+        "image": {
+          "emoji": "🗣️",
+          "alt": "不同族群對親人的稱呼都一樣嗎？"
+        }
+      },
+      "back": {
+        "text": "不一定。例如客家人、原住民族都有自己的稱呼方式。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.k-filial",
+      "kind": "card",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "front": {
+        "text": "怎麼做是孝順的表現？",
+        "image": {
+          "emoji": "🌷",
+          "alt": "怎麼做是孝順的表現？"
+        }
+      },
+      "back": {
+        "text": "尊敬和關心長輩，把自己該做的事做好，不讓家人擔心。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.k-keep-contact",
+      "kind": "card",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "front": {
+        "text": "怎麼和親人保持好感情？",
+        "image": {
+          "emoji": "🧧",
+          "alt": "怎麼和親人保持好感情？"
+        }
+      },
+      "back": {
+        "text": "常常問候、互相幫忙，節日時聚在一起。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.k-neighbor",
+      "kind": "card",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "front": {
+        "text": "遇到鄰居長輩時要怎麼做？",
+        "image": {
+          "emoji": "👋",
+          "alt": "遇到鄰居長輩時要怎麼做？"
+        }
+      },
+      "back": {
+        "text": "有禮貌地稱呼和問好，需要時互相幫忙。"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "sh.115-1.kh-g3.u1.q-family-kind",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-1"
+      ],
+      "prompt": {
+        "text": "關於家庭的組成，下列哪一個說法正確？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "每個家庭的成員不一定相同"
+        },
+        {
+          "id": "b",
+          "text": "每個家庭一定剛好有四個人"
+        },
+        {
+          "id": "c",
+          "text": "和爸爸媽媽一起住才算家庭"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "每個家庭的組成方式不一定一樣，都值得尊重。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-why-change",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-1"
+      ],
+      "prompt": {
+        "text": "下列哪一件事，會讓家庭成員改變？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "家裡買了一張新的沙發"
+        },
+        {
+          "id": "b",
+          "text": "家裡有小寶寶出生"
+        },
+        {
+          "id": "c",
+          "text": "全家一起去看電影"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "小寶寶出生，家裡就多了一位成員。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-ask-name",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-1"
+      ],
+      "prompt": {
+        "text": "想知道自己名字的由來，最好的方法是什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "去問第一次見面的人"
+        },
+        {
+          "id": "b",
+          "text": "自己隨便編一個故事"
+        },
+        {
+          "id": "c",
+          "text": "訪問爸媽或家中長輩"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "幫你取名字的家人，最清楚名字的由來。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-which-surname",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-1"
+      ],
+      "prompt": {
+        "text": "在臺灣，關於孩子的姓，下列哪一個說法正確？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "可以跟爸爸姓，也可以跟媽媽姓"
+        },
+        {
+          "id": "b",
+          "text": "每個人都一定只能跟爸爸同一個姓"
+        },
+        {
+          "id": "c",
+          "text": "要跟學校裡的老師同一個姓才可以"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "孩子可以從父姓，也可以從母姓。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-nickname",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-1"
+      ],
+      "prompt": {
+        "text": "同學的名字念起來很特別，你應該怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "幫他取一個好笑的綽號"
+        },
+        {
+          "id": "b",
+          "text": "尊重他，把名字念正確"
+        },
+        {
+          "id": "c",
+          "text": "每次看到他就大聲取笑"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "名字代表一個人，念對名字、不取笑，就是尊重。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-grandparents-home",
+      "type": "true-false",
+      "tags": [
+        "lesson-1-1"
+      ],
+      "prompt": {
+        "text": "和爺爺奶奶住在一起，也是一種家庭。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "家庭的組成方式有很多種，都是家庭。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-same-naming",
+      "type": "true-false",
+      "tags": [
+        "lesson-1-1"
+      ],
+      "prompt": {
+        "text": "不同族群取名字的方式，全部都一樣。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "不同族群有不同的命名方式，例如原住民族有自己的傳統命名方式。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-away-not-family",
+      "type": "true-false",
+      "tags": [
+        "lesson-1-1"
+      ],
+      "prompt": {
+        "text": "家人搬到外地工作，就不再是我們的家人了。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "家人就算沒有住在一起，還是我們的家人。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-single-parent",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "同學說他只和媽媽一起住，你應該怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "把這件事到處告訴別人"
+        },
+        {
+          "id": "b",
+          "text": "笑他家裡的人比較少"
+        },
+        {
+          "id": "c",
+          "text": "尊重他，和平常一樣相處"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "每個家庭的組成不一定相同，要尊重，不取笑、不到處說。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-indigenous-name",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "原住民同學向大家介紹自己的傳統名字，你可以怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "認真聽，學著把名字念正確"
+        },
+        {
+          "id": "b",
+          "text": "說這個名字聽起來好奇怪"
+        },
+        {
+          "id": "c",
+          "text": "幫他改成一個比較短的名字"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "不同族群有不同的命名方式，認真聽、念正確就是尊重。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-sick-care",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "prompt": {
+        "text": "你生病時，家人帶你去看醫生、陪你休息，這是家庭的哪一種功能？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "賺取收入"
+        },
+        {
+          "id": "b",
+          "text": "照顧我們"
+        },
+        {
+          "id": "c",
+          "text": "花錢消費"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "家人在我們生病時陪伴我們，是家庭的照顧功能。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-help-line",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "prompt": {
+        "text": "在家裡受到傷害、需要幫助時，可以撥打哪一個電話？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "117 報時臺"
+        },
+        {
+          "id": "b",
+          "text": "餐廳的訂位電話"
+        },
+        {
+          "id": "c",
+          "text": "113 保護專線"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "113 是保護專線，可以打電話求助；情況緊急時打 110。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-which-income",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "prompt": {
+        "text": "下列哪一個是家庭的收入？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "爸媽工作領到的薪水"
+        },
+        {
+          "id": "b",
+          "text": "每個月要繳的電費"
+        },
+        {
+          "id": "c",
+          "text": "到超市買菜付的錢"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "工作得到的薪水，是家庭的收入。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-which-spend",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "prompt": {
+        "text": "下列哪一個是消費？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "工作領到薪水"
+        },
+        {
+          "id": "b",
+          "text": "花錢買新的鉛筆"
+        },
+        {
+          "id": "c",
+          "text": "把硬幣投進撲滿"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "花錢購買東西或服務，就是消費。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-why-save",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "prompt": {
+        "text": "儲蓄有什麼好處？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "存了錢以後就不用再上學"
+        },
+        {
+          "id": "b",
+          "text": "錢放在撲滿裡會自己變多"
+        },
+        {
+          "id": "c",
+          "text": "需要用錢時，有錢可以用"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "平常把錢存起來，需要的時候就可以使用。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-share-housework",
+      "type": "true-false",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "prompt": {
+        "text": "家裡的每個人，都可以幫忙分擔家事。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "家是大家的，每個人都可以做自己做得到的家事。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-need-want",
+      "type": "true-false",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "prompt": {
+        "text": "買東西以前，先想想是「需要」還是「想要」，比較不會亂花錢。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "先買需要的東西，才能把錢用在重要的地方。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-bear-alone",
+      "type": "true-false",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "prompt": {
+        "text": "在家裡受到傷害時，只能自己忍耐，不能告訴別人。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "可以告訴老師或信任的大人，也可以打 113 保護專線。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-pocket-money",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "你的作業簿用完了，又很想買一個新玩具，可是零用錢不夠買兩樣，應該怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "先買作業簿，剩下的錢存起來"
+        },
+        {
+          "id": "b",
+          "text": "向同學借錢，兩樣都一起買"
+        },
+        {
+          "id": "c",
+          "text": "先買玩具，作業簿以後再說"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "作業簿是需要的東西，玩具是想要的東西，應該先買需要的。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-tired-mom",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "媽媽下班回家很累，吃完晚餐碗還沒洗，你可以怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "當作沒看到，繼續看電視"
+        },
+        {
+          "id": "b",
+          "text": "主動幫忙收拾餐桌和洗碗"
+        },
+        {
+          "id": "c",
+          "text": "催媽媽快一點把碗洗完"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "主動分擔家事，可以減輕家人的負擔。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-father-brother",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "prompt": {
+        "text": "爸爸的哥哥，我們要怎麼稱呼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "叔叔"
+        },
+        {
+          "id": "b",
+          "text": "舅舅"
+        },
+        {
+          "id": "c",
+          "text": "伯伯"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "爸爸的哥哥叫伯伯，爸爸的弟弟叫叔叔。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-mother-sister",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "prompt": {
+        "text": "媽媽的妹妹，我們要怎麼稱呼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "阿姨"
+        },
+        {
+          "id": "b",
+          "text": "姑姑"
+        },
+        {
+          "id": "c",
+          "text": "外婆"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "媽媽的姊妹叫阿姨，爸爸的姊妹叫姑姑。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-mother-mother",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "prompt": {
+        "text": "媽媽的媽媽，我們要怎麼稱呼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "奶奶"
+        },
+        {
+          "id": "b",
+          "text": "外婆"
+        },
+        {
+          "id": "c",
+          "text": "姑姑"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "媽媽的媽媽叫外婆，爸爸的媽媽叫奶奶。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-filial-act",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "prompt": {
+        "text": "下列哪一個是孝順的表現？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "只有想拿紅包時才去找長輩"
+        },
+        {
+          "id": "b",
+          "text": "長輩問話時，裝作沒有聽到"
+        },
+        {
+          "id": "c",
+          "text": "主動關心長輩，陪他們聊天"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "尊敬、關心長輩，就是孝順的表現。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-far-relative",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "prompt": {
+        "text": "親戚住在很遠的地方，可以怎麼保持感情？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "常常打電話或視訊問候"
+        },
+        {
+          "id": "b",
+          "text": "住得太遠就不用聯絡"
+        },
+        {
+          "id": "c",
+          "text": "等對方先聯絡再理他"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "就算住得遠，常常問候也能保持好感情。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-father-younger",
+      "type": "true-false",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "prompt": {
+        "text": "爸爸的弟弟，要稱呼為舅舅。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "爸爸的弟弟叫叔叔，媽媽的兄弟才叫舅舅。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-different-call",
+      "type": "true-false",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "prompt": {
+        "text": "不同族群對親人的稱呼，可能不一樣。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "各族群有自己的語言和稱呼方式。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-talk-it-over",
+      "type": "true-false",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "prompt": {
+        "text": "和家人的想法不一樣時，可以好好溝通。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "說出自己的想法，也聽聽家人的想法，互相尊重。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-elevator",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-3",
+        "situation"
+      ],
+      "prompt": {
+        "text": "你在電梯裡遇到住同一棟的老奶奶，她手上提著很多東西，你可以怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "低頭玩手機，假裝沒看到她"
+        },
+        {
+          "id": "b",
+          "text": "有禮貌地問好，幫忙按電梯"
+        },
+        {
+          "id": "c",
+          "text": "大聲催她走快一點，不要擋路"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "對鄰居長輩有禮貌、主動幫忙，是關心別人的表現。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-tv-channel",
+      "type": "single-choice",
+      "tags": [
+        "lesson-1-3",
+        "situation"
+      ],
+      "prompt": {
+        "text": "你想看卡通，爺爺想看新聞，你們可以怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "搶走遙控器，馬上轉到卡通"
+        },
+        {
+          "id": "b",
+          "text": "生氣地跑回房間，不理爺爺"
+        },
+        {
+          "id": "c",
+          "text": "好好商量，兩個人輪流看"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "想法不一樣時，好好溝通、互相尊重，才能相處愉快。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-money-match",
+      "type": "matching",
+      "tags": [
+        "lesson-1-2"
+      ],
+      "prompt": {
+        "text": "把這些事情和正確的名稱配起來。"
+      },
+      "left": [
+        {
+          "id": "salary",
+          "text": "媽媽工作領到薪水",
+          "image": {
+            "emoji": "💼",
+            "alt": "媽媽工作領到薪水"
+          }
+        },
+        {
+          "id": "fruit",
+          "text": "花錢買水果",
+          "image": {
+            "emoji": "🛒",
+            "alt": "花錢買水果"
+          }
+        },
+        {
+          "id": "piggy",
+          "text": "把零用錢存進撲滿",
+          "image": {
+            "emoji": "🐷",
+            "alt": "把零用錢存進撲滿"
+          }
+        }
+      ],
+      "right": [
+        {
+          "id": "save",
+          "text": "儲蓄"
+        },
+        {
+          "id": "income",
+          "text": "收入"
+        },
+        {
+          "id": "spend",
+          "text": "消費"
+        }
+      ],
+      "pairs": [
+        [
+          "salary",
+          "income"
+        ],
+        [
+          "fruit",
+          "spend"
+        ],
+        [
+          "piggy",
+          "save"
+        ]
+      ],
+      "explanation": {
+        "text": "工作得到的錢是收入，花錢買東西是消費，把錢存起來是儲蓄。"
+      }
+    },
+    {
+      "id": "sh.115-1.kh-g3.u1.q-kin-match",
+      "type": "matching",
+      "tags": [
+        "lesson-1-3"
+      ],
+      "prompt": {
+        "text": "這些親人要怎麼稱呼？配起來。"
+      },
+      "left": [
+        {
+          "id": "f-brother",
+          "text": "爸爸的弟弟"
+        },
+        {
+          "id": "f-sister",
+          "text": "爸爸的姊姊"
+        },
+        {
+          "id": "m-brother",
+          "text": "媽媽的哥哥"
+        },
+        {
+          "id": "m-sister",
+          "text": "媽媽的妹妹"
+        }
+      ],
+      "right": [
+        {
+          "id": "ayi",
+          "text": "阿姨"
+        },
+        {
+          "id": "shushu",
+          "text": "叔叔"
+        },
+        {
+          "id": "jiujiu",
+          "text": "舅舅"
+        },
+        {
+          "id": "gugu",
+          "text": "姑姑"
+        },
+        {
+          "id": "bobo",
+          "text": "伯伯"
+        }
+      ],
+      "pairs": [
+        [
+          "f-brother",
+          "shushu"
+        ],
+        [
+          "f-sister",
+          "gugu"
+        ],
+        [
+          "m-brother",
+          "jiujiu"
+        ],
+        [
+          "m-sister",
+          "ayi"
+        ]
+      ],
+      "explanation": {
+        "text": "爸爸的弟弟叫叔叔、姊妹叫姑姑；媽媽的兄弟叫舅舅、姊妹叫阿姨。伯伯是爸爸的哥哥。"
+      }
+    }
+  ]
+}
