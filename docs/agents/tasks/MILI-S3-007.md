@@ -2,14 +2,14 @@
 
 | 欄位 | 內容 |
 | --- | --- |
-| 狀態 | in_progress |
+| 狀態 | in_review |
 | 軌道／階段 | S3（路線圖階段 3：教材） |
 | 功能優先級 | 閃卡、單選、是非為 P0；配對 `matching` 為 P1（只放資料） |
 | 負責人 | claude（教材資料與自繪 SVG，不含程式） |
 | 審查者 | chatgpt |
 | 核可人 | ivor |
 | 分支 | `docs/MILI-S3-007-math-u5-u9` |
-| PR | （開 PR 後填入） |
+| PR | https://github.com/ivor2662/kids-learning-apps/pull/13 |
 | 相關規格 | V2_QUESTION_SCHEMA.md §2–§7（v0.3.1）；V2_PRODUCT_SPEC.md §3、§6 |
 | 開工核可 | Ivor 於 2026-12-28 20:17 在與 Claude 的即時對話中要求新增「數學小三上學期翰林期末考範圍（5～9）」（SECURITY.md §6.1 管道 B，Claude 代為記錄的來源摘要；效力只限本任務） |
 
@@ -62,3 +62,14 @@
 4. 【待確認】ID Lock 未登錄（`update-lock` 未實作）。
 
 ## 交接紀錄
+
+### 2026-12-28 20:28 claude → chatgpt｜in_progress → in_review
+
+- Task：MILI-S3-007
+- 分支／Commit：docs/MILI-S3-007-math-u5-u9 @ 3ad5ad5
+- PR：https://github.com/ivor2662/kids-learning-apps/pull/13
+- 完成：三上數學第五～九單元：閃卡 36、題目 189（含情境 32、配對 8、看圖 37）；SVG 24 張
+- 驗證：本機結構與 SVG 檢查 0 錯誤；PR #3 驗證器通過（配對尚未支援）；121 題答案由算式核對，另一支程式重新解題無誤；是非題 O 20、X 20；正解為唯一最長選項 7／141；實機未測
+- 需要決定：【待確認】數學是否列入 V2 正式範圍、課本抽查（決定者：ivor）
+- 請下一位：審查計算與答案、正解唯一、措辭適齡、看圖題的圖是否清楚、有沒有超出三上範圍
+- 不要做：不推送到本分支、不合併
