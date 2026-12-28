@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>三杯加了不同材料的水</title>
+  <path d="M27,120 H117 L110,250 H34 Z" style="fill:var(--zr-water,#8ecdf2)" fill-opacity="0.75"/>
+  <path d="M20,78 L32,254 H112 L124,78" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M23,120 H121" fill="none" stroke="currentColor" stroke-width="2" stroke-opacity="0.6"/>
+  <path d="M155,120 H245 L238,250 H162 Z" style="fill:var(--zr-sugar,#f0cf6a)" fill-opacity="0.8"/>
+  <path d="M148,78 L160,254 H240 L252,78" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M151,120 H249" fill="none" stroke="currentColor" stroke-width="2" stroke-opacity="0.6"/>
+  <path d="M283,120 H373 L366,250 H290 Z" style="fill:var(--zr-pepper-water,#d9cdbb)" fill-opacity="0.7"/>
+  <path d="M276,78 L288,254 H368 L380,78" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M279,120 H377" fill="none" stroke="currentColor" stroke-width="2" stroke-opacity="0.6"/>
+  <circle cx="298" cy="246" r="5" style="fill:var(--zr-pepper,#4a3728)" stroke="currentColor" stroke-width="1.2"/>
+  <circle cx="309" cy="245" r="5" style="fill:var(--zr-pepper,#4a3728)" stroke="currentColor" stroke-width="1.2"/>
+  <circle cx="320" cy="247" r="5" style="fill:var(--zr-pepper,#4a3728)" stroke="currentColor" stroke-width="1.2"/>
+  <circle cx="331" cy="245" r="5" style="fill:var(--zr-pepper,#4a3728)" stroke="currentColor" stroke-width="1.2"/>
+  <circle cx="342" cy="246" r="5" style="fill:var(--zr-pepper,#4a3728)" stroke="currentColor" stroke-width="1.2"/>
+  <circle cx="353" cy="247" r="5" style="fill:var(--zr-pepper,#4a3728)" stroke="currentColor" stroke-width="1.2"/>
+  <circle cx="304" cy="236" r="5" style="fill:var(--zr-pepper,#4a3728)" stroke="currentColor" stroke-width="1.2"/>
+  <circle cx="316" cy="236" r="5" style="fill:var(--zr-pepper,#4a3728)" stroke="currentColor" stroke-width="1.2"/>
+  <circle cx="328" cy="235" r="5" style="fill:var(--zr-pepper,#4a3728)" stroke="currentColor" stroke-width="1.2"/>
+  <circle cx="340" cy="237" r="5" style="fill:var(--zr-pepper,#4a3728)" stroke="currentColor" stroke-width="1.2"/>
+  <circle cx="294" cy="120" r="5" style="fill:var(--zr-pepper,#4a3728)" stroke="currentColor" stroke-width="1.2"/>
+  <circle cx="338" cy="121" r="5" style="fill:var(--zr-pepper,#4a3728)" stroke="currentColor" stroke-width="1.2"/>
+  <circle cx="356" cy="119" r="5" style="fill:var(--zr-pepper,#4a3728)" stroke="currentColor" stroke-width="1.2"/>
+</svg>

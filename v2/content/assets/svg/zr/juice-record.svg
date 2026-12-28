@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>植物汁液的實驗紀錄表</title>
+  <g fill="none" stroke="currentColor" stroke-width="2.5"><path d="M8,8 H392"/><path d="M8,86 H392"/><path d="M8,154 H392"/><path d="M8,222 H392"/><path d="M8,290 H392"/><path d="M8,8 V290"/><path d="M152,8 V290"/><path d="M232,8 V290"/><path d="M312,8 V290"/><path d="M392,8 V290"/></g>
+  <text x="80" y="54" font-size="20" text-anchor="middle" fill="currentColor" font-family="sans-serif">植物汁液</text>
+  <text x="192" y="54" font-size="20" text-anchor="middle" fill="currentColor" font-family="sans-serif">原來</text>
+  <text x="272" y="42" font-size="18" text-anchor="middle" fill="currentColor" font-family="sans-serif">加</text>
+  <text x="272" y="66" font-size="18" text-anchor="middle" fill="currentColor" font-family="sans-serif">檸檬酸水</text>
+  <text x="352" y="42" font-size="18" text-anchor="middle" fill="currentColor" font-family="sans-serif">加</text>
+  <text x="352" y="66" font-size="18" text-anchor="middle" fill="currentColor" font-family="sans-serif">小蘇打水</text>
+  <text x="80" y="127" font-size="20" text-anchor="middle" fill="currentColor" font-family="sans-serif">紅鳳菜汁</text>
+  <text x="192" y="127" font-size="20" text-anchor="middle" fill="currentColor" font-family="sans-serif">紫色</text>
+  <text x="272" y="127" font-size="20" text-anchor="middle" fill="currentColor" font-family="sans-serif">紅色</text>
+  <text x="352" y="127" font-size="20" text-anchor="middle" fill="currentColor" font-family="sans-serif">藍綠色</text>
+  <text x="80" y="195" font-size="20" text-anchor="middle" fill="currentColor" font-family="sans-serif">紫葡萄皮汁</text>
+  <text x="192" y="195" font-size="20" text-anchor="middle" fill="currentColor" font-family="sans-serif">紫色</text>
+  <text x="272" y="195" font-size="20" text-anchor="middle" fill="currentColor" font-family="sans-serif">紅色</text>
+  <text x="352" y="195" font-size="20" text-anchor="middle" fill="currentColor" font-family="sans-serif">黃綠色</text>
+  <text x="80" y="263" font-size="20" text-anchor="middle" fill="currentColor" font-family="sans-serif">紅玫瑰花瓣汁</text>
+  <text x="192" y="263" font-size="20" text-anchor="middle" fill="currentColor" font-family="sans-serif">紅色</text>
+  <text x="272" y="263" font-size="20" text-anchor="middle" fill="currentColor" font-family="sans-serif">鮮紅色</text>
+  <text x="352" y="263" font-size="20" text-anchor="middle" fill="currentColor" font-family="sans-serif">草綠色</text>
+</svg>
