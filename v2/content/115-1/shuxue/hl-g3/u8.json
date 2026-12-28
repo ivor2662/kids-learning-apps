@@ -1,0 +1,1379 @@
+{
+  "schemaVersion": 1,
+  "unitId": "sx.115-1.hl-g3.u8",
+  "subject": "shuxue",
+  "semester": "115-1",
+  "grade": 3,
+  "order": 8,
+  "title": "分數",
+  "note": "範圍依上述課程計畫的學習目標與活動內容；題目、數字、情境與解析自行編寫，未與課本、習作逐頁比對，也未照抄。圖片為自繪 SVG 或 emoji。",
+  "source": {
+    "schoolYear": 115,
+    "term": 1,
+    "publisher": "翰林",
+    "book": "數學 3 上",
+    "lesson": "第八單元 分數（8-1 幾分之幾、8-2 分數與 1、8-3 分數的大小比較）",
+    "refs": [
+      "彰化縣溪州國小 115 學年度第一學期三年級數學課程計畫（翰林版 3 上）：https://curriculum.chc.edu.tw/years/115/plans/1600/views/5-3數學.pdf",
+      "彰化縣新民國小 115 學年度第一學期三年級數學課程計畫（翰林版 3 上）：https://www.curriculum.chc.edu.tw/years/115/public-attachments/81574",
+      "屏東縣 114 學年度三年級數學領域教學計畫（翰林版；用來確認三上與三下的範圍界線）：https://www.cp.ptc.edu.tw/storage/134633/134633_114_B-04_3A.pdf",
+      "單元、題型與用語和孩子使用的三上數學講義式評量第 18、19、21、22、24、25、27～29、31～33 回重點核對過（家長提供照片，2026-12-28）；只對照知識點，沒有抄錄題目"
+    ],
+    "verifiedAt": "2026-12-28",
+    "status": "verified"
+  },
+  "items": [
+    {
+      "id": "sx.115-1.hl-g3.u8.k-meaning",
+      "kind": "card",
+      "tags": [
+        "lesson-8-1"
+      ],
+      "front": {
+        "text": "把一個披薩平分成 8 片，其中的 3 片是幾分之幾個披薩？",
+        "image": {
+          "emoji": "🍕",
+          "alt": "把一個披薩平分成 8 片，其中的 3 片是幾分之幾個披薩？"
+        }
+      },
+      "back": {
+        "text": "八分之三個。平分成 8 份，拿了 3 份。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.k-equal",
+      "kind": "card",
+      "tags": [
+        "lesson-8-1"
+      ],
+      "front": {
+        "text": "用分數表示時，每一份要怎麼樣？",
+        "image": {
+          "emoji": "✂️",
+          "alt": "用分數表示時，每一份要怎麼樣？"
+        }
+      },
+      "back": {
+        "text": "每一份要一樣大，也就是要「平分」。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.k-write",
+      "kind": "card",
+      "tags": [
+        "lesson-8-1"
+      ],
+      "front": {
+        "text": "「四分之三」怎麼寫？",
+        "image": {
+          "emoji": "✏️",
+          "alt": "「四分之三」怎麼寫？"
+        }
+      },
+      "back": {
+        "text": "中間畫一條橫線，下面寫 4，表示平分成 4 份；上面寫 3，表示有 3 份。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.k-names",
+      "kind": "card",
+      "tags": [
+        "lesson-8-1"
+      ],
+      "front": {
+        "text": "分母和分子是什麼？",
+        "image": {
+          "emoji": "🏷️",
+          "alt": "分母和分子是什麼？"
+        }
+      },
+      "back": {
+        "text": "橫線下面的數是分母，表示平分成幾份；上面的數是分子，表示有幾份。先讀分母，再讀分子。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.k-whole",
+      "kind": "card",
+      "tags": [
+        "lesson-8-2"
+      ],
+      "front": {
+        "text": "一個蛋糕平分成 8 塊，8 塊全部是多少？",
+        "image": {
+          "emoji": "🎂",
+          "alt": "一個蛋糕平分成 8 塊，8 塊全部是多少？"
+        }
+      },
+      "back": {
+        "text": "八分之八個，也就是 1 個蛋糕。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.k-equal-1",
+      "kind": "card",
+      "tags": [
+        "lesson-8-2"
+      ],
+      "front": {
+        "text": "什麼樣的分數等於 1？",
+        "image": {
+          "emoji": "1️⃣",
+          "alt": "什麼樣的分數等於 1？"
+        }
+      },
+      "back": {
+        "text": "平分成幾份，就拿幾份。例如四分之四、九分之九都等於 1。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.k-compare",
+      "kind": "card",
+      "tags": [
+        "lesson-8-3"
+      ],
+      "front": {
+        "text": "分母一樣的分數，怎麼比較大小？",
+        "image": {
+          "emoji": "🆚",
+          "alt": "分母一樣的分數，怎麼比較大小？"
+        }
+      },
+      "back": {
+        "text": "分子越大，分數越大。因為每一份一樣大，拿的份數越多就越大。例如八分之五大於八分之三。"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "sx.115-1.hl-g3.u8.q-cake-1",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-1"
+      ],
+      "prompt": {
+        "text": "一個蛋糕平分成 6 塊，吃了 1 塊，是吃了幾分之幾個蛋糕？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "六分之一個"
+        },
+        {
+          "id": "b",
+          "text": "五分之一個"
+        },
+        {
+          "id": "c",
+          "text": "六分之五個"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "平分成 6 塊，1 塊是六分之一個。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-pizza-left",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-1"
+      ],
+      "prompt": {
+        "text": "一個披薩平分成 8 片，吃掉 3 片，剩下幾分之幾個披薩？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "五分之三個"
+        },
+        {
+          "id": "b",
+          "text": "八分之五個"
+        },
+        {
+          "id": "c",
+          "text": "八分之三個"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "8 − 3 ＝ 5，剩下 5 片，是八分之五個。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-choc",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-1"
+      ],
+      "prompt": {
+        "text": "一盒巧克力有 12 顆，7 顆是幾分之幾盒？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "七分之五盒"
+        },
+        {
+          "id": "b",
+          "text": "十二分之五盒"
+        },
+        {
+          "id": "c",
+          "text": "十二分之七盒"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "一盒平分成 12 份，7 顆是其中的 7 份，是十二分之七盒。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-count-unit",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-1"
+      ],
+      "prompt": {
+        "text": "九分之四是幾個九分之一？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "4 個"
+        },
+        {
+          "id": "b",
+          "text": "5 個"
+        },
+        {
+          "id": "c",
+          "text": "9 個"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "1 個九分之一是九分之一，4 個九分之一是九分之四。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-make-frac",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-1"
+      ],
+      "prompt": {
+        "text": "5 個七分之一合起來是多少？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "七分之二"
+        },
+        {
+          "id": "b",
+          "text": "七分之五"
+        },
+        {
+          "id": "c",
+          "text": "五分之一"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "1 份是七分之一，5 份是七分之五。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-quarter",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "圖中哪一個圖形，塗色的部分是四分之一？",
+        "image": {
+          "asset": "sx/fraction-equal.svg",
+          "alt": "三個圖形，標上 1 到 3 號：1 號分成 4 份但大小不同，塗色 1 份；2 號平分成 4 份，塗色 1 份；3 號平分成 3 份，塗色 1 份",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.1875,
+              "y": 0.78
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.5125,
+              "y": 0.78
+            },
+            {
+              "id": "h3",
+              "label": "3",
+              "x": 0.8375,
+              "y": 0.78
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "1 號"
+        },
+        {
+          "id": "b",
+          "text": "3 號"
+        },
+        {
+          "id": "c",
+          "text": "2 號"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "2 號平分成 4 份，塗了 1 份。1 號的 4 份不一樣大，3 號只平分成 3 份。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-square-4",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "正方形色紙平分成 4 份，塗色的部分是幾分之幾張？",
+        "image": {
+          "asset": "sx/fraction-square-4.svg",
+          "alt": "正方形用兩條對角線平分成 4 份，塗色 3 份"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "四分之三張"
+        },
+        {
+          "id": "b",
+          "text": "三分之四張"
+        },
+        {
+          "id": "c",
+          "text": "四分之一張"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "平分成 4 份，塗了 3 份，是四分之三張。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-square-8",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "正方形色紙平分成 8 份，塗色的部分是幾分之幾張？",
+        "image": {
+          "asset": "sx/fraction-square-8.svg",
+          "alt": "正方形平分成 8 份，塗色 5 份"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "五分之三張"
+        },
+        {
+          "id": "b",
+          "text": "八分之五張"
+        },
+        {
+          "id": "c",
+          "text": "八分之三張"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "平分成 8 份，塗了 5 份，是八分之五張。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-grid-10",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "長方形平分成 10 格，塗色的部分是全部的幾分之幾？",
+        "image": {
+          "asset": "sx/fraction-grid.svg",
+          "alt": "長方形平分成 10 格，塗色 7 格"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "七分之三"
+        },
+        {
+          "id": "b",
+          "text": "十分之三"
+        },
+        {
+          "id": "c",
+          "text": "十分之七"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "平分成 10 格，塗了 7 格，是十分之七。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-denominator",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-1"
+      ],
+      "prompt": {
+        "text": "十二分之七的分母是多少？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "分母是橫線下面的數，表示平分成 12 份。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-from-parts",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-1"
+      ],
+      "prompt": {
+        "text": "分母是 8，分子是 3，這個分數怎麼讀？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "三分之八"
+        },
+        {
+          "id": "b",
+          "text": "八分之三"
+        },
+        {
+          "id": "c",
+          "text": "八分之五"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "先讀分母，再讀分子，讀作八分之三。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-unequal",
+      "type": "true-false",
+      "tags": [
+        "lesson-8-1"
+      ],
+      "prompt": {
+        "text": "把一張紙隨便撕成 4 張，每一張一定都是四分之一張。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "要平分成 4 份，每份一樣大，1 份才是四分之一。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-rope",
+      "type": "true-false",
+      "tags": [
+        "lesson-8-1"
+      ],
+      "prompt": {
+        "text": "把一條繩子平分成 10 段，1 段就是十分之一條。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "平分成 10 份，1 份是十分之一。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-eggs",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "一盒雞蛋有 10 顆，媽媽煮了 3 顆。剩下的是幾分之幾盒？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "十分之三盒"
+        },
+        {
+          "id": "b",
+          "text": "七分之三盒"
+        },
+        {
+          "id": "c",
+          "text": "十分之七盒"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "10 − 3 ＝ 7，剩下 7 顆，是十分之七盒。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-stamps",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "一套郵票有 9 張。小安有 2 張，小樂有 4 張，都是同一套裡不同的郵票。兩人合起來有幾分之幾套？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "九分之六套"
+        },
+        {
+          "id": "b",
+          "text": "六分之九套"
+        },
+        {
+          "id": "c",
+          "text": "九分之二套"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "2 ＋ 4 ＝ 6，合起來有 6 張，是九分之六套。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-six-sixth",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-2"
+      ],
+      "prompt": {
+        "text": "六分之六和哪一個數一樣大？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "平分成 6 份，6 份全部拿，就是 1。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-same-parts",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-2"
+      ],
+      "prompt": {
+        "text": "分子和分母一樣的分數，和哪一個數一樣大？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "例如五分之五，就是平分成 5 份，5 份全部拿，等於 1。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-how-many-ninth",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-2"
+      ],
+      "prompt": {
+        "text": "幾個九分之一合起來是 1？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "9 個"
+        },
+        {
+          "id": "b",
+          "text": "8 個"
+        },
+        {
+          "id": "c",
+          "text": "10 個"
+        },
+        {
+          "id": "d",
+          "text": "1 個"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "9 個九分之一是九分之九，等於 1。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-need-more",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-2"
+      ],
+      "prompt": {
+        "text": "十二分之五再加上幾個十二分之一，就是 1？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "6 個"
+        },
+        {
+          "id": "b",
+          "text": "7 個"
+        },
+        {
+          "id": "c",
+          "text": "12 個"
+        },
+        {
+          "id": "d",
+          "text": "5 個"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "1 是 12 個十二分之一，12 − 5 ＝ 7。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-which-1",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-2"
+      ],
+      "prompt": {
+        "text": "下列哪一個分數等於 1？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "七分之七"
+        },
+        {
+          "id": "b",
+          "text": "七分之一"
+        },
+        {
+          "id": "c",
+          "text": "八分之七"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "平分成 7 份，拿了 7 份，就是全部，等於 1。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-less-1",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-2"
+      ],
+      "prompt": {
+        "text": "下列哪一個分數比 1 小？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "五分之五"
+        },
+        {
+          "id": "b",
+          "text": "六分之五"
+        },
+        {
+          "id": "c",
+          "text": "六分之六"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "六分之五還差 1 份才是全部，比 1 小。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-seven-eighth",
+      "type": "true-false",
+      "tags": [
+        "lesson-8-2"
+      ],
+      "prompt": {
+        "text": "八分之七比 1 小。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "1 是八分之八，八分之七還少 1 份。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-three-pies",
+      "type": "true-false",
+      "tags": [
+        "lesson-8-2"
+      ],
+      "prompt": {
+        "text": "一個蘋果派平分成 3 塊，三分之三個蘋果派就是 3 個蘋果派。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "三分之三個是 3 塊合起來，剛好是 1 個蘋果派。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-ribbon",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "一條彩帶平分成 5 段，姐姐用了 2 段，妹妹用了 3 段。兩人一共用了多少？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "五分之二條"
+        },
+        {
+          "id": "b",
+          "text": "五分之三條"
+        },
+        {
+          "id": "c",
+          "text": "剛好 1 條"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "2 ＋ 3 ＝ 5，5 段是五分之五條，剛好是 1 條。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-puzzle",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "一幅拼圖已經拼好七分之四，再拼好幾分之幾幅，就全部完成了？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "七分之三幅"
+        },
+        {
+          "id": "b",
+          "text": "七分之四幅"
+        },
+        {
+          "id": "c",
+          "text": "四分之三幅"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "1 幅是七分之七，7 − 4 ＝ 3，還差七分之三幅。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-c5-8",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-3"
+      ],
+      "prompt": {
+        "text": "八分之五和八分之三，哪一個比較大？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "八分之三"
+        },
+        {
+          "id": "b",
+          "text": "八分之五"
+        },
+        {
+          "id": "c",
+          "text": "兩個一樣大"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "都是平分成 8 份，5 份比 3 份多。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-sort",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-3"
+      ],
+      "prompt": {
+        "text": "把九分之七、九分之二、九分之五從小排到大，哪一個正確？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "九分之五、九分之二、九分之七"
+        },
+        {
+          "id": "b",
+          "text": "九分之七、九分之五、九分之二"
+        },
+        {
+          "id": "c",
+          "text": "九分之二、九分之五、九分之七"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "都是平分成 9 份，2 份、5 份、7 份，越來越多。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-largest",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-3"
+      ],
+      "prompt": {
+        "text": "下列哪一個最大？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "十分之九"
+        },
+        {
+          "id": "c",
+          "text": "十分之三"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "1 是十分之十，比十分之九和十分之三都大。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-between",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-3"
+      ],
+      "prompt": {
+        "text": "十一分之六 ＜（　）＜ 十一分之八，（　）裡可以填哪一個分數？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "十一分之五"
+        },
+        {
+          "id": "b",
+          "text": "十一分之七"
+        },
+        {
+          "id": "c",
+          "text": "十一分之九"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "要比 6 份多、比 8 份少，所以是 7 份，十一分之七。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-smallest",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-3"
+      ],
+      "prompt": {
+        "text": "下列哪一個最小？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "十二分之十一"
+        },
+        {
+          "id": "b",
+          "text": "十二分之五"
+        },
+        {
+          "id": "c",
+          "text": "十二分之一"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "都是平分成 12 份，1 份最少。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-numerator",
+      "type": "true-false",
+      "tags": [
+        "lesson-8-3"
+      ],
+      "prompt": {
+        "text": "分母一樣時，分子越大，分數就越小。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "分母一樣，分子越大，表示拿的份數越多，分數越大。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-t6-7",
+      "type": "true-false",
+      "tags": [
+        "lesson-8-3"
+      ],
+      "prompt": {
+        "text": "七分之六比七分之四大。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "都是平分成 7 份，6 份比 4 份多。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-t-crayon",
+      "type": "true-false",
+      "tags": [
+        "lesson-8-3"
+      ],
+      "prompt": {
+        "text": "一盒彩色筆有 12 枝，9 枝比 1 盒多。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "9 枝是十二分之九盒，比 1 盒少。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-garden",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-3",
+        "situation"
+      ],
+      "prompt": {
+        "text": "一塊菜園平分成 12 格。小安種了十二分之七塊，小樂種了十二分之四塊。誰種的地方比較大？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "小安"
+        },
+        {
+          "id": "b",
+          "text": "小樂"
+        },
+        {
+          "id": "c",
+          "text": "兩人一樣大"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "都是平分成 12 格，小安種 7 格，小樂種 4 格，小安種的比較大。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-tea",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-3",
+        "situation"
+      ],
+      "prompt": {
+        "text": "一壺茶可以倒滿 9 杯。小安喝了 4 杯，小樂喝了九分之五壺。誰喝得比較多？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "小安"
+        },
+        {
+          "id": "b",
+          "text": "小樂"
+        },
+        {
+          "id": "c",
+          "text": "兩人一樣多"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "4 杯是九分之四壺，比九分之五壺少，所以小樂喝得比較多。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-run",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-3",
+        "situation"
+      ],
+      "prompt": {
+        "text": "小安跑了操場的九分之八圈，小樂跑了 1 圈。誰跑得比較遠？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "小安"
+        },
+        {
+          "id": "b",
+          "text": "兩人一樣遠"
+        },
+        {
+          "id": "c",
+          "text": "小樂"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "1 圈是九分之九圈，比九分之八圈多，所以小樂跑得比較遠。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-shapes-match",
+      "type": "matching",
+      "tags": [
+        "lesson-8-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看看塗色的部分是幾分之幾，把編號和分數配起來。",
+        "image": {
+          "asset": "sx/fraction-shapes.svg",
+          "alt": "畫面上有四個圖形，標上 1 到 4 號：1 號圓形平分成 8 份，塗色 3 份；2 號長條平分成 4 份，塗色 1 份；3 號圓形平分成 6 份，塗色 5 份；4 號長條平分成 3 份，塗色 2 份",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.06,
+              "y": 0.25
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.535,
+              "y": 0.26
+            },
+            {
+              "id": "h3",
+              "label": "3",
+              "x": 0.06,
+              "y": 0.74
+            },
+            {
+              "id": "h4",
+              "label": "4",
+              "x": 0.535,
+              "y": 0.745
+            }
+          ]
+        }
+      },
+      "left": [
+        {
+          "id": "h1",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h2",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h3",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h4",
+          "ref": "hotspot"
+        }
+      ],
+      "right": [
+        {
+          "id": "f56",
+          "text": "六分之五"
+        },
+        {
+          "id": "f14",
+          "text": "四分之一"
+        },
+        {
+          "id": "f38",
+          "text": "八分之三"
+        },
+        {
+          "id": "f23",
+          "text": "三分之二"
+        },
+        {
+          "id": "f58",
+          "text": "八分之五"
+        }
+      ],
+      "pairs": [
+        [
+          "h1",
+          "f38"
+        ],
+        [
+          "h2",
+          "f14"
+        ],
+        [
+          "h3",
+          "f56"
+        ],
+        [
+          "h4",
+          "f23"
+        ]
+      ],
+      "explanation": {
+        "text": "先數平分成幾份，再數塗色的有幾份。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-read-match",
+      "type": "matching",
+      "tags": [
+        "lesson-8-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看看每個分數怎麼讀，把編號和讀法配起來。",
+        "image": {
+          "asset": "sx/fraction-symbols.svg",
+          "alt": "四個分數，標上 1 到 4 號：1 號上面 3、下面 4；2 號上面 1、下面 12；3 號上面 5、下面 8；4 號上面 4、下面 9",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.1375,
+              "y": 0.83
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.38,
+              "y": 0.83
+            },
+            {
+              "id": "h3",
+              "label": "3",
+              "x": 0.6225,
+              "y": 0.83
+            },
+            {
+              "id": "h4",
+              "label": "4",
+              "x": 0.865,
+              "y": 0.83
+            }
+          ]
+        }
+      },
+      "left": [
+        {
+          "id": "h1",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h2",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h3",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h4",
+          "ref": "hotspot"
+        }
+      ],
+      "right": [
+        {
+          "id": "f58",
+          "text": "八分之五"
+        },
+        {
+          "id": "f49",
+          "text": "九分之四"
+        },
+        {
+          "id": "f34",
+          "text": "四分之三"
+        },
+        {
+          "id": "f112",
+          "text": "十二分之一"
+        },
+        {
+          "id": "f85",
+          "text": "五分之八"
+        }
+      ],
+      "pairs": [
+        [
+          "h1",
+          "f34"
+        ],
+        [
+          "h2",
+          "f112"
+        ],
+        [
+          "h3",
+          "f58"
+        ],
+        [
+          "h4",
+          "f49"
+        ]
+      ],
+      "explanation": {
+        "text": "先讀橫線下面的數，再讀上面的數。例如下面 4、上面 3，讀作四分之三。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-names-match",
+      "type": "matching",
+      "tags": [
+        "lesson-8-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看看這個分數，把編號和名稱配起來。",
+        "image": {
+          "asset": "sx/fraction-names.svg",
+          "alt": "一個分數，標上 1 和 2 號：1 號是橫線上面的 5，2 號是橫線下面的 9",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.78,
+              "y": 0.317
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.78,
+              "y": 0.707
+            }
+          ]
+        }
+      },
+      "left": [
+        {
+          "id": "h1",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h2",
+          "ref": "hotspot"
+        }
+      ],
+      "right": [
+        {
+          "id": "denominator",
+          "text": "分母"
+        },
+        {
+          "id": "numerator",
+          "text": "分子"
+        }
+      ],
+      "pairs": [
+        [
+          "h1",
+          "numerator"
+        ],
+        [
+          "h2",
+          "denominator"
+        ]
+      ],
+      "explanation": {
+        "text": "橫線上面的 5 是分子，下面的 9 是分母，讀作九分之五。"
+      }
+    }
+  ]
+}

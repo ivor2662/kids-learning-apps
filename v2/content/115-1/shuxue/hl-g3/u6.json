@@ -1,0 +1,1572 @@
+{
+  "schemaVersion": 1,
+  "unitId": "sx.115-1.hl-g3.u6",
+  "subject": "shuxue",
+  "semester": "115-1",
+  "grade": 3,
+  "order": 6,
+  "title": "除法",
+  "note": "範圍依上述課程計畫的學習目標與活動內容；題目、數字、情境與解析自行編寫，未與課本、習作逐頁比對，也未照抄。圖片為自繪 SVG 或 emoji。",
+  "source": {
+    "schoolYear": 115,
+    "term": 1,
+    "publisher": "翰林",
+    "book": "數學 3 上",
+    "lesson": "第六單元 除法（6-1 分裝與除、6-2 平分與除、6-3 除法與直式）",
+    "refs": [
+      "彰化縣溪州國小 115 學年度第一學期三年級數學課程計畫（翰林版 3 上）：https://curriculum.chc.edu.tw/years/115/plans/1600/views/5-3數學.pdf",
+      "彰化縣新民國小 115 學年度第一學期三年級數學課程計畫（翰林版 3 上）：https://www.curriculum.chc.edu.tw/years/115/public-attachments/81574",
+      "屏東縣 114 學年度三年級數學領域教學計畫（翰林版；用來確認三上與三下的範圍界線）：https://www.cp.ptc.edu.tw/storage/134633/134633_114_B-04_3A.pdf",
+      "單元、題型與用語和孩子使用的三上數學講義式評量第 18、19、21、22、24、25、27～29、31～33 回重點核對過（家長提供照片，2026-12-28）；只對照知識點，沒有抄錄題目"
+    ],
+    "verifiedAt": "2026-12-28",
+    "status": "verified"
+  },
+  "items": [
+    {
+      "id": "sx.115-1.hl-g3.u6.k-pack",
+      "kind": "card",
+      "tags": [
+        "lesson-6-1"
+      ],
+      "front": {
+        "text": "什麼時候可以用除法算「幾份」？",
+        "image": {
+          "emoji": "🍬",
+          "alt": "什麼時候可以用除法算「幾份」？"
+        }
+      },
+      "back": {
+        "text": "知道全部有多少、每一份有多少，就能算出可以分成幾份。例如 20 顆糖，每 4 顆裝一包，20 ÷ 4 ＝ 5，可以裝 5 包。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.k-remainder-rule",
+      "kind": "card",
+      "tags": [
+        "lesson-6-1"
+      ],
+      "front": {
+        "text": "餘數和除數有什麼關係？",
+        "image": {
+          "emoji": "⚖️",
+          "alt": "餘數和除數有什麼關係？"
+        }
+      },
+      "back": {
+        "text": "餘數一定要比除數小。如果餘數和除數一樣大或更大，表示還可以再分。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.k-share",
+      "kind": "card",
+      "tags": [
+        "lesson-6-2"
+      ],
+      "front": {
+        "text": "什麼是「平分」？",
+        "image": {
+          "emoji": "🍓",
+          "alt": "什麼是「平分」？"
+        }
+      },
+      "back": {
+        "text": "全部分成一樣多的幾份，用除法算每一份有多少。例如 18 顆草莓平分給 3 個人，18 ÷ 3 ＝ 6，每人 6 顆。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.k-names",
+      "kind": "card",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "front": {
+        "text": "被除數、除數、商和餘數，在算式的哪裡？",
+        "image": {
+          "emoji": "🏷️",
+          "alt": "被除數、除數、商和餘數，在算式的哪裡？"
+        }
+      },
+      "back": {
+        "text": "被除數 ÷ 除數 ＝ 商…餘數。例如 20 ÷ 6 ＝ 3…2，20 是被除數，6 是除數，3 是商，2 是餘數。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.k-find-quotient",
+      "kind": "card",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "front": {
+        "text": "算 47 ÷ 6，怎麼找出商？",
+        "image": {
+          "emoji": "🔍",
+          "alt": "算 47 ÷ 6，怎麼找出商？"
+        }
+      },
+      "back": {
+        "text": "想 6 的乘法：6 × 7 ＝ 42，6 × 8 ＝ 48 太大了，所以商是 7，餘數是 47 − 42 ＝ 5。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.k-exact",
+      "kind": "card",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "front": {
+        "text": "什麼是「整除」？",
+        "image": {
+          "emoji": "✅",
+          "alt": "什麼是「整除」？"
+        }
+      },
+      "back": {
+        "text": "被除數、除數和商都是整數，而且餘數是 0，就叫作整除。例如 35 ÷ 5 ＝ 7。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.k-check",
+      "kind": "card",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "front": {
+        "text": "怎麼檢查除法有沒有算對？",
+        "image": {
+          "emoji": "🧐",
+          "alt": "怎麼檢查除法有沒有算對？"
+        }
+      },
+      "back": {
+        "text": "要檢查兩件事。第一，除數 × 商，再加上餘數，要等於被除數。第二，餘數要比除數小。例如 47 ÷ 6 ＝ 7…5，6 × 7 ＋ 5 ＝ 47，而且 5 比 6 小。"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "sx.115-1.hl-g3.u6.q-pack-which",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-1"
+      ],
+      "prompt": {
+        "text": "24 顆雞蛋，每 6 顆裝一盒。想知道可以裝幾盒，要用哪一個算式？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "24 ÷ 6"
+        },
+        {
+          "id": "b",
+          "text": "24 − 6"
+        },
+        {
+          "id": "c",
+          "text": "24 × 6"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "每 6 顆分一盒，算可以分成幾盒，用除法。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-bundle",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-1"
+      ],
+      "prompt": {
+        "text": "32 枝鉛筆，每 8 枝綁成一捆，可以綁成幾捆？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "4 捆"
+        },
+        {
+          "id": "b",
+          "text": "24 捆"
+        },
+        {
+          "id": "c",
+          "text": "5 捆"
+        },
+        {
+          "id": "d",
+          "text": "3 捆"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "32 ÷ 8 ＝ 4，可以綁成 4 捆。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-times-help",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-1"
+      ],
+      "prompt": {
+        "text": "用 9 ×（　）＝ 63 找答案，可以幫忙算哪一個除法？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "9 ÷ 63"
+        },
+        {
+          "id": "b",
+          "text": "63 ÷ 9"
+        },
+        {
+          "id": "c",
+          "text": "63 − 9"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "9 × 7 ＝ 63，所以 63 ÷ 9 ＝ 7。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-read-div",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-1"
+      ],
+      "prompt": {
+        "text": "「35 ÷ 5」怎麼讀？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "35 乘以 5"
+        },
+        {
+          "id": "b",
+          "text": "5 除以 35"
+        },
+        {
+          "id": "c",
+          "text": "35 除以 5"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "÷ 是除號，讀作「除以」。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-subtract-to-divide",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-1"
+      ],
+      "prompt": {
+        "text": "15 − 3 − 3 − 3 − 3 − 3 ＝ 0。用除法算式可以怎麼記？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "15 ÷ 3 ＝ 5"
+        },
+        {
+          "id": "b",
+          "text": "15 ÷ 3 ＝ 0"
+        },
+        {
+          "id": "c",
+          "text": "3 ÷ 15 ＝ 5"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "15 每次減 3，減了 5 次剛好減完，記成 15 ÷ 3 ＝ 5。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-balloons",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-1"
+      ],
+      "prompt": {
+        "text": "17 顆氣球，每 5 顆綁成一束，最多可以綁幾束？剩下幾顆？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "4 束，剩下 3 顆"
+        },
+        {
+          "id": "b",
+          "text": "3 束，剩下 2 顆"
+        },
+        {
+          "id": "c",
+          "text": "2 束，剩下 7 顆"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "17 ÷ 5 ＝ 3…2，可以綁 3 束，剩下 2 顆。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-possible-rem",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-1"
+      ],
+      "prompt": {
+        "text": "一個數除以 6，餘數可能是多少？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "餘數要比除數 6 小，選項中只有 5 可以。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-max-rem",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-1"
+      ],
+      "prompt": {
+        "text": "一個數除以 8，餘數最大是多少？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "餘數要比除數 8 小，所以最大是 7。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-rem-too-big",
+      "type": "true-false",
+      "tags": [
+        "lesson-6-1"
+      ],
+      "prompt": {
+        "text": "26 ÷ 4 ＝ 5…6，這樣記是對的。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "餘數 6 比除數 4 大，還可以再分。應該是 26 ÷ 4 ＝ 6…2。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-rem-zero",
+      "type": "true-false",
+      "tags": [
+        "lesson-6-1"
+      ],
+      "prompt": {
+        "text": "36 顆糖，每 9 顆裝一包，剛好可以裝完，沒有剩下。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "36 ÷ 9 ＝ 4，剛好裝成 4 包。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-boats",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "23 個人要坐船，每艘船最多坐 4 人。至少要幾艘船，大家才都有位子？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "5 艘"
+        },
+        {
+          "id": "b",
+          "text": "4 艘"
+        },
+        {
+          "id": "c",
+          "text": "3 艘"
+        },
+        {
+          "id": "d",
+          "text": "6 艘"
+        }
+      ],
+      "answer": "d",
+      "explanation": {
+        "text": "23 ÷ 4 ＝ 5…3，5 艘坐滿後還有 3 人，要再多 1 艘，所以是 6 艘。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-ribbon",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "一條緞帶長 30 公分，每 7 公分剪成一段，最多可以剪出幾段 7 公分的緞帶？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "4 段"
+        },
+        {
+          "id": "b",
+          "text": "5 段"
+        },
+        {
+          "id": "c",
+          "text": "2 段"
+        },
+        {
+          "id": "d",
+          "text": "3 段"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "30 ÷ 7 ＝ 4…2，可以剪出 4 段，剩下的 2 公分不夠再剪一段。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-stickers",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-2"
+      ],
+      "prompt": {
+        "text": "42 張貼紙平分給 7 個小朋友，每人得到幾張？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "7 張"
+        },
+        {
+          "id": "b",
+          "text": "6 張"
+        },
+        {
+          "id": "c",
+          "text": "35 張"
+        },
+        {
+          "id": "d",
+          "text": "5 張"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "42 ÷ 7 ＝ 6，每人得到 6 張。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-marbles",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-2"
+      ],
+      "prompt": {
+        "text": "29 顆彈珠平分給 4 個人，每人最多得到幾顆？剩下幾顆？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "8 顆，剩下 3 顆"
+        },
+        {
+          "id": "b",
+          "text": "6 顆，剩下 5 顆"
+        },
+        {
+          "id": "c",
+          "text": "7 顆，剩下 1 顆"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "29 ÷ 4 ＝ 7…1，每人 7 顆，剩下 1 顆。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-which-share",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-2"
+      ],
+      "prompt": {
+        "text": "下列哪一個問題，要用 16 ÷ 2 來算？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "16 個橘子平分成 2 盤，一盤有幾個？"
+        },
+        {
+          "id": "b",
+          "text": "每盤有 16 個橘子，2 盤共有幾個？"
+        },
+        {
+          "id": "c",
+          "text": "有 16 個橘子，再買 2 個，共有幾個？"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "平分成 2 份，算一份有多少，用 16 ÷ 2。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-pens",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-2"
+      ],
+      "prompt": {
+        "text": "6 枝一樣的筆，一共賣 54 元，1 枝賣幾元？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "8 元"
+        },
+        {
+          "id": "b",
+          "text": "48 元"
+        },
+        {
+          "id": "c",
+          "text": "9 元"
+        },
+        {
+          "id": "d",
+          "text": "7 元"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "54 ÷ 6 ＝ 9，1 枝賣 9 元。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-same-division",
+      "type": "true-false",
+      "tags": [
+        "lesson-6-2"
+      ],
+      "prompt": {
+        "text": "「36 枝筆，每 9 枝裝一盒，可以裝幾盒？」和「36 枝筆平分給 9 個人，每人幾枝？」都可以用 36 ÷ 9 來算。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "分裝和平分都可以用除法算式記錄。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-one-more",
+      "type": "true-false",
+      "tags": [
+        "lesson-6-2"
+      ],
+      "prompt": {
+        "text": "31 塊餅乾平分給 5 個人，每人 6 塊，剩下 1 塊。剩下的還夠每人再多分 1 塊。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "剩下 1 塊，不夠分給 5 個人。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-teams",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "全班 27 人分成 3 隊，每隊人數一樣多，一隊有幾人？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "8 人"
+        },
+        {
+          "id": "b",
+          "text": "24 人"
+        },
+        {
+          "id": "c",
+          "text": "6 人"
+        },
+        {
+          "id": "d",
+          "text": "9 人"
+        }
+      ],
+      "answer": "d",
+      "explanation": {
+        "text": "27 ÷ 3 ＝ 9，一隊有 9 人。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-bake-more",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "媽媽烤了 22 塊餅乾，想平分給 4 個孩子，而且剛好分完。至少要再烤幾塊？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "2 塊"
+        },
+        {
+          "id": "b",
+          "text": "4 塊"
+        },
+        {
+          "id": "c",
+          "text": "3 塊"
+        },
+        {
+          "id": "d",
+          "text": "1 塊"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "22 ÷ 4 ＝ 5…2，剩下 2 塊。再烤 2 塊就有 24 塊，每人剛好 6 塊。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-c28-7",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "28 ÷ 7 ＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "7 × 4 ＝ 28，所以商是 4。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-c45-5",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "45 ÷ 5 ＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "5 × 9 ＝ 45，所以商是 9。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-c56-8",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "56 ÷ 8 ＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "answer": "d",
+      "explanation": {
+        "text": "8 × 7 ＝ 56，所以商是 7。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-c63-9",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "63 ÷ 9 ＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "9 × 7 ＝ 63，所以商是 7。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-c19-3",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "19 ÷ 3 ＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "7…2"
+        },
+        {
+          "id": "b",
+          "text": "6…1"
+        },
+        {
+          "id": "c",
+          "text": "6…2"
+        },
+        {
+          "id": "d",
+          "text": "5…4"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "3 × 6 ＝ 18，19 − 18 ＝ 1，所以是 6…1。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-c34-4",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "34 ÷ 4 ＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "8…1"
+        },
+        {
+          "id": "b",
+          "text": "9…2"
+        },
+        {
+          "id": "c",
+          "text": "8…2"
+        },
+        {
+          "id": "d",
+          "text": "7…6"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "4 × 8 ＝ 32，34 − 32 ＝ 2，所以是 8…2。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-c50-7",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "50 ÷ 7 ＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "6…8"
+        },
+        {
+          "id": "b",
+          "text": "8…6"
+        },
+        {
+          "id": "c",
+          "text": "7…2"
+        },
+        {
+          "id": "d",
+          "text": "7…1"
+        }
+      ],
+      "answer": "d",
+      "explanation": {
+        "text": "7 × 7 ＝ 49，50 − 49 ＝ 1，所以是 7…1。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-c44-6",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "44 ÷ 6 ＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "7…2"
+        },
+        {
+          "id": "b",
+          "text": "8…4"
+        },
+        {
+          "id": "c",
+          "text": "6…8"
+        },
+        {
+          "id": "d",
+          "text": "7…3"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "6 × 7 ＝ 42，44 − 42 ＝ 2，所以是 7…2。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-c67-9",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "67 ÷ 9 ＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "7…3"
+        },
+        {
+          "id": "b",
+          "text": "7…4"
+        },
+        {
+          "id": "c",
+          "text": "8…5"
+        },
+        {
+          "id": "d",
+          "text": "6…13"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "9 × 7 ＝ 63，67 − 63 ＝ 4，所以是 7…4。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-c75-8",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "75 ÷ 8 ＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "8…3"
+        },
+        {
+          "id": "b",
+          "text": "9…2"
+        },
+        {
+          "id": "c",
+          "text": "9…3"
+        },
+        {
+          "id": "d",
+          "text": "8…11"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "8 × 9 ＝ 72，75 − 72 ＝ 3，所以是 9…3。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-c38-5",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "38 ÷ 5 ＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "6…8"
+        },
+        {
+          "id": "b",
+          "text": "7…2"
+        },
+        {
+          "id": "c",
+          "text": "8…2"
+        },
+        {
+          "id": "d",
+          "text": "7…3"
+        }
+      ],
+      "answer": "d",
+      "explanation": {
+        "text": "5 × 7 ＝ 35，38 − 35 ＝ 3，所以是 7…3。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-quotient-place",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "用直式算 37 ÷ 5，商是 7。7 要寫在被除數哪一個位置的上面？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "十位"
+        },
+        {
+          "id": "b",
+          "text": "個位"
+        },
+        {
+          "id": "c",
+          "text": "百位"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "商 7 表示 7 個一，要對齊個位。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-under-number",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "用直式算 37 ÷ 5，商寫 7 以後，37 的下面要寫哪一個數？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "35"
+        },
+        {
+          "id": "b",
+          "text": "42"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "30"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "5 × 7 ＝ 35，把 35 寫在 37 下面，再相減。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-drop-zero",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "48 ÷ 6 ＝ 8…0，也可以怎麼記？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "48 ÷ 6 ＝ 80"
+        },
+        {
+          "id": "b",
+          "text": "48 ÷ 8 ＝ 0"
+        },
+        {
+          "id": "c",
+          "text": "48 ÷ 6 ＝ 8"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "餘數是 0，表示整除，可以不用寫餘數。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-check-eq",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "驗算 52 ÷ 8 ＝ 6…4，要用哪一個算式？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "8 × 6 ＋ 4"
+        },
+        {
+          "id": "b",
+          "text": "8 ＋ 6 × 4"
+        },
+        {
+          "id": "c",
+          "text": "8 × 4 ＋ 6"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "除數 × 商，再加上餘數：8 × 6 ＝ 48，48 ＋ 4 ＝ 52。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-find-dividend",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "一個數除以 7，商是 6，餘數是 3。這個數是多少？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "27"
+        },
+        {
+          "id": "b",
+          "text": "45"
+        },
+        {
+          "id": "c",
+          "text": "39"
+        },
+        {
+          "id": "d",
+          "text": "42"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "7 × 6 ＝ 42，42 ＋ 3 ＝ 45。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-divisible-4",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "下列哪一個數，除以 4 可以整除？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "30"
+        },
+        {
+          "id": "b",
+          "text": "28"
+        },
+        {
+          "id": "c",
+          "text": "26"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "28 ÷ 4 ＝ 7；26 和 30 除以 4 都有餘數 2。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-which-exact",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "下列哪一個算式可以整除？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "53 ÷ 7"
+        },
+        {
+          "id": "b",
+          "text": "50 ÷ 8"
+        },
+        {
+          "id": "c",
+          "text": "54 ÷ 6"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "54 ÷ 6 ＝ 9，餘數是 0；53 ÷ 7 餘 4，50 ÷ 8 餘 2。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-which-not-exact",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "下列哪一個算式「不能」整除？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "46 ÷ 6"
+        },
+        {
+          "id": "b",
+          "text": "64 ÷ 8"
+        },
+        {
+          "id": "c",
+          "text": "45 ÷ 9"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "46 ÷ 6 ＝ 7…4，還有餘數，不能整除。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-t30-4",
+      "type": "true-false",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "30 ÷ 4 可以整除。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "30 ÷ 4 ＝ 7…2，餘數不是 0，不能整除。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-t58-7",
+      "type": "true-false",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "58 ÷ 7 的商是 8，餘數是 2。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "7 × 8 ＝ 56，58 − 56 ＝ 2。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-check-wrong",
+      "type": "true-false",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "小安算出 39 ÷ 5 ＝ 7…3，驗算後得到 38，表示他算錯了。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "5 × 7 ＝ 35，35 ＋ 3 ＝ 38，不等於 39。正確是 39 ÷ 5 ＝ 7…4。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-t41-5",
+      "type": "true-false",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "41 ÷ 5 ＝ 7…6。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "餘數 6 比除數 5 大，應該是 41 ÷ 5 ＝ 8…1。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-wrong-work",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3",
+        "situation"
+      ],
+      "prompt": {
+        "text": "小樂算出 52 ÷ 7 ＝ 6…10，老師說不對。哪一個說明正確？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "商要寫得和餘數一樣大"
+        },
+        {
+          "id": "b",
+          "text": "餘數比除數大，還可以再分"
+        },
+        {
+          "id": "c",
+          "text": "餘數一定要是 0 才對"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "餘數 10 比除數 7 大，還可以再分 1 份。正確是 52 ÷ 7 ＝ 7…3。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-before-share",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3",
+        "situation"
+      ],
+      "prompt": {
+        "text": "老師把一些色紙平分給 6 組，每組 8 張，還剩下 2 張。原來有幾張色紙？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "48 張"
+        },
+        {
+          "id": "b",
+          "text": "46 張"
+        },
+        {
+          "id": "c",
+          "text": "50 張"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "6 × 8 ＝ 48，48 ＋ 2 ＝ 50，原來有 50 張。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-chairs",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3",
+        "situation"
+      ],
+      "prompt": {
+        "text": "有 56 張椅子，每排放 9 張，最多可以放滿幾排？剩下幾張？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "6 排，剩下 2 張"
+        },
+        {
+          "id": "b",
+          "text": "7 排，剩下 7 張"
+        },
+        {
+          "id": "c",
+          "text": "5 排，剩下 11 張"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "56 ÷ 9 ＝ 6…2，放滿 6 排，剩下 2 張。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-division-form-match",
+      "type": "matching",
+      "tags": [
+        "lesson-6-3",
+        "picture"
+      ],
+      "prompt": {
+        "text": "這是 23 ÷ 5 的直式。把編號和名稱配起來。",
+        "image": {
+          "asset": "sx/division-form.svg",
+          "alt": "二十三除以五的直式，標上 1 到 4 號：1 號是最上面的 4，2 號是左邊的 5，3 號是 23，4 號是最下面的 3",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.84,
+              "y": 0.125
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.11,
+              "y": 0.387
+            },
+            {
+              "id": "h3",
+              "label": "3",
+              "x": 0.84,
+              "y": 0.38
+            },
+            {
+              "id": "h4",
+              "label": "4",
+              "x": 0.84,
+              "y": 0.82
+            }
+          ]
+        }
+      },
+      "left": [
+        {
+          "id": "h1",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h2",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h3",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h4",
+          "ref": "hotspot"
+        }
+      ],
+      "right": [
+        {
+          "id": "dividend",
+          "text": "被除數"
+        },
+        {
+          "id": "remainder",
+          "text": "餘數"
+        },
+        {
+          "id": "quotient",
+          "text": "商"
+        },
+        {
+          "id": "divisor",
+          "text": "除數"
+        }
+      ],
+      "pairs": [
+        [
+          "h1",
+          "quotient"
+        ],
+        [
+          "h2",
+          "divisor"
+        ],
+        [
+          "h3",
+          "dividend"
+        ],
+        [
+          "h4",
+          "remainder"
+        ]
+      ],
+      "explanation": {
+        "text": "23 是被除數，5 是除數，4 是商，3 是餘數。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u6.q-story-match",
+      "type": "matching",
+      "tags": [
+        "lesson-6-2"
+      ],
+      "prompt": {
+        "text": "看看每個問題，把它和正確的算式配起來。"
+      },
+      "left": [
+        {
+          "id": "cards",
+          "text": "18 張卡片，每 3 張裝一袋，可以裝幾袋？"
+        },
+        {
+          "id": "candy",
+          "text": "24 顆糖平分給 3 個人，每人幾顆？"
+        },
+        {
+          "id": "flowers",
+          "text": "18 朵花平分插在 9 個花瓶，每瓶幾朵？"
+        }
+      ],
+      "right": [
+        {
+          "id": "c",
+          "text": "18 ÷ 9 ＝ 2"
+        },
+        {
+          "id": "a",
+          "text": "18 ÷ 3 ＝ 6"
+        },
+        {
+          "id": "b",
+          "text": "24 ÷ 3 ＝ 8"
+        }
+      ],
+      "pairs": [
+        [
+          "cards",
+          "a"
+        ],
+        [
+          "candy",
+          "b"
+        ],
+        [
+          "flowers",
+          "c"
+        ]
+      ],
+      "explanation": {
+        "text": "先找出全部有多少，再看是「每幾個一份」還是「平分成幾份」。"
+      }
+    }
+  ]
+}

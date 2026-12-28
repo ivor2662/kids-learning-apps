@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>紙卡排成的圖形</title>
+  <rect x="22" y="170" width="30" height="30" fill-opacity="0.6" style="fill:var(--sx-b,#7fb7e6)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <text x="37" y="230" font-family="sans-serif" font-size="17" font-weight="normal" text-anchor="middle" fill="currentColor">第1個</text>
+  <rect x="72" y="170" width="30" height="30" fill-opacity="0.6" style="fill:var(--sx-b,#7fb7e6)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="72" y="140" width="30" height="30" fill-opacity="0.6" style="fill:var(--sx-b,#7fb7e6)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="102" y="170" width="30" height="30" fill-opacity="0.6" style="fill:var(--sx-b,#7fb7e6)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <text x="102" y="230" font-family="sans-serif" font-size="17" font-weight="normal" text-anchor="middle" fill="currentColor">第2個</text>
+  <rect x="152" y="170" width="30" height="30" fill-opacity="0.6" style="fill:var(--sx-b,#7fb7e6)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="152" y="140" width="30" height="30" fill-opacity="0.6" style="fill:var(--sx-b,#7fb7e6)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="152" y="110" width="30" height="30" fill-opacity="0.6" style="fill:var(--sx-b,#7fb7e6)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="182" y="170" width="30" height="30" fill-opacity="0.6" style="fill:var(--sx-b,#7fb7e6)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="212" y="170" width="30" height="30" fill-opacity="0.6" style="fill:var(--sx-b,#7fb7e6)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <text x="197" y="230" font-family="sans-serif" font-size="17" font-weight="normal" text-anchor="middle" fill="currentColor">第3個</text>
+  <rect x="262" y="170" width="30" height="30" fill-opacity="0.6" style="fill:var(--sx-b,#7fb7e6)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="262" y="140" width="30" height="30" fill-opacity="0.6" style="fill:var(--sx-b,#7fb7e6)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="262" y="110" width="30" height="30" fill-opacity="0.6" style="fill:var(--sx-b,#7fb7e6)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="262" y="80" width="30" height="30" fill-opacity="0.6" style="fill:var(--sx-b,#7fb7e6)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="292" y="170" width="30" height="30" fill-opacity="0.6" style="fill:var(--sx-b,#7fb7e6)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="322" y="170" width="30" height="30" fill-opacity="0.6" style="fill:var(--sx-b,#7fb7e6)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="352" y="170" width="30" height="30" fill-opacity="0.6" style="fill:var(--sx-b,#7fb7e6)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <text x="322" y="230" font-family="sans-serif" font-size="17" font-weight="normal" text-anchor="middle" fill="currentColor">第4個</text>
+</svg>

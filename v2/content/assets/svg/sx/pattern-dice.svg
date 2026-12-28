@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>骰子排列</title>
+  <rect x="20" y="60" width="76" height="76" rx="12" fill="none" stroke="currentColor" stroke-width="3"/>
+  <circle cx="40" cy="80" r="7" fill="currentColor"/>
+  <circle cx="76" cy="116" r="7" fill="currentColor"/>
+  <rect x="114" y="60" width="76" height="76" rx="12" fill="none" stroke="currentColor" stroke-width="3"/>
+  <circle cx="134" cy="80" r="7" fill="currentColor"/>
+  <circle cx="170" cy="80" r="7" fill="currentColor"/>
+  <circle cx="134" cy="116" r="7" fill="currentColor"/>
+  <circle cx="170" cy="116" r="7" fill="currentColor"/>
+  <rect x="208" y="60" width="76" height="76" rx="12" fill="none" stroke="currentColor" stroke-width="3"/>
+  <circle cx="228" cy="80" r="7" fill="currentColor"/>
+  <circle cx="228" cy="98" r="7" fill="currentColor"/>
+  <circle cx="228" cy="116" r="7" fill="currentColor"/>
+  <circle cx="264" cy="80" r="7" fill="currentColor"/>
+  <circle cx="264" cy="98" r="7" fill="currentColor"/>
+  <circle cx="264" cy="116" r="7" fill="currentColor"/>
+  <rect x="302" y="60" width="76" height="76" rx="12" fill="none" stroke="currentColor" stroke-width="3"/>
+  <circle cx="322" cy="80" r="7" fill="currentColor"/>
+  <circle cx="358" cy="116" r="7" fill="currentColor"/>
+  <rect x="20" y="160" width="76" height="76" rx="12" fill="none" stroke="currentColor" stroke-width="3"/>
+  <circle cx="40" cy="180" r="7" fill="currentColor"/>
+  <circle cx="76" cy="180" r="7" fill="currentColor"/>
+  <circle cx="40" cy="216" r="7" fill="currentColor"/>
+  <circle cx="76" cy="216" r="7" fill="currentColor"/>
+  <rect x="114" y="160" width="76" height="76" rx="12" fill="none" stroke="currentColor" stroke-width="3"/>
+  <circle cx="134" cy="180" r="7" fill="currentColor"/>
+  <circle cx="134" cy="198" r="7" fill="currentColor"/>
+  <circle cx="134" cy="216" r="7" fill="currentColor"/>
+  <circle cx="170" cy="180" r="7" fill="currentColor"/>
+  <circle cx="170" cy="198" r="7" fill="currentColor"/>
+  <circle cx="170" cy="216" r="7" fill="currentColor"/>
+  <rect x="208" y="160" width="76" height="76" rx="12" fill="none" stroke="currentColor" stroke-width="3"/>
+  <circle cx="228" cy="180" r="7" fill="currentColor"/>
+  <circle cx="264" cy="216" r="7" fill="currentColor"/>
+  <rect x="302" y="160" width="76" height="76" rx="12" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="7 6"/>
+  <text x="340" y="211" font-family="sans-serif" font-size="34" font-weight="normal" text-anchor="middle" fill="currentColor">？</text>
+</svg>

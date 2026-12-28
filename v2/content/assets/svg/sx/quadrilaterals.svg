@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>四個圖形</title>
+  <path d="M45,35 H180 V105 H45 Z" fill-opacity="0.35" stroke="currentColor" stroke-width="4" stroke-linejoin="round" style="fill:var(--sx-b,#7fb7e6)"/>
+  <path d="M281.8,20.5 L359.5,61.8 L318.2,139.5 L240.5,98.2 Z" fill-opacity="0.35" stroke="currentColor" stroke-width="4" stroke-linejoin="round" style="fill:var(--sx-b,#7fb7e6)"/>
+  <path d="M110,182 L190,228 L110,274 L30,228 Z" fill-opacity="0.35" stroke="currentColor" stroke-width="4" stroke-linejoin="round" style="fill:var(--sx-b,#7fb7e6)"/>
+  <path d="M250,275 H375 L345,185 H280 Z" fill-opacity="0.35" stroke="currentColor" stroke-width="4" stroke-linejoin="round" style="fill:var(--sx-b,#7fb7e6)"/>
+</svg>

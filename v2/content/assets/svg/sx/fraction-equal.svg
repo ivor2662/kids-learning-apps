@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>三個塗色的圖形</title>
+  <rect x="25.0" y="95" width="40.0" height="100" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="65.0" y="95" width="25.0" height="100" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="90.0" y="95" width="20.0" height="100" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="110.0" y="95" width="15.0" height="100" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="155.0" y="95" width="50.0" height="50" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="205.0" y="95" width="50.0" height="50" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="155.0" y="145" width="50.0" height="50" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="205.0" y="145" width="50.0" height="50" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="285.0" y="95" width="33.3" height="100" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="318.3" y="95" width="33.3" height="100" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="351.7" y="95" width="33.3" height="100" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

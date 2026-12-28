@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>角的各部分</title>
+  <path d="M340.0,220.0 L110,220 L251.4,51.5" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M170.0,220.0 A60,60 0 0 0 148.6,174.0" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <circle cx="110" cy="220" r="8" style="fill:var(--sx-a,#e0564a)"/>
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4" stroke-opacity="0.75"><path d="M102,226 L62,252"/><path d="M290,226 L290,256"/><path d="M168,196 L232,160"/></g>
+</svg>

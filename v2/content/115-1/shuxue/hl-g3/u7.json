@@ -1,0 +1,1587 @@
+{
+  "schemaVersion": 1,
+  "unitId": "sx.115-1.hl-g3.u7",
+  "subject": "shuxue",
+  "semester": "115-1",
+  "grade": 3,
+  "order": 7,
+  "title": "公斤與公克",
+  "note": "範圍依上述課程計畫的學習目標與活動內容；題目、數字、情境與解析自行編寫，未與課本、習作逐頁比對，也未照抄。圖片為自繪 SVG 或 emoji。",
+  "source": {
+    "schoolYear": 115,
+    "term": 1,
+    "publisher": "翰林",
+    "book": "數學 3 上",
+    "lesson": "第七單元 公斤與公克（7-1 認識公斤、7-2 認識公克、7-3 幾公斤幾公克、7-4 重量的換算與比較、7-5 重量的計算）",
+    "refs": [
+      "彰化縣溪州國小 115 學年度第一學期三年級數學課程計畫（翰林版 3 上）：https://curriculum.chc.edu.tw/years/115/plans/1600/views/5-3數學.pdf",
+      "彰化縣新民國小 115 學年度第一學期三年級數學課程計畫（翰林版 3 上）：https://www.curriculum.chc.edu.tw/years/115/public-attachments/81574",
+      "屏東縣 114 學年度三年級數學領域教學計畫（翰林版；用來確認三上與三下的範圍界線）：https://www.cp.ptc.edu.tw/storage/134633/134633_114_B-04_3A.pdf",
+      "單元、題型與用語和孩子使用的三上數學講義式評量第 18、19、21、22、24、25、27～29、31～33 回重點核對過（家長提供照片，2026-12-28）；只對照知識點，沒有抄錄題目"
+    ],
+    "verifiedAt": "2026-12-28",
+    "status": "verified"
+  },
+  "items": [
+    {
+      "id": "sx.115-1.hl-g3.u7.k-kg",
+      "kind": "card",
+      "tags": [
+        "lesson-7-1"
+      ],
+      "front": {
+        "text": "「公斤」是用來表示什麼的單位？",
+        "image": {
+          "emoji": "🍉",
+          "alt": "「公斤」是用來表示什麼的單位？"
+        }
+      },
+      "back": {
+        "text": "重量的單位，也可以寫成 kg。西瓜、書包、人的體重，常用公斤表示。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.k-use-scale",
+      "kind": "card",
+      "tags": [
+        "lesson-7-1"
+      ],
+      "front": {
+        "text": "用秤量東西，要注意什麼？",
+        "image": {
+          "emoji": "⚖️",
+          "alt": "用秤量東西，要注意什麼？"
+        }
+      },
+      "back": {
+        "text": "先看指針有沒有指著 0，再放東西；等指針停下來，眼睛正對著指針讀刻度。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.k-kg-g",
+      "kind": "card",
+      "tags": [
+        "lesson-7-2"
+      ],
+      "front": {
+        "text": "1 公斤等於幾公克？",
+        "image": {
+          "emoji": "🔢",
+          "alt": "1 公斤等於幾公克？"
+        }
+      },
+      "back": {
+        "text": "1 公斤 ＝ 1000 公克。公克也可以寫成 g。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.k-g-things",
+      "kind": "card",
+      "tags": [
+        "lesson-7-2"
+      ],
+      "front": {
+        "text": "哪些東西適合用「公克」表示重量？",
+        "image": {
+          "emoji": "🥚",
+          "alt": "哪些東西適合用「公克」表示重量？"
+        }
+      },
+      "back": {
+        "text": "比較輕的東西，例如雞蛋、鉛筆、糖果。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.k-compound",
+      "kind": "card",
+      "tags": [
+        "lesson-7-3"
+      ],
+      "front": {
+        "text": "「1 公斤 400 公克」是什麼意思？",
+        "image": {
+          "emoji": "➕",
+          "alt": "「1 公斤 400 公克」是什麼意思？"
+        }
+      },
+      "back": {
+        "text": "比 1 公斤再多 400 公克，也就是 1400 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.k-scale-3kg",
+      "kind": "card",
+      "tags": [
+        "lesson-7-3"
+      ],
+      "front": {
+        "text": "3 公斤秤的刻度怎麼看？",
+        "image": {
+          "emoji": "🔎",
+          "alt": "3 公斤秤的刻度怎麼看？"
+        }
+      },
+      "back": {
+        "text": "一大格是 100 公克，每一大格又分成 10 小格，一小格是 10 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.k-to-gram",
+      "kind": "card",
+      "tags": [
+        "lesson-7-4"
+      ],
+      "front": {
+        "text": "3 公斤 250 公克是幾公克？",
+        "image": {
+          "emoji": "🔄",
+          "alt": "3 公斤 250 公克是幾公克？"
+        }
+      },
+      "back": {
+        "text": "3 公斤是 3000 公克，再加 250 公克，是 3250 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.k-compare",
+      "kind": "card",
+      "tags": [
+        "lesson-7-4"
+      ],
+      "front": {
+        "text": "5 公斤和 4800 公克，怎麼比較輕重？",
+        "image": {
+          "emoji": "🆚",
+          "alt": "5 公斤和 4800 公克，怎麼比較輕重？"
+        }
+      },
+      "back": {
+        "text": "先換成一樣的單位。5 公斤 ＝ 5000 公克，比 4800 公克重。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.k-align",
+      "kind": "card",
+      "tags": [
+        "lesson-7-5"
+      ],
+      "front": {
+        "text": "公斤和公克的直式加減，要注意什麼？",
+        "image": {
+          "emoji": "🧮",
+          "alt": "公斤和公克的直式加減，要注意什麼？"
+        }
+      },
+      "back": {
+        "text": "公斤對齊公斤，公克對齊公克。公克加滿 1000 就換成 1 公斤；公克不夠減時，拿 1 公斤換成 1000 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.k-catty",
+      "kind": "card",
+      "tags": [
+        "lesson-7-5"
+      ],
+      "front": {
+        "text": "1 斤和 1 公斤一樣重嗎？",
+        "image": {
+          "emoji": "🥬",
+          "alt": "1 斤和 1 公斤一樣重嗎？"
+        }
+      },
+      "back": {
+        "text": "不一樣。1 斤（台斤）是 600 公克，1 公斤是 1000 公克，1 公斤比較重。"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "sx.115-1.hl-g3.u7.q-which-kg",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-1"
+      ],
+      "prompt": {
+        "text": "下列哪一個東西的重量，用「公斤」表示比較適合？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "一個大西瓜"
+        },
+        {
+          "id": "b",
+          "text": "一塊橡皮擦"
+        },
+        {
+          "id": "c",
+          "text": "一枝鉛筆"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "大西瓜比較重，用公斤表示；鉛筆和橡皮擦很輕，用公克表示。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-rice-flour",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-1"
+      ],
+      "prompt": {
+        "text": "一袋米重 5 公斤，一袋麵粉重 3 公斤，合起來重幾公斤？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "53 公斤"
+        },
+        {
+          "id": "b",
+          "text": "8 公斤"
+        },
+        {
+          "id": "c",
+          "text": "2 公斤"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "5 ＋ 3 ＝ 8，合起來重 8 公斤。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-zero",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-1"
+      ],
+      "prompt": {
+        "text": "秤上還沒有放東西時，指針應該指著哪裡？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "最大的刻度"
+        },
+        {
+          "id": "b",
+          "text": "500 公克的地方"
+        },
+        {
+          "id": "c",
+          "text": "0 的地方"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "沒有放東西，重量是 0。指針沒有指著 0，要先調整再量。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-big-heavy",
+      "type": "true-false",
+      "tags": [
+        "lesson-7-1"
+      ],
+      "prompt": {
+        "text": "體積比較大的東西，一定比較重。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "不一定。例如一大包棉花，可能比一小塊鐵還要輕。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-cotton-iron",
+      "type": "true-false",
+      "tags": [
+        "lesson-7-1"
+      ],
+      "prompt": {
+        "text": "1 公斤的棉花和 1 公斤的鐵一樣重。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "都是 1 公斤，所以一樣重，只是棉花看起來比較大包。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-over-scale",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "家裡的秤最多只能量 3 公斤。想量一顆大約 5 公斤的西瓜，怎麼做最好？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "換一個能量更重的秤"
+        },
+        {
+          "id": "b",
+          "text": "看指針最後停在哪裡就好"
+        },
+        {
+          "id": "c",
+          "text": "把西瓜用力壓在秤上"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "東西比秤能量的重量還重時，量不出正確的重量，也可能把秤弄壞。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-one-kg",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-2"
+      ],
+      "prompt": {
+        "text": "1 公斤和幾公克一樣重？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "100 公克"
+        },
+        {
+          "id": "b",
+          "text": "1000 公克"
+        },
+        {
+          "id": "c",
+          "text": "10 公克"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "1 公斤 ＝ 1000 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-kg-sign",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-2"
+      ],
+      "prompt": {
+        "text": "「kg」代表哪一個單位？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "公克"
+        },
+        {
+          "id": "b",
+          "text": "公分"
+        },
+        {
+          "id": "c",
+          "text": "公斤"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "公斤的符號是 kg，公克的符號是 g。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-kg-to-g",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-2"
+      ],
+      "prompt": {
+        "text": "2 kg 是幾 g？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "2000 g"
+        },
+        {
+          "id": "b",
+          "text": "20 g"
+        },
+        {
+          "id": "c",
+          "text": "200 g"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "1 kg ＝ 1000 g，所以 2 kg ＝ 2000 g。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-egg",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-2"
+      ],
+      "prompt": {
+        "text": "一顆雞蛋大約多重？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "600 公克"
+        },
+        {
+          "id": "b",
+          "text": "60 公克"
+        },
+        {
+          "id": "c",
+          "text": "6 公斤"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "雞蛋很輕，一顆大約 60 公克。600 公克已經超過半公斤了。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-tick-1kg",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-2"
+      ],
+      "prompt": {
+        "text": "1 公斤秤的一大格是 50 公克，平分成 10 小格。一小格是幾公克？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "5 公克"
+        },
+        {
+          "id": "b",
+          "text": "50 公克"
+        },
+        {
+          "id": "c",
+          "text": "1 公克"
+        },
+        {
+          "id": "d",
+          "text": "10 公克"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "5 × 10 ＝ 50，10 小格是 50 公克，一小格是 5 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-read-325",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-2",
+        "picture"
+      ],
+      "prompt": {
+        "text": "這是 1 公斤秤。指針在 300 和 350 的正中間，秤上的東西重幾公克？",
+        "image": {
+          "asset": "sx/scale-1kg-a.svg",
+          "alt": "1 公斤秤，每 50 公克標一個數字，指針在 300 和 350 的正中間"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "375 公克"
+        },
+        {
+          "id": "b",
+          "text": "325 公克"
+        },
+        {
+          "id": "c",
+          "text": "305 公克"
+        },
+        {
+          "id": "d",
+          "text": "315 公克"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "300 到 350 有 10 小格，正中間是第 5 小格。每一小格 5 公克，5 小格是 25 公克，所以是 325 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-read-870",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-2",
+        "picture"
+      ],
+      "prompt": {
+        "text": "這是 1 公斤秤，每一小格是 5 公克。指針過了 850 再 4 小格，東西重幾公克？",
+        "image": {
+          "asset": "sx/scale-1kg-b.svg",
+          "alt": "1 公斤秤，每 50 公克標一個數字，指針過了 850 再 4 小格"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "890 公克"
+        },
+        {
+          "id": "b",
+          "text": "950 公克"
+        },
+        {
+          "id": "c",
+          "text": "870 公克"
+        },
+        {
+          "id": "d",
+          "text": "854 公克"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "4 小格是 20 公克，850 ＋ 20 ＝ 870。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-blocks",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-2"
+      ],
+      "prompt": {
+        "text": "一個積木重 50 公克，4 個一樣的積木重幾公克？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "54 公克"
+        },
+        {
+          "id": "b",
+          "text": "250 公克"
+        },
+        {
+          "id": "c",
+          "text": "20 公克"
+        },
+        {
+          "id": "d",
+          "text": "200 公克"
+        }
+      ],
+      "answer": "d",
+      "explanation": {
+        "text": "50 × 4 ＝ 200，一共重 200 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-g-heavier",
+      "type": "true-false",
+      "tags": [
+        "lesson-7-2"
+      ],
+      "prompt": {
+        "text": "1 公克比 1 公斤重。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "1 公斤等於 1000 公克，1 公斤比較重。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-half-kg",
+      "type": "true-false",
+      "tags": [
+        "lesson-7-2"
+      ],
+      "prompt": {
+        "text": "500 公克比 1 公斤輕。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "1 公斤是 1000 公克，500 公克比 1000 公克輕。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-beans",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "一包紅豆重 500 公克，一包綠豆重 1 公斤。幾包紅豆和一包綠豆一樣重？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "1 包"
+        },
+        {
+          "id": "b",
+          "text": "5 包"
+        },
+        {
+          "id": "c",
+          "text": "2 包"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "500 ＋ 500 ＝ 1000，2 包紅豆是 1000 公克，也就是 1 公斤。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-tick-3kg",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-3"
+      ],
+      "prompt": {
+        "text": "3 公斤秤的一大格是 100 公克，平分成 10 小格。一小格是幾公克？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "10 公克"
+        },
+        {
+          "id": "b",
+          "text": "100 公克"
+        },
+        {
+          "id": "c",
+          "text": "1 公克"
+        },
+        {
+          "id": "d",
+          "text": "5 公克"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "10 × 10 ＝ 100，10 小格是 100 公克，一小格是 10 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-read-1400",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-3",
+        "picture"
+      ],
+      "prompt": {
+        "text": "這是 3 公斤秤，每一大格是 100 公克。秤上的東西有多重？",
+        "image": {
+          "asset": "sx/scale-3kg-a.svg",
+          "alt": "3 公斤秤，每 100 公克一大格，指針在 1 公斤過後第 4 大格"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "1 公斤 40 公克"
+        },
+        {
+          "id": "b",
+          "text": "1 公斤 400 公克"
+        },
+        {
+          "id": "c",
+          "text": "1 公斤 600 公克"
+        },
+        {
+          "id": "d",
+          "text": "2 公斤 400 公克"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "指針過了 1 公斤，再過 4 大格，是 1 公斤 400 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-read-2700",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-3",
+        "picture"
+      ],
+      "prompt": {
+        "text": "這是 3 公斤秤。看看指針停在 2 公斤過後的第幾大格，秤上的東西有多重？",
+        "image": {
+          "asset": "sx/scale-3kg-b.svg",
+          "alt": "3 公斤秤，每 100 公克一大格，指針在 2 公斤過後第 7 大格"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "2 公斤 70 公克"
+        },
+        {
+          "id": "b",
+          "text": "2 公斤 500 公克"
+        },
+        {
+          "id": "c",
+          "text": "2 公斤 700 公克"
+        },
+        {
+          "id": "d",
+          "text": "3 公斤 700 公克"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "每一大格是 100 公克。指針過了 2 公斤，再過 7 大格，是 2 公斤 700 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-middle",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-3"
+      ],
+      "prompt": {
+        "text": "用 3 公斤秤量東西，指針在 2 公斤和 3 公斤的正中間。東西有多重？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "2 公斤 500 公克"
+        },
+        {
+          "id": "b",
+          "text": "2 公斤 50 公克"
+        },
+        {
+          "id": "c",
+          "text": "3 公斤 500 公克"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "2 公斤和 3 公斤相差 1000 公克，正中間是 2 公斤再加 500 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-near-1kg",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-3"
+      ],
+      "prompt": {
+        "text": "下列哪一個東西的重量，最接近 1 公斤？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "一張色紙"
+        },
+        {
+          "id": "b",
+          "text": "一瓶 1 公升的鮮奶"
+        },
+        {
+          "id": "c",
+          "text": "一台腳踏車"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "1 公升的鮮奶大約重 1 公斤。色紙很輕，腳踏車有好幾公斤。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-past-3",
+      "type": "true-false",
+      "tags": [
+        "lesson-7-3"
+      ],
+      "prompt": {
+        "text": "指針過了 1 公斤，再過 3 個 100 公克的大格，就是 1 公斤 300 公克。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "100 公克的大格有 3 個，是 300 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-which-scale",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-3",
+        "situation"
+      ],
+      "prompt": {
+        "text": "想量一枝鉛筆有多重，用哪一個秤最容易看清楚？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "每小格 1 公斤的秤"
+        },
+        {
+          "id": "b",
+          "text": "每小格 20 公克的秤"
+        },
+        {
+          "id": "c",
+          "text": "每小格 1 公克的秤"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "鉛筆只有幾公克重，要用刻度比較細的秤，才看得出來。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-c6kg",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-4"
+      ],
+      "prompt": {
+        "text": "6 公斤是幾公克？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "6000 公克"
+        },
+        {
+          "id": "b",
+          "text": "60 公克"
+        },
+        {
+          "id": "c",
+          "text": "600 公克"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "1 公斤是 1000 公克，6 公斤是 6000 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-c4060",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-4"
+      ],
+      "prompt": {
+        "text": "4 公斤 60 公克是幾公克？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "4600 公克"
+        },
+        {
+          "id": "b",
+          "text": "4006 公克"
+        },
+        {
+          "id": "c",
+          "text": "460 公克"
+        },
+        {
+          "id": "d",
+          "text": "4060 公克"
+        }
+      ],
+      "answer": "d",
+      "explanation": {
+        "text": "4 公斤是 4000 公克，再加 60 公克，是 4060 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-c8009",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-4"
+      ],
+      "prompt": {
+        "text": "8 公斤 9 公克是幾公克？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "8009 公克"
+        },
+        {
+          "id": "b",
+          "text": "8900 公克"
+        },
+        {
+          "id": "c",
+          "text": "89 公克"
+        },
+        {
+          "id": "d",
+          "text": "8090 公克"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "8 公斤是 8000 公克，再加 9 公克，是 8009 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-c2705",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-4"
+      ],
+      "prompt": {
+        "text": "2705 公克是幾公斤幾公克？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "27 公斤 5 公克"
+        },
+        {
+          "id": "b",
+          "text": "2 公斤 705 公克"
+        },
+        {
+          "id": "c",
+          "text": "2 公斤 750 公克"
+        },
+        {
+          "id": "d",
+          "text": "2 公斤 75 公克"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "2705 公克是 2000 公克和 705 公克，也就是 2 公斤 705 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-heaviest",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-4"
+      ],
+      "prompt": {
+        "text": "下列哪一個最重？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "2 公斤 990 公克"
+        },
+        {
+          "id": "b",
+          "text": "3 公斤 100 公克"
+        },
+        {
+          "id": "c",
+          "text": "3050 公克"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "都換成公克：3100、3050、2990 公克，最重的是 3 公斤 100 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-lightest",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-4"
+      ],
+      "prompt": {
+        "text": "下列哪一個最輕？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "1 公斤 100 公克"
+        },
+        {
+          "id": "b",
+          "text": "1080 公克"
+        },
+        {
+          "id": "c",
+          "text": "1 公斤 8 公克"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "都換成公克：1008、1080、1100 公克，最輕的是 1 公斤 8 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-sign-1",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-4"
+      ],
+      "prompt": {
+        "text": "4 公斤 90 公克（　）4900 公克，（　）裡要填什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "＜"
+        },
+        {
+          "id": "b",
+          "text": "＞"
+        },
+        {
+          "id": "c",
+          "text": "＝"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "4 公斤 90 公克是 4090 公克，比 4900 公克輕。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-sign-2",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-4"
+      ],
+      "prompt": {
+        "text": "3 公斤 60 公克（　）3060 公克，（　）裡要填什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "＜"
+        },
+        {
+          "id": "b",
+          "text": "＝"
+        },
+        {
+          "id": "c",
+          "text": "＞"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "3 公斤 60 公克就是 3060 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-sign-3",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-4"
+      ],
+      "prompt": {
+        "text": "5 公斤 200 公克（　）5020 公克，（　）裡要填什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "＝"
+        },
+        {
+          "id": "b",
+          "text": "＜"
+        },
+        {
+          "id": "c",
+          "text": "＞"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "5 公斤 200 公克是 5200 公克，比 5020 公克重。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-t5030",
+      "type": "true-false",
+      "tags": [
+        "lesson-7-4"
+      ],
+      "prompt": {
+        "text": "5 公斤 30 公克和 5030 公克一樣重。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "5000 ＋ 30 ＝ 5030。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-t7005",
+      "type": "true-false",
+      "tags": [
+        "lesson-7-4"
+      ],
+      "prompt": {
+        "text": "7 公斤 5 公克和 7500 公克一樣重。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "7 公斤 5 公克是 7005 公克，比 7500 公克輕。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-t1950",
+      "type": "true-false",
+      "tags": [
+        "lesson-7-4"
+      ],
+      "prompt": {
+        "text": "1950 公克比 2 公斤輕。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "2 公斤是 2000 公克，1950 公克比較輕。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-dog-cat",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-4",
+        "situation"
+      ],
+      "prompt": {
+        "text": "小狗重 4 公斤 80 公克，小貓重 4200 公克。哪一隻比較重？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "小貓比較重"
+        },
+        {
+          "id": "b",
+          "text": "小狗比較重"
+        },
+        {
+          "id": "c",
+          "text": "兩隻一樣重"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "小狗重 4080 公克，比 4200 公克輕，所以小貓比較重。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-add-easy",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-5"
+      ],
+      "prompt": {
+        "text": "2 公斤 300 公克 ＋ 1 公斤 450 公克 ＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "1 公斤 150 公克"
+        },
+        {
+          "id": "b",
+          "text": "3 公斤 750 公克"
+        },
+        {
+          "id": "c",
+          "text": "3 公斤 150 公克"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "2 ＋ 1 ＝ 3，300 ＋ 450 ＝ 750，是 3 公斤 750 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-add-carry",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-5"
+      ],
+      "prompt": {
+        "text": "1 公斤 700 公克 ＋ 2 公斤 600 公克 ＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "3 公斤 130 公克"
+        },
+        {
+          "id": "b",
+          "text": "3 公斤 300 公克"
+        },
+        {
+          "id": "c",
+          "text": "4 公斤 300 公克"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "700 ＋ 600 ＝ 1300 公克，是 1 公斤 300 公克，所以一共是 4 公斤 300 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-sub-easy",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-5"
+      ],
+      "prompt": {
+        "text": "5 公斤 800 公克 − 2 公斤 350 公克 ＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "3 公斤 450 公克"
+        },
+        {
+          "id": "b",
+          "text": "3 公斤 550 公克"
+        },
+        {
+          "id": "c",
+          "text": "8 公斤 150 公克"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "5 − 2 ＝ 3，800 − 350 ＝ 450，是 3 公斤 450 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-sub-align",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-5"
+      ],
+      "prompt": {
+        "text": "6 公斤 500 公克 − 2 公斤 40 公克 ＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "4 公斤 540 公克"
+        },
+        {
+          "id": "b",
+          "text": "4 公斤 460 公克"
+        },
+        {
+          "id": "c",
+          "text": "4 公斤 100 公克"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "公克對齊公克：500 − 40 ＝ 460；公斤對齊公斤：6 − 2 ＝ 4。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-sub-borrow",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-5"
+      ],
+      "prompt": {
+        "text": "4 公斤 200 公克 − 1 公斤 500 公克 ＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "3 公斤 700 公克"
+        },
+        {
+          "id": "b",
+          "text": "3 公斤 300 公克"
+        },
+        {
+          "id": "c",
+          "text": "2 公斤 700 公克"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "200 公克不夠減 500 公克，拿 1 公斤換 1000 公克：1200 − 500 ＝ 700，3 − 1 ＝ 2。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-boxes",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-5"
+      ],
+      "prompt": {
+        "text": "一盒餅乾重 250 公克，3 盒重幾公克？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "500 公克"
+        },
+        {
+          "id": "b",
+          "text": "253 公克"
+        },
+        {
+          "id": "c",
+          "text": "750 公克"
+        },
+        {
+          "id": "d",
+          "text": "650 公克"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "250 × 3 ＝ 750，3 盒重 750 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-sugar-left",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-5"
+      ],
+      "prompt": {
+        "text": "一包糖重 800 公克，用掉 350 公克，還剩下幾公克？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "550 公克"
+        },
+        {
+          "id": "b",
+          "text": "1150 公克"
+        },
+        {
+          "id": "c",
+          "text": "350 公克"
+        },
+        {
+          "id": "d",
+          "text": "450 公克"
+        }
+      ],
+      "answer": "d",
+      "explanation": {
+        "text": "800 − 350 ＝ 450，還剩下 450 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-make-1kg",
+      "type": "true-false",
+      "tags": [
+        "lesson-7-5"
+      ],
+      "prompt": {
+        "text": "600 公克 ＋ 400 公克，剛好是 1 公斤。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "600 ＋ 400 ＝ 1000，1000 公克就是 1 公斤。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-t2kg-300",
+      "type": "true-false",
+      "tags": [
+        "lesson-7-5"
+      ],
+      "prompt": {
+        "text": "2 公斤 − 300 公克 ＝ 1 公斤 300 公克。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "2 公斤是 2000 公克，2000 − 300 ＝ 1700，是 1 公斤 700 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-catty-same",
+      "type": "true-false",
+      "tags": [
+        "lesson-7-5"
+      ],
+      "prompt": {
+        "text": "1 斤和 1 公斤一樣重。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "1 斤是 600 公克，1 公斤是 1000 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-net-weight",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-5",
+        "situation"
+      ],
+      "prompt": {
+        "text": "空籃子重 300 公克，裝了蘋果後，連籃子一起重 2 公斤 100 公克。蘋果重多少？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "1 公斤 800 公克"
+        },
+        {
+          "id": "b",
+          "text": "2 公斤 200 公克"
+        },
+        {
+          "id": "c",
+          "text": "2 公斤 400 公克"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "全部的重量減掉籃子：2100 − 300 ＝ 1800，是 1 公斤 800 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-backpack",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-5",
+        "situation"
+      ],
+      "prompt": {
+        "text": "書包連課本一共重 3 公斤 200 公克。拿出一本 500 公克的字典後，剩下多重？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "3 公斤 700 公克"
+        },
+        {
+          "id": "b",
+          "text": "2 公斤 700 公克"
+        },
+        {
+          "id": "c",
+          "text": "2 公斤 300 公克"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "3200 − 500 ＝ 2700，是 2 公斤 700 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-need-more",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-5",
+        "situation"
+      ],
+      "prompt": {
+        "text": "包水餃需要 2 公斤的高麗菜，現在有 1 公斤 350 公克。還差多少？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "750 公克"
+        },
+        {
+          "id": "b",
+          "text": "1 公斤 650 公克"
+        },
+        {
+          "id": "c",
+          "text": "650 公克"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "2000 − 1350 ＝ 650，還差 650 公克。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u7.q-convert-match",
+      "type": "matching",
+      "tags": [
+        "lesson-7-4"
+      ],
+      "prompt": {
+        "text": "把一樣重的配起來。"
+      },
+      "left": [
+        {
+          "id": "a",
+          "text": "1 公斤 50 公克"
+        },
+        {
+          "id": "b",
+          "text": "1 公斤 500 公克"
+        },
+        {
+          "id": "c",
+          "text": "1 公斤 5 公克"
+        },
+        {
+          "id": "d",
+          "text": "5 公斤 1 公克"
+        }
+      ],
+      "right": [
+        {
+          "id": "g1500",
+          "text": "1500 公克"
+        },
+        {
+          "id": "g5001",
+          "text": "5001 公克"
+        },
+        {
+          "id": "g1005",
+          "text": "1005 公克"
+        },
+        {
+          "id": "g1050",
+          "text": "1050 公克"
+        }
+      ],
+      "pairs": [
+        [
+          "a",
+          "g1050"
+        ],
+        [
+          "b",
+          "g1500"
+        ],
+        [
+          "c",
+          "g1005"
+        ],
+        [
+          "d",
+          "g5001"
+        ]
+      ],
+      "explanation": {
+        "text": "1 公斤換成 1000 公克，再加上後面的公克數。"
+      }
+    }
+  ]
+}

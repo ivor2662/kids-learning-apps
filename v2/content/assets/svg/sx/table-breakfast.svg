@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>早餐店價目表</title>
+  <text x="200" y="37" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="currentColor">早餐店價目表</text>
+  <rect x="50" y="49" width="300" height="46" style="fill:var(--sx-head,#7fb7e6)" fill-opacity="0.3"/>
+  <rect x="50" y="95" width="150" height="184" style="fill:var(--sx-head,#7fb7e6)" fill-opacity="0.3"/>
+  <path d="M50,49 H350 M50,95 H350 M50,141 H350 M50,187 H350 M50,233 H350 M50,279 H350 M50,49 V279 M200,49 V279 M350,49 V279" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="125" y="79.92" font-family="sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="currentColor">餐點</text>
+  <text x="275" y="79.92" font-family="sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="currentColor">價錢</text>
+  <text x="125" y="125.92" font-family="sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="currentColor">三明治</text>
+  <text x="275" y="125.92" font-family="sans-serif" font-size="22" font-weight="normal" text-anchor="middle" fill="currentColor">35 元</text>
+  <text x="125" y="171.92" font-family="sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="currentColor">蛋餅</text>
+  <text x="275" y="171.92" font-family="sans-serif" font-size="22" font-weight="normal" text-anchor="middle" fill="currentColor">40 元</text>
+  <text x="125" y="217.92" font-family="sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="currentColor">豆漿</text>
+  <text x="275" y="217.92" font-family="sans-serif" font-size="22" font-weight="normal" text-anchor="middle" fill="currentColor">20 元</text>
+  <text x="125" y="263.92" font-family="sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="currentColor">紅茶</text>
+  <text x="275" y="263.92" font-family="sans-serif" font-size="22" font-weight="normal" text-anchor="middle" fill="currentColor">15 元</text>
+</svg>

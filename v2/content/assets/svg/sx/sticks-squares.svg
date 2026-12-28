@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>小棒排成的正方形</title>
+  <path d="M45.0,120.0 L97.0,120.0 M45.0,58.0 L97.0,58.0 M40.0,115.0 L40.0,63.0 M102.0,115.0 L102.0,63.0" fill="none" style="stroke:var(--sx-stick,#c07a35)" stroke-width="6" stroke-linecap="round"/>
+  <text x="71" y="150" font-family="sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="currentColor">1 個</text>
+  <path d="M215.0,120.0 L267.0,120.0 M215.0,58.0 L267.0,58.0 M277.0,120.0 L329.0,120.0 M277.0,58.0 L329.0,58.0 M210.0,115.0 L210.0,63.0 M272.0,115.0 L272.0,63.0 M334.0,115.0 L334.0,63.0" fill="none" style="stroke:var(--sx-stick,#c07a35)" stroke-width="6" stroke-linecap="round"/>
+  <text x="272" y="150" font-family="sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="currentColor">2 個</text>
+  <path d="M120.0,245.0 L172.0,245.0 M120.0,183.0 L172.0,183.0 M182.0,245.0 L234.0,245.0 M182.0,183.0 L234.0,183.0 M244.0,245.0 L296.0,245.0 M244.0,183.0 L296.0,183.0 M115.0,240.0 L115.0,188.0 M177.0,240.0 L177.0,188.0 M239.0,240.0 L239.0,188.0 M301.0,240.0 L301.0,188.0" fill="none" style="stroke:var(--sx-stick,#c07a35)" stroke-width="6" stroke-linecap="round"/>
+  <text x="208" y="275" font-family="sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="currentColor">3 個</text>
+</svg>
