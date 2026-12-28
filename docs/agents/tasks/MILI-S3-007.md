@@ -2,11 +2,11 @@
 
 | 欄位 | 內容 |
 | --- | --- |
-| 狀態 | in_review |
+| 狀態 | merged（PR #13，`41fb15d`） |
 | 軌道／階段 | S3（路線圖階段 3：教材） |
 | 功能優先級 | 閃卡、單選、是非為 P0；配對 `matching` 為 P1（只放資料） |
 | 負責人 | claude（教材資料與自繪 SVG，不含程式） |
-| 審查者 | chatgpt |
+| 審查者 | codex（Ivor 於 2026-12-28 22:20 的即時對話指定） |
 | 核可人 | ivor |
 | 分支 | `docs/MILI-S3-007-math-u5-u9` |
 | PR | https://github.com/ivor2662/kids-learning-apps/pull/13 |
@@ -53,7 +53,7 @@
 - [x] ID、選項、答案、配對、圖片符合 V2_QUESTION_SCHEMA。
 - [x] 計算題答案經程式核對。
 - [x] 沒有個資、Token、照抄內容。
-- [ ] 非作者審查；Ivor 本人合併。
+- [x] 非作者審查（Codex @ `f06481c` APPROVE）；PR #13 已合併。
 - [ ] Ivor 對照課本抽查（合併後的 `done` 條件）。
 
 ## 待確認
@@ -95,3 +95,10 @@
 - 正解位置規律：原始資料的順序有規律，但規格 F-C-04 要求選項隨機排序，PR #3 的 `round.js` 出題時也會洗牌，因此不改資料。
 - ID 與 `rev`：本批尚未合併，沿用原 ID，`rev` 維持預設 1。
 - 驗證：結構與 SVG 檢查 0 錯誤；PR #3 驗證器通過；重新解題無誤；題數與圖數不變；實機未測
+
+### 2026-12-28 22:47 claude → ivor｜in_review → merged
+
+- Task：MILI-S3-007
+- 審查：Codex 複審 @ f06481c 為 APPROVE，沒有待修正項目（Ivor 於 2026-12-28 22:45 在即時對話貼回報告）
+- 合併：PR #13 於 2026-12-28 22:46:12（UTC+8）合併，merge commit `41fb15d`
+- 未完成：課本抽查與實機確認（`done` 條件）
