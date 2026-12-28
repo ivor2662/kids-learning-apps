@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>三支被橡皮擦堵住筒口的注射筒</title>
+  <path d="M51,103 H99 V222 H51 Z" style="fill:var(--zr-air,#cfe8f5)" fill-opacity="0.6"/>
+  <path d="M51,72 V222 L68,236 V252 H82 V236 L99,222 V72" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M39,72 H51 M99,72 H111" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M68,89 V30 H82 V89" style="fill:var(--zr-rod,#b9c0c8)" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M53,28 H97" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+  <path d="M53,89 H97 V103 H53 Z" fill="currentColor"/>
+  <path d="M87,103 H98" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M87,130 H98" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M87,157 H98" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M87,184 H98" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M87,211 H98" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M41,252 H109 V280 H41 Z" style="fill:var(--zr-rubber,#f2a1a1)" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M176,159 H224 V222 H176 Z" style="fill:var(--zr-air,#cfe8f5)" fill-opacity="0.6"/>
+  <path d="M176,72 V222 L193,236 V252 H207 V236 L224,222 V72" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M164,72 H176 M224,72 H236" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M193,145 V86 H207 V145" style="fill:var(--zr-rod,#b9c0c8)" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M178,84 H222" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+  <path d="M178,145 H222 V159 H178 Z" fill="currentColor"/>
+  <path d="M212,103 H223" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M212,130 H223" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M212,157 H223" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M212,184 H223" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M212,211 H223" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M166,252 H234 V280 H166 Z" style="fill:var(--zr-rubber,#f2a1a1)" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M301,219 H349 V222 H301 Z" style="fill:var(--zr-air,#cfe8f5)" fill-opacity="0.6"/>
+  <path d="M301,72 V222 L318,236 V252 H332 V236 L349,222 V72" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M289,72 H301 M349,72 H361" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M318,205 V146 H332 V205" style="fill:var(--zr-rod,#b9c0c8)" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M303,144 H347" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+  <path d="M303,205 H347 V219 H303 Z" fill="currentColor"/>
+  <path d="M337,103 H348" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M337,130 H348" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M337,157 H348" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M337,184 H348" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M337,211 H348" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M291,252 H359 V280 H291 Z" style="fill:var(--zr-rubber,#f2a1a1)" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

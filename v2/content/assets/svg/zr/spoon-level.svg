@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>三匙食鹽，從旁邊看</title>
+  <path d="M116,150 L122,64" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/>
+  <path d="M26,150 C42,118 60,92 72,92 C84,92 102,118 118,150 Z" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M24,150 H120 C118,196 94,214 72,214 C50,214 26,196 24,150 Z" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="48" cy="166" r="2.4" fill="currentColor" fill-opacity="0.6"/>
+  <circle cx="66" cy="178" r="2.4" fill="currentColor" fill-opacity="0.6"/>
+  <circle cx="86" cy="166" r="2.4" fill="currentColor" fill-opacity="0.6"/>
+  <circle cx="60" cy="196" r="2.4" fill="currentColor" fill-opacity="0.6"/>
+  <circle cx="82" cy="194" r="2.4" fill="currentColor" fill-opacity="0.6"/>
+  <circle cx="100" cy="180" r="2.4" fill="currentColor" fill-opacity="0.6"/>
+  <circle cx="58" cy="128" r="2.4" fill="currentColor" fill-opacity="0.6"/>
+  <circle cx="78" cy="112" r="2.4" fill="currentColor" fill-opacity="0.6"/>
+  <circle cx="90" cy="134" r="2.4" fill="currentColor" fill-opacity="0.6"/>
+  <circle cx="70" cy="142" r="2.4" fill="currentColor" fill-opacity="0.6"/>
+  <path d="M244,150 L250,64" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/>
+  <path d="M152,150 H248 C246,196 222,214 200,214 C178,214 154,196 152,150 Z" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="176" cy="166" r="2.4" fill="currentColor" fill-opacity="0.6"/>
+  <circle cx="194" cy="178" r="2.4" fill="currentColor" fill-opacity="0.6"/>
+  <circle cx="214" cy="166" r="2.4" fill="currentColor" fill-opacity="0.6"/>
+  <circle cx="188" cy="196" r="2.4" fill="currentColor" fill-opacity="0.6"/>
+  <circle cx="210" cy="194" r="2.4" fill="currentColor" fill-opacity="0.6"/>
+  <circle cx="228" cy="180" r="2.4" fill="currentColor" fill-opacity="0.6"/>
+  <path d="M372,150 L378,64" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/>
+  <path d="M280,150 H376 C374,196 350,214 328,214 C306,214 282,196 280,150 Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M285,176 H371 C364,200 346,212 328,212 C310,212 292,200 285,176 Z" style="fill:var(--zr-salt,#f4f1e6)"/>
+  <path d="M285,176 H371" fill="none" stroke="currentColor" stroke-width="2"/>
+  <circle cx="308" cy="188" r="2.4" fill="currentColor" fill-opacity="0.6"/>
+  <circle cx="328" cy="196" r="2.4" fill="currentColor" fill-opacity="0.6"/>
+  <circle cx="348" cy="188" r="2.4" fill="currentColor" fill-opacity="0.6"/>
+</svg>

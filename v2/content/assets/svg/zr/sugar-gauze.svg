@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>用紗布包住黃砂糖吊在水中</title>
+  <path d="M96,92 H304 V276 H96 Z" style="fill:var(--zr-water,#8ecdf2)" fill-opacity="0.75"/>
+  <path d="M84,44 L94,54 V272 Q94,280 102,280 H298 Q306,280 306,272 V44" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M94,92 H306" fill="none" stroke="currentColor" stroke-width="2" stroke-opacity="0.6"/>
+  <path d="M70,34 H330" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+  <path d="M200,36 V86" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M194,86 C186,98 150,108 150,140 C150,170 174,182 200,182 C226,182 250,170 250,140 C250,108 214,98 206,86 Z" style="fill:var(--zr-sugar,#f0cf6a)" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M160,122 C180,138 220,138 240,122 M154,148 C180,166 220,166 246,148 M200,100 V182 M178,108 C170,130 170,156 180,178 M222,108 C230,130 230,156 220,178" fill="none" stroke="currentColor" stroke-width="1.4" stroke-opacity="0.6"/>
+  <g fill="none" style="stroke:var(--zr-sugar-line,#a8740a)" stroke-width="3" stroke-linecap="round"><path d="M170,186 C161,202 179,218 170,234 C164,244 174,252 170,260"/><path d="M185,186 C176,202 194,218 185,234 C179,244 189,252 185,260"/><path d="M200,186 C191,202 209,218 200,234 C194,244 204,252 200,260"/><path d="M215,186 C206,202 224,218 215,234 C209,244 219,252 215,260"/><path d="M230,186 C221,202 239,218 230,234 C224,244 234,252 230,260"/></g>
+</svg>

@@ -6,7 +6,7 @@
   "grade": 3,
   "order": 4,
   "title": "廚房裡的科學",
-  "note": "重點、題目與解析依上述課程計畫的學習目標與實驗內容，以自己的話編寫；未與課本、習作逐頁比對，也未照抄課本內容。圖片為自繪 SVG 或 emoji。",
+  "note": "重點、題目與解析以自己的話編寫，未照抄課本或參考書；參考書第四單元重點整理（第 50～54 頁）已對照，課本與習作未逐頁比對。圖片為自繪 SVG 或 emoji。奶粉依參考書歸在「可以溶解」。用肥皂清潔、氣泡水的二氧化碳取自課程計畫第 21 週的學習目標。",
   "source": {
     "schoolYear": 115,
     "term": 1,
@@ -18,9 +18,10 @@
       "屏東縣 115 學年度三年級自然科學領域教學計畫（康軒）：https://www.cp.ptc.edu.tw/storage/134699/134699_115_B-06_3A.pdf",
       "彰化縣舊館國小 115 學年度第一學期三年級自然科學課程計畫（康軒版 3 上）：https://curriculum.chc.edu.tw/years/115/plans/1581/views/5-3自然科學.pdf",
       "彰化縣東和國小 115 學年度第一學期三年級自然科學課程計畫（康軒版 3 上）：https://curriculum.chc.edu.tw/years/115/plans/1549/views/5-3自然科學.pdf",
-      "南投縣敦和國小 115 學年度三年級自然科學領域教學計畫（康軒）：https://dhps.ntct.edu.tw/var/file/61/1061/img/5762/2-5-3-8.pdf"
+      "南投縣敦和國小 115 學年度三年級自然科學領域教學計畫（康軒）：https://dhps.ntct.edu.tw/var/file/61/1061/img/5762/2-5-3-8.pdf",
+      "用語與重點和孩子使用的康軒三上自然參考書「重點整理」核對過（家長提供照片，2026-12-28）；只對照知識點，沒有抄錄文字或圖片"
     ],
-    "verifiedAt": "2026-12-16",
+    "verifiedAt": "2026-12-28",
     "status": "verified"
   },
   "items": [
@@ -110,6 +111,125 @@
       }
     },
     {
+      "id": "zr.115-1.kh-g3.u4.k-look",
+      "kind": "card",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "front": {
+        "text": "廚房裡的材料看起來有什麼不同？",
+        "image": {
+          "emoji": "🔍",
+          "alt": "廚房裡的材料看起來有什麼不同？"
+        }
+      },
+      "back": {
+        "text": "食鹽和檸檬酸是白色顆粒，黃砂糖是黃色顆粒，黑胡椒粒是黑褐色顆粒，小蘇打粉是白色粉末。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.k-touch",
+      "kind": "card",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "front": {
+        "text": "哪些材料摸起來粗粗的，哪些細細的？",
+        "image": {
+          "emoji": "🖐️",
+          "alt": "哪些材料摸起來粗粗的，哪些細細的？"
+        }
+      },
+      "back": {
+        "text": "食鹽、砂糖、黑胡椒粒、檸檬酸摸起來粗粗的；小蘇打粉摸起來細細的。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.k-smell",
+      "kind": "card",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "front": {
+        "text": "哪些材料聞得到氣味？",
+        "image": {
+          "emoji": "👃",
+          "alt": "哪些材料聞得到氣味？"
+        }
+      },
+      "back": {
+        "text": "砂糖和黑胡椒粒有氣味；食鹽、小蘇打粉、檸檬酸沒有氣味。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.k-sugar-dissolve",
+      "kind": "card",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "front": {
+        "text": "黃砂糖在水裡溶解時，會看到什麼？",
+        "image": {
+          "emoji": "🍯",
+          "alt": "黃砂糖在水裡溶解時，會看到什麼？"
+        }
+      },
+      "back": {
+        "text": "糖的四周飄出細絲一樣的東西，糖慢慢變少，水慢慢變黃。糖還在水裡，所以整杯水會變重。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.k-solution",
+      "kind": "card",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "front": {
+        "text": "什麼是水溶液？",
+        "image": {
+          "emoji": "🥤",
+          "alt": "什麼是水溶液？"
+        }
+      },
+      "back": {
+        "text": "東西完全溶解在水裡，就成為水溶液，例如食鹽水、砂糖水。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.k-can-cannot",
+      "kind": "card",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "front": {
+        "text": "廚房裡哪些東西可以溶解，哪些不行？",
+        "image": {
+          "emoji": "🍽️",
+          "alt": "廚房裡哪些東西可以溶解，哪些不行？"
+        }
+      },
+      "back": {
+        "text": "可以溶解：食鹽、砂糖、冰糖、蜂蜜、奶粉、小蘇打粉、檸檬酸。不能完全溶解：黑胡椒粒、胡椒粉、辣椒粉。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.k-life",
+      "kind": "card",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "front": {
+        "text": "生活中哪些事情和溶解有關？",
+        "image": {
+          "emoji": "🧺",
+          "alt": "生活中哪些事情和溶解有關？"
+        }
+      },
+      "back": {
+        "text": "煮菜加食鹽、在檸檬汁裡加果糖、把發泡錠放進水裡、洗衣服加洗衣粉，都和溶解有關。"
+      }
+    },
+    {
       "id": "zr.115-1.kh-g3.u4.k-limit",
       "kind": "card",
       "tags": [
@@ -178,6 +298,74 @@
       }
     },
     {
+      "id": "zr.115-1.kh-g3.u4.k-cylinder",
+      "kind": "card",
+      "tags": [
+        "lesson-4-2"
+      ],
+      "front": {
+        "text": "用量筒量水，要怎麼看刻度？",
+        "image": {
+          "emoji": "📏",
+          "alt": "用量筒量水，要怎麼看刻度？"
+        }
+      },
+      "back": {
+        "text": "眼睛要和水面一樣高，看水面中央最低的地方對到哪一條刻度。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.k-level-spoon",
+      "kind": "card",
+      "tags": [
+        "lesson-4-2"
+      ],
+      "front": {
+        "text": "什麼是「一平匙」？",
+        "image": {
+          "emoji": "🥄",
+          "alt": "什麼是「一平匙」？"
+        }
+      },
+      "back": {
+        "text": "用玻璃棒把湯匙上多出來的粉末刮掉，讓表面平平的，就是一平匙。這樣每一匙才會一樣多。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.k-stir-care",
+      "kind": "card",
+      "tags": [
+        "lesson-4-2"
+      ],
+      "front": {
+        "text": "攪拌燒杯裡的水要注意什麼？",
+        "image": {
+          "emoji": "🤲",
+          "alt": "攪拌燒杯裡的水要注意什麼？"
+        }
+      },
+      "back": {
+        "text": "用手扶好杯子，不要讓水溢出來。水變少了，會影響實驗結果。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.k-faster",
+      "kind": "card",
+      "tags": [
+        "lesson-4-2"
+      ],
+      "front": {
+        "text": "怎樣讓食鹽溶解得比較快？",
+        "image": {
+          "emoji": "⏱️",
+          "alt": "怎樣讓食鹽溶解得比較快？"
+        }
+      },
+      "back": {
+        "text": "攪拌，或是改用溫水。"
+      }
+    },
+    {
       "id": "zr.115-1.kh-g3.u4.k-three-kinds",
       "kind": "card",
       "tags": [
@@ -214,6 +402,7 @@
     {
       "id": "zr.115-1.kh-g3.u4.k-cabbage",
       "kind": "card",
+      "rev": 2,
       "tags": [
         "lesson-4-3"
       ],
@@ -225,7 +414,7 @@
         }
       },
       "back": {
-        "text": "滴進水溶液裡看顏色：酸性會變紅（粉紅），鹼性會變藍或藍綠，中性維持紫色。"
+        "text": "滴進水溶液裡看顏色：酸性會變紅，中性維持紫色，鹼性會變藍綠色。"
       }
     },
     {
@@ -260,6 +449,108 @@
       },
       "back": {
         "text": "蝶豆花、紫葡萄皮、紅鳳菜等植物的汁液，遇到酸性或鹼性也會變色。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.k-cabbage-make",
+      "kind": "card",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "front": {
+        "text": "紫色高麗菜汁怎麼做？",
+        "image": {
+          "emoji": "🥬",
+          "alt": "紫色高麗菜汁怎麼做？"
+        }
+      },
+      "back": {
+        "text": "先切成細絲，再加熱水浸泡，冷卻後過濾，留下汁液。切菜和倒熱水要請大人幫忙。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.k-cabbage-why",
+      "kind": "card",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "front": {
+        "text": "做紫色高麗菜汁，為什麼要切細絲、用熱水？",
+        "image": {
+          "emoji": "♨️",
+          "alt": "做紫色高麗菜汁，為什麼要切細絲、用熱水？"
+        }
+      },
+      "back": {
+        "text": "切成細絲，菜葉碰到水的地方變多；用熱水，紫色會更快溶進水裡。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.k-plants-purple",
+      "kind": "card",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "front": {
+        "text": "紅鳳菜汁和紫葡萄皮汁遇到酸鹼會變成什麼顏色？",
+        "image": {
+          "emoji": "🍇",
+          "alt": "紅鳳菜汁和紫葡萄皮汁遇到酸鹼會變成什麼顏色？"
+        }
+      },
+      "back": {
+        "text": "兩種都是紫色，遇到酸性都變紅色。遇到鹼性，紅鳳菜汁變藍綠色，紫葡萄皮汁變黃綠色。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.k-plants-flower",
+      "kind": "card",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "front": {
+        "text": "紅玫瑰花瓣汁和蝶豆花汁遇到酸鹼會變成什麼顏色？",
+        "image": {
+          "emoji": "🌹",
+          "alt": "紅玫瑰花瓣汁和蝶豆花汁遇到酸鹼會變成什麼顏色？"
+        }
+      },
+      "back": {
+        "text": "紅玫瑰花瓣汁：酸性變鮮紅色，鹼性變草綠色。蝶豆花汁：酸性變紅色，鹼性變藍綠色。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.k-three-ways",
+      "kind": "card",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "front": {
+        "text": "有哪些方法可以辨認廚房裡的材料？",
+        "image": {
+          "emoji": "🕵️",
+          "alt": "有哪些方法可以辨認廚房裡的材料？"
+        }
+      },
+      "back": {
+        "text": "用感官觀察、看能不能完全溶解在水裡、加紫色高麗菜汁看顏色變化。不可以用嘗的。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.k-clean",
+      "kind": "card",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "front": {
+        "text": "只用水洗不掉油汙，怎麼辦？",
+        "image": {
+          "emoji": "🧼",
+          "alt": "只用水洗不掉油汙，怎麼辦？"
+        }
+      },
+      "back": {
+        "text": "可以用肥皂或小蘇打幫忙清潔。"
       }
     }
   ],
@@ -587,6 +878,542 @@
       }
     },
     {
+      "id": "zr.115-1.kh-g3.u4.q-fine-powder",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "prompt": {
+        "text": "下列哪一種材料是粉末狀，摸起來細細的？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "砂糖"
+        },
+        {
+          "id": "b",
+          "text": "小蘇打粉"
+        },
+        {
+          "id": "c",
+          "text": "食鹽"
+        },
+        {
+          "id": "d",
+          "text": "檸檬酸"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "小蘇打粉是白色粉末，摸起來細細的；其他三種是顆粒，摸起來粗粗的。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-has-smell",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "prompt": {
+        "text": "下列哪一種材料聞得到氣味？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "食鹽"
+        },
+        {
+          "id": "b",
+          "text": "小蘇打粉"
+        },
+        {
+          "id": "c",
+          "text": "黑胡椒粒"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "黑胡椒粒有明顯的氣味，食鹽和小蘇打粉沒有。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-yellow-grain",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "prompt": {
+        "text": "有一種材料是黃色顆粒，摸起來粗粗的，聞起來有氣味。它最可能是什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "黃砂糖"
+        },
+        {
+          "id": "b",
+          "text": "小蘇打粉"
+        },
+        {
+          "id": "c",
+          "text": "檸檬酸"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "黃砂糖是黃色顆粒，有氣味；檸檬酸和小蘇打粉都是白色，沒有氣味。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-look-tool",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "prompt": {
+        "text": "想把材料的顆粒看得更清楚，用什麼工具最好？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "溫度計"
+        },
+        {
+          "id": "b",
+          "text": "放大鏡"
+        },
+        {
+          "id": "c",
+          "text": "量筒"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "放大鏡可以把細小的顆粒放大，看得更清楚。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-sugar-silk",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "用紗布包住黃砂糖，吊在水裡。往下飄的細絲是什麼？",
+        "image": {
+          "asset": "zr/sugar-gauze.svg",
+          "alt": "用紗布包住黃砂糖吊在水裡，紗布下面有往下飄的細絲"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "水裡冒出的氣泡"
+        },
+        {
+          "id": "b",
+          "text": "從紗布掉的棉線"
+        },
+        {
+          "id": "c",
+          "text": "正在溶解的砂糖"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "砂糖溶進水裡時，會看到像細絲一樣的東西往下飄。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-sugar-color",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "prompt": {
+        "text": "黃砂糖溶解在水裡以後，水會變成什麼樣子？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "變成淡黃色"
+        },
+        {
+          "id": "b",
+          "text": "變成乳白色"
+        },
+        {
+          "id": "c",
+          "text": "變成黑褐色"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "黃砂糖均勻混在水裡，水就變成淡黃色。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-sugar-heavy",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "prompt": {
+        "text": "一杯水加入砂糖，等砂糖全部溶解，整杯水的重量會怎樣？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "變輕"
+        },
+        {
+          "id": "b",
+          "text": "變重"
+        },
+        {
+          "id": "c",
+          "text": "不變"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "砂糖沒有消失，還在水裡，所以整杯水會變重。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-solution-name",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "prompt": {
+        "text": "食鹽完全溶解在水裡，和水均勻混在一起，就成為食鹽的什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "沉澱物"
+        },
+        {
+          "id": "b",
+          "text": "粉末"
+        },
+        {
+          "id": "c",
+          "text": "水溶液"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "東西完全溶解在水裡，就成為水溶液。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-chili",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "prompt": {
+        "text": "下列哪一種放進水裡攪拌，不能完全溶解？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "辣椒粉"
+        },
+        {
+          "id": "b",
+          "text": "蜂蜜"
+        },
+        {
+          "id": "c",
+          "text": "冰糖"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "冰糖和蜂蜜可以溶解在水裡；辣椒粉不能完全溶解。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-not-dissolving",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "prompt": {
+        "text": "下列哪一件事和溶解沒有關係？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "在檸檬汁裡加果糖"
+        },
+        {
+          "id": "b",
+          "text": "把積木丟進水裡"
+        },
+        {
+          "id": "c",
+          "text": "把洗衣粉倒進水裡"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "積木放進水裡還是積木，不會溶解。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-honey",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "奶奶把一匙蜂蜜放進溫水裡攪拌。最後會變成什麼樣子？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "蜂蜜變成一顆顆的"
+        },
+        {
+          "id": "b",
+          "text": "蜂蜜全部浮在水面"
+        },
+        {
+          "id": "c",
+          "text": "蜂蜜均勻混在水裡"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "蜂蜜可以溶解，攪拌後會和水均勻混在一起。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-two-white",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "老師準備了兩包確認安全的白色材料，一包是食鹽，一包是小蘇打粉。怎麼分辨比較好？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "摸摸看粗粗的還是細細的"
+        },
+        {
+          "id": "b",
+          "text": "聽聽看哪一包有聲音"
+        },
+        {
+          "id": "c",
+          "text": "嘗嘗看哪一包比較鹹"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "食鹽摸起來粗粗的，小蘇打粉摸起來細細的。做實驗不可以用嘗的。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-taste-unknown",
+      "type": "true-false",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "prompt": {
+        "text": "不確定是什麼的材料，可以嘗一小口來分辨。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "不確定的東西可能有危險，不可以用嘴巴嘗。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-rock-sugar",
+      "type": "true-false",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "prompt": {
+        "text": "冰糖放進水裡慢慢攪拌，可以溶解。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "冰糖和砂糖一樣，可以溶解在水裡。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-amount-same",
+      "type": "true-false",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "prompt": {
+        "text": "不管什麼材料，在同樣多的水裡，能溶解的量都一樣多。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "不同的材料，在同樣多的水裡能溶解的量並不相同。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-look-match",
+      "type": "matching",
+      "tags": [
+        "lesson-4-1"
+      ],
+      "prompt": {
+        "text": "把材料和它的樣子配起來。"
+      },
+      "left": [
+        {
+          "id": "salt",
+          "text": "食鹽"
+        },
+        {
+          "id": "sugar",
+          "text": "黃砂糖"
+        },
+        {
+          "id": "pepper",
+          "text": "黑胡椒粒"
+        },
+        {
+          "id": "soda",
+          "text": "小蘇打粉"
+        }
+      ],
+      "right": [
+        {
+          "id": "white-grain",
+          "text": "白色顆粒"
+        },
+        {
+          "id": "white-powder",
+          "text": "白色粉末"
+        },
+        {
+          "id": "dark-grain",
+          "text": "黑褐色顆粒"
+        },
+        {
+          "id": "yellow-grain",
+          "text": "黃色顆粒"
+        }
+      ],
+      "pairs": [
+        [
+          "salt",
+          "white-grain"
+        ],
+        [
+          "sugar",
+          "yellow-grain"
+        ],
+        [
+          "pepper",
+          "dark-grain"
+        ],
+        [
+          "soda",
+          "white-powder"
+        ]
+      ],
+      "explanation": {
+        "text": "食鹽、黃砂糖、黑胡椒粒都是顆粒，顏色不一樣；小蘇打粉是白色粉末。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-cups-match",
+      "type": "matching",
+      "tags": [
+        "lesson-4-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "三杯水各加入一種材料，攪拌後變成圖中的樣子。把編號和材料配起來。",
+        "image": {
+          "asset": "zr/dissolve-cups.svg",
+          "alt": "三杯水。1 號透明沒有顏色，2 號透明淡黃色，3 號有黑褐色顆粒沉在杯底，也有一些浮在水面",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.18,
+              "y": 0.6
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.5,
+              "y": 0.6
+            },
+            {
+              "id": "h3",
+              "label": "3",
+              "x": 0.82,
+              "y": 0.6
+            }
+          ]
+        }
+      },
+      "left": [
+        {
+          "id": "h1",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h2",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h3",
+          "ref": "hotspot"
+        }
+      ],
+      "right": [
+        {
+          "id": "pepper",
+          "text": "黑胡椒粒"
+        },
+        {
+          "id": "salt",
+          "text": "食鹽"
+        },
+        {
+          "id": "sugar",
+          "text": "黃砂糖"
+        }
+      ],
+      "pairs": [
+        [
+          "h1",
+          "salt"
+        ],
+        [
+          "h2",
+          "sugar"
+        ],
+        [
+          "h3",
+          "pepper"
+        ]
+      ],
+      "explanation": {
+        "text": "食鹽溶解後水還是透明的；黃砂糖溶解後水變淡黃色；黑胡椒粒不能完全溶解，看得到顆粒。"
+      }
+    },
+    {
       "id": "zr.115-1.kh-g3.u4.q-add-until",
       "type": "single-choice",
       "tags": [
@@ -867,6 +1694,485 @@
       }
     },
     {
+      "id": "zr.115-1.kh-g3.u4.q-eye-level",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-2",
+        "picture"
+      ],
+      "prompt": {
+        "text": "用量筒量水的時候，眼睛要在哪一個位置？",
+        "image": {
+          "asset": "zr/cylinder-eye.svg",
+          "alt": "量筒旁邊有三個眼睛的位置。1 號從高處往下看，2 號和水面一樣高，3 號從低處往上看",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.2,
+              "y": 0.207
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.2,
+              "y": 0.5
+            },
+            {
+              "id": "h3",
+              "label": "3",
+              "x": 0.2,
+              "y": 0.793
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "1 號"
+        },
+        {
+          "id": "b",
+          "text": "2 號"
+        },
+        {
+          "id": "c",
+          "text": "3 號"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "眼睛要和水面一樣高，太高或太低都會看錯。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-read-40",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-2",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看圖，量筒裡的水是多少毫升？",
+        "image": {
+          "asset": "zr/cylinder-read.svg",
+          "alt": "量筒的刻度到 60 毫升，水面中間低、兩邊高，中央最低的地方對到 40 的刻度"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "35 毫升"
+        },
+        {
+          "id": "b",
+          "text": "40 毫升"
+        },
+        {
+          "id": "c",
+          "text": "50 毫升"
+        },
+        {
+          "id": "d",
+          "text": "44 毫升"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "要看水面中央最低的地方，它對到 40 的刻度。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-water-curve",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-2"
+      ],
+      "prompt": {
+        "text": "量筒裡的水面中間低、兩邊高，要看哪裡的刻度？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "兩邊最高的地方"
+        },
+        {
+          "id": "b",
+          "text": "杯口最上面的地方"
+        },
+        {
+          "id": "c",
+          "text": "中央最低的地方"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "讀量筒時，要看水面中央最低的地方。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-flat-spoon",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-2",
+        "picture"
+      ],
+      "prompt": {
+        "text": "哪一支湯匙裡的食鹽是「一平匙」？",
+        "image": {
+          "asset": "zr/spoon-level.svg",
+          "alt": "三支湯匙。1 號的食鹽堆得高高的，2 號的食鹽和湯匙邊緣一樣平，3 號的食鹽不到湯匙邊緣",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.18,
+              "y": 0.83
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.5,
+              "y": 0.83
+            },
+            {
+              "id": "h3",
+              "label": "3",
+              "x": 0.82,
+              "y": 0.83
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "1 號"
+        },
+        {
+          "id": "b",
+          "text": "2 號"
+        },
+        {
+          "id": "c",
+          "text": "3 號"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "食鹽和湯匙邊緣一樣平，才是一平匙。1 號太多，3 號太少。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-why-level",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-2"
+      ],
+      "prompt": {
+        "text": "做溶解實驗時，為什麼每一匙都要刮平？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "讓每一匙一樣多"
+        },
+        {
+          "id": "b",
+          "text": "讓湯匙變得乾淨"
+        },
+        {
+          "id": "c",
+          "text": "讓食鹽變得更鹹"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "每一匙一樣多，才能知道一共加了多少。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-which-stirred",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-2",
+        "picture"
+      ],
+      "prompt": {
+        "text": "兩杯水一樣多、一樣溫，同時加入一樣多的食鹽，只有一杯有攪拌。過一會兒，哪一杯比較可能是攪拌過的？",
+        "image": {
+          "asset": "zr/stir-compare.svg",
+          "alt": "兩杯水。1 號看不到顆粒，2 號杯底還有很多食鹽顆粒",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.25,
+              "y": 0.6
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.75,
+              "y": 0.6
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "1 號"
+        },
+        {
+          "id": "b",
+          "text": "2 號"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "攪拌可以讓食鹽溶解得比較快，所以 1 號已經看不到顆粒了。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-warm-faster",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-2"
+      ],
+      "prompt": {
+        "text": "溫水和冷水一樣多，各加入 3 平匙食鹽，攪拌的次數也一樣。哪一杯的食鹽比較快溶解？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "一樣快"
+        },
+        {
+          "id": "b",
+          "text": "溫水"
+        },
+        {
+          "id": "c",
+          "text": "冷水"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "水溫比較高，食鹽溶解得比較快。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-stir-fair",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-2"
+      ],
+      "prompt": {
+        "text": "想知道「攪拌」會不會讓食鹽溶解得比較快，兩杯水的什麼要不一樣？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "水的多少"
+        },
+        {
+          "id": "b",
+          "text": "食鹽的多少"
+        },
+        {
+          "id": "c",
+          "text": "有沒有攪拌"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "只有想比較的「攪拌」不一樣，水量、水溫和食鹽的量都要一樣。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-temp-fair",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-2"
+      ],
+      "prompt": {
+        "text": "比較溫水和冷水哪一杯溶解得快，攪拌的次數要怎麼安排？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "兩杯一樣多"
+        },
+        {
+          "id": "b",
+          "text": "冷水多攪拌幾次"
+        },
+        {
+          "id": "c",
+          "text": "溫水多攪拌幾次"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "想比較的是水溫，所以攪拌的次數要一樣，比較才公平。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-spill",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "小樂量好兩杯一樣多的水來做比較，攪拌時有一杯灑出來一些。會有什麼影響？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "沒有影響，可以繼續比較"
+        },
+        {
+          "id": "b",
+          "text": "水量不一樣，結果不準確"
+        },
+        {
+          "id": "c",
+          "text": "食鹽變多，溶解得更多"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "兩杯水要一樣多，比較才公平。攪拌時要用手扶好杯子。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-iced-tea",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "姐姐在冰紅茶裡加砂糖，攪拌很久，杯底還是有砂糖。下次怎麼做比較好？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "先加冰塊，再加入砂糖"
+        },
+        {
+          "id": "b",
+          "text": "加更多砂糖，再攪拌久一點"
+        },
+        {
+          "id": "c",
+          "text": "趁紅茶溫溫的時候先加糖"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "水溫比較高，砂糖溶解得比較快，能溶解的量也比較多。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-eye-high",
+      "type": "true-false",
+      "tags": [
+        "lesson-4-2"
+      ],
+      "prompt": {
+        "text": "看量筒的刻度時，從上面往下看也很準確。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "眼睛要和水面一樣高，從上面往下看會看錯。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-warm-fast",
+      "type": "true-false",
+      "tags": [
+        "lesson-4-2"
+      ],
+      "prompt": {
+        "text": "用溫水可以讓食鹽溶解得比較快。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "水溫比較高，食鹽溶解得比較快。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-tools-match",
+      "type": "matching",
+      "tags": [
+        "lesson-4-2"
+      ],
+      "prompt": {
+        "text": "把實驗器材和它的用途配起來。"
+      },
+      "left": [
+        {
+          "id": "cylinder",
+          "text": "量筒"
+        },
+        {
+          "id": "rod",
+          "text": "玻璃棒"
+        },
+        {
+          "id": "beaker",
+          "text": "燒杯"
+        },
+        {
+          "id": "spoon",
+          "text": "湯匙"
+        }
+      ],
+      "right": [
+        {
+          "id": "hold",
+          "text": "裝水來做溶解實驗"
+        },
+        {
+          "id": "stir",
+          "text": "攪拌水溶液"
+        },
+        {
+          "id": "scoop",
+          "text": "舀取食鹽"
+        },
+        {
+          "id": "measure",
+          "text": "準確量出水有多少"
+        }
+      ],
+      "pairs": [
+        [
+          "cylinder",
+          "measure"
+        ],
+        [
+          "rod",
+          "stir"
+        ],
+        [
+          "beaker",
+          "hold"
+        ],
+        [
+          "spoon",
+          "scoop"
+        ]
+      ],
+      "explanation": {
+        "text": "量筒量水，燒杯裝水，湯匙舀食鹽，玻璃棒用來攪拌，也能把湯匙刮平。"
+      }
+    },
+    {
       "id": "zr.115-1.kh-g3.u4.q-vinegar",
       "type": "single-choice",
       "rev": 2,
@@ -898,6 +2204,7 @@
     {
       "id": "zr.115-1.kh-g3.u4.q-baking-soda",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-4-3"
       ],
@@ -920,7 +2227,7 @@
       ],
       "answer": "a",
       "explanation": {
-        "text": "小蘇打水是鹼性水溶液，會讓紫色高麗菜汁變成偏藍或藍綠的顏色。"
+        "text": "小蘇打水是鹼性水溶液，會讓紫色高麗菜汁變成藍綠色。"
       }
     },
     {
@@ -1081,6 +2388,7 @@
     {
       "id": "zr.115-1.kh-g3.u4.q-teal-result",
       "type": "single-choice",
+      "rev": 2,
       "tags": [
         "lesson-4-3",
         "situation"
@@ -1104,7 +2412,7 @@
       ],
       "answer": "c",
       "explanation": {
-        "text": "紫色高麗菜汁遇到鹼性會變藍或藍綠，小蘇打水是鹼性。"
+        "text": "紫色高麗菜汁遇到鹼性會變藍綠色，小蘇打水是鹼性。"
       }
     },
     {
@@ -1185,6 +2493,626 @@
       ],
       "explanation": {
         "text": "醋是酸性，變粉紅色；食鹽水是中性，維持紫色；小蘇打水是鹼性，變藍綠色。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-cut-why",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "prompt": {
+        "text": "做紫色高麗菜汁時，把菜葉切成細絲有什麼好處？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "碰到水的地方變多"
+        },
+        {
+          "id": "b",
+          "text": "菜葉會變成白色"
+        },
+        {
+          "id": "c",
+          "text": "菜葉會變得更重"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "碰到水的地方越多，紫色越容易溶進水裡。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-hot-why",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "prompt": {
+        "text": "做紫色高麗菜汁時，為什麼要用熱水浸泡？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "讓菜葉變成紅色的"
+        },
+        {
+          "id": "b",
+          "text": "讓紫色更快溶進水裡"
+        },
+        {
+          "id": "c",
+          "text": "讓汁液聞起來更香"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "水溫比較高，菜葉裡的紫色會溶解得比較快。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-filter-why",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "prompt": {
+        "text": "紫色高麗菜泡好以後要過濾，是為了什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "把紫色全部除去"
+        },
+        {
+          "id": "b",
+          "text": "讓汁液變得更燙"
+        },
+        {
+          "id": "c",
+          "text": "除去菜葉的殘渣"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "過濾可以把菜葉留在濾網上，只留下紫色的汁液。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-juice-order",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "prompt": {
+        "text": "做紫色高麗菜汁，哪一個順序正確？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "切細絲→熱水浸泡→過濾"
+        },
+        {
+          "id": "b",
+          "text": "過濾→切細絲→熱水浸泡"
+        },
+        {
+          "id": "c",
+          "text": "熱水浸泡→過濾→切細絲"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "先切細絲，再用熱水浸泡，冷卻後過濾出汁液。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-same-color",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "prompt": {
+        "text": "加入紫色高麗菜汁後，哪一種水溶液的顏色會和醋差不多？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "小蘇打水"
+        },
+        {
+          "id": "b",
+          "text": "檸檬酸水"
+        },
+        {
+          "id": "c",
+          "text": "食鹽水"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "醋和檸檬酸水都是酸性，都會讓紫色高麗菜汁變紅。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-cup-base",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-3",
+        "picture"
+      ],
+      "prompt": {
+        "text": "三杯水溶液都滴了紫色高麗菜汁，哪一杯是鹼性？",
+        "image": {
+          "asset": "zr/cabbage-juice-test.svg",
+          "alt": "三杯滴了紫色高麗菜汁的水溶液，1 號粉紅色、2 號紫色、3 號藍綠色",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.2,
+              "y": 0.7
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.5,
+              "y": 0.7
+            },
+            {
+              "id": "h3",
+              "label": "3",
+              "x": 0.8,
+              "y": 0.7
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "1 號"
+        },
+        {
+          "id": "b",
+          "text": "2 號"
+        },
+        {
+          "id": "c",
+          "text": "3 號"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "紫色高麗菜汁遇到鹼性會變藍綠色，所以是 3 號。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-cup-sugar",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-3",
+        "picture"
+      ],
+      "prompt": {
+        "text": "三杯水溶液都滴了紫色高麗菜汁，哪一杯可能是砂糖水？",
+        "image": {
+          "asset": "zr/cabbage-juice-test.svg",
+          "alt": "三杯滴了紫色高麗菜汁的水溶液，1 號粉紅色、2 號紫色、3 號藍綠色",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.2,
+              "y": 0.7
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.5,
+              "y": 0.7
+            },
+            {
+              "id": "h3",
+              "label": "3",
+              "x": 0.8,
+              "y": 0.7
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "1 號"
+        },
+        {
+          "id": "b",
+          "text": "2 號"
+        },
+        {
+          "id": "c",
+          "text": "3 號"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "砂糖水是中性，紫色高麗菜汁會維持紫色。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-grape-acid",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "prompt": {
+        "text": "紫葡萄皮的汁液遇到檸檬酸水，會變成什麼顏色？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "黃綠色"
+        },
+        {
+          "id": "b",
+          "text": "藍綠色"
+        },
+        {
+          "id": "c",
+          "text": "紅色"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "檸檬酸水是酸性，會讓紫葡萄皮汁變成紅色。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-rose-base",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "prompt": {
+        "text": "紅玫瑰花瓣的汁液遇到小蘇打水，會變成什麼顏色？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "草綠色"
+        },
+        {
+          "id": "b",
+          "text": "紫色"
+        },
+        {
+          "id": "c",
+          "text": "鮮紅色"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "小蘇打水是鹼性，會讓紅玫瑰花瓣汁變成草綠色。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-which-plant",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "prompt": {
+        "text": "下列哪一種植物的汁液，也可以用來分辨酸鹼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "黃豆芽"
+        },
+        {
+          "id": "b",
+          "text": "蝶豆花"
+        },
+        {
+          "id": "c",
+          "text": "白蘿蔔"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "蝶豆花汁遇到酸性會變紅色，遇到鹼性會變藍綠色。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-redvege-base",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "prompt": {
+        "text": "紅鳳菜汁原來是紫色，加進一杯水溶液後變成藍綠色。這杯水溶液是哪一類？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "中性"
+        },
+        {
+          "id": "b",
+          "text": "酸性"
+        },
+        {
+          "id": "c",
+          "text": "鹼性"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "紅鳳菜汁遇到鹼性變藍綠色，遇到酸性變紅色，遇到中性維持紫色。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-soap",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "prompt": {
+        "text": "手上沾到油，只用水洗不乾淨，可以用什麼幫忙清潔？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "肥皂"
+        },
+        {
+          "id": "b",
+          "text": "砂糖"
+        },
+        {
+          "id": "c",
+          "text": "醬油"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "油汙很難只用水洗掉，肥皂可以幫忙清潔。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-three-white",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-3",
+        "situation"
+      ],
+      "prompt": {
+        "text": "三包老師確認安全的白色材料是食鹽、檸檬酸和小蘇打粉，都加水做成水溶液。滴入紫色高麗菜汁後，變成藍綠色的是哪一包？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "檸檬酸"
+        },
+        {
+          "id": "b",
+          "text": "小蘇打粉"
+        },
+        {
+          "id": "c",
+          "text": "食鹽"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "小蘇打水是鹼性，會變藍綠色；檸檬酸水會變紅色；食鹽水維持紫色。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-salt-or-sugar",
+      "type": "single-choice",
+      "tags": [
+        "lesson-4-3",
+        "situation"
+      ],
+      "prompt": {
+        "text": "一杯是食鹽水，一杯是黃砂糖水，加入紫色高麗菜汁後都是紫色。重新倒兩杯，怎麼分辨比較好？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "加更多紫色高麗菜汁"
+        },
+        {
+          "id": "b",
+          "text": "嘗嘗看哪一杯比較甜"
+        },
+        {
+          "id": "c",
+          "text": "看哪一杯的水是淡黃色"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "兩杯都是中性，用紫色高麗菜汁分不出來；黃砂糖水是淡黃色，可以用看的。做實驗不可以嘗。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-butterfly",
+      "type": "true-false",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "prompt": {
+        "text": "蝶豆花汁遇到酸性水溶液，會變成紅色。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "蝶豆花汁遇到酸性變紅色，遇到鹼性變藍綠色。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-acid-only",
+      "type": "true-false",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "prompt": {
+        "text": "紫色高麗菜汁只能分辨酸性，不能分辨鹼性。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "遇到酸性變紅色，遇到鹼性變藍綠色，兩種都能分辨。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-soda-bubble",
+      "type": "true-false",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "prompt": {
+        "text": "汽水冒出來的氣泡，主要是二氧化碳。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "汽水和氣泡水裡加了二氧化碳，打開瓶蓋後就會冒出氣泡。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-kind-match",
+      "type": "matching",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "prompt": {
+        "text": "把水溶液和它的酸鹼性配起來。"
+      },
+      "left": [
+        {
+          "id": "citric",
+          "text": "檸檬酸水",
+          "image": {
+            "emoji": "🍋",
+            "alt": "檸檬酸水"
+          }
+        },
+        {
+          "id": "sugar",
+          "text": "砂糖水",
+          "image": {
+            "emoji": "🍬",
+            "alt": "砂糖水"
+          }
+        },
+        {
+          "id": "soda",
+          "text": "小蘇打水",
+          "image": {
+            "emoji": "🧼",
+            "alt": "小蘇打水"
+          }
+        }
+      ],
+      "right": [
+        {
+          "id": "base",
+          "text": "鹼性"
+        },
+        {
+          "id": "neutral",
+          "text": "中性"
+        },
+        {
+          "id": "acid",
+          "text": "酸性"
+        }
+      ],
+      "pairs": [
+        [
+          "citric",
+          "acid"
+        ],
+        [
+          "sugar",
+          "neutral"
+        ],
+        [
+          "soda",
+          "base"
+        ]
+      ],
+      "explanation": {
+        "text": "檸檬酸水是酸性，砂糖水是中性，小蘇打水是鹼性。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u4.q-plants-base-match",
+      "type": "matching",
+      "tags": [
+        "lesson-4-3"
+      ],
+      "prompt": {
+        "text": "把植物汁液和它遇到「鹼性」時的顏色配起來。"
+      },
+      "left": [
+        {
+          "id": "redvege",
+          "text": "紅鳳菜汁",
+          "image": {
+            "emoji": "🥬",
+            "alt": "紅鳳菜汁"
+          }
+        },
+        {
+          "id": "grape",
+          "text": "紫葡萄皮汁",
+          "image": {
+            "emoji": "🍇",
+            "alt": "紫葡萄皮汁"
+          }
+        },
+        {
+          "id": "rose",
+          "text": "紅玫瑰花瓣汁",
+          "image": {
+            "emoji": "🌹",
+            "alt": "紅玫瑰花瓣汁"
+          }
+        }
+      ],
+      "right": [
+        {
+          "id": "grass-green",
+          "text": "草綠色"
+        },
+        {
+          "id": "yellow-green",
+          "text": "黃綠色"
+        },
+        {
+          "id": "teal",
+          "text": "藍綠色"
+        }
+      ],
+      "pairs": [
+        [
+          "redvege",
+          "teal"
+        ],
+        [
+          "grape",
+          "yellow-green"
+        ],
+        [
+          "rose",
+          "grass-green"
+        ]
+      ],
+      "explanation": {
+        "text": "遇到鹼性，紅鳳菜汁變藍綠色，紫葡萄皮汁變黃綠色，紅玫瑰花瓣汁變草綠色。"
       }
     }
   ]

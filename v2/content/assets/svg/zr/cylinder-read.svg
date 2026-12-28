@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>量筒裡的水</title>
+  <path d="M130,97.0 Q134,110.0 175.0,110.0 Q216,110.0 220,97.0 V270 H130 Z" style="fill:var(--zr-water,#8ecdf2)" fill-opacity="0.75"/>
+  <path d="M130,97.0 Q134,110.0 175.0,110.0 Q216,110.0 220,97.0" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M124,10 L130,18 V270 H220 V10" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M108,280 H242" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>
+  <path d="M220,270 H194" fill="none" stroke="currentColor" stroke-width="3"/>
+  <path d="M220,262 H206" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M220,254 H206" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M220,246 H206" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M220,238 H206" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M220,230 H194" fill="none" stroke="currentColor" stroke-width="3"/>
+  <text x="232" y="237.0" font-size="21" text-anchor="start" fill="currentColor" font-family="sans-serif">10</text>
+  <path d="M220,222 H206" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M220,214 H206" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M220,206 H206" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M220,198 H206" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M220,190 H194" fill="none" stroke="currentColor" stroke-width="3"/>
+  <text x="232" y="197.0" font-size="21" text-anchor="start" fill="currentColor" font-family="sans-serif">20</text>
+  <path d="M220,182 H206" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M220,174 H206" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M220,166 H206" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M220,158 H206" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M220,150 H194" fill="none" stroke="currentColor" stroke-width="3"/>
+  <text x="232" y="157.0" font-size="21" text-anchor="start" fill="currentColor" font-family="sans-serif">30</text>
+  <path d="M220,142 H206" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M220,134 H206" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M220,126 H206" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M220,118 H206" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M220,110 H194" fill="none" stroke="currentColor" stroke-width="3"/>
+  <text x="232" y="117.0" font-size="21" text-anchor="start" fill="currentColor" font-family="sans-serif">40</text>
+  <path d="M220,102 H206" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M220,94 H206" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M220,86 H206" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M220,78 H206" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M220,70 H194" fill="none" stroke="currentColor" stroke-width="3"/>
+  <text x="232" y="77.0" font-size="21" text-anchor="start" fill="currentColor" font-family="sans-serif">50</text>
+  <path d="M220,62 H206" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M220,54 H206" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M220,46 H206" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M220,38 H206" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M220,30 H194" fill="none" stroke="currentColor" stroke-width="3"/>
+  <text x="232" y="37.0" font-size="21" text-anchor="start" fill="currentColor" font-family="sans-serif">60</text>
+  <text x="290" y="30" font-size="19" text-anchor="start" fill="currentColor" font-family="sans-serif">毫升</text>
+</svg>

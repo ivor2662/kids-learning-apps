@@ -6,7 +6,7 @@
   "grade": 3,
   "order": 3,
   "title": "奇妙的空氣",
-  "note": "重點、題目與解析依上述課程計畫的學習目標與實驗內容，以自己的話編寫；未與課本、習作逐頁比對，也未照抄課本內容。圖片為自繪 SVG 或 emoji。空氣品質指標的 6 個等級與顏色依環境部制度補充，課程計畫沒有寫出分級。",
+  "note": "重點、題目與解析以自己的話編寫，未照抄課本或參考書；參考書第三單元重點整理（第 37～41 頁）已對照，課本與習作未逐頁比對。圖片為自繪 SVG 或 emoji。空氣品質 6 個等級的名稱依參考書與教育部旗幟口訣。",
   "source": {
     "schoolYear": 115,
     "term": 1,
@@ -19,9 +19,11 @@
       "彰化縣舊館國小 115 學年度第一學期三年級自然科學課程計畫（康軒版 3 上）：https://curriculum.chc.edu.tw/years/115/plans/1581/views/5-3自然科學.pdf",
       "彰化縣東和國小 115 學年度第一學期三年級自然科學課程計畫（康軒版 3 上）：https://curriculum.chc.edu.tw/years/115/plans/1549/views/5-3自然科學.pdf",
       "南投縣敦和國小 115 學年度三年級自然科學領域教學計畫（康軒）：https://dhps.ntct.edu.tw/var/file/61/1061/img/5762/2-5-3-8.pdf",
-      "空氣品質指標 6 等級與顏色（補充，課程計畫只寫「認識空氣品質指標」）：新北市政府環境保護局〈新北市空氣品質指標近十年分析〉https://www.epd.ntpc.gov.tw/UploadFile/Infofreedom/20240812170620776892.pdf"
+      "空氣品質指標 6 等級與顏色（補充，課程計畫只寫「認識空氣品質指標」）：新北市政府環境保護局〈新北市空氣品質指標近十年分析〉https://www.epd.ntpc.gov.tw/UploadFile/Infofreedom/20240812170620776892.pdf",
+      "用語與重點和孩子使用的康軒三上自然參考書「重點整理」核對過（家長提供照片，2026-12-28）；只對照知識點，沒有抄錄文字或圖片",
+      "校園空氣品質旗幟的顏色與分級：彰化縣公開授課課程資料所引教育部空品旗口訣 https://www.openclass.chc.edu.tw/years/112/plans/67889/reviews/課程資料.pdf；教育部因應空氣品質惡化處理措施 https://ws.moe.edu.tw/001/Upload/9/relfile/7312/62745/4fa25b3d-966c-4181-8313-57c554aa02ff.pdf"
     ],
-    "verifiedAt": "2026-12-16",
+    "verifiedAt": "2026-12-28",
     "status": "verified"
   },
   "items": [
@@ -91,6 +93,57 @@
       },
       "back": {
         "text": "有。把它們放進水裡會冒出小氣泡，表示裡面的縫隙有空氣。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.k-no-color-smell",
+      "kind": "card",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "front": {
+        "text": "空氣有顏色和味道嗎？",
+        "image": {
+          "emoji": "👃",
+          "alt": "空氣有顏色和味道嗎？"
+        }
+      },
+      "back": {
+        "text": "沒有。乾淨的空氣沒有顏色，也沒有味道，所以看不到，也聞不到。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.k-bag-catch",
+      "kind": "card",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "front": {
+        "text": "怎麼用塑膠袋裝到空氣？",
+        "image": {
+          "emoji": "🛍️",
+          "alt": "怎麼用塑膠袋裝到空氣？"
+        }
+      },
+      "back": {
+        "text": "打開袋口，在空中揮一揮再綁緊，袋子就會鼓鼓的。在袋子上戳一個小洞，輕輕壓，手會感覺到風。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.k-water-rise",
+      "kind": "card",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "front": {
+        "text": "把裝滿空氣的塑膠袋壓進水裡，水位會怎樣？",
+        "image": {
+          "emoji": "🌊",
+          "alt": "把裝滿空氣的塑膠袋壓進水裡，水位會怎樣？"
+        }
+      },
+      "back": {
+        "text": "水位會上升，因為空氣占有空間，把水推開了。如果袋子有小洞，還會冒出氣泡。"
       }
     },
     {
@@ -179,6 +232,74 @@
       }
     },
     {
+      "id": "zr.115-1.kh-g3.u3.k-uses-space",
+      "kind": "card",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "front": {
+        "text": "哪些東西利用「空氣占有空間」？",
+        "image": {
+          "emoji": "🏀",
+          "alt": "哪些東西利用「空氣占有空間」？"
+        }
+      },
+      "back": {
+        "text": "籃球、氣球、游泳圈要充氣才會鼓起來；氣泡袋和零食包裝充了氣，可以保護裡面的東西不被撞壞。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.k-press-limit",
+      "kind": "card",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "front": {
+        "text": "堵住注射筒口往下壓，活塞能壓到底嗎？",
+        "image": {
+          "emoji": "🖐️",
+          "alt": "堵住注射筒口往下壓，活塞能壓到底嗎？"
+        }
+      },
+      "back": {
+        "text": "不能。空氣可以被壓縮，所以活塞壓得下去；但是空氣占有空間，所以壓不到底。放手後，活塞會慢慢回到原來的位置。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.k-launcher",
+      "kind": "card",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "front": {
+        "text": "空氣發射器怎麼把東西射出去？",
+        "image": {
+          "emoji": "🥕",
+          "alt": "空氣發射器怎麼把東西射出去？"
+        }
+      },
+      "back": {
+        "text": "塞住管口的東西擋住空氣。用力推活塞或吹氣，空氣就會把它往外推出去，例如溼棉花或胡蘿蔔片。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.k-launcher-safe",
+      "kind": "card",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "front": {
+        "text": "玩空氣發射器要注意什麼？",
+        "image": {
+          "emoji": "⚠️",
+          "alt": "玩空氣發射器要注意什麼？"
+        }
+      },
+      "back": {
+        "text": "不要對著人或動物發射，旁邊有人靠近時就先停下來，才不會有人受傷。"
+      }
+    },
+    {
       "id": "zr.115-1.kh-g3.u3.k-living-need-air",
       "kind": "card",
       "tags": [
@@ -261,6 +382,74 @@
       },
       "back": {
         "text": "用 6 種顏色分等級：綠色代表良好；變成橘色、紅色、紫色時，空氣越來越不健康，要減少戶外活動。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.k-wind-uses",
+      "kind": "card",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "front": {
+        "text": "風有哪些用途？",
+        "image": {
+          "emoji": "🪁",
+          "alt": "風有哪些用途？"
+        }
+      },
+      "back": {
+        "text": "推動帆船、轉動風車來發電、放風箏、玩飛行傘、吹乾食物，也能幫蒲公英把種子帶到遠方。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.k-dirty-causes",
+      "kind": "card",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "front": {
+        "text": "哪些事情會讓空氣變差？",
+        "image": {
+          "emoji": "🏭",
+          "alt": "哪些事情會讓空氣變差？"
+        }
+      },
+      "back": {
+        "text": "隨便砍伐森林，泥土沒有植物蓋住，風一吹就塵土飛揚；燃燒稻草和垃圾；工廠和汽機車排放廢氣。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.k-flags",
+      "kind": "card",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "front": {
+        "text": "校園空氣品質旗幟有哪 6 種？",
+        "image": {
+          "emoji": "🚩",
+          "alt": "校園空氣品質旗幟有哪 6 種？"
+        }
+      },
+      "back": {
+        "text": "綠旗良好、黃旗普通、橘旗敏感、紅旗不良、紫旗非常不良、褐紅旗危害。越後面，空氣越不好。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.k-flag-do",
+      "kind": "card",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "front": {
+        "text": "看到空氣品質旗幟要怎麼做？",
+        "image": {
+          "emoji": "🏃",
+          "alt": "看到空氣品質旗幟要怎麼做？"
+        }
+      },
+      "back": {
+        "text": "綠旗：放心在戶外運動。黃旗：運動時多留意。橘旗：身體敏感的人要注意。紅旗：少活動、多休息。紫旗和褐紅旗：先不要在戶外活動。"
       }
     }
   ],
@@ -562,6 +751,146 @@
       }
     },
     {
+      "id": "zr.115-1.kh-g3.u3.q-air-color",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "prompt": {
+        "text": "乾淨的空氣是什麼顏色？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "沒有顏色"
+        },
+        {
+          "id": "b",
+          "text": "淡藍色"
+        },
+        {
+          "id": "c",
+          "text": "白色"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "乾淨的空氣沒有顏色，所以我們看不見它。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-bag-wave",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "prompt": {
+        "text": "打開塑膠袋，在空中揮一揮，馬上綁緊袋口。袋子會變成什麼樣子？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "扁扁的"
+        },
+        {
+          "id": "b",
+          "text": "鼓鼓的"
+        },
+        {
+          "id": "c",
+          "text": "溼溼的"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "袋子裡裝進了空氣，空氣占有空間，袋子就鼓起來了。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-bag-hole",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "prompt": {
+        "text": "鼓鼓的塑膠袋上有一個小洞。輕輕壓袋子，把手放在洞口，會感覺到什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "洞口變得很燙"
+        },
+        {
+          "id": "b",
+          "text": "有水流出來"
+        },
+        {
+          "id": "c",
+          "text": "有風吹出來"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "袋子裡的空氣從小洞跑出來，流動的空氣就是風。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-water-level",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "prompt": {
+        "text": "把一個裝滿空氣、綁緊的塑膠袋壓進水裡，水位會怎樣？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "上升"
+        },
+        {
+          "id": "b",
+          "text": "不變"
+        },
+        {
+          "id": "c",
+          "text": "下降"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "空氣占有空間，會把水推開，所以水位上升。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-air-no-smell",
+      "type": "true-false",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "prompt": {
+        "text": "乾淨的空氣沒有味道。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "乾淨的空氣沒有顏色，也沒有味道。如果聞到臭味，表示空氣裡混進了別的東西。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-bag-nothing",
+      "type": "true-false",
+      "tags": [
+        "lesson-3-1"
+      ],
+      "prompt": {
+        "text": "鼓鼓的塑膠袋裡看不到東西，所以裡面什麼都沒有。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "袋子會鼓起來，是因為裡面裝了空氣，只是我們看不見。"
+      }
+    },
+    {
       "id": "zr.115-1.kh-g3.u3.q-balloon-shape",
       "type": "single-choice",
       "tags": [
@@ -804,6 +1133,574 @@
       }
     },
     {
+      "id": "zr.115-1.kh-g3.u3.q-flag-strong",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-2",
+        "picture"
+      ],
+      "prompt": {
+        "text": "三面旗子一模一樣，哪一面吹到的風最強？",
+        "image": {
+          "asset": "zr/flag-wind.svg",
+          "alt": "三面一樣的旗子。1 號垂在旗杆旁邊，2 號斜斜地飄起來，3 號被吹得幾乎和地面平行",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.1,
+              "y": 0.88
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.4,
+              "y": 0.88
+            },
+            {
+              "id": "h3",
+              "label": "3",
+              "x": 0.7,
+              "y": 0.88
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "1 號"
+        },
+        {
+          "id": "b",
+          "text": "2 號"
+        },
+        {
+          "id": "c",
+          "text": "3 號"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "風越強，旗子飄得越高。3 號被吹得幾乎和地面平行，風最強。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-flag-weak",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-2",
+        "picture"
+      ],
+      "prompt": {
+        "text": "三面旗子一模一樣，哪一面幾乎沒有吹到風？",
+        "image": {
+          "asset": "zr/flag-wind.svg",
+          "alt": "三面一樣的旗子。1 號垂在旗杆旁邊，2 號斜斜地飄起來，3 號被吹得幾乎和地面平行",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.1,
+              "y": 0.88
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.4,
+              "y": 0.88
+            },
+            {
+              "id": "h3",
+              "label": "3",
+              "x": 0.7,
+              "y": 0.88
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "1 號"
+        },
+        {
+          "id": "b",
+          "text": "2 號"
+        },
+        {
+          "id": "c",
+          "text": "3 號"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "1 號的旗子垂下來，表示幾乎沒有風。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-branch",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "prompt": {
+        "text": "沒有旗子的時候，可以看什麼來判斷風的強弱？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "地上影子有多長"
+        },
+        {
+          "id": "b",
+          "text": "樹枝搖動的程度"
+        },
+        {
+          "id": "c",
+          "text": "雲朵是什麼顏色"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "風越強，樹枝和樹葉搖得越厲害。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-syringe-press",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-2",
+        "picture"
+      ],
+      "prompt": {
+        "text": "三支注射筒一開始都像 1 號，筒口都用橡皮擦堵住。用力壓 1 號的活塞，最可能變成哪一個樣子？",
+        "image": {
+          "asset": "zr/syringe-press.svg",
+          "alt": "三支筒口被橡皮擦堵住的注射筒。1 號的活塞在上面，2 號的活塞壓到一半，3 號的活塞壓到底",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.1875,
+              "y": 0.89
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.5,
+              "y": 0.89
+            },
+            {
+              "id": "h3",
+              "label": "3",
+              "x": 0.8125,
+              "y": 0.89
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "2 號"
+        },
+        {
+          "id": "b",
+          "text": "3 號"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "空氣可以被壓縮，所以活塞壓得下去；但是空氣占有空間，不會像 3 號一樣壓到底。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-syringe-back",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-2",
+        "picture"
+      ],
+      "prompt": {
+        "text": "注射筒口用橡皮擦堵住，把活塞壓成 2 號的樣子。放手以後，活塞會慢慢變成哪一個樣子？",
+        "image": {
+          "asset": "zr/syringe-press.svg",
+          "alt": "三支筒口被橡皮擦堵住的注射筒。1 號的活塞在上面，2 號的活塞壓到一半，3 號的活塞壓到底",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.1875,
+              "y": 0.89
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.5,
+              "y": 0.89
+            },
+            {
+              "id": "h3",
+              "label": "3",
+              "x": 0.8125,
+              "y": 0.89
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "1 號"
+        },
+        {
+          "id": "b",
+          "text": "3 號"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "被壓縮的空氣會往外推，放手後活塞就慢慢回到原來的位置。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-not-bottom",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "prompt": {
+        "text": "堵住注射筒口後用力壓，活塞為什麼壓不到底？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "因為橡皮擦太軟了"
+        },
+        {
+          "id": "b",
+          "text": "因為空氣變成水了"
+        },
+        {
+          "id": "c",
+          "text": "因為空氣占有空間"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "空氣被壓縮以後還是占有空間，所以活塞沒辦法壓到底。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-syringe-first",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "prompt": {
+        "text": "要用注射筒觀察「空氣可以被壓縮」，堵住筒口以前要先做什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "把活塞往後拉"
+        },
+        {
+          "id": "b",
+          "text": "把筒子裝滿水"
+        },
+        {
+          "id": "c",
+          "text": "把活塞壓到底"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "先把活塞往後拉，注射筒裡才會裝進空氣。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-straw",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "prompt": {
+        "text": "把溼棉花塞在吸管的一端，從另一端用力吹氣，棉花會怎樣？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "馬上變成乾的"
+        },
+        {
+          "id": "b",
+          "text": "從吸管裡射出去"
+        },
+        {
+          "id": "c",
+          "text": "卡在吸管裡變大"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "吹進去的空氣會把棉花往外推，棉花就射出去了。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-carrot-why",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "prompt": {
+        "text": "用胡蘿蔔片塞住注射筒口，再用力推活塞，胡蘿蔔片會射出去。是什麼把它推出去的？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "胡蘿蔔裡的水分"
+        },
+        {
+          "id": "b",
+          "text": "手指頭的溫度"
+        },
+        {
+          "id": "c",
+          "text": "注射筒裡的空氣"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "活塞往前推，裡面的空氣被壓縮，就把胡蘿蔔片推出去。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-snack-bag",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "prompt": {
+        "text": "洋芋片的包裝袋常常鼓鼓的，最主要的好處是什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "洋芋片比較不會碎"
+        },
+        {
+          "id": "b",
+          "text": "洋芋片會變得更多"
+        },
+        {
+          "id": "c",
+          "text": "洋芋片會變得更鹹"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "袋子裡充了氣，占有空間，可以減少碰撞和擠壓。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-mail-glass",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "哥哥要寄一個玻璃杯給奶奶，用氣泡袋包起來。氣泡袋為什麼能保護杯子？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "裡面的空氣會流動，能把杯子吹乾淨"
+        },
+        {
+          "id": "b",
+          "text": "裡面的空氣占有空間，能擋住碰撞"
+        },
+        {
+          "id": "c",
+          "text": "裡面的空氣沒有顏色，別人看不到杯子"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "氣泡袋裡的空氣占有空間，會把杯子和外面隔開，比較不會撞破。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-flat-ball",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "籃球放了很久，變得軟軟的，拍不起來。怎麼做最好？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "把球泡進水裡"
+        },
+        {
+          "id": "b",
+          "text": "把球放進冰箱"
+        },
+        {
+          "id": "c",
+          "text": "用打氣筒打氣"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "籃球裡要有足夠的空氣，才會鼓鼓的、拍得起來。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-launcher-aim",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "小樂做好空氣發射器，想對著同學發射，嚇他一跳。你會怎麼說？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "不可以對著人發射"
+        },
+        {
+          "id": "b",
+          "text": "站遠一點就可以"
+        },
+        {
+          "id": "c",
+          "text": "用胡蘿蔔就沒關係"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "不管射的是什麼、離多遠，都不可以對著人發射，才不會發生危險。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-press-bottom",
+      "type": "true-false",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "prompt": {
+        "text": "堵住注射筒口後用力壓，可以把活塞一直壓到底。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "空氣占有空間，活塞壓得下去，但是壓不到底。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-hair-wind",
+      "type": "true-false",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "prompt": {
+        "text": "頭髮被吹得飄起來，表示空氣在流動。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "空氣流動形成風，風吹到頭髮，頭髮就會飄起來。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-wind-speed",
+      "type": "true-false",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "prompt": {
+        "text": "風車轉得越慢，表示風越強。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "風越強，風車轉得越快。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-feature-match",
+      "type": "matching",
+      "tags": [
+        "lesson-3-2"
+      ],
+      "prompt": {
+        "text": "把看到的現象和空氣的特性配起來。"
+      },
+      "left": [
+        {
+          "id": "strip",
+          "text": "推動注射筒，前面的紙條飄起來"
+        },
+        {
+          "id": "press",
+          "text": "堵住筒口，活塞還壓得下去"
+        },
+        {
+          "id": "balloons",
+          "text": "把空氣吹進愛心氣球，變成愛心的樣子"
+        },
+        {
+          "id": "cup",
+          "text": "杯子倒扣壓進水裡，水裝不滿杯子"
+        }
+      ],
+      "right": [
+        {
+          "id": "flow",
+          "text": "空氣會流動"
+        },
+        {
+          "id": "no-shape",
+          "text": "空氣沒有固定的形狀"
+        },
+        {
+          "id": "compress",
+          "text": "空氣可以被壓縮"
+        },
+        {
+          "id": "space",
+          "text": "空氣占有空間"
+        }
+      ],
+      "pairs": [
+        [
+          "strip",
+          "flow"
+        ],
+        [
+          "press",
+          "compress"
+        ],
+        [
+          "balloons",
+          "no-shape"
+        ],
+        [
+          "cup",
+          "space"
+        ]
+      ],
+      "explanation": {
+        "text": "空氣會流動、可以被壓縮、沒有固定的形狀，也占有空間。"
+      }
+    },
+    {
       "id": "zr.115-1.kh-g3.u3.q-need-air",
       "type": "single-choice",
       "tags": [
@@ -960,7 +1857,7 @@
     {
       "id": "zr.115-1.kh-g3.u3.q-pe-red",
       "type": "single-choice",
-      "rev": 2,
+      "rev": 3,
       "tags": [
         "lesson-3-3",
         "situation"
@@ -984,7 +1881,7 @@
       ],
       "answer": "c",
       "explanation": {
-        "text": "紅色代表空氣品質不健康，要減少在戶外的劇烈活動。"
+        "text": "紅色代表空氣品質不良，要減少在戶外的劇烈活動。"
       }
     },
     {
@@ -1098,6 +1995,463 @@
       ],
       "explanation": {
         "text": "空氣可以打氣、讓東西浮起來，流動的空氣（風）也能推動帆船、吹起風箏。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-seed",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "prompt": {
+        "text": "蒲公英的種子又輕又有毛，主要靠什麼飄到遠方？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "土"
+        },
+        {
+          "id": "b",
+          "text": "風"
+        },
+        {
+          "id": "c",
+          "text": "水"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "風可以把又輕又有毛的種子吹到遠方。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-wind-power",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "prompt": {
+        "text": "風力發電機是怎麼發電的？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "雨水打在葉片上"
+        },
+        {
+          "id": "b",
+          "text": "太陽把葉片曬熱"
+        },
+        {
+          "id": "c",
+          "text": "風吹動葉片轉動"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "流動的空氣吹動葉片，葉片轉動就能發電。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-dry-food",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "prompt": {
+        "text": "把蘿蔔片放在通風的地方做蘿蔔乾，風幫了什麼忙？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "把水分吹乾"
+        },
+        {
+          "id": "b",
+          "text": "把顏色吹掉"
+        },
+        {
+          "id": "c",
+          "text": "把蘿蔔吹大"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "風會讓食物裡的水分變少，食物就慢慢變乾。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-not-wind",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "prompt": {
+        "text": "下列哪一個主要是利用「裝在裡面的空氣」，不是利用風？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "風箏"
+        },
+        {
+          "id": "b",
+          "text": "游泳圈"
+        },
+        {
+          "id": "c",
+          "text": "帆船"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "游泳圈裡面充了空氣才會浮；帆船和風箏都要靠風。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-cut-trees",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "prompt": {
+        "text": "為什麼隨便砍掉很多樹，會讓空氣變差？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "空氣會全部跑進泥土裡"
+        },
+        {
+          "id": "b",
+          "text": "砍下來的樹會變成廢氣"
+        },
+        {
+          "id": "c",
+          "text": "泥土容易被風吹得到處飛"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "泥土沒有植物蓋住，風一吹就塵土飛揚，空氣就變差了。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-pollution-act",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "prompt": {
+        "text": "下列哪一種行為會造成空氣汙染？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "在田裡燃燒稻草"
+        },
+        {
+          "id": "b",
+          "text": "在陽台種很多花"
+        },
+        {
+          "id": "c",
+          "text": "騎腳踏車去上學"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "燃燒稻草會冒出濃煙和難聞的氣味，汙染空氣。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-clean-power",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "prompt": {
+        "text": "下列哪一種發電方式，對空氣的汙染最少？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "燃燒石油發電"
+        },
+        {
+          "id": "b",
+          "text": "風力發電"
+        },
+        {
+          "id": "c",
+          "text": "燃燒煤炭發電"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "風力發電不用燃燒東西，發電時不會冒出廢氣。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-flag-normal",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "prompt": {
+        "text": "空氣品質「普通」時，學校會掛什麼顏色的旗子？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "黃旗"
+        },
+        {
+          "id": "b",
+          "text": "紅旗"
+        },
+        {
+          "id": "c",
+          "text": "綠旗"
+        },
+        {
+          "id": "d",
+          "text": "橘旗"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "綠旗是良好，黃旗是普通，橘旗是敏感，紅旗是不良。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-flag-worst",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "prompt": {
+        "text": "下列哪一種旗子，代表空氣品質最差？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "紅旗"
+        },
+        {
+          "id": "b",
+          "text": "褐紅旗"
+        },
+        {
+          "id": "c",
+          "text": "橘旗"
+        },
+        {
+          "id": "d",
+          "text": "紫旗"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "褐紅旗代表「危害」，是 6 種旗子裡空氣品質最差的。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-flag-orange",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "prompt": {
+        "text": "學校掛橘旗時，哪些人特別要注意？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "坐在教室前面的人"
+        },
+        {
+          "id": "b",
+          "text": "有氣喘或過敏的人"
+        },
+        {
+          "id": "c",
+          "text": "長得比較高的人"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "橘旗代表「敏感」，身體比較敏感的人要特別留意。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-flag-purple",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-3",
+        "situation"
+      ],
+      "prompt": {
+        "text": "學校掛出紫旗，班上原本要去校外健行。怎麼做比較好？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "多帶一些水"
+        },
+        {
+          "id": "b",
+          "text": "走快一點"
+        },
+        {
+          "id": "c",
+          "text": "改天再去"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "紫旗代表空氣品質非常不良，要先暫停戶外活動。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-zoo-trip",
+      "type": "single-choice",
+      "tags": [
+        "lesson-3-3",
+        "situation"
+      ],
+      "prompt": {
+        "text": "全班要去很遠的動物園，怎麼去比較不會汙染空氣？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "一起搭捷運"
+        },
+        {
+          "id": "b",
+          "text": "每人各坐一輛計程車"
+        },
+        {
+          "id": "c",
+          "text": "每家各開一輛車"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "很多人一起搭大眾運輸工具，車子比較少，排放的廢氣也比較少。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-flag-order",
+      "type": "true-false",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "prompt": {
+        "text": "紫旗的空氣品質比黃旗好。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "黃旗是普通，紫旗是非常不良，所以黃旗的空氣品質比較好。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-car-gas",
+      "type": "true-false",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "prompt": {
+        "text": "汽車和機車排放的廢氣會汙染空氣。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "所以要多走路、騎腳踏車，或搭大眾運輸工具。"
+      }
+    },
+    {
+      "id": "zr.115-1.kh-g3.u3.q-flags-match",
+      "type": "matching",
+      "tags": [
+        "lesson-3-3"
+      ],
+      "prompt": {
+        "text": "把空氣品質旗幟和它代表的意思配起來。"
+      },
+      "left": [
+        {
+          "id": "green",
+          "text": "綠旗",
+          "image": {
+            "emoji": "🟢",
+            "alt": "綠旗"
+          }
+        },
+        {
+          "id": "yellow",
+          "text": "黃旗",
+          "image": {
+            "emoji": "🟡",
+            "alt": "黃旗"
+          }
+        },
+        {
+          "id": "orange",
+          "text": "橘旗",
+          "image": {
+            "emoji": "🟠",
+            "alt": "橘旗"
+          }
+        },
+        {
+          "id": "red",
+          "text": "紅旗",
+          "image": {
+            "emoji": "🔴",
+            "alt": "紅旗"
+          }
+        }
+      ],
+      "right": [
+        {
+          "id": "good",
+          "text": "良好"
+        },
+        {
+          "id": "sensitive",
+          "text": "敏感"
+        },
+        {
+          "id": "bad",
+          "text": "不良"
+        },
+        {
+          "id": "normal",
+          "text": "普通"
+        }
+      ],
+      "pairs": [
+        [
+          "green",
+          "good"
+        ],
+        [
+          "yellow",
+          "normal"
+        ],
+        [
+          "orange",
+          "sensitive"
+        ],
+        [
+          "red",
+          "bad"
+        ]
+      ],
+      "explanation": {
+        "text": "綠旗良好、黃旗普通、橘旗敏感、紅旗不良；更糟的還有紫旗和褐紅旗。"
       }
     }
   ]

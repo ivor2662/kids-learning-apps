@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>從三種高度看量筒的水面</title>
+  <path d="M280,139 Q284,150 308.0,150 Q332,150 336,139 V268 H280 Z" style="fill:var(--zr-water,#8ecdf2)" fill-opacity="0.75"/>
+  <path d="M280,139 Q284,150 308.0,150 Q332,150 336,139" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M274,30 L280,38 V268 H336 V30" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M258,278 H358" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>
+  <path d="M280,250 H298" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M280,230 H292" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M280,210 H292" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M280,190 H292" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M280,170 H292" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M280,150 H298" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M280,130 H292" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M280,110 H292" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M280,90 H292" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M280,70 H292" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M280,50 H298" fill="none" stroke="currentColor" stroke-width="2"/>
+  <path d="M120,62 C132,47 154,47 166,62 C154,77 132,77 120,62 Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="150" cy="62" r="8" fill="currentColor"/>
+  <path d="M120,150 C132,135 154,135 166,150 C154,165 132,165 120,150 Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="150" cy="150" r="8" fill="currentColor"/>
+  <path d="M120,238 C132,223 154,223 166,238 C154,253 132,253 120,238 Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="150" cy="238" r="8" fill="currentColor"/>
+  <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="7 6"><path d="M174,70 L304,148"/><path d="M174,150 H304"/><path d="M174,230 L304,152"/></g>
+</svg>

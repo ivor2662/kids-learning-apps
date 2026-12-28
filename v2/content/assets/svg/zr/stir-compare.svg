@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>兩杯加了一樣多食鹽的水</title>
+  <path d="M40,130 H160 V256 H40 Z" style="fill:var(--zr-water,#8ecdf2)" fill-opacity="0.75"/>
+  <path d="M30,66 L38,76 V250 Q38,258 46,258 H154 Q162,258 162,250 V66" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M38,130 H162" fill="none" stroke="currentColor" stroke-width="2" stroke-opacity="0.6"/>
+  <path d="M240,130 H360 V256 H240 Z" style="fill:var(--zr-water,#8ecdf2)" fill-opacity="0.75"/>
+  <path d="M230,66 L238,76 V250 Q238,258 246,258 H354 Q362,258 362,250 V66" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M238,130 H362" fill="none" stroke="currentColor" stroke-width="2" stroke-opacity="0.6"/>
+  <rect x="246.5" y="247.5" width="7" height="7" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="1.3"/>
+  <rect x="258.5" y="247.5" width="7" height="7" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="1.3"/>
+  <rect x="270.5" y="247.5" width="7" height="7" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="1.3"/>
+  <rect x="282.5" y="247.5" width="7" height="7" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="1.3"/>
+  <rect x="294.5" y="247.5" width="7" height="7" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="1.3"/>
+  <rect x="306.5" y="247.5" width="7" height="7" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="1.3"/>
+  <rect x="318.5" y="247.5" width="7" height="7" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="1.3"/>
+  <rect x="330.5" y="247.5" width="7" height="7" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="1.3"/>
+  <rect x="342.5" y="247.5" width="7" height="7" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="1.3"/>
+  <rect x="248.5" y="238.5" width="7" height="7" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="1.3"/>
+  <rect x="260.5" y="238.5" width="7" height="7" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="1.3"/>
+  <rect x="272.5" y="238.5" width="7" height="7" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="1.3"/>
+  <rect x="284.5" y="238.5" width="7" height="7" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="1.3"/>
+  <rect x="296.5" y="238.5" width="7" height="7" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="1.3"/>
+  <rect x="308.5" y="238.5" width="7" height="7" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="1.3"/>
+  <rect x="320.5" y="238.5" width="7" height="7" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="1.3"/>
+  <rect x="268.5" y="229.5" width="7" height="7" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="1.3"/>
+  <rect x="280.5" y="229.5" width="7" height="7" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="1.3"/>
+  <rect x="292.5" y="229.5" width="7" height="7" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="1.3"/>
+  <rect x="304.5" y="229.5" width="7" height="7" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="1.3"/>
+  <rect x="316.5" y="229.5" width="7" height="7" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="1.3"/>
+  <rect x="328.5" y="229.5" width="7" height="7" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="1.3"/>
+  <rect x="270.5" y="220.5" width="7" height="7" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="1.3"/>
+  <rect x="282.5" y="220.5" width="7" height="7" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="1.3"/>
+  <rect x="294.5" y="220.5" width="7" height="7" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="1.3"/>
+  <rect x="306.5" y="220.5" width="7" height="7" style="fill:var(--zr-salt,#f4f1e6)" stroke="currentColor" stroke-width="1.3"/>
+</svg>
