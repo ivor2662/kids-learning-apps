@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>兩個時鐘</title>
+  <circle cx="95" cy="150" r="86" fill="none" stroke="currentColor" stroke-width="3"/>
+  <path d="M95.0,67.0 L95.0,73.0 M103.7,67.5 L103.4,70.4 M112.3,68.8 L111.6,71.8 M120.6,71.1 L119.7,73.9 M128.8,74.2 L127.5,76.9 M136.5,78.1 L133.5,83.3 M143.8,82.9 L142.0,85.3 M150.5,88.3 L148.5,90.6 M156.7,94.5 L154.4,96.5 M162.1,101.2 L159.7,103.0 M166.9,108.5 L161.7,111.5 M170.8,116.2 L168.1,117.5 M173.9,124.4 L171.1,125.3 M176.2,132.7 L173.2,133.4 M177.5,141.3 L174.6,141.6 M178.0,150.0 L172.0,150.0 M177.5,158.7 L174.6,158.4 M176.2,167.3 L173.2,166.6 M173.9,175.6 L171.1,174.7 M170.8,183.8 L168.1,182.5 M166.9,191.5 L161.7,188.5 M162.1,198.8 L159.7,197.0 M156.7,205.5 L154.4,203.5 M150.5,211.7 L148.5,209.4 M143.8,217.1 L142.0,214.7 M136.5,221.9 L133.5,216.7 M128.8,225.8 L127.5,223.1 M120.6,228.9 L119.7,226.1 M112.3,231.2 L111.6,228.2 M103.7,232.5 L103.4,229.6 M95.0,233.0 L95.0,227.0 M86.3,232.5 L86.6,229.6 M77.7,231.2 L78.4,228.2 M69.4,228.9 L70.3,226.1 M61.2,225.8 L62.5,223.1 M53.5,221.9 L56.5,216.7 M46.2,217.1 L48.0,214.7 M39.5,211.7 L41.5,209.4 M33.3,205.5 L35.6,203.5 M27.9,198.8 L30.3,197.0 M23.1,191.5 L28.3,188.5 M19.2,183.8 L21.9,182.5 M16.1,175.6 L18.9,174.7 M13.8,167.3 L16.8,166.6 M12.5,158.7 L15.4,158.4 M12.0,150.0 L18.0,150.0 M12.5,141.3 L15.4,141.6 M13.8,132.7 L16.8,133.4 M16.1,124.4 L18.9,125.3 M19.2,116.2 L21.9,117.5 M23.1,108.5 L28.3,111.5 M27.9,101.2 L30.3,103.0 M33.3,94.5 L35.6,96.5 M39.5,88.3 L41.5,90.6 M46.2,82.9 L48.0,85.3 M53.5,78.1 L56.5,83.3 M61.2,74.2 L62.5,76.9 M69.4,71.1 L70.3,73.9 M77.7,68.8 L78.4,71.8 M86.3,67.5 L86.6,70.4" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <text x="129.0" y="97.3" font-family="sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="currentColor">1</text>
+  <text x="153.8" y="122.2" font-family="sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="currentColor">2</text>
+  <text x="162.9" y="156.1" font-family="sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="currentColor">3</text>
+  <text x="153.8" y="190.1" font-family="sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="currentColor">4</text>
+  <text x="129.0" y="215.0" font-family="sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="currentColor">5</text>
+  <text x="95.0" y="224.1" font-family="sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="currentColor">6</text>
+  <text x="61.0" y="215.0" font-family="sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="currentColor">7</text>
+  <text x="36.2" y="190.1" font-family="sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="currentColor">8</text>
+  <text x="27.1" y="156.1" font-family="sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="currentColor">9</text>
+  <text x="36.2" y="122.2" font-family="sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="currentColor">10</text>
+  <text x="61.0" y="97.3" font-family="sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="currentColor">11</text>
+  <text x="95.0" y="88.2" font-family="sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="currentColor">12</text>
+  <path d="M95,150 L126.3,168.1" fill="none" style="stroke:var(--sx-short,#d5402f)" stroke-width="8.2" stroke-linecap="round"/>
+  <path d="M95,150 L95.0,95.0" fill="none" style="stroke:var(--sx-long,#2b6cb0)" stroke-width="4.3" stroke-linecap="round"/>
+  <circle cx="95" cy="150" r="4.7" fill="currentColor"/>
+  <circle cx="305" cy="150" r="86" fill="none" stroke="currentColor" stroke-width="3"/>
+  <path d="M305.0,67.0 L305.0,73.0 M313.7,67.5 L313.4,70.4 M322.3,68.8 L321.6,71.8 M330.6,71.1 L329.7,73.9 M338.8,74.2 L337.5,76.9 M346.5,78.1 L343.5,83.3 M353.8,82.9 L352.0,85.3 M360.5,88.3 L358.5,90.6 M366.7,94.5 L364.4,96.5 M372.1,101.2 L369.7,103.0 M376.9,108.5 L371.7,111.5 M380.8,116.2 L378.1,117.5 M383.9,124.4 L381.1,125.3 M386.2,132.7 L383.2,133.4 M387.5,141.3 L384.6,141.6 M388.0,150.0 L382.0,150.0 M387.5,158.7 L384.6,158.4 M386.2,167.3 L383.2,166.6 M383.9,175.6 L381.1,174.7 M380.8,183.8 L378.1,182.5 M376.9,191.5 L371.7,188.5 M372.1,198.8 L369.7,197.0 M366.7,205.5 L364.4,203.5 M360.5,211.7 L358.5,209.4 M353.8,217.1 L352.0,214.7 M346.5,221.9 L343.5,216.7 M338.8,225.8 L337.5,223.1 M330.6,228.9 L329.7,226.1 M322.3,231.2 L321.6,228.2 M313.7,232.5 L313.4,229.6 M305.0,233.0 L305.0,227.0 M296.3,232.5 L296.6,229.6 M287.7,231.2 L288.4,228.2 M279.4,228.9 L280.3,226.1 M271.2,225.8 L272.5,223.1 M263.5,221.9 L266.5,216.7 M256.2,217.1 L258.0,214.7 M249.5,211.7 L251.5,209.4 M243.3,205.5 L245.6,203.5 M237.9,198.8 L240.3,197.0 M233.1,191.5 L238.3,188.5 M229.2,183.8 L231.9,182.5 M226.1,175.6 L228.9,174.7 M223.8,167.3 L226.8,166.6 M222.5,158.7 L225.4,158.4 M222.0,150.0 L228.0,150.0 M222.5,141.3 L225.4,141.6 M223.8,132.7 L226.8,133.4 M226.1,124.4 L228.9,125.3 M229.2,116.2 L231.9,117.5 M233.1,108.5 L238.3,111.5 M237.9,101.2 L240.3,103.0 M243.3,94.5 L245.6,96.5 M249.5,88.3 L251.5,90.6 M256.2,82.9 L258.0,85.3 M263.5,78.1 L266.5,83.3 M271.2,74.2 L272.5,76.9 M279.4,71.1 L280.3,73.9 M287.7,68.8 L288.4,71.8 M296.3,67.5 L296.6,70.4" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <text x="339.0" y="97.3" font-family="sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="currentColor">1</text>
+  <text x="363.8" y="122.2" font-family="sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="currentColor">2</text>
+  <text x="372.9" y="156.1" font-family="sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="currentColor">3</text>
+  <text x="363.8" y="190.1" font-family="sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="currentColor">4</text>
+  <text x="339.0" y="215.0" font-family="sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="currentColor">5</text>
+  <text x="305.0" y="224.1" font-family="sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="currentColor">6</text>
+  <text x="271.0" y="215.0" font-family="sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="currentColor">7</text>
+  <text x="246.2" y="190.1" font-family="sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="currentColor">8</text>
+  <text x="237.1" y="156.1" font-family="sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="currentColor">9</text>
+  <text x="246.2" y="122.2" font-family="sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="currentColor">10</text>
+  <text x="271.0" y="97.3" font-family="sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="currentColor">11</text>
+  <text x="305.0" y="88.2" font-family="sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="currentColor">12</text>
+  <path d="M305,150 L305.0,186.1" fill="none" style="stroke:var(--sx-short,#d5402f)" stroke-width="8.2" stroke-linecap="round"/>
+  <path d="M305,150 L305.0,95.0" fill="none" style="stroke:var(--sx-long,#2b6cb0)" stroke-width="4.3" stroke-linecap="round"/>
+  <circle cx="305" cy="150" r="4.7" fill="currentColor"/>
+  <path d="M186,150 H212 M204,141 L214,150 L204,159" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

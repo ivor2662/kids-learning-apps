@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>時鐘</title>
+  <circle cx="200" cy="150" r="140" fill="none" stroke="currentColor" stroke-width="4"/>
+  <path d="M200.0,13.0 L200.0,22.8 M214.3,13.8 L213.8,18.6 M228.5,16.0 L227.5,20.8 M242.3,19.7 L240.8,24.4 M255.7,24.8 L253.7,29.3 M268.5,31.4 L263.6,39.8 M280.5,39.2 L277.6,43.1 M291.7,48.2 L288.4,51.8 M301.8,58.3 L298.2,61.6 M310.8,69.5 L306.9,72.4 M318.6,81.5 L310.2,86.4 M325.2,94.3 L320.7,96.3 M330.3,107.7 L325.6,109.2 M334.0,121.5 L329.2,122.5 M336.2,135.7 L331.4,136.2 M337.0,150.0 L327.2,150.0 M336.2,164.3 L331.4,163.8 M334.0,178.5 L329.2,177.5 M330.3,192.3 L325.6,190.8 M325.2,205.7 L320.7,203.7 M318.6,218.5 L310.2,213.6 M310.8,230.5 L306.9,227.6 M301.8,241.7 L298.2,238.4 M291.7,251.8 L288.4,248.2 M280.5,260.8 L277.6,256.9 M268.5,268.6 L263.6,260.2 M255.7,275.2 L253.7,270.7 M242.3,280.3 L240.8,275.6 M228.5,284.0 L227.5,279.2 M214.3,286.2 L213.8,281.4 M200.0,287.0 L200.0,277.2 M185.7,286.2 L186.2,281.4 M171.5,284.0 L172.5,279.2 M157.7,280.3 L159.2,275.6 M144.3,275.2 L146.3,270.7 M131.5,268.6 L136.4,260.2 M119.5,260.8 L122.4,256.9 M108.3,251.8 L111.6,248.2 M98.2,241.7 L101.8,238.4 M89.2,230.5 L93.1,227.6 M81.4,218.5 L89.8,213.6 M74.8,205.7 L79.3,203.7 M69.7,192.3 L74.4,190.8 M66.0,178.5 L70.8,177.5 M63.8,164.3 L68.6,163.8 M63.0,150.0 L72.8,150.0 M63.8,135.7 L68.6,136.2 M66.0,121.5 L70.8,122.5 M69.7,107.7 L74.4,109.2 M74.8,94.3 L79.3,96.3 M81.4,81.5 L89.8,86.4 M89.2,69.5 L93.1,72.4 M98.2,58.3 L101.8,61.6 M108.3,48.2 L111.6,51.8 M119.5,39.2 L122.4,43.1 M131.5,31.4 L136.4,39.8 M144.3,24.8 L146.3,29.3 M157.7,19.7 L159.2,24.4 M171.5,16.0 L172.5,20.8 M185.7,13.8 L186.2,18.6" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="255.3" y="63.6" font-family="sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="currentColor">1</text>
+  <text x="295.8" y="104.1" font-family="sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="currentColor">2</text>
+  <text x="310.6" y="159.4" font-family="sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="currentColor">3</text>
+  <text x="295.8" y="214.7" font-family="sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="currentColor">4</text>
+  <text x="255.3" y="255.1" font-family="sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="currentColor">5</text>
+  <text x="200.0" y="270.0" font-family="sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="currentColor">6</text>
+  <text x="144.7" y="255.1" font-family="sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="currentColor">7</text>
+  <text x="104.2" y="214.7" font-family="sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="currentColor">8</text>
+  <text x="89.4" y="159.4" font-family="sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="currentColor">9</text>
+  <text x="104.2" y="104.1" font-family="sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="currentColor">10</text>
+  <text x="144.7" y="63.6" font-family="sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="currentColor">11</text>
+  <text x="200.0" y="48.8" font-family="sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="currentColor">12</text>
+  <path d="M200,150 L200.0,91.2" fill="none" style="stroke:var(--sx-short,#d5402f)" stroke-width="13.3" stroke-linecap="round"/>
+  <path d="M200,150 L200.0,60.4" fill="none" style="stroke:var(--sx-long,#2b6cb0)" stroke-width="7.0" stroke-linecap="round"/>
+  <circle cx="200" cy="150" r="7.7" fill="currentColor"/>
+</svg>

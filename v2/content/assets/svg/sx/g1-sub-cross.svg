@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>圓形</title>
+  <circle cx="65" cy="95" r="32" style="fill:var(--sx-b,#7fb7e6)" fill-opacity="0.6" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="155" cy="95" r="32" style="fill:var(--sx-b,#7fb7e6)" fill-opacity="0.6" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="245" cy="95" r="32" style="fill:var(--sx-b,#7fb7e6)" fill-opacity="0.6" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="335" cy="95" r="32" style="fill:var(--sx-b,#7fb7e6)" fill-opacity="0.6" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="65" cy="205" r="32" style="fill:var(--sx-b,#7fb7e6)" fill-opacity="0.6" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="155" cy="205" r="32" style="fill:var(--sx-b,#7fb7e6)" fill-opacity="0.6" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M117,167 L193,243 M193,167 L117,243" fill="none" style="stroke:var(--sx-d,#d5402f)" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="245" cy="205" r="32" style="fill:var(--sx-b,#7fb7e6)" fill-opacity="0.6" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M207,167 L283,243 M283,167 L207,243" fill="none" style="stroke:var(--sx-d,#d5402f)" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="335" cy="205" r="32" style="fill:var(--sx-b,#7fb7e6)" fill-opacity="0.6" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M297,167 L373,243 M373,167 L297,243" fill="none" style="stroke:var(--sx-d,#d5402f)" stroke-width="7" stroke-linecap="round"/>
+</svg>

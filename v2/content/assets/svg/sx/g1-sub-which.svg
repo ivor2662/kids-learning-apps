@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>三排圓形</title>
+  <circle cx="100" cy="52" r="20" style="fill:var(--sx-b,#7fb7e6)" fill-opacity="0.6" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="152" cy="52" r="20" style="fill:var(--sx-b,#7fb7e6)" fill-opacity="0.6" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="204" cy="52" r="20" style="fill:var(--sx-b,#7fb7e6)" fill-opacity="0.6" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M181,29 L227,75 M227,29 L181,75" fill="none" style="stroke:var(--sx-d,#d5402f)" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="256" cy="52" r="20" style="fill:var(--sx-b,#7fb7e6)" fill-opacity="0.6" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M233,29 L279,75 M279,29 L233,75" fill="none" style="stroke:var(--sx-d,#d5402f)" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="308" cy="52" r="20" style="fill:var(--sx-b,#7fb7e6)" fill-opacity="0.6" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M285,29 L331,75 M331,29 L285,75" fill="none" style="stroke:var(--sx-d,#d5402f)" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="360" cy="52" r="20" style="fill:var(--sx-b,#7fb7e6)" fill-opacity="0.6" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M337,29 L383,75 M383,29 L337,75" fill="none" style="stroke:var(--sx-d,#d5402f)" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="100" cy="150" r="20" style="fill:var(--sx-b,#7fb7e6)" fill-opacity="0.6" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="152" cy="150" r="20" style="fill:var(--sx-b,#7fb7e6)" fill-opacity="0.6" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="204" cy="150" r="20" style="fill:var(--sx-b,#7fb7e6)" fill-opacity="0.6" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="256" cy="150" r="20" style="fill:var(--sx-b,#7fb7e6)" fill-opacity="0.6" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="308" cy="150" r="20" style="fill:var(--sx-b,#7fb7e6)" fill-opacity="0.6" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M285,127 L331,173 M331,127 L285,173" fill="none" style="stroke:var(--sx-d,#d5402f)" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="360" cy="150" r="20" style="fill:var(--sx-b,#7fb7e6)" fill-opacity="0.6" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M337,127 L383,173 M383,127 L337,173" fill="none" style="stroke:var(--sx-d,#d5402f)" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="100" cy="248" r="20" style="fill:var(--sx-b,#7fb7e6)" fill-opacity="0.6" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="152" cy="248" r="20" style="fill:var(--sx-b,#7fb7e6)" fill-opacity="0.6" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="204" cy="248" r="20" style="fill:var(--sx-b,#7fb7e6)" fill-opacity="0.6" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M181,225 L227,271 M227,225 L181,271" fill="none" style="stroke:var(--sx-d,#d5402f)" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="256" cy="248" r="20" style="fill:var(--sx-b,#7fb7e6)" fill-opacity="0.6" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M233,225 L279,271 M279,225 L233,271" fill="none" style="stroke:var(--sx-d,#d5402f)" stroke-width="5" stroke-linecap="round"/>
+</svg>

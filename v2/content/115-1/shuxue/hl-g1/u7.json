@@ -1,0 +1,1450 @@
+{
+  "schemaVersion": 1,
+  "unitId": "sx.115-1.hl-g1.u7",
+  "subject": "shuxue",
+  "semester": "115-1",
+  "grade": 1,
+  "order": 7,
+  "title": "10以內的減法",
+  "titleZhuyin": "- - ㄧˇ ㄋㄟˋ ˙ㄉㄜ ㄐㄧㄢˇ ㄈㄚˇ",
+  "note": "範圍依上述課程計畫的學習目標與活動內容；題目、數字、情境與解析自行編寫，未與課本、習作逐頁比對，也未照抄。注音標實際讀音：「一」「不」標變調，輕聲用 ˙；數字與符號標 -；沒有國字的文字不附注音。量詞「個」依孩子的評量本標輕聲 ˙ㄍㄜ。圖片為自繪 SVG 或 emoji。",
+  "source": {
+    "schoolYear": 115,
+    "term": 1,
+    "publisher": "翰林",
+    "book": "數學 1 上",
+    "lesson": "第七單元 10 以內的減法（7-1 減法算式、7-2 0 的減法、7-3 減法練習、7-4 加一加、減一減）",
+    "refs": [
+      "臺北市康寧國小 114 學年度第一學期一年級數學課程計畫（翰林版）：https://tten.tp.edu.tw/Login/Downment?grade=1&spid=fa2b81dc-cd56-4994-9f0a-112847ac26ab&subject=AddMathematics",
+      "臺北市龍安國小 111 學年度第一學期一年級數學課程計畫（翰林版第 1 冊；用來確認有沒有教比較型減法與＞＜符號）：https://tten.tp.edu.tw/Login/Downment?grade=1&spid=32eb406a-8f5f-4525-8054-6ba201010e1d&subject=Mathematics",
+      "彰化縣源泉國小、大成國小 115 學年度第一學期一年級數學課程計畫（翰林版 1 上，只查到公開摘要；第九單元節名一致）：https://www.curriculum.chc.edu.tw/",
+      "期末考範圍第六～九單元由家長提供；四個單元的名稱與順序，和家長提供的評量本目錄照片一致（2026-12-28）",
+      "題型與用語和孩子使用的翰林《數學學力評量 1 上》第 27、28、30、31、33～36、39～41 回重點核對過（家長提供照片，2026-12-28）；只對照知識點，沒有抄錄題目",
+      "注音：教育部《重編國語辭典修訂本》讀音（g0v moedict-data），破音字依語詞選讀音"
+    ],
+    "verifiedAt": "2026-12-28",
+    "status": "verified"
+  },
+  "items": [
+    {
+      "id": "sx.115-1.hl-g1.u7.k-minus",
+      "kind": "card",
+      "tags": [
+        "lesson-7-1"
+      ],
+      "front": {
+        "text": "「−」叫什麼？什麼時候用？",
+        "zhuyin": "- - - ㄐㄧㄠˋ ㄕㄣˊ ˙ㄇㄜ - ㄕㄣˊ ˙ㄇㄜ ㄕˊ ㄏㄡˋ ㄩㄥˋ -",
+        "image": {
+          "emoji": "➖",
+          "alt": "「−」叫什麼？什麼時候用？"
+        }
+      },
+      "back": {
+        "text": "「−」是減號。要算還剩多少，或是相差多少，都用減法。",
+        "zhuyin": "- - - ㄕˋ ㄐㄧㄢˇ ㄏㄠˋ - ㄧㄠˋ ㄙㄨㄢˋ ㄏㄞˊ ㄕㄥˋ ㄉㄨㄛ ㄕㄠˇ - ㄏㄨㄛˋ ㄕˋ ㄒㄧㄤ ㄔㄚ ㄉㄨㄛ ㄕㄠˇ - ㄉㄡ ㄩㄥˋ ㄐㄧㄢˇ ㄈㄚˇ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.k-read-minus",
+      "kind": "card",
+      "tags": [
+        "lesson-7-1"
+      ],
+      "front": {
+        "text": "7−3＝4，怎麼念？",
+        "zhuyin": "- - - - - - ㄗㄣˇ ˙ㄇㄜ ㄋㄧㄢˋ -",
+        "image": {
+          "emoji": "📖",
+          "alt": "7−3＝4，怎麼念？"
+        }
+      },
+      "back": {
+        "text": "七減三等於四。",
+        "zhuyin": "ㄑㄧ ㄐㄧㄢˇ ㄙㄢ ㄉㄥˇ ㄩˊ ㄙˋ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.k-how-many-more",
+      "kind": "card",
+      "tags": [
+        "lesson-7-1"
+      ],
+      "front": {
+        "text": "怎麼算多幾個？",
+        "zhuyin": "ㄗㄣˇ ˙ㄇㄜ ㄙㄨㄢˋ ㄉㄨㄛ ㄐㄧˇ ˙ㄍㄜ -",
+        "image": {
+          "emoji": "🤝",
+          "alt": "怎麼算多幾個？"
+        }
+      },
+      "back": {
+        "text": "1個對1個連起來，剩下的就是多出來的。大的數減小的數。",
+        "zhuyin": "- ˙ㄍㄜ ㄉㄨㄟˋ - ˙ㄍㄜ ㄌㄧㄢˊ ㄑㄧˇ ㄌㄞˊ - ㄕㄥˋ ㄒㄧㄚˋ ˙ㄉㄜ ㄐㄧㄡˋ ㄕˋ ㄉㄨㄛ ㄔㄨ ㄌㄞˊ ˙ㄉㄜ - ㄉㄚˋ ˙ㄉㄜ ㄕㄨˋ ㄐㄧㄢˇ ㄒㄧㄠˇ ˙ㄉㄜ ㄕㄨˋ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.k-minus-zero",
+      "kind": "card",
+      "tags": [
+        "lesson-7-2"
+      ],
+      "front": {
+        "text": "減0以後，答案會怎樣？",
+        "zhuyin": "ㄐㄧㄢˇ - ㄧˇ ㄏㄡˋ - ㄉㄚˊ ㄢˋ ㄏㄨㄟˋ ㄗㄣˇ ㄧㄤˋ -",
+        "image": {
+          "emoji": "⭕",
+          "alt": "減0以後，答案會怎樣？"
+        }
+      },
+      "back": {
+        "text": "沒有拿走，答案和原來的數一樣。5−0＝5。",
+        "zhuyin": "ㄇㄟˊ ㄧㄡˇ ㄋㄚˊ ㄗㄡˇ - ㄉㄚˊ ㄢˋ ㄏㄢˋ ㄩㄢˊ ㄌㄞˊ ˙ㄉㄜ ㄕㄨˋ ㄧˊ ㄧㄤˋ - - - - - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.k-minus-all",
+      "kind": "card",
+      "tags": [
+        "lesson-7-2"
+      ],
+      "front": {
+        "text": "全部拿走，答案會怎樣？",
+        "zhuyin": "ㄑㄩㄢˊ ㄅㄨˋ ㄋㄚˊ ㄗㄡˇ - ㄉㄚˊ ㄢˋ ㄏㄨㄟˋ ㄗㄣˇ ㄧㄤˋ -",
+        "image": {
+          "emoji": "🫙",
+          "alt": "全部拿走，答案會怎樣？"
+        }
+      },
+      "back": {
+        "text": "全部沒有了，答案是0。6−6＝0。",
+        "zhuyin": "ㄑㄩㄢˊ ㄅㄨˋ ㄇㄟˊ ㄧㄡˇ ˙ㄌㄜ - ㄉㄚˊ ㄢˋ ㄕˋ - - - - - - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.k-one-less",
+      "kind": "card",
+      "tags": [
+        "lesson-7-3"
+      ],
+      "front": {
+        "text": "多減1，答案會怎樣？",
+        "zhuyin": "ㄉㄨㄛ ㄐㄧㄢˇ - - ㄉㄚˊ ㄢˋ ㄏㄨㄟˋ ㄗㄣˇ ㄧㄤˋ -",
+        "image": {
+          "emoji": "👇",
+          "alt": "多減1，答案會怎樣？"
+        }
+      },
+      "back": {
+        "text": "答案會少1。8−2＝6，8−3＝5。",
+        "zhuyin": "ㄉㄚˊ ㄢˋ ㄏㄨㄟˋ ㄕㄠˇ - - - - - - - - - - - - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.k-choose",
+      "kind": "card",
+      "tags": [
+        "lesson-7-4"
+      ],
+      "front": {
+        "text": "什麼時候用加法？什麼時候用減法？",
+        "zhuyin": "ㄕㄣˊ ˙ㄇㄜ ㄕˊ ㄏㄡˋ ㄩㄥˋ ㄐㄧㄚ ㄈㄚˇ - ㄕㄣˊ ˙ㄇㄜ ㄕˊ ㄏㄡˋ ㄩㄥˋ ㄐㄧㄢˇ ㄈㄚˇ -",
+        "image": {
+          "emoji": "🤔",
+          "alt": "什麼時候用加法？什麼時候用減法？"
+        }
+      },
+      "back": {
+        "text": "合起來，用加法。還剩多少、相差多少，用減法。知道少的，要算多的，用加法。",
+        "zhuyin": "ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ - ㄩㄥˋ ㄐㄧㄚ ㄈㄚˇ - ㄏㄞˊ ㄕㄥˋ ㄉㄨㄛ ㄕㄠˇ - ㄒㄧㄤ ㄔㄚ ㄉㄨㄛ ㄕㄠˇ - ㄩㄥˋ ㄐㄧㄢˇ ㄈㄚˇ - ㄓ ㄉㄠˋ ㄕㄠˇ ˙ㄉㄜ - ㄧㄠˋ ㄙㄨㄢˋ ㄉㄨㄛ ˙ㄉㄜ - ㄩㄥˋ ㄐㄧㄚ ㄈㄚˇ -"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "sx.115-1.hl-g1.u7.q-c5-2",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-1"
+      ],
+      "prompt": {
+        "text": "5−2＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "5個拿走2個，還剩3個。",
+        "zhuyin": "- ˙ㄍㄜ ㄋㄚˊ ㄗㄡˇ - ˙ㄍㄜ - ㄏㄞˊ ㄕㄥˋ - ˙ㄍㄜ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-c7-4",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-1"
+      ],
+      "prompt": {
+        "text": "7−4＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "7個拿走4個，還剩3個。",
+        "zhuyin": "- ˙ㄍㄜ ㄋㄚˊ ㄗㄡˇ - ˙ㄍㄜ - ㄏㄞˊ ㄕㄥˋ - ˙ㄍㄜ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-crossed",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看圖，拿走3個以後，還剩幾個？",
+        "zhuyin": "ㄎㄢˋ ㄊㄨˊ - ㄋㄚˊ ㄗㄡˇ - ˙ㄍㄜ ㄧˇ ㄏㄡˋ - ㄏㄞˊ ㄕㄥˋ ㄐㄧˇ ˙ㄍㄜ -",
+        "image": {
+          "asset": "sx/g1-sub-cross.svg",
+          "alt": "8 個圓形，其中 3 個打叉"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "3個",
+          "zhuyin": "- ˙ㄍㄜ"
+        },
+        {
+          "id": "b",
+          "text": "8個",
+          "zhuyin": "- ˙ㄍㄜ"
+        },
+        {
+          "id": "c",
+          "text": "5個",
+          "zhuyin": "- ˙ㄍㄜ"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "8−3＝5，還剩5個。",
+        "zhuyin": "- - - - - - ㄏㄞˊ ㄕㄥˋ - ˙ㄍㄜ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-which-fish",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-1"
+      ],
+      "prompt": {
+        "text": "池子裡有7條魚，游走2條。要算還剩幾條，用哪個算式？",
+        "zhuyin": "ㄔˊ ˙ㄗ ㄌㄧˇ ㄧㄡˇ - ㄊㄧㄠˊ ㄩˊ - ㄧㄡˊ ㄗㄡˇ - ㄊㄧㄠˊ - ㄧㄠˋ ㄙㄨㄢˋ ㄏㄞˊ ㄕㄥˋ ㄐㄧˇ ㄊㄧㄠˊ - ㄩㄥˋ ㄋㄚˇ ˙ㄍㄜ ㄙㄨㄢˋ ㄕˋ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "7−2"
+        },
+        {
+          "id": "b",
+          "text": "2＋2"
+        },
+        {
+          "id": "c",
+          "text": "7＋2"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "游走了，會變少，用減法：7−2。",
+        "zhuyin": "ㄧㄡˊ ㄗㄡˇ ˙ㄌㄜ - ㄏㄨㄟˋ ㄅㄧㄢˋ ㄕㄠˇ - ㄩㄥˋ ㄐㄧㄢˇ ㄈㄚˇ - - - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-which-pic",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "哪個圖是6−2＝4？",
+        "zhuyin": "ㄋㄚˇ ˙ㄍㄜ ㄊㄨˊ ㄕˋ - - - - - -",
+        "image": {
+          "asset": "sx/g1-sub-which.svg",
+          "alt": "三排圓形，標上 1 到 3 號：1 號 6 個，其中 4 個打叉；2 號 6 個，其中 2 個打叉；3 號 4 個，其中 2 個打叉",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.1,
+              "y": 0.173
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.1,
+              "y": 0.5
+            },
+            {
+              "id": "h3",
+              "label": "3",
+              "x": 0.1,
+              "y": 0.827
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "1號",
+          "zhuyin": "- ㄏㄠˋ"
+        },
+        {
+          "id": "b",
+          "text": "2號",
+          "zhuyin": "- ㄏㄠˋ"
+        },
+        {
+          "id": "c",
+          "text": "3號",
+          "zhuyin": "- ㄏㄠˋ"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "2號有6個，拿走2個，還剩4個。1號拿走了4個，3號只有4個。",
+        "zhuyin": "- ㄏㄠˋ ㄧㄡˇ - ˙ㄍㄜ - ㄋㄚˊ ㄗㄡˇ - ˙ㄍㄜ - ㄏㄞˊ ㄕㄥˋ - ˙ㄍㄜ - - ㄏㄠˋ ㄋㄚˊ ㄗㄡˇ ˙ㄌㄜ - ˙ㄍㄜ - - ㄏㄠˋ ㄓˇ ㄧㄡˇ - ˙ㄍㄜ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-more-pic",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看圖，三角形比圓形多幾個？",
+        "zhuyin": "ㄎㄢˋ ㄊㄨˊ - ㄙㄢ ㄐㄧㄠˇ ㄒㄧㄥˊ ㄅㄧˇ ㄩㄢˊ ㄒㄧㄥˊ ㄉㄨㄛ ㄐㄧˇ ˙ㄍㄜ -",
+        "image": {
+          "asset": "sx/g1-compare.svg",
+          "alt": "上排 7 個圓形，下排 9 個三角形，一個對一個連起來"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "7個",
+          "zhuyin": "- ˙ㄍㄜ"
+        },
+        {
+          "id": "b",
+          "text": "3個",
+          "zhuyin": "- ˙ㄍㄜ"
+        },
+        {
+          "id": "c",
+          "text": "2個",
+          "zhuyin": "- ˙ㄍㄜ"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "三角形有9個，圓形有7個，9−7＝2，多2個。",
+        "zhuyin": "ㄙㄢ ㄐㄧㄠˇ ㄒㄧㄥˊ ㄧㄡˇ - ˙ㄍㄜ - ㄩㄢˊ ㄒㄧㄥˊ ㄧㄡˇ - ˙ㄍㄜ - - - - - - - ㄉㄨㄛ - ˙ㄍㄜ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-more-eq",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-1"
+      ],
+      "prompt": {
+        "text": "有8顆紅球和6顆藍球。要算紅球比藍球多幾顆，用哪個算式？",
+        "zhuyin": "ㄧㄡˇ - ㄎㄜ ㄏㄨㄥˊ ㄑㄧㄡˊ ㄏㄢˋ - ㄎㄜ ㄌㄢˊ ㄑㄧㄡˊ - ㄧㄠˋ ㄙㄨㄢˋ ㄏㄨㄥˊ ㄑㄧㄡˊ ㄅㄧˇ ㄌㄢˊ ㄑㄧㄡˊ ㄉㄨㄛ ㄐㄧˇ ㄎㄜ - ㄩㄥˋ ㄋㄚˇ ˙ㄍㄜ ㄙㄨㄢˋ ㄕˋ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "8−6"
+        },
+        {
+          "id": "b",
+          "text": "8−2"
+        },
+        {
+          "id": "c",
+          "text": "6−2"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "大的數減小的數：8−6＝2，多2顆。",
+        "zhuyin": "ㄉㄚˋ ˙ㄉㄜ ㄕㄨˋ ㄐㄧㄢˇ ㄒㄧㄠˇ ˙ㄉㄜ ㄕㄨˋ - - - - - - - ㄉㄨㄛ - ㄎㄜ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-t9-6",
+      "type": "true-false",
+      "tags": [
+        "lesson-7-1"
+      ],
+      "prompt": {
+        "text": "9比6多3。",
+        "zhuyin": "- ㄅㄧˇ - ㄉㄨㄛ - -"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "9−6＝3，多3。",
+        "zhuyin": "- - - - - - ㄉㄨㄛ - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-t5-8",
+      "type": "true-false",
+      "tags": [
+        "lesson-7-1"
+      ],
+      "prompt": {
+        "text": "5比8少2。",
+        "zhuyin": "- ㄅㄧˇ - ㄕㄠˇ - -"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "8−5＝3，5比8少3。",
+        "zhuyin": "- - - - - - - ㄅㄧˇ - ㄕㄠˇ - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-more-stickers",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "小安有9張貼紙，小樂有4張貼紙。小安比小樂多幾張？",
+        "zhuyin": "ㄒㄧㄠˇ ㄢ ㄧㄡˇ - ㄓㄤ ㄊㄧㄝ ㄓˇ - ㄒㄧㄠˇ ㄌㄜˋ ㄧㄡˇ - ㄓㄤ ㄊㄧㄝ ㄓˇ - ㄒㄧㄠˇ ㄢ ㄅㄧˇ ㄒㄧㄠˇ ㄌㄜˋ ㄉㄨㄛ ㄐㄧˇ ㄓㄤ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "4張",
+          "zhuyin": "- ㄓㄤ"
+        },
+        {
+          "id": "b",
+          "text": "5張",
+          "zhuyin": "- ㄓㄤ"
+        },
+        {
+          "id": "c",
+          "text": "6張",
+          "zhuyin": "- ㄓㄤ"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "9−4＝5，多5張。",
+        "zhuyin": "- - - - - - ㄉㄨㄛ - ㄓㄤ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-less-pens",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "小樂有3枝筆，小安有10枝筆。小樂比小安少幾枝？",
+        "zhuyin": "ㄒㄧㄠˇ ㄌㄜˋ ㄧㄡˇ - ㄓ ㄅㄧˇ - ㄒㄧㄠˇ ㄢ ㄧㄡˇ - - ㄓ ㄅㄧˇ - ㄒㄧㄠˇ ㄌㄜˋ ㄅㄧˇ ㄒㄧㄠˇ ㄢ ㄕㄠˇ ㄐㄧˇ ㄓ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "3枝",
+          "zhuyin": "- ㄓ"
+        },
+        {
+          "id": "b",
+          "text": "8枝",
+          "zhuyin": "- ㄓ"
+        },
+        {
+          "id": "c",
+          "text": "7枝",
+          "zhuyin": "- ㄓ"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "10−3＝7，少7枝。",
+        "zhuyin": "- - - - - - - ㄕㄠˇ - ㄓ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-t6-1",
+      "type": "true-false",
+      "tags": [
+        "lesson-7-1"
+      ],
+      "prompt": {
+        "text": "6−1＝5。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "6個拿走1個，還剩5個。",
+        "zhuyin": "- ˙ㄍㄜ ㄋㄚˊ ㄗㄡˇ - ˙ㄍㄜ - ㄏㄞˊ ㄕㄥˋ - ˙ㄍㄜ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-t9-3",
+      "type": "true-false",
+      "tags": [
+        "lesson-7-1"
+      ],
+      "prompt": {
+        "text": "9−3＝7。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "9−3＝6。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-candy",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "盒子裡有9顆糖，吃掉4顆。還剩幾顆？",
+        "zhuyin": "ㄏㄜˊ ˙ㄗ ㄌㄧˇ ㄧㄡˇ - ㄎㄜ ㄊㄤˊ - ㄔ ㄉㄧㄠˋ - ㄎㄜ - ㄏㄞˊ ㄕㄥˋ ㄐㄧˇ ㄎㄜ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "5顆",
+          "zhuyin": "- ㄎㄜ"
+        },
+        {
+          "id": "b",
+          "text": "4顆",
+          "zhuyin": "- ㄎㄜ"
+        },
+        {
+          "id": "c",
+          "text": "6顆",
+          "zhuyin": "- ㄎㄜ"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "9−4＝5，還剩5顆。",
+        "zhuyin": "- - - - - - ㄏㄞˊ ㄕㄥˋ - ㄎㄜ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-pencils",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "有10枝筆，7個小朋友每人拿1枝。還剩幾枝？",
+        "zhuyin": "ㄧㄡˇ - - ㄓ ㄅㄧˇ - - ˙ㄍㄜ ㄒㄧㄠˇ ㄆㄥˊ ㄧㄡˇ ㄇㄟˇ ㄖㄣˊ ㄋㄚˊ - ㄓ - ㄏㄞˊ ㄕㄥˋ ㄐㄧˇ ㄓ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "7枝",
+          "zhuyin": "- ㄓ"
+        },
+        {
+          "id": "b",
+          "text": "3枝",
+          "zhuyin": "- ㄓ"
+        },
+        {
+          "id": "c",
+          "text": "2枝",
+          "zhuyin": "- ㄓ"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "拿走7枝，10−7＝3，還剩3枝。",
+        "zhuyin": "ㄋㄚˊ ㄗㄡˇ - ㄓ - - - - - - - - ㄏㄞˊ ㄕㄥˋ - ㄓ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-c8-0",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-2"
+      ],
+      "prompt": {
+        "text": "8−0＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "減0，就是沒有拿走，還是8。",
+        "zhuyin": "ㄐㄧㄢˇ - - ㄐㄧㄡˋ ㄕˋ ㄇㄟˊ ㄧㄡˇ ㄋㄚˊ ㄗㄡˇ - ㄏㄞˊ ㄕˋ - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-c4-4",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-2"
+      ],
+      "prompt": {
+        "text": "4−4＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "4個全部拿走，剩下0個。",
+        "zhuyin": "- ˙ㄍㄜ ㄑㄩㄢˊ ㄅㄨˋ ㄋㄚˊ ㄗㄡˇ - ㄕㄥˋ ㄒㄧㄚˋ - ˙ㄍㄜ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-all-gone",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-2"
+      ],
+      "prompt": {
+        "text": "盤子裡有6塊餅乾，全部吃完了。用哪個算式？",
+        "zhuyin": "ㄆㄢˊ ˙ㄗ ㄌㄧˇ ㄧㄡˇ - ㄎㄨㄞˋ ㄅㄧㄥˇ ㄍㄢ - ㄑㄩㄢˊ ㄅㄨˋ ㄔ ㄨㄢˊ ˙ㄌㄜ - ㄩㄥˋ ㄋㄚˇ ˙ㄍㄜ ㄙㄨㄢˋ ㄕˋ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "6−1＝5"
+        },
+        {
+          "id": "b",
+          "text": "6−6＝0"
+        },
+        {
+          "id": "c",
+          "text": "6−0＝6"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "吃完6塊，就是減6，剩下0塊。",
+        "zhuyin": "ㄔ ㄨㄢˊ - ㄎㄨㄞˋ - ㄐㄧㄡˋ ㄕˋ ㄐㄧㄢˇ - - ㄕㄥˋ ㄒㄧㄚˋ - ㄎㄨㄞˋ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-none-gone",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-2"
+      ],
+      "prompt": {
+        "text": "有9顆球，沒有拿走。還剩幾顆？",
+        "zhuyin": "ㄧㄡˇ - ㄎㄜ ㄑㄧㄡˊ - ㄇㄟˊ ㄧㄡˇ ㄋㄚˊ ㄗㄡˇ - ㄏㄞˊ ㄕㄥˋ ㄐㄧˇ ㄎㄜ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "8顆",
+          "zhuyin": "- ㄎㄜ"
+        },
+        {
+          "id": "b",
+          "text": "0顆",
+          "zhuyin": "- ㄎㄜ"
+        },
+        {
+          "id": "c",
+          "text": "9顆",
+          "zhuyin": "- ㄎㄜ"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "9−0＝9，還是9顆。",
+        "zhuyin": "- - - - - - ㄏㄞˊ ㄕˋ - ㄎㄜ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-t7-0",
+      "type": "true-false",
+      "tags": [
+        "lesson-7-2"
+      ],
+      "prompt": {
+        "text": "7−0＝0。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "7−0＝7。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-t3-3",
+      "type": "true-false",
+      "tags": [
+        "lesson-7-2"
+      ],
+      "prompt": {
+        "text": "3−3＝0。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "3個全部拿走，剩下0個。",
+        "zhuyin": "- ˙ㄍㄜ ㄑㄩㄢˊ ㄅㄨˋ ㄋㄚˊ ㄗㄡˇ - ㄕㄥˋ ㄒㄧㄚˋ - ˙ㄍㄜ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-birds-gone",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "樹上有5隻小鳥，5隻都飛走了。樹上還有幾隻？",
+        "zhuyin": "ㄕㄨˋ ㄕㄤˋ ㄧㄡˇ - ㄓ ㄒㄧㄠˇ ㄋㄧㄠˇ - - ㄓ ㄉㄡ ㄈㄟ ㄗㄡˇ ˙ㄌㄜ - ㄕㄨˋ ㄕㄤˋ ㄏㄞˊ ㄧㄡˇ ㄐㄧˇ ㄓ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "0隻",
+          "zhuyin": "- ㄓ"
+        },
+        {
+          "id": "b",
+          "text": "1隻",
+          "zhuyin": "- ㄓ"
+        },
+        {
+          "id": "c",
+          "text": "5隻",
+          "zhuyin": "- ㄓ"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "5−5＝0，樹上沒有小鳥了。",
+        "zhuyin": "- - - - - - ㄕㄨˋ ㄕㄤˋ ㄇㄟˊ ㄧㄡˇ ㄒㄧㄠˇ ㄋㄧㄠˇ ˙ㄌㄜ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-c10-4",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-3"
+      ],
+      "prompt": {
+        "text": "10−4＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "10個拿走4個，還剩6個。",
+        "zhuyin": "- - ˙ㄍㄜ ㄋㄚˊ ㄗㄡˇ - ˙ㄍㄜ - ㄏㄞˊ ㄕㄥˋ - ˙ㄍㄜ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-c9-5",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-3"
+      ],
+      "prompt": {
+        "text": "9−5＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "9個拿走5個，還剩4個。",
+        "zhuyin": "- ˙ㄍㄜ ㄋㄚˊ ㄗㄡˇ - ˙ㄍㄜ - ㄏㄞˊ ㄕㄥˋ - ˙ㄍㄜ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-c8-6",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-3"
+      ],
+      "prompt": {
+        "text": "8−6＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "8個拿走6個，還剩2個。",
+        "zhuyin": "- ˙ㄍㄜ ㄋㄚˊ ㄗㄡˇ - ˙ㄍㄜ - ㄏㄞˊ ㄕㄥˋ - ˙ㄍㄜ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-c6-3",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-3"
+      ],
+      "prompt": {
+        "text": "6−3＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "6個拿走3個，還剩3個。",
+        "zhuyin": "- ˙ㄍㄜ ㄋㄚˊ ㄗㄡˇ - ˙ㄍㄜ - ㄏㄞˊ ㄕㄥˋ - ˙ㄍㄜ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-c9-2",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-3"
+      ],
+      "prompt": {
+        "text": "9−2＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "9個拿走2個，還剩7個。",
+        "zhuyin": "- ˙ㄍㄜ ㄋㄚˊ ㄗㄡˇ - ˙ㄍㄜ - ㄏㄞˊ ㄕㄥˋ - ˙ㄍㄜ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-c10-5",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-3"
+      ],
+      "prompt": {
+        "text": "10−5＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "5和5合起來是10，所以10−5＝5。",
+        "zhuyin": "- ㄏㄢˋ - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄕˋ - - - ㄙㄨㄛˇ ㄧˇ - - - - - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-c7-1",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-3"
+      ],
+      "prompt": {
+        "text": "7−1＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "7個拿走1個，還剩6個。",
+        "zhuyin": "- ˙ㄍㄜ ㄋㄚˊ ㄗㄡˇ - ˙ㄍㄜ - ㄏㄞˊ ㄕㄥˋ - ˙ㄍㄜ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-same-diff",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-3"
+      ],
+      "prompt": {
+        "text": "哪個算式的答案和6−2一樣？",
+        "zhuyin": "ㄋㄚˇ ˙ㄍㄜ ㄙㄨㄢˋ ㄕˋ ˙ㄉㄜ ㄉㄚˊ ㄢˋ ㄏㄢˋ - - - ㄧˊ ㄧㄤˋ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "7−2"
+        },
+        {
+          "id": "b",
+          "text": "8−3"
+        },
+        {
+          "id": "c",
+          "text": "7−3"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "6−2＝4，7−3＝4，答案一樣。",
+        "zhuyin": "- - - - - - - - - - - - ㄉㄚˊ ㄢˋ ㄧˊ ㄧㄤˋ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-blank-10",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-3"
+      ],
+      "prompt": {
+        "text": "10−（　）＝8，（　）裡是多少？",
+        "zhuyin": "- - - - - - - - - - - - ㄌㄧˇ ㄕˋ ㄉㄨㄛ ㄕㄠˇ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "10−2＝8。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-less-1",
+      "type": "true-false",
+      "tags": [
+        "lesson-7-3"
+      ],
+      "prompt": {
+        "text": "9−4＝5，所以9−5＝4。",
+        "zhuyin": "- - - - - - ㄙㄨㄛˇ ㄧˇ - - - - - -"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "多減1，答案會少1。",
+        "zhuyin": "ㄉㄨㄛ ㄐㄧㄢˇ - - ㄉㄚˊ ㄢˋ ㄏㄨㄟˋ ㄕㄠˇ - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-t10-6",
+      "type": "true-false",
+      "tags": [
+        "lesson-7-3"
+      ],
+      "prompt": {
+        "text": "10−6＝5。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "10−6＝4。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-op-less",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-4"
+      ],
+      "prompt": {
+        "text": "小安有7朵花，小樂比他少2朵。要算小樂有幾朵，用哪個算式？",
+        "zhuyin": "ㄒㄧㄠˇ ㄢ ㄧㄡˇ - ㄉㄨㄛˇ ㄏㄨㄚ - ㄒㄧㄠˇ ㄌㄜˋ ㄅㄧˇ ㄊㄚ ㄕㄠˇ - ㄉㄨㄛˇ - ㄧㄠˋ ㄙㄨㄢˋ ㄒㄧㄠˇ ㄌㄜˋ ㄧㄡˇ ㄐㄧˇ ㄉㄨㄛˇ - ㄩㄥˋ ㄋㄚˇ ˙ㄍㄜ ㄙㄨㄢˋ ㄕˋ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "2＋2"
+        },
+        {
+          "id": "b",
+          "text": "7−2"
+        },
+        {
+          "id": "c",
+          "text": "7＋2"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "小樂比較少，用減法：7−2。",
+        "zhuyin": "ㄒㄧㄠˇ ㄌㄜˋ ㄅㄧˇ ㄐㄧㄠˋ ㄕㄠˇ - ㄩㄥˋ ㄐㄧㄢˇ ㄈㄚˇ - - - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-op-add",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-4"
+      ],
+      "prompt": {
+        "text": "有8個人在玩，又來了2個人。要算現在有幾個人，用哪個算式？",
+        "zhuyin": "ㄧㄡˇ - ˙ㄍㄜ ㄖㄣˊ ㄗㄞˋ ㄨㄢˊ - ㄧㄡˋ ㄌㄞˊ ˙ㄌㄜ - ˙ㄍㄜ ㄖㄣˊ - ㄧㄠˋ ㄙㄨㄢˋ ㄒㄧㄢˋ ㄗㄞˋ ㄧㄡˇ ㄐㄧˇ ˙ㄍㄜ ㄖㄣˊ - ㄩㄥˋ ㄋㄚˇ ˙ㄍㄜ ㄙㄨㄢˋ ㄕˋ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "8−2"
+        },
+        {
+          "id": "b",
+          "text": "2＋2"
+        },
+        {
+          "id": "c",
+          "text": "8＋2"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "又來了，會變多，用加法：8＋2。",
+        "zhuyin": "ㄧㄡˋ ㄌㄞˊ ˙ㄌㄜ - ㄏㄨㄟˋ ㄅㄧㄢˋ ㄉㄨㄛ - ㄩㄥˋ ㄐㄧㄚ ㄈㄚˇ - - - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-op-sub",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-4"
+      ],
+      "prompt": {
+        "text": "有6個包子，吃掉2個。要算還剩幾個，用哪個算式？",
+        "zhuyin": "ㄧㄡˇ - ˙ㄍㄜ ㄅㄠ ˙ㄗ - ㄔ ㄉㄧㄠˋ - ˙ㄍㄜ - ㄧㄠˋ ㄙㄨㄢˋ ㄏㄞˊ ㄕㄥˋ ㄐㄧˇ ˙ㄍㄜ - ㄩㄥˋ ㄋㄚˇ ˙ㄍㄜ ㄙㄨㄢˋ ㄕˋ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "6−2"
+        },
+        {
+          "id": "b",
+          "text": "6＋2"
+        },
+        {
+          "id": "c",
+          "text": "2＋2"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "吃掉了，會變少，用減法：6−2。",
+        "zhuyin": "ㄔ ㄉㄧㄠˋ ˙ㄌㄜ - ㄏㄨㄟˋ ㄅㄧㄢˋ ㄕㄠˇ - ㄩㄥˋ ㄐㄧㄢˇ ㄈㄚˇ - - - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-gone-less",
+      "type": "true-false",
+      "tags": [
+        "lesson-7-4"
+      ],
+      "prompt": {
+        "text": "「飛走了」是變少，用減法。",
+        "zhuyin": "- ㄈㄟ ㄗㄡˇ ˙ㄌㄜ - ㄕˋ ㄅㄧㄢˋ ㄕㄠˇ - ㄩㄥˋ ㄐㄧㄢˇ ㄈㄚˇ -"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "飛走了，剩下的會變少。",
+        "zhuyin": "ㄈㄟ ㄗㄡˇ ˙ㄌㄜ - ㄕㄥˋ ㄒㄧㄚˋ ˙ㄉㄜ ㄏㄨㄟˋ ㄅㄧㄢˋ ㄕㄠˇ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-eat-add",
+      "type": "true-false",
+      "tags": [
+        "lesson-7-4"
+      ],
+      "prompt": {
+        "text": "要算吃掉以後還剩多少，用加法。",
+        "zhuyin": "ㄧㄠˋ ㄙㄨㄢˋ ㄔ ㄉㄧㄠˋ ㄧˇ ㄏㄡˋ ㄏㄞˊ ㄕㄥˋ ㄉㄨㄛ ㄕㄠˇ - ㄩㄥˋ ㄐㄧㄚ ㄈㄚˇ -"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "吃掉會變少，用減法。",
+        "zhuyin": "ㄔ ㄉㄧㄠˋ ㄏㄨㄟˋ ㄅㄧㄢˋ ㄕㄠˇ - ㄩㄥˋ ㄐㄧㄢˇ ㄈㄚˇ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-bus",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-4",
+        "situation"
+      ],
+      "prompt": {
+        "text": "車上有7個人，下車3個人。車上還有幾個人？",
+        "zhuyin": "ㄔㄜ ㄕㄤˋ ㄧㄡˇ - ˙ㄍㄜ ㄖㄣˊ - ㄒㄧㄚˋ ㄔㄜ - ˙ㄍㄜ ㄖㄣˊ - ㄔㄜ ㄕㄤˋ ㄏㄞˊ ㄧㄡˇ ㄐㄧˇ ˙ㄍㄜ ㄖㄣˊ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "10個人",
+          "zhuyin": "- - ˙ㄍㄜ ㄖㄣˊ"
+        },
+        {
+          "id": "b",
+          "text": "4個人",
+          "zhuyin": "- ˙ㄍㄜ ㄖㄣˊ"
+        },
+        {
+          "id": "c",
+          "text": "3個人",
+          "zhuyin": "- ˙ㄍㄜ ㄖㄣˊ"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "7−3＝4，車上還有4個人。",
+        "zhuyin": "- - - - - - ㄔㄜ ㄕㄤˋ ㄏㄞˊ ㄧㄡˇ - ˙ㄍㄜ ㄖㄣˊ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-books",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-4",
+        "situation"
+      ],
+      "prompt": {
+        "text": "桌上有6本書，又放上3本。現在有幾本？",
+        "zhuyin": "ㄓㄨㄛ ㄕㄤˋ ㄧㄡˇ - ㄅㄣˇ ㄕㄨ - ㄧㄡˋ ㄈㄤˋ ㄕㄤˋ - ㄅㄣˇ - ㄒㄧㄢˋ ㄗㄞˋ ㄧㄡˇ ㄐㄧˇ ㄅㄣˇ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "8本",
+          "zhuyin": "- ㄅㄣˇ"
+        },
+        {
+          "id": "b",
+          "text": "3本",
+          "zhuyin": "- ㄅㄣˇ"
+        },
+        {
+          "id": "c",
+          "text": "9本",
+          "zhuyin": "- ㄅㄣˇ"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "6＋3＝9，現在有9本。",
+        "zhuyin": "- - - - - - ㄒㄧㄢˋ ㄗㄞˋ ㄧㄡˇ - ㄅㄣˇ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-less-books",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-4",
+        "situation"
+      ],
+      "prompt": {
+        "text": "小安有8本書，小樂比他少3本。小樂有幾本？",
+        "zhuyin": "ㄒㄧㄠˇ ㄢ ㄧㄡˇ - ㄅㄣˇ ㄕㄨ - ㄒㄧㄠˇ ㄌㄜˋ ㄅㄧˇ ㄊㄚ ㄕㄠˇ - ㄅㄣˇ - ㄒㄧㄠˇ ㄌㄜˋ ㄧㄡˇ ㄐㄧˇ ㄅㄣˇ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "5本",
+          "zhuyin": "- ㄅㄣˇ"
+        },
+        {
+          "id": "b",
+          "text": "3本",
+          "zhuyin": "- ㄅㄣˇ"
+        },
+        {
+          "id": "c",
+          "text": "6本",
+          "zhuyin": "- ㄅㄣˇ"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "小樂比較少，8−3＝5，有5本。",
+        "zhuyin": "ㄒㄧㄠˇ ㄌㄜˋ ㄅㄧˇ ㄐㄧㄠˋ ㄕㄠˇ - - - - - - - ㄧㄡˇ - ㄅㄣˇ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-more-candy",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-4",
+        "situation"
+      ],
+      "prompt": {
+        "text": "小樂有4顆糖，小安比他多2顆。小安有幾顆？",
+        "zhuyin": "ㄒㄧㄠˇ ㄌㄜˋ ㄧㄡˇ - ㄎㄜ ㄊㄤˊ - ㄒㄧㄠˇ ㄢ ㄅㄧˇ ㄊㄚ ㄉㄨㄛ - ㄎㄜ - ㄒㄧㄠˇ ㄢ ㄧㄡˇ ㄐㄧˇ ㄎㄜ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "5顆",
+          "zhuyin": "- ㄎㄜ"
+        },
+        {
+          "id": "b",
+          "text": "6顆",
+          "zhuyin": "- ㄎㄜ"
+        },
+        {
+          "id": "c",
+          "text": "2顆",
+          "zhuyin": "- ㄎㄜ"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "要算比較多的小安，用加法。4＋2＝6，有6顆。",
+        "zhuyin": "ㄧㄠˋ ㄙㄨㄢˋ ㄅㄧˇ ㄐㄧㄠˋ ㄉㄨㄛ ˙ㄉㄜ ㄒㄧㄠˇ ㄢ - ㄩㄥˋ ㄐㄧㄚ ㄈㄚˇ - - - - - - - ㄧㄡˇ - ㄎㄜ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-flowers",
+      "type": "single-choice",
+      "tags": [
+        "lesson-7-4",
+        "situation"
+      ],
+      "prompt": {
+        "text": "小安有10朵花，送給小樂2朵。小安還有幾朵？",
+        "zhuyin": "ㄒㄧㄠˇ ㄢ ㄧㄡˇ - - ㄉㄨㄛˇ ㄏㄨㄚ - ㄙㄨㄥˋ ㄍㄟˇ ㄒㄧㄠˇ ㄌㄜˋ - ㄉㄨㄛˇ - ㄒㄧㄠˇ ㄢ ㄏㄞˊ ㄧㄡˇ ㄐㄧˇ ㄉㄨㄛˇ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "7朵",
+          "zhuyin": "- ㄉㄨㄛˇ"
+        },
+        {
+          "id": "b",
+          "text": "2朵",
+          "zhuyin": "- ㄉㄨㄛˇ"
+        },
+        {
+          "id": "c",
+          "text": "8朵",
+          "zhuyin": "- ㄉㄨㄛˇ"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "10−2＝8，還有8朵。",
+        "zhuyin": "- - - - - - - ㄏㄞˊ ㄧㄡˇ - ㄉㄨㄛˇ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u7.q-diff-match",
+      "type": "matching",
+      "tags": [
+        "lesson-7-3"
+      ],
+      "prompt": {
+        "text": "把減法算式和答案連起來。",
+        "zhuyin": "ㄅㄚˇ ㄐㄧㄢˇ ㄈㄚˇ ㄙㄨㄢˋ ㄕˋ ㄏㄢˋ ㄉㄚˊ ㄢˋ ㄌㄧㄢˊ ㄑㄧˇ ㄌㄞˊ -"
+      },
+      "left": [
+        {
+          "id": "a",
+          "text": "9−6"
+        },
+        {
+          "id": "b",
+          "text": "10−8"
+        },
+        {
+          "id": "c",
+          "text": "8−4"
+        },
+        {
+          "id": "d",
+          "text": "8−1"
+        }
+      ],
+      "right": [
+        {
+          "id": "n4",
+          "text": "4"
+        },
+        {
+          "id": "n7",
+          "text": "7"
+        },
+        {
+          "id": "n3",
+          "text": "3"
+        },
+        {
+          "id": "n2",
+          "text": "2"
+        }
+      ],
+      "pairs": [
+        [
+          "a",
+          "n3"
+        ],
+        [
+          "b",
+          "n2"
+        ],
+        [
+          "c",
+          "n4"
+        ],
+        [
+          "d",
+          "n7"
+        ]
+      ],
+      "explanation": {
+        "text": "9−6＝3，10−8＝2，8−4＝4，8−1＝7。"
+      }
+    }
+  ]
+}
