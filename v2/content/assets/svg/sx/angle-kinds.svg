@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>三個角</title>
+  <path d="M145.0,120.0 L40,120 L40.0,35.0" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M58,120 V102 H40" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <path d="M380.0,120.0 L290,120 L215.8,45.8" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M280.0,270.0 L130,270 L240.3,183.8" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

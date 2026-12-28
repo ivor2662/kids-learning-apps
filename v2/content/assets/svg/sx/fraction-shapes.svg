@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>四個塗色的圖形</title>
+  <path d="M110,75 L110.0,13.0 A62,62 0 0 1 153.8,31.2 Z" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M110,75 L153.8,31.2 A62,62 0 0 1 172.0,75.0 Z" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M110,75 L172.0,75.0 A62,62 0 0 1 153.8,118.8 Z" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M110,75 L153.8,118.8 A62,62 0 0 1 110.0,137.0 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M110,75 L110.0,137.0 A62,62 0 0 1 66.2,118.8 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M110,75 L66.2,118.8 A62,62 0 0 1 48.0,75.0 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M110,75 L48.0,75.0 A62,62 0 0 1 66.2,31.2 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M110,75 L66.2,31.2 A62,62 0 0 1 110.0,13.0 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="235.0" y="45" width="35.0" height="66" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="270.0" y="45" width="35.0" height="66" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="305.0" y="45" width="35.0" height="66" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="340.0" y="45" width="35.0" height="66" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M110,222 L110.0,160.0 A62,62 0 0 1 163.7,191.0 Z" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M110,222 L163.7,191.0 A62,62 0 0 1 163.7,253.0 Z" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M110,222 L163.7,253.0 A62,62 0 0 1 110.0,284.0 Z" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M110,222 L110.0,284.0 A62,62 0 0 1 56.3,253.0 Z" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M110,222 L56.3,253.0 A62,62 0 0 1 56.3,191.0 Z" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M110,222 L56.3,191.0 A62,62 0 0 1 110.0,160.0 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="235.0" y="190" width="46.7" height="66" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="281.7" y="190" width="46.7" height="66" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="328.3" y="190" width="46.7" height="66" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

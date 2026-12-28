@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>上午的功課表</title>
+  <text x="200" y="37" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="currentColor">上午的功課表</text>
+  <rect x="5" y="49" width="390" height="46" style="fill:var(--sx-head,#7fb7e6)" fill-opacity="0.3"/>
+  <rect x="5" y="95" width="70" height="184" style="fill:var(--sx-head,#7fb7e6)" fill-opacity="0.3"/>
+  <path d="M5,49 H395 M5,95 H395 M5,141 H395 M5,187 H395 M5,233 H395 M5,279 H395 M5,49 V279 M75,49 V279 M139,49 V279 M203,49 V279 M267,49 V279 M331,49 V279 M395,49 V279" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="107" y="79.2" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="currentColor">一</text>
+  <text x="171" y="79.2" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="currentColor">二</text>
+  <text x="235" y="79.2" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="currentColor">三</text>
+  <text x="299" y="79.2" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="currentColor">四</text>
+  <text x="363" y="79.2" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="currentColor">五</text>
+  <text x="40" y="125.2" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="currentColor">第1節</text>
+  <text x="107" y="125.2" font-family="sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="currentColor">國語</text>
+  <text x="171" y="125.2" font-family="sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="currentColor">數學</text>
+  <text x="235" y="125.2" font-family="sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="currentColor">國語</text>
+  <text x="299" y="125.2" font-family="sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="currentColor">社會</text>
+  <text x="363" y="125.2" font-family="sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="currentColor">國語</text>
+  <text x="40" y="171.2" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="currentColor">第2節</text>
+  <text x="107" y="171.2" font-family="sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="currentColor">數學</text>
+  <text x="171" y="171.2" font-family="sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="currentColor">國語</text>
+  <text x="235" y="171.2" font-family="sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="currentColor">英語</text>
+  <text x="299" y="171.2" font-family="sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="currentColor">國語</text>
+  <text x="363" y="171.2" font-family="sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="currentColor">國語</text>
+  <text x="40" y="217.2" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="currentColor">第3節</text>
+  <text x="107" y="217.2" font-family="sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="currentColor">自然</text>
+  <text x="171" y="217.2" font-family="sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="currentColor">社會</text>
+  <text x="235" y="217.2" font-family="sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="currentColor">數學</text>
+  <text x="299" y="217.2" font-family="sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="currentColor">體育</text>
+  <text x="363" y="217.2" font-family="sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="currentColor">數學</text>
+  <text x="40" y="263.2" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="currentColor">第4節</text>
+  <text x="107" y="263.2" font-family="sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="currentColor">體育</text>
+  <text x="171" y="263.2" font-family="sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="currentColor">音樂</text>
+  <text x="235" y="263.2" font-family="sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="currentColor">美術</text>
+  <text x="299" y="263.2" font-family="sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="currentColor">自然</text>
+  <text x="363" y="263.2" font-family="sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="currentColor">自然</text>
+</svg>

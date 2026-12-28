@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>火車時刻表</title>
+  <text x="200" y="48" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="currentColor">火車時刻表</text>
+  <rect x="10" y="60" width="380" height="52" style="fill:var(--sx-head,#7fb7e6)" fill-opacity="0.3"/>
+  <rect x="10" y="112" width="80" height="156" style="fill:var(--sx-head,#7fb7e6)" fill-opacity="0.3"/>
+  <path d="M10,60 H390 M10,112 H390 M10,164 H390 M10,216 H390 M10,268 H390 M10,60 V268 M90,60 V268 M190,60 V268 M290,60 V268 M390,60 V268" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="50" y="93.92" font-family="sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="currentColor">車次</text>
+  <text x="140" y="93.92" font-family="sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="currentColor">平安站</text>
+  <text x="240" y="93.92" font-family="sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="currentColor">花園站</text>
+  <text x="340" y="93.92" font-family="sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="currentColor">海邊站</text>
+  <text x="50" y="145.92" font-family="sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="currentColor">101</text>
+  <text x="140" y="145.92" font-family="sans-serif" font-size="22" font-weight="normal" text-anchor="middle" fill="currentColor">8:05</text>
+  <text x="240" y="145.92" font-family="sans-serif" font-size="22" font-weight="normal" text-anchor="middle" fill="currentColor">8:20</text>
+  <text x="340" y="145.92" font-family="sans-serif" font-size="22" font-weight="normal" text-anchor="middle" fill="currentColor">8:45</text>
+  <text x="50" y="197.92" font-family="sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="currentColor">103</text>
+  <text x="140" y="197.92" font-family="sans-serif" font-size="22" font-weight="normal" text-anchor="middle" fill="currentColor">8:35</text>
+  <text x="240" y="197.92" font-family="sans-serif" font-size="22" font-weight="normal" text-anchor="middle" fill="currentColor">8:50</text>
+  <text x="340" y="197.92" font-family="sans-serif" font-size="22" font-weight="normal" text-anchor="middle" fill="currentColor">9:15</text>
+  <text x="50" y="249.92" font-family="sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="currentColor">105</text>
+  <text x="140" y="249.92" font-family="sans-serif" font-size="22" font-weight="normal" text-anchor="middle" fill="currentColor">9:05</text>
+  <text x="240" y="249.92" font-family="sans-serif" font-size="22" font-weight="normal" text-anchor="middle" fill="currentColor">9:20</text>
+  <text x="340" y="249.92" font-family="sans-serif" font-size="22" font-weight="normal" text-anchor="middle" fill="currentColor">9:45</text>
+</svg>

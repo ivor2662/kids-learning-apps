@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>23 除以 5 的直式</title>
+  <text x="222" y="74" font-family="sans-serif" font-size="46" font-weight="normal" text-anchor="middle" fill="currentColor">4</text>
+  <text x="130" y="130" font-family="sans-serif" font-size="46" font-weight="normal" text-anchor="middle" fill="currentColor">5</text>
+  <text x="192" y="130" font-family="sans-serif" font-size="46" font-weight="normal" text-anchor="middle" fill="currentColor">2</text>
+  <text x="222" y="130" font-family="sans-serif" font-size="46" font-weight="normal" text-anchor="middle" fill="currentColor">3</text>
+  <path d="M160,88 Q176,114 158,144 M160,88 H262" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+  <text x="192" y="186" font-family="sans-serif" font-size="46" font-weight="normal" text-anchor="middle" fill="currentColor">2</text>
+  <text x="222" y="186" font-family="sans-serif" font-size="46" font-weight="normal" text-anchor="middle" fill="currentColor">0</text>
+  <path d="M160,202 H262" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+  <text x="222" y="252" font-family="sans-serif" font-size="46" font-weight="normal" text-anchor="middle" fill="currentColor">3</text>
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4" stroke-opacity="0.75"><path d="M244,58 L318,40"/><path d="M112,116 L62,116"/><path d="M244,114 L318,114"/><path d="M244,238 L318,246"/></g>
+</svg>

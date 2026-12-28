@@ -1,0 +1,1352 @@
+{
+  "schemaVersion": 1,
+  "unitId": "sx.115-1.hl-g3.u5",
+  "subject": "shuxue",
+  "semester": "115-1",
+  "grade": 3,
+  "order": 5,
+  "title": "角與形狀",
+  "note": "範圍依上述課程計畫的學習目標與活動內容；題目、數字、情境與解析自行編寫，未與課本、習作逐頁比對，也未照抄。圖片為自繪 SVG 或 emoji。",
+  "source": {
+    "schoolYear": 115,
+    "term": 1,
+    "publisher": "翰林",
+    "book": "數學 3 上",
+    "lesson": "第五單元 角與形狀（5-1 認識角、5-2 角的大小比較、5-3 認識直角、5-4 正方形與長方形）",
+    "refs": [
+      "彰化縣溪州國小 115 學年度第一學期三年級數學課程計畫（翰林版 3 上）：https://curriculum.chc.edu.tw/years/115/plans/1600/views/5-3數學.pdf",
+      "彰化縣新民國小 115 學年度第一學期三年級數學課程計畫（翰林版 3 上）：https://www.curriculum.chc.edu.tw/years/115/public-attachments/81574",
+      "屏東縣 114 學年度三年級數學領域教學計畫（翰林版；用來確認三上與三下的範圍界線）：https://www.cp.ptc.edu.tw/storage/134633/134633_114_B-04_3A.pdf"
+    ],
+    "verifiedAt": "2026-12-28",
+    "status": "verified"
+  },
+  "items": [
+    {
+      "id": "sx.115-1.hl-g3.u5.k-angle-parts",
+      "kind": "card",
+      "tags": [
+        "lesson-5-1"
+      ],
+      "front": {
+        "text": "一個角有哪些部分？",
+        "image": {
+          "emoji": "📐",
+          "alt": "一個角有哪些部分？"
+        }
+      },
+      "back": {
+        "text": "1 個頂點和 2 條直直的邊。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.k-triangle-angles",
+      "kind": "card",
+      "tags": [
+        "lesson-5-1"
+      ],
+      "front": {
+        "text": "三角形有幾個角？",
+        "image": {
+          "emoji": "🔺",
+          "alt": "三角形有幾個角？"
+        }
+      },
+      "back": {
+        "text": "3 個角，每個角都有 1 個頂點和 2 條邊。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.k-compare-way",
+      "kind": "card",
+      "tags": [
+        "lesson-5-2"
+      ],
+      "front": {
+        "text": "怎麼比較兩個角的大小？",
+        "image": {
+          "emoji": "📏",
+          "alt": "怎麼比較兩個角的大小？"
+        }
+      },
+      "back": {
+        "text": "把頂點和一條邊對齊疊在一起，再看另一條邊。張得比較開的角比較大。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.k-size-by-open",
+      "kind": "card",
+      "tags": [
+        "lesson-5-2"
+      ],
+      "front": {
+        "text": "角的大小和什麼有關？",
+        "image": {
+          "emoji": "🪭",
+          "alt": "角的大小和什麼有關？"
+        }
+      },
+      "back": {
+        "text": "看兩條邊張開的程度。張得越開，角越大；和邊畫得長或短沒有關係。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.k-right-angle",
+      "kind": "card",
+      "tags": [
+        "lesson-5-3"
+      ],
+      "front": {
+        "text": "什麼是直角？",
+        "image": {
+          "emoji": "📘",
+          "alt": "什麼是直角？"
+        }
+      },
+      "back": {
+        "text": "像課本封面四個角落那樣方方正正的角。可以用三角板上的直角來檢查。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.k-acute-obtuse",
+      "kind": "card",
+      "tags": [
+        "lesson-5-3"
+      ],
+      "front": {
+        "text": "銳角和鈍角有什麼不同？",
+        "image": {
+          "emoji": "✂️",
+          "alt": "銳角和鈍角有什麼不同？"
+        }
+      },
+      "back": {
+        "text": "比直角小的是銳角，比直角大的是鈍角。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.k-right-mark",
+      "kind": "card",
+      "tags": [
+        "lesson-5-3"
+      ],
+      "front": {
+        "text": "直角的記號怎麼畫？",
+        "image": {
+          "emoji": "◻️",
+          "alt": "直角的記號怎麼畫？"
+        }
+      },
+      "back": {
+        "text": "在角的裡面，靠近頂點的地方畫一個小方形。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.k-square",
+      "kind": "card",
+      "tags": [
+        "lesson-5-4"
+      ],
+      "front": {
+        "text": "正方形有什麼特徵？",
+        "image": {
+          "emoji": "🟦",
+          "alt": "正方形有什麼特徵？"
+        }
+      },
+      "back": {
+        "text": "4 條邊一樣長，4 個角都是直角。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.k-rectangle",
+      "kind": "card",
+      "tags": [
+        "lesson-5-4"
+      ],
+      "front": {
+        "text": "長方形有什麼特徵？",
+        "image": {
+          "emoji": "🚪",
+          "alt": "長方形有什麼特徵？"
+        }
+      },
+      "back": {
+        "text": "2 條長邊一樣長，2 條短邊一樣長，4 個角都是直角。"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "sx.115-1.hl-g3.u5.q-angle-made-of",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-1"
+      ],
+      "prompt": {
+        "text": "一個角是由什麼組成的？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "1 個頂點和 2 條邊"
+        },
+        {
+          "id": "b",
+          "text": "2 個頂點和 1 條邊"
+        },
+        {
+          "id": "c",
+          "text": "3 個頂點和 3 條邊"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "兩條直直的邊接在同一個點，那個點叫作頂點。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-triangle-count",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-1"
+      ],
+      "prompt": {
+        "text": "一個三角形有幾個角？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "2 個"
+        },
+        {
+          "id": "b",
+          "text": "3 個"
+        },
+        {
+          "id": "c",
+          "text": "4 個"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "三角形有 3 個頂點，所以有 3 個角。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-find-angle",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "圖中哪一個圖形是角？",
+        "image": {
+          "asset": "sx/angle-or-not.svg",
+          "alt": "畫面上有四個圖形，標上 1 到 4 號：1 號是兩條沒有相接的直線，2 號是一條直線接一條彎線，3 號是兩條直線接在同一點，4 號的轉彎處是圓弧",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.06,
+              "y": 0.14
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.56,
+              "y": 0.14
+            },
+            {
+              "id": "h3",
+              "label": "3",
+              "x": 0.06,
+              "y": 0.62
+            },
+            {
+              "id": "h4",
+              "label": "4",
+              "x": 0.56,
+              "y": 0.62
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "3 號"
+        },
+        {
+          "id": "b",
+          "text": "2 號"
+        },
+        {
+          "id": "c",
+          "text": "1 號"
+        },
+        {
+          "id": "d",
+          "text": "4 號"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "角要有 1 個頂點和 2 條直直的邊。1 號沒有相接，2 號有一條彎彎的邊，4 號沒有尖尖的頂點。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-straight-sides",
+      "type": "true-false",
+      "tags": [
+        "lesson-5-1"
+      ],
+      "prompt": {
+        "text": "角的兩條邊都是直直的。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "彎彎的線不能當作角的邊。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-not-joined",
+      "type": "true-false",
+      "tags": [
+        "lesson-5-1"
+      ],
+      "prompt": {
+        "text": "兩條直線沒有接在一起，也可以叫作一個角。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "兩條邊要接在同一個頂點，才是角。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-fan-vertex",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "打開紙扇時，扇子下面固定不動的那一點，像是角的哪一個部分？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "邊"
+        },
+        {
+          "id": "b",
+          "text": "直角"
+        },
+        {
+          "id": "c",
+          "text": "頂點"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "扇子兩側像角的兩條邊，固定的那一點像頂點。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-fan-open",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-2"
+      ],
+      "prompt": {
+        "text": "把紙扇慢慢打開，兩側張開的角會怎樣？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "越來越大"
+        },
+        {
+          "id": "b",
+          "text": "越來越小"
+        },
+        {
+          "id": "c",
+          "text": "完全不變"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "兩條邊張得越開，角就越大。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-longer-sides",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-2"
+      ],
+      "prompt": {
+        "text": "把一個角的兩條邊都畫長一點，角的大小會怎樣？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "會變得更小"
+        },
+        {
+          "id": "b",
+          "text": "不會改變"
+        },
+        {
+          "id": "c",
+          "text": "會變得更大"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "角的大小只看張開的程度，和邊的長短沒有關係。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-overlap-first",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-2"
+      ],
+      "prompt": {
+        "text": "用疊的方法比較兩個角，要先把什麼對齊？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "角裡面的弧線"
+        },
+        {
+          "id": "b",
+          "text": "兩條邊的末端"
+        },
+        {
+          "id": "c",
+          "text": "頂點和一條邊"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "頂點和一條邊對齊後，看另一條邊，就知道哪個角張得比較開。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-biggest",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-2",
+        "picture"
+      ],
+      "prompt": {
+        "text": "圖中哪一個角最大？",
+        "image": {
+          "asset": "sx/angle-compare.svg",
+          "alt": "三個角，標上 1 到 3 號：1 號的邊最長、張開得最小，2 號的邊最短、張開得最大，3 號在中間",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.06,
+              "y": 0.5
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.68,
+              "y": 0.48
+            },
+            {
+              "id": "h3",
+              "label": "3",
+              "x": 0.22,
+              "y": 0.88
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "2 號"
+        },
+        {
+          "id": "b",
+          "text": "1 號"
+        },
+        {
+          "id": "c",
+          "text": "3 號"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "2 號的邊雖然最短，但是張得最開，所以角最大。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-smallest",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-2",
+        "picture"
+      ],
+      "prompt": {
+        "text": "圖中哪一個角最小？",
+        "image": {
+          "asset": "sx/angle-compare.svg",
+          "alt": "三個角，標上 1 到 3 號：1 號的邊最長、張開得最小，2 號的邊最短、張開得最大，3 號在中間",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.06,
+              "y": 0.5
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.68,
+              "y": 0.48
+            },
+            {
+              "id": "h3",
+              "label": "3",
+              "x": 0.22,
+              "y": 0.88
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "3 號"
+        },
+        {
+          "id": "b",
+          "text": "1 號"
+        },
+        {
+          "id": "c",
+          "text": "2 號"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "1 號的邊雖然最長，但是張得最小，所以角最小。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-arc-size",
+      "type": "true-false",
+      "tags": [
+        "lesson-5-2"
+      ],
+      "prompt": {
+        "text": "在同一個角裡面，把弧線畫得離頂點遠一點，弧線變長，角也會變大。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "弧線只是記號。角的大小要看兩條邊張開的程度。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-turn-angle",
+      "type": "true-false",
+      "tags": [
+        "lesson-5-2"
+      ],
+      "prompt": {
+        "text": "把一個角轉到不同的方向，角的大小不會改變。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "兩條邊張開的程度沒有變，角的大小就一樣。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-roof",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "想比較兩張房子圖片的屋頂，哪一個角比較大，又不能剪下圖片，可以怎麼做？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "量一量哪一間房子比較高"
+        },
+        {
+          "id": "b",
+          "text": "看一看哪一個屋頂比較長"
+        },
+        {
+          "id": "c",
+          "text": "用描圖紙描下來，再疊著比"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "把角描在描圖紙上，就可以移動、疊合，再比較大小。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-same-angle",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "小安和小樂各畫一個角，疊在一起時，頂點對齊、兩條邊的方向也都一樣，只是小安的邊畫得比較長。哪一個角比較大？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "兩個角一樣大"
+        },
+        {
+          "id": "b",
+          "text": "小安畫的角比較大"
+        },
+        {
+          "id": "c",
+          "text": "小樂畫的角比較大"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "兩條邊張開的程度一樣，角就一樣大，和邊的長短沒有關係。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-acute",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-3"
+      ],
+      "prompt": {
+        "text": "比直角小的角，叫作什麼角？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "鈍角"
+        },
+        {
+          "id": "b",
+          "text": "銳角"
+        },
+        {
+          "id": "c",
+          "text": "直角"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "比直角小的角是銳角，比直角大的角是鈍角。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-obtuse",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-3"
+      ],
+      "prompt": {
+        "text": "比直角大的角，叫作什麼角？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "直角"
+        },
+        {
+          "id": "b",
+          "text": "銳角"
+        },
+        {
+          "id": "c",
+          "text": "鈍角"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "比直角大的角是鈍角，比直角小的角是銳角。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-check-tool",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-3"
+      ],
+      "prompt": {
+        "text": "想檢查一個角是不是直角，用什麼最適合？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "三角板上的直角"
+        },
+        {
+          "id": "b",
+          "text": "圓形的瓶蓋"
+        },
+        {
+          "id": "c",
+          "text": "自己的手指頭"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "把三角板的直角和要檢查的角疊合，就知道是不是直角。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-which-right",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-3"
+      ],
+      "prompt": {
+        "text": "下列哪一個地方有直角？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "圓形盤子的邊緣"
+        },
+        {
+          "id": "b",
+          "text": "課本封面的角落"
+        },
+        {
+          "id": "c",
+          "text": "雞蛋的表面"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "課本封面是長方形，四個角落都是直角。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-set-square",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-3"
+      ],
+      "prompt": {
+        "text": "一塊三角板有 3 個角，其中有幾個是直角？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "3 個"
+        },
+        {
+          "id": "b",
+          "text": "2 個"
+        },
+        {
+          "id": "c",
+          "text": "1 個"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "每一塊三角板都有 1 個直角，另外 2 個是銳角。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-right-same",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-3"
+      ],
+      "prompt": {
+        "text": "黑板角落的直角和橡皮擦角落的直角，哪一個比較大？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "一樣大"
+        },
+        {
+          "id": "b",
+          "text": "黑板的比較大"
+        },
+        {
+          "id": "c",
+          "text": "橡皮擦的比較大"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "所有的直角都一樣大，和東西的大小沒有關係。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-order-angles",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-3"
+      ],
+      "prompt": {
+        "text": "把鈍角、直角、銳角從小排到大，哪一個正確？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "鈍角、直角、銳角"
+        },
+        {
+          "id": "b",
+          "text": "銳角、直角、鈍角"
+        },
+        {
+          "id": "c",
+          "text": "直角、銳角、鈍角"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "銳角比直角小，鈍角比直角大。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-all-right-same",
+      "type": "true-false",
+      "tags": [
+        "lesson-5-3"
+      ],
+      "prompt": {
+        "text": "所有的直角都一樣大。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "直角的大小是固定的，和邊的長短、東西的大小都沒有關係。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-acute-bigger",
+      "type": "true-false",
+      "tags": [
+        "lesson-5-3"
+      ],
+      "prompt": {
+        "text": "銳角比直角大。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "銳角比直角小；比直角大的是鈍角。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-scissors",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-3",
+        "situation"
+      ],
+      "prompt": {
+        "text": "小樂用三角板的直角比對剪刀打開的角。頂點和一條邊對齊後，剪刀的另一條邊張得比直角更開。剪刀打開的角是什麼角？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "直角"
+        },
+        {
+          "id": "b",
+          "text": "銳角"
+        },
+        {
+          "id": "c",
+          "text": "鈍角"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "張得比直角更開，表示比直角大，所以是鈍角。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-square-right",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-4"
+      ],
+      "prompt": {
+        "text": "一個正方形有幾個直角？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "4 個"
+        },
+        {
+          "id": "b",
+          "text": "1 個"
+        },
+        {
+          "id": "c",
+          "text": "2 個"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "正方形的 4 個角都是直角。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-square-side",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-4"
+      ],
+      "prompt": {
+        "text": "正方形的一條邊長 6 公分，另外 3 條邊各長幾公分？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "3 公分"
+        },
+        {
+          "id": "b",
+          "text": "6 公分"
+        },
+        {
+          "id": "c",
+          "text": "2 公分"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "正方形的 4 條邊一樣長，所以每一條邊都是 6 公分。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-rect-side",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-4"
+      ],
+      "prompt": {
+        "text": "一個長方形的長邊是 9 公分，短邊是 4 公分。它的 4 條邊分別是幾公分？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "9、9、9、4 公分"
+        },
+        {
+          "id": "b",
+          "text": "9、4、4、4 公分"
+        },
+        {
+          "id": "c",
+          "text": "9、4、9、4 公分"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "長方形有 2 條一樣長的長邊，和 2 條一樣長的短邊。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-find-square",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-4",
+        "picture"
+      ],
+      "prompt": {
+        "text": "圖中哪一個是正方形？",
+        "image": {
+          "asset": "sx/quadrilaterals.svg",
+          "alt": "畫面上有四個圖形，標上 1 到 4 號：1 號有兩條長邊和兩條短邊，四個角方方正正；2 號四條邊一樣長、四個角方方正正，斜斜地放；3 號四條邊一樣長，但角不是方正的；4 號上面的邊比下面的邊短",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.28,
+              "y": 0.233
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.75,
+              "y": 0.267
+            },
+            {
+              "id": "h3",
+              "label": "3",
+              "x": 0.275,
+              "y": 0.76
+            },
+            {
+              "id": "h4",
+              "label": "4",
+              "x": 0.78,
+              "y": 0.78
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "1 號"
+        },
+        {
+          "id": "b",
+          "text": "2 號"
+        },
+        {
+          "id": "c",
+          "text": "3 號"
+        },
+        {
+          "id": "d",
+          "text": "4 號"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "2 號的 4 條邊一樣長，4 個角都是直角。斜斜地放，還是正方形。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-why-not-square",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-4",
+        "picture"
+      ],
+      "prompt": {
+        "text": "圖中 3 號的 4 條邊一樣長，為什麼它不是正方形？",
+        "image": {
+          "asset": "sx/quadrilaterals.svg",
+          "alt": "畫面上有四個圖形，標上 1 到 4 號：1 號有兩條長邊和兩條短邊，四個角方方正正；2 號四條邊一樣長、四個角方方正正，斜斜地放；3 號四條邊一樣長，但角不是方正的；4 號上面的邊比下面的邊短",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.28,
+              "y": 0.233
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.75,
+              "y": 0.267
+            },
+            {
+              "id": "h3",
+              "label": "3",
+              "x": 0.275,
+              "y": 0.76
+            },
+            {
+              "id": "h4",
+              "label": "4",
+              "x": 0.78,
+              "y": 0.78
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "它的 4 個角不是直角"
+        },
+        {
+          "id": "b",
+          "text": "它沒有平平地放著"
+        },
+        {
+          "id": "c",
+          "text": "它的 4 條邊太短了"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "正方形除了 4 條邊一樣長，4 個角也都要是直角。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-tilted-square",
+      "type": "true-false",
+      "tags": [
+        "lesson-5-4"
+      ],
+      "prompt": {
+        "text": "把一個正方形斜斜地放，它就不是正方形了。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "轉動不會改變邊長和角的大小，所以還是正方形。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-same-corners",
+      "type": "true-false",
+      "tags": [
+        "lesson-5-4"
+      ],
+      "prompt": {
+        "text": "正方形和長方形的 4 個角都是直角。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "這是正方形和長方形一樣的地方。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-four-sides",
+      "type": "true-false",
+      "tags": [
+        "lesson-5-4"
+      ],
+      "prompt": {
+        "text": "只要是有 4 條邊的圖形，就一定是長方形。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "還要 4 個角都是直角，而且 2 條長邊一樣長、2 條短邊一樣長。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-stick-square",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-4",
+        "situation"
+      ],
+      "prompt": {
+        "text": "想用 4 根小棒圍成一個正方形，要選哪一組？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "5、6、7、8 公分"
+        },
+        {
+          "id": "b",
+          "text": "5、5、5、5 公分"
+        },
+        {
+          "id": "c",
+          "text": "5、5、8、8 公分"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "正方形的 4 條邊一樣長，要選 4 根一樣長的小棒。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-frame",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-4",
+        "situation"
+      ],
+      "prompt": {
+        "text": "小安用 4 條緞帶圍一個長方形相框。2 條長邊各是 10 公分，一條短邊是 7 公分，另一條短邊要剪幾公分？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "3 公分"
+        },
+        {
+          "id": "b",
+          "text": "10 公分"
+        },
+        {
+          "id": "c",
+          "text": "7 公分"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "長方形的 2 條短邊一樣長，所以也是 7 公分。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-angle-parts-match",
+      "type": "matching",
+      "tags": [
+        "lesson-5-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看看這個角，把編號和名稱配起來。",
+        "image": {
+          "asset": "sx/angle-parts.svg",
+          "alt": "一個角，標上 1 到 3 號：1 號在兩條直線相接的紅點，2 號在下面的直線，3 號在兩條直線張開的地方",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.13,
+              "y": 0.87
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.725,
+              "y": 0.91
+            },
+            {
+              "id": "h3",
+              "label": "3",
+              "x": 0.615,
+              "y": 0.5
+            }
+          ]
+        }
+      },
+      "left": [
+        {
+          "id": "h1",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h2",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h3",
+          "ref": "hotspot"
+        }
+      ],
+      "right": [
+        {
+          "id": "side",
+          "text": "邊"
+        },
+        {
+          "id": "angle",
+          "text": "角"
+        },
+        {
+          "id": "vertex",
+          "text": "頂點"
+        }
+      ],
+      "pairs": [
+        [
+          "h1",
+          "vertex"
+        ],
+        [
+          "h2",
+          "side"
+        ],
+        [
+          "h3",
+          "angle"
+        ]
+      ],
+      "explanation": {
+        "text": "兩條邊相接的點是頂點，直直的線是邊，兩條邊張開的地方是角。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-angle-kinds-match",
+      "type": "matching",
+      "tags": [
+        "lesson-5-3",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看看這三個角，把編號和名稱配起來。",
+        "image": {
+          "asset": "sx/angle-kinds.svg",
+          "alt": "三個角，標上 1 到 3 號：1 號畫有方形記號，2 號張開得最大，3 號張開得最小",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.17,
+              "y": 0.5
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.78,
+              "y": 0.5
+            },
+            {
+              "id": "h3",
+              "label": "3",
+              "x": 0.25,
+              "y": 0.88
+            }
+          ]
+        }
+      },
+      "left": [
+        {
+          "id": "h1",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h2",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h3",
+          "ref": "hotspot"
+        }
+      ],
+      "right": [
+        {
+          "id": "acute",
+          "text": "銳角"
+        },
+        {
+          "id": "right",
+          "text": "直角"
+        },
+        {
+          "id": "obtuse",
+          "text": "鈍角"
+        }
+      ],
+      "pairs": [
+        [
+          "h1",
+          "right"
+        ],
+        [
+          "h2",
+          "obtuse"
+        ],
+        [
+          "h3",
+          "acute"
+        ]
+      ],
+      "explanation": {
+        "text": "1 號有直角記號，是直角；2 號張得比直角開，是鈍角；3 號比直角小，是銳角。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1364 @@
+{
+  "schemaVersion": 1,
+  "unitId": "sx.115-1.hl-g3.u9",
+  "subject": "shuxue",
+  "semester": "115-1",
+  "grade": 3,
+  "order": 9,
+  "title": "列表與規律",
+  "note": "範圍依上述課程計畫的學習目標與活動內容；題目、數字、情境與解析自行編寫，未與課本、習作逐頁比對，也未照抄。圖片為自繪 SVG 或 emoji。",
+  "source": {
+    "schoolYear": 115,
+    "term": 1,
+    "publisher": "翰林",
+    "book": "數學 3 上",
+    "lesson": "第九單元 列表與規律（9-1 生活中的表格、9-2 分類與製作表格、9-3 圖案的規律、9-4 數形的規律）",
+    "refs": [
+      "彰化縣溪州國小 115 學年度第一學期三年級數學課程計畫（翰林版 3 上）：https://curriculum.chc.edu.tw/years/115/plans/1600/views/5-3數學.pdf",
+      "彰化縣新民國小 115 學年度第一學期三年級數學課程計畫（翰林版 3 上）：https://www.curriculum.chc.edu.tw/years/115/public-attachments/81574",
+      "屏東縣 114 學年度三年級數學領域教學計畫（翰林版；用來確認三上與三下的範圍界線）：https://www.cp.ptc.edu.tw/storage/134633/134633_114_B-04_3A.pdf"
+    ],
+    "verifiedAt": "2026-12-28",
+    "status": "verified"
+  },
+  "items": [
+    {
+      "id": "sx.115-1.hl-g3.u9.k-read-table",
+      "kind": "card",
+      "tags": [
+        "lesson-9-1"
+      ],
+      "front": {
+        "text": "表格有直排和橫排，怎麼找資料？",
+        "image": {
+          "emoji": "📋",
+          "alt": "表格有直排和橫排，怎麼找資料？"
+        }
+      },
+      "back": {
+        "text": "先找到要看的那一橫排，再找到那一直排，兩排交叉的格子就是答案。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.k-table-title",
+      "kind": "card",
+      "tags": [
+        "lesson-9-1"
+      ],
+      "front": {
+        "text": "看表格時，最先要看什麼？",
+        "image": {
+          "emoji": "👀",
+          "alt": "看表格時，最先要看什麼？"
+        }
+      },
+      "back": {
+        "text": "先看標題和單位，知道表格在說什麼，數字是元、公斤還是人數。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.k-make-table",
+      "kind": "card",
+      "tags": [
+        "lesson-9-2"
+      ],
+      "front": {
+        "text": "怎麼把資料整理成表格？",
+        "image": {
+          "emoji": "📝",
+          "alt": "怎麼把資料整理成表格？"
+        }
+      },
+      "back": {
+        "text": "先決定要分成哪幾類，再數一數每一類有多少，最後檢查合計對不對。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.k-find-pattern",
+      "kind": "card",
+      "tags": [
+        "lesson-9-3"
+      ],
+      "front": {
+        "text": "怎麼找出圖案的規律？",
+        "image": {
+          "emoji": "🔁",
+          "alt": "怎麼找出圖案的規律？"
+        }
+      },
+      "back": {
+        "text": "找出「幾個一組」一直重複，把每一組圈起來，就能知道下一個是什麼。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.k-odd-even",
+      "kind": "card",
+      "tags": [
+        "lesson-9-4"
+      ],
+      "front": {
+        "text": "奇數和偶數怎麼分？",
+        "image": {
+          "emoji": "2️⃣",
+          "alt": "奇數和偶數怎麼分？"
+        }
+      },
+      "back": {
+        "text": "除以 2，餘數是 0 的是偶數，餘數是 1 的是奇數。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.k-number-pattern",
+      "kind": "card",
+      "tags": [
+        "lesson-9-4"
+      ],
+      "front": {
+        "text": "看到一排數字，怎麼找規律？",
+        "image": {
+          "emoji": "🔢",
+          "alt": "看到一排數字，怎麼找規律？"
+        }
+      },
+      "back": {
+        "text": "看看後面的數比前面的數多多少，或少多少，每次是不是一樣。"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "sx.115-1.hl-g3.u9.q-cheapest",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看價目表，哪一樣最便宜？",
+        "image": {
+          "asset": "sx/table-breakfast.svg",
+          "alt": "早餐店價目表：三明治 35 元，蛋餅 40 元，豆漿 20 元，紅茶 15 元"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "紅茶"
+        },
+        {
+          "id": "b",
+          "text": "豆漿"
+        },
+        {
+          "id": "c",
+          "text": "蛋餅"
+        },
+        {
+          "id": "d",
+          "text": "三明治"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "紅茶 15 元，價錢最低。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-two-items",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看價目表，買一份蛋餅和一杯豆漿，一共要付幾元？",
+        "image": {
+          "asset": "sx/table-breakfast.svg",
+          "alt": "早餐店價目表：三明治 35 元，蛋餅 40 元，豆漿 20 元，紅茶 15 元"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "50 元"
+        },
+        {
+          "id": "b",
+          "text": "60 元"
+        },
+        {
+          "id": "c",
+          "text": "55 元"
+        },
+        {
+          "id": "d",
+          "text": "75 元"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "蛋餅 40 元，豆漿 20 元，40 ＋ 20 ＝ 60。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-wed-3",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看功課表，星期三的第 3 節是什麼課？",
+        "image": {
+          "asset": "sx/table-timetable.svg",
+          "alt": "上午的功課表。星期一：國語、數學、自然、體育。星期二：數學、國語、社會、音樂。星期三：國語、英語、數學、美術。星期四：社會、國語、體育、自然。星期五：國語、國語、數學、自然"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "英語"
+        },
+        {
+          "id": "b",
+          "text": "美術"
+        },
+        {
+          "id": "c",
+          "text": "數學"
+        },
+        {
+          "id": "d",
+          "text": "社會"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "先找「第3節」那一橫排，再找「三」那一直排，交叉的格子是數學。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-math-count",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看功課表，從星期一到星期五，上午一共有幾節數學課？",
+        "image": {
+          "asset": "sx/table-timetable.svg",
+          "alt": "上午的功課表。星期一：國語、數學、自然、體育。星期二：數學、國語、社會、音樂。星期三：國語、英語、數學、美術。星期四：社會、國語、體育、自然。星期五：國語、國語、數學、自然"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "6 節"
+        },
+        {
+          "id": "b",
+          "text": "3 節"
+        },
+        {
+          "id": "c",
+          "text": "5 節"
+        },
+        {
+          "id": "d",
+          "text": "4 節"
+        }
+      ],
+      "answer": "d",
+      "explanation": {
+        "text": "星期一、二、三、五各有 1 節，一共 4 節。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-no-math",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看功課表，星期幾的上午沒有數學課？",
+        "image": {
+          "asset": "sx/table-timetable.svg",
+          "alt": "上午的功課表。星期一：國語、數學、自然、體育。星期二：數學、國語、社會、音樂。星期三：國語、英語、數學、美術。星期四：社會、國語、體育、自然。星期五：國語、國語、數學、自然"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "星期四"
+        },
+        {
+          "id": "b",
+          "text": "星期二"
+        },
+        {
+          "id": "c",
+          "text": "星期五"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "星期四上午是社會、國語、體育、自然，沒有數學。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-arrive",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看時刻表，103 車次幾點幾分到海邊站？",
+        "image": {
+          "asset": "sx/table-train.svg",
+          "alt": "火車時刻表。101 車次：平安站 8:05、花園站 8:20、海邊站 8:45。103 車次：平安站 8:35、花園站 8:50、海邊站 9:15。105 車次：平安站 9:05、花園站 9:20、海邊站 9:45"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "9:15"
+        },
+        {
+          "id": "b",
+          "text": "9:45"
+        },
+        {
+          "id": "c",
+          "text": "8:50"
+        },
+        {
+          "id": "d",
+          "text": "8:45"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "先找 103 那一橫排，再找海邊站那一直排，是 9:15。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-fare",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看票價表，從公園站坐到港口站，票價是幾元？",
+        "image": {
+          "asset": "sx/table-fare.svg",
+          "alt": "公車票價表：山腳站和公園站之間 15 元，山腳站和港口站之間 30 元，公園站和港口站之間 20 元"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "30 元"
+        },
+        {
+          "id": "b",
+          "text": "20 元"
+        },
+        {
+          "id": "c",
+          "text": "15 元"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "找公園站那一橫排和港口站那一直排，交叉的格子是 20。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-blank-fare",
+      "type": "true-false",
+      "tags": [
+        "lesson-9-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看票價表，從港口站坐到山腳站，和從山腳站坐到港口站，票價一樣。",
+        "image": {
+          "asset": "sx/table-fare.svg",
+          "alt": "公車票價表：山腳站和公園站之間 15 元，山腳站和港口站之間 30 元，公園站和港口站之間 20 元"
+        }
+      },
+      "answer": true,
+      "explanation": {
+        "text": "兩個方向都是 30 元。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-catch-train",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-1",
+        "picture",
+        "situation"
+      ],
+      "prompt": {
+        "text": "小安 8:25 走到平安站，想搭最快出發的火車，要搭哪一個車次？",
+        "image": {
+          "asset": "sx/table-train.svg",
+          "alt": "火車時刻表。101 車次：平安站 8:05、花園站 8:20、海邊站 8:45。103 車次：平安站 8:35、花園站 8:50、海邊站 9:15。105 車次：平安站 9:05、花園站 9:20、海邊站 9:45"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "101 車次"
+        },
+        {
+          "id": "b",
+          "text": "105 車次"
+        },
+        {
+          "id": "c",
+          "text": "103 車次"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "101 車次 8:05 已經開走了，下一班是 8:35 的 103 車次。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-two-tickets",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-1",
+        "picture",
+        "situation"
+      ],
+      "prompt": {
+        "text": "看票價表，小樂和姐姐從山腳站坐到港口站，兩張票一共要幾元？",
+        "image": {
+          "asset": "sx/table-fare.svg",
+          "alt": "公車票價表：山腳站和公園站之間 15 元，山腳站和港口站之間 30 元，公園站和港口站之間 20 元"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "45 元"
+        },
+        {
+          "id": "b",
+          "text": "60 元"
+        },
+        {
+          "id": "c",
+          "text": "30 元"
+        },
+        {
+          "id": "d",
+          "text": "50 元"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "一張 30 元，30 × 2 ＝ 60。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-heaviest-oct",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-2",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看回收重量表，10 月哪一種回收物最重？",
+        "image": {
+          "asset": "sx/table-recycle.svg",
+          "alt": "資源回收重量表，單位是公斤。寶特瓶：9 月 12、10 月 15、11 月 18。廢紙：9 月 30、10 月 25、11 月 28。鐵罐：9 月 6、10 月 9、11 月 7"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "廢紙"
+        },
+        {
+          "id": "b",
+          "text": "鐵罐"
+        },
+        {
+          "id": "c",
+          "text": "寶特瓶"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "10 月寶特瓶 15、廢紙 25、鐵罐 9 公斤，廢紙最重。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-cans-total",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-2",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看回收重量表，9 月到 11 月，鐵罐一共回收了幾公斤？",
+        "image": {
+          "asset": "sx/table-recycle.svg",
+          "alt": "資源回收重量表，單位是公斤。寶特瓶：9 月 12、10 月 15、11 月 18。廢紙：9 月 30、10 月 25、11 月 28。鐵罐：9 月 6、10 月 9、11 月 7"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "15 公斤"
+        },
+        {
+          "id": "b",
+          "text": "16 公斤"
+        },
+        {
+          "id": "c",
+          "text": "22 公斤"
+        },
+        {
+          "id": "d",
+          "text": "21 公斤"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "6 ＋ 9 ＋ 7 ＝ 22。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-girls-grape",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-2",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看表格，喜歡葡萄的女生有幾人？",
+        "image": {
+          "asset": "sx/table-fruit.svg",
+          "alt": "三年甲班最喜歡的水果。男生：蘋果 5 人、香蕉 4 人、葡萄 6 人，合計 15 人。女生：蘋果 7 人、香蕉 3 人、葡萄人數不知道，合計 14 人"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "6 人"
+        },
+        {
+          "id": "b",
+          "text": "3 人"
+        },
+        {
+          "id": "c",
+          "text": "10 人"
+        },
+        {
+          "id": "d",
+          "text": "4 人"
+        }
+      ],
+      "answer": "d",
+      "explanation": {
+        "text": "女生一共 14 人，14 − 7 − 3 ＝ 4。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-class-total",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-2",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看表格，三年甲班一共有幾人？",
+        "image": {
+          "asset": "sx/table-fruit.svg",
+          "alt": "三年甲班最喜歡的水果。男生：蘋果 5 人、香蕉 4 人、葡萄 6 人，合計 15 人。女生：蘋果 7 人、香蕉 3 人、葡萄人數不知道，合計 14 人"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "29 人"
+        },
+        {
+          "id": "b",
+          "text": "28 人"
+        },
+        {
+          "id": "c",
+          "text": "14 人"
+        },
+        {
+          "id": "d",
+          "text": "15 人"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "男生 15 人，女生 14 人，15 ＋ 14 ＝ 29。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-apple-total",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-2",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看表格，全班喜歡蘋果的有幾人？",
+        "image": {
+          "asset": "sx/table-fruit.svg",
+          "alt": "三年甲班最喜歡的水果。男生：蘋果 5 人、香蕉 4 人、葡萄 6 人，合計 15 人。女生：蘋果 7 人、香蕉 3 人、葡萄人數不知道，合計 14 人"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "5 人"
+        },
+        {
+          "id": "b",
+          "text": "12 人"
+        },
+        {
+          "id": "c",
+          "text": "10 人"
+        },
+        {
+          "id": "d",
+          "text": "7 人"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "男生 5 人，女生 7 人，5 ＋ 7 ＝ 12。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-bottle-more",
+      "type": "true-false",
+      "tags": [
+        "lesson-9-2",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看回收重量表，寶特瓶的重量一個月比一個月重。",
+        "image": {
+          "asset": "sx/table-recycle.svg",
+          "alt": "資源回收重量表，單位是公斤。寶特瓶：9 月 12、10 月 15、11 月 18。廢紙：9 月 30、10 月 25、11 月 28。鐵罐：9 月 6、10 月 9、11 月 7"
+        }
+      },
+      "answer": true,
+      "explanation": {
+        "text": "9 月 12、10 月 15、11 月 18 公斤，越來越重。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-paper-less",
+      "type": "true-false",
+      "tags": [
+        "lesson-9-2",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看回收重量表，廢紙的重量每個月都比上個月少。",
+        "image": {
+          "asset": "sx/table-recycle.svg",
+          "alt": "資源回收重量表，單位是公斤。寶特瓶：9 月 12、10 月 15、11 月 18。廢紙：9 月 30、10 月 25、11 月 28。鐵罐：9 月 6、10 月 9、11 月 7"
+        }
+      },
+      "answer": false,
+      "explanation": {
+        "text": "9 月 30、10 月 25、11 月 28 公斤，11 月比 10 月多。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-sort-cards",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "桌上有紅色和藍色的紙片，形狀有圓形、三角形和正方形。要做成一張表格，橫排寫「顏色」，直排寫什麼最適合？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "紅色"
+        },
+        {
+          "id": "b",
+          "text": "形狀"
+        },
+        {
+          "id": "c",
+          "text": "價錢"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "紙片可以依顏色和形狀分類，橫排寫顏色，直排就寫形狀。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-circles",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-3"
+      ],
+      "prompt": {
+        "text": "🔴🔵🔵🔴🔵🔵🔴🔵（　），（　）裡是什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "綠色圓形"
+        },
+        {
+          "id": "b",
+          "text": "紅色圓形"
+        },
+        {
+          "id": "c",
+          "text": "藍色圓形"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "紅、藍、藍，3 個一組重複，所以下一個是藍色。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-shapes",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-3"
+      ],
+      "prompt": {
+        "text": "🔺🟦⭐🔺🟦⭐🔺（　），（　）裡是什麼？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "藍色正方形"
+        },
+        {
+          "id": "b",
+          "text": "紅色三角形"
+        },
+        {
+          "id": "c",
+          "text": "黃色星星"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "三角形、正方形、星星，3 個一組重複，三角形後面是正方形。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-dice",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-3",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看看骰子的規律，最後一個骰子是幾點？",
+        "image": {
+          "asset": "sx/pattern-dice.svg",
+          "alt": "八個骰子排成一排，點數依序是 2、4、6、2、4、6、2，最後一個不知道"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "2 點"
+        },
+        {
+          "id": "b",
+          "text": "4 點"
+        },
+        {
+          "id": "c",
+          "text": "6 點"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "2、4、6 點，3 個一組重複，2 點後面是 4 點。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-grid",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-3",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看看紫色方塊的位置怎麼變，第 6 個圖的紫色方塊在哪裡？",
+        "image": {
+          "asset": "sx/pattern-grid.svg",
+          "alt": "六個 2 乘 2 的方格。紫色方塊的位置依序是左上、右上、右下、左下、左上，第 6 個不知道"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "左下"
+        },
+        {
+          "id": "b",
+          "text": "左上"
+        },
+        {
+          "id": "c",
+          "text": "右上"
+        },
+        {
+          "id": "d",
+          "text": "右下"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "紫色方塊依左上、右上、右下、左下的順序移動，第 5 個回到左上，第 6 個在右上。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-group-of-3",
+      "type": "true-false",
+      "tags": [
+        "lesson-9-3"
+      ],
+      "prompt": {
+        "text": "△△○△△○△△○，這是 3 個圖案一組重複。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "△△○ 是一組，每組有 3 個圖案。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-sun-moon",
+      "type": "true-false",
+      "tags": [
+        "lesson-9-3"
+      ],
+      "prompt": {
+        "text": "☀️🌙☀️🌙☀️🌙，照規律排下去，下一個是 🌙。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "☀️🌙 是一組，🌙 後面要從 ☀️ 開始。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-necklace",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-3",
+        "situation"
+      ],
+      "prompt": {
+        "text": "小樂串項鍊，照「紅、紅、黃」的順序一直重複。第 9 顆珠子是什麼顏色？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "紅色"
+        },
+        {
+          "id": "b",
+          "text": "藍色"
+        },
+        {
+          "id": "c",
+          "text": "黃色"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "3 顆一組，9 顆剛好是 3 組，第 9 顆是每組的最後一顆，是黃色。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-flags",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-3",
+        "situation"
+      ],
+      "prompt": {
+        "text": "走廊依照「紅旗、黃旗、綠旗、藍旗」的順序一直重複掛旗子。第 10 面是什麼顏色？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "紅旗"
+        },
+        {
+          "id": "b",
+          "text": "藍旗"
+        },
+        {
+          "id": "c",
+          "text": "綠旗"
+        },
+        {
+          "id": "d",
+          "text": "黃旗"
+        }
+      ],
+      "answer": "d",
+      "explanation": {
+        "text": "4 面一組，10 ÷ 4 ＝ 2…2，是新一組的第 2 面，黃旗。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-seq-add4",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-4"
+      ],
+      "prompt": {
+        "text": "5、9、13、17、（　），（　）裡是多少？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "22"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "後面的數每次多 4，17 ＋ 4 ＝ 21。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-seq-sub6",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-4"
+      ],
+      "prompt": {
+        "text": "60、54、48、42、（　），（　）裡是多少？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "48"
+        },
+        {
+          "id": "b",
+          "text": "36"
+        },
+        {
+          "id": "c",
+          "text": "34"
+        },
+        {
+          "id": "d",
+          "text": "38"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "後面的數每次少 6，42 − 6 ＝ 36。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-seq-mid",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-4"
+      ],
+      "prompt": {
+        "text": "3、6、（　）、12、15，（　）裡是多少？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "後面的數每次多 3，6 ＋ 3 ＝ 9。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-odd",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-4"
+      ],
+      "prompt": {
+        "text": "下列哪一個數是奇數？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "answer": "d",
+      "explanation": {
+        "text": "17 ÷ 2 ＝ 8…1，餘數是 1，是奇數。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-even",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-4"
+      ],
+      "prompt": {
+        "text": "下列哪一個數是偶數？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "12 ÷ 2 ＝ 6，餘數是 0，是偶數。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-triangles",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-4",
+        "picture"
+      ],
+      "prompt": {
+        "text": "照圖中的方法排小棒，排 5 個三角形要用幾根？",
+        "image": {
+          "asset": "sx/sticks-triangles.svg",
+          "alt": "用小棒連著排三角形：1 個三角形用 3 根，2 個用 5 根，3 個用 7 根"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "13 根"
+        },
+        {
+          "id": "b",
+          "text": "11 根"
+        },
+        {
+          "id": "c",
+          "text": "9 根"
+        },
+        {
+          "id": "d",
+          "text": "15 根"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "1 個 3 根，2 個 5 根，3 個 7 根，每次多 2 根。4 個 9 根，5 個 11 根。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-squares",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-4",
+        "picture"
+      ],
+      "prompt": {
+        "text": "照圖中的方法排小棒，排 4 個正方形要用幾根？",
+        "image": {
+          "asset": "sx/sticks-squares.svg",
+          "alt": "用小棒連著排正方形：1 個正方形用 4 根，2 個用 7 根，3 個用 10 根"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "14 根"
+        },
+        {
+          "id": "b",
+          "text": "12 根"
+        },
+        {
+          "id": "c",
+          "text": "13 根"
+        },
+        {
+          "id": "d",
+          "text": "16 根"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "1 個 4 根，2 個 7 根，3 個 10 根，每次多 3 根，4 個是 13 根。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-cards",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-4",
+        "picture"
+      ],
+      "prompt": {
+        "text": "照圖中的規律，第 5 個圖要用幾張紙卡？",
+        "image": {
+          "asset": "sx/pattern-cards.svg",
+          "alt": "用正方形紙卡排圖形：第 1 個 1 張，第 2 個 3 張，第 3 個 5 張，第 4 個 7 張"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "7 張"
+        },
+        {
+          "id": "b",
+          "text": "10 張"
+        },
+        {
+          "id": "c",
+          "text": "8 張"
+        },
+        {
+          "id": "d",
+          "text": "9 張"
+        }
+      ],
+      "answer": "d",
+      "explanation": {
+        "text": "1、3、5、7 張，每次多 2 張，第 5 個是 9 張。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-odd-13",
+      "type": "true-false",
+      "tags": [
+        "lesson-9-4"
+      ],
+      "prompt": {
+        "text": "13 ÷ 2 ＝ 6…1，所以 13 是偶數。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "除以 2 餘 1 的是奇數，所以 13 是奇數。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-evens",
+      "type": "true-false",
+      "tags": [
+        "lesson-9-4"
+      ],
+      "prompt": {
+        "text": "2、4、6、8、10 都是偶數。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "這些數除以 2，餘數都是 0。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-seats",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-4",
+        "situation"
+      ],
+      "prompt": {
+        "text": "戲院的奇數號座位走左邊的門，偶數號座位走右邊的門。小安坐 14 號，要走哪一邊？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "右邊的門"
+        },
+        {
+          "id": "b",
+          "text": "左邊的門"
+        },
+        {
+          "id": "c",
+          "text": "兩邊都可以"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "14 ÷ 2 ＝ 7，餘數是 0，14 是偶數，要走右邊的門。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-saving",
+      "type": "single-choice",
+      "tags": [
+        "lesson-9-4",
+        "situation"
+      ],
+      "prompt": {
+        "text": "小樂第 1 週存 10 元，第 2 週存 15 元，第 3 週存 20 元。照這個規律，第 5 週要存幾元？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "30 元"
+        },
+        {
+          "id": "b",
+          "text": "20 元"
+        },
+        {
+          "id": "c",
+          "text": "25 元"
+        },
+        {
+          "id": "d",
+          "text": "35 元"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "每週多存 5 元，第 4 週 25 元，第 5 週 30 元。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u9.q-rule-match",
+      "type": "matching",
+      "tags": [
+        "lesson-9-4"
+      ],
+      "prompt": {
+        "text": "看看每一排數字的規律，把它和正確的說明配起來。"
+      },
+      "left": [
+        {
+          "id": "a",
+          "text": "4、7、10、13"
+        },
+        {
+          "id": "b",
+          "text": "5、10、15、20"
+        },
+        {
+          "id": "c",
+          "text": "20、18、16、14"
+        },
+        {
+          "id": "d",
+          "text": "30、27、24、21"
+        }
+      ],
+      "right": [
+        {
+          "id": "m3",
+          "text": "每次少 3"
+        },
+        {
+          "id": "p5",
+          "text": "每次多 5"
+        },
+        {
+          "id": "m2",
+          "text": "每次少 2"
+        },
+        {
+          "id": "p3",
+          "text": "每次多 3"
+        }
+      ],
+      "pairs": [
+        [
+          "a",
+          "p3"
+        ],
+        [
+          "b",
+          "p5"
+        ],
+        [
+          "c",
+          "m2"
+        ],
+        [
+          "d",
+          "m3"
+        ]
+      ],
+      "explanation": {
+        "text": "用後面的數和前面的數比一比，看看每次多幾或少幾。"
+      }
+    }
+  ]
+}

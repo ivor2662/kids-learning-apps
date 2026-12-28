@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>三年甲班最喜歡的水果（人）</title>
+  <text x="200" y="68" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="currentColor">三年甲班最喜歡的水果（人）</text>
+  <rect x="10" y="80" width="380" height="56" style="fill:var(--sx-head,#7fb7e6)" fill-opacity="0.3"/>
+  <rect x="10" y="136" width="76" height="112" style="fill:var(--sx-head,#7fb7e6)" fill-opacity="0.3"/>
+  <path d="M10,80 H390 M10,136 H390 M10,192 H390 M10,248 H390 M10,80 V248 M86,80 V248 M162,80 V248 M238,80 V248 M314,80 V248 M390,80 V248" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="124" y="115.92" font-family="sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="currentColor">蘋果</text>
+  <text x="200" y="115.92" font-family="sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="currentColor">香蕉</text>
+  <text x="276" y="115.92" font-family="sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="currentColor">葡萄</text>
+  <text x="352" y="115.92" font-family="sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="currentColor">合計</text>
+  <text x="48" y="171.92" font-family="sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="currentColor">男生</text>
+  <text x="124" y="171.92" font-family="sans-serif" font-size="22" font-weight="normal" text-anchor="middle" fill="currentColor">5</text>
+  <text x="200" y="171.92" font-family="sans-serif" font-size="22" font-weight="normal" text-anchor="middle" fill="currentColor">4</text>
+  <text x="276" y="171.92" font-family="sans-serif" font-size="22" font-weight="normal" text-anchor="middle" fill="currentColor">6</text>
+  <text x="352" y="171.92" font-family="sans-serif" font-size="22" font-weight="normal" text-anchor="middle" fill="currentColor">15</text>
+  <text x="48" y="227.92" font-family="sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="currentColor">女生</text>
+  <text x="124" y="227.92" font-family="sans-serif" font-size="22" font-weight="normal" text-anchor="middle" fill="currentColor">7</text>
+  <text x="200" y="227.92" font-family="sans-serif" font-size="22" font-weight="normal" text-anchor="middle" fill="currentColor">3</text>
+  <text x="276" y="227.92" font-family="sans-serif" font-size="22" font-weight="normal" text-anchor="middle" fill="currentColor">？</text>
+  <text x="352" y="227.92" font-family="sans-serif" font-size="22" font-weight="normal" text-anchor="middle" fill="currentColor">14</text>
+</svg>

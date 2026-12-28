@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>紫色方塊的位置</title>
+  <rect x="35" y="30" width="42" height="42" style="fill:var(--sx-c,#a478d1)"/>
+  <path d="M35,30 H119 V114 H35 Z M77,30 V114 M35,72 H119" fill="none" stroke="currentColor" stroke-width="3"/>
+  <text x="77" y="138" font-family="sans-serif" font-size="18" font-weight="normal" text-anchor="middle" fill="currentColor">第 1 個</text>
+  <rect x="197" y="30" width="42" height="42" style="fill:var(--sx-c,#a478d1)"/>
+  <path d="M155,30 H239 V114 H155 Z M197,30 V114 M155,72 H239" fill="none" stroke="currentColor" stroke-width="3"/>
+  <text x="197" y="138" font-family="sans-serif" font-size="18" font-weight="normal" text-anchor="middle" fill="currentColor">第 2 個</text>
+  <rect x="317" y="72" width="42" height="42" style="fill:var(--sx-c,#a478d1)"/>
+  <path d="M275,30 H359 V114 H275 Z M317,30 V114 M275,72 H359" fill="none" stroke="currentColor" stroke-width="3"/>
+  <text x="317" y="138" font-family="sans-serif" font-size="18" font-weight="normal" text-anchor="middle" fill="currentColor">第 3 個</text>
+  <rect x="35" y="207" width="42" height="42" style="fill:var(--sx-c,#a478d1)"/>
+  <path d="M35,165 H119 V249 H35 Z M77,165 V249 M35,207 H119" fill="none" stroke="currentColor" stroke-width="3"/>
+  <text x="77" y="273" font-family="sans-serif" font-size="18" font-weight="normal" text-anchor="middle" fill="currentColor">第 4 個</text>
+  <rect x="155" y="165" width="42" height="42" style="fill:var(--sx-c,#a478d1)"/>
+  <path d="M155,165 H239 V249 H155 Z M197,165 V249 M155,207 H239" fill="none" stroke="currentColor" stroke-width="3"/>
+  <text x="197" y="273" font-family="sans-serif" font-size="18" font-weight="normal" text-anchor="middle" fill="currentColor">第 5 個</text>
+  <path d="M275,165 H359 V249 H275 Z M317,165 V249 M275,207 H359" fill="none" stroke="currentColor" stroke-width="3"/>
+  <text x="317" y="273" font-family="sans-serif" font-size="18" font-weight="normal" text-anchor="middle" fill="currentColor">第 6 個？</text>
+</svg>
