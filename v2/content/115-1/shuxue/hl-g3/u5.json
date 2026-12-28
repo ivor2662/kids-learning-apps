@@ -16,7 +16,8 @@
     "refs": [
       "彰化縣溪州國小 115 學年度第一學期三年級數學課程計畫（翰林版 3 上）：https://curriculum.chc.edu.tw/years/115/plans/1600/views/5-3數學.pdf",
       "彰化縣新民國小 115 學年度第一學期三年級數學課程計畫（翰林版 3 上）：https://www.curriculum.chc.edu.tw/years/115/public-attachments/81574",
-      "屏東縣 114 學年度三年級數學領域教學計畫（翰林版；用來確認三上與三下的範圍界線）：https://www.cp.ptc.edu.tw/storage/134633/134633_114_B-04_3A.pdf"
+      "屏東縣 114 學年度三年級數學領域教學計畫（翰林版；用來確認三上與三下的範圍界線）：https://www.cp.ptc.edu.tw/storage/134633/134633_114_B-04_3A.pdf",
+      "單元、題型與用語和孩子使用的三上數學講義式評量第 18、19、21、22、24、25、27～29、31～33 回重點核對過（家長提供照片，2026-12-28）；只對照知識點，沒有抄錄題目"
     ],
     "verifiedAt": "2026-12-28",
     "status": "verified"
@@ -88,6 +89,23 @@
       },
       "back": {
         "text": "看兩條邊張開的程度。張得越開，角越大；和邊畫得長或短沒有關係。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.k-angle-sign",
+      "kind": "card",
+      "tags": [
+        "lesson-5-2"
+      ],
+      "front": {
+        "text": "「∠1」是什麼意思？",
+        "image": {
+          "emoji": "📝",
+          "alt": "「∠1」是什麼意思？"
+        }
+      },
+      "back": {
+        "text": "就是「角 1」，∠ 是角的記號。比較大小時，可以寫成 ∠1 ＜ ∠2。"
       }
     },
     {
@@ -172,7 +190,7 @@
         }
       },
       "back": {
-        "text": "2 條長邊一樣長，2 條短邊一樣長，4 個角都是直角。"
+        "text": "上下兩條邊一樣長，左右兩條邊也一樣長，4 個角都是直角。"
       }
     }
   ],
@@ -438,6 +456,100 @@
       }
     },
     {
+      "id": "sx.115-1.hl-g3.u5.q-nested",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-2",
+        "picture"
+      ],
+      "prompt": {
+        "text": "把兩個角的頂點對齊，角 1 在角 2 的裡面。哪一個正確？",
+        "image": {
+          "asset": "sx/angle-nested.svg",
+          "alt": "兩個角的頂點對齊，角 1 的兩條邊都在角 2 的兩條邊中間"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "∠1 ＜ ∠2"
+        },
+        {
+          "id": "b",
+          "text": "∠1 ＞ ∠2"
+        },
+        {
+          "id": "c",
+          "text": "∠1 ＝ ∠2"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "角 1 整個在角 2 的裡面，所以角 1 比較小。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-shared",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-2",
+        "picture"
+      ],
+      "prompt": {
+        "text": "頂點和一條邊都對齊了。看圖，哪一個正確？",
+        "image": {
+          "asset": "sx/angle-shared.svg",
+          "alt": "兩個角的頂點和下面的邊都對齊，角 1 的另一條邊張得比角 2 的另一條邊更開"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "∠1 ＝ ∠2"
+        },
+        {
+          "id": "b",
+          "text": "∠1 ＞ ∠2"
+        },
+        {
+          "id": "c",
+          "text": "∠1 ＜ ∠2"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "另一條邊，角 1 張得比較開，所以角 1 比較大。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-chain",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-2"
+      ],
+      "prompt": {
+        "text": "已經知道 ∠1 ＞ ∠2，∠2 ＞ ∠3，哪一個角最小？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "∠1"
+        },
+        {
+          "id": "b",
+          "text": "∠2"
+        },
+        {
+          "id": "c",
+          "text": "∠3"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "角 1 比角 2 大，角 2 比角 3 大，所以角 3 最小。"
+      }
+    },
+    {
       "id": "sx.115-1.hl-g3.u5.q-biggest",
       "type": "single-choice",
       "tags": [
@@ -527,7 +639,7 @@
       "options": [
         {
           "id": "a",
-          "text": "3 號"
+          "text": "2 號"
         },
         {
           "id": "b",
@@ -535,7 +647,7 @@
         },
         {
           "id": "c",
-          "text": "2 號"
+          "text": "3 號"
         }
       ],
       "answer": "b",
@@ -584,11 +696,11 @@
       "options": [
         {
           "id": "a",
-          "text": "量一量哪一間房子比較高"
+          "text": "看一看哪一個屋頂比較長"
         },
         {
           "id": "b",
-          "text": "看一看哪一個屋頂比較長"
+          "text": "量一量哪一間房子比較高"
         },
         {
           "id": "c",
@@ -714,6 +826,108 @@
       }
     },
     {
+      "id": "sx.115-1.hl-g3.u5.q-max-angle",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-3"
+      ],
+      "prompt": {
+        "text": "三角板的 3 個角當中，最大的是什麼角？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "鈍角"
+        },
+        {
+          "id": "b",
+          "text": "直角"
+        },
+        {
+          "id": "c",
+          "text": "銳角"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "三角板有 1 個直角和 2 個銳角，直角最大。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-count-right",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-3",
+        "picture"
+      ],
+      "prompt": {
+        "text": "圖中的圖形有幾個直角？",
+        "image": {
+          "asset": "sx/right-trapezoid.svg",
+          "alt": "一個四邊形，左邊的兩個角方方正正，右上的角張得比較開，右下的角比較尖"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "3 個"
+        },
+        {
+          "id": "b",
+          "text": "2 個"
+        },
+        {
+          "id": "c",
+          "text": "1 個"
+        },
+        {
+          "id": "d",
+          "text": "4 個"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "左上和左下是直角，右上是鈍角，右下是銳角。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u5.q-count-obtuse",
+      "type": "single-choice",
+      "tags": [
+        "lesson-5-3",
+        "picture"
+      ],
+      "prompt": {
+        "text": "圖中的圖形有幾個鈍角？",
+        "image": {
+          "asset": "sx/right-trapezoid.svg",
+          "alt": "一個四邊形，左邊的兩個角方方正正，右上的角張得比較開，右下的角比較尖"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "4 個"
+        },
+        {
+          "id": "b",
+          "text": "3 個"
+        },
+        {
+          "id": "c",
+          "text": "1 個"
+        },
+        {
+          "id": "d",
+          "text": "2 個"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "只有右上的角比直角大，是鈍角。"
+      }
+    },
+    {
       "id": "sx.115-1.hl-g3.u5.q-which-right",
       "type": "single-choice",
       "tags": [
@@ -729,14 +943,14 @@
         },
         {
           "id": "b",
-          "text": "課本封面的角落"
+          "text": "雞蛋的表面"
         },
         {
           "id": "c",
-          "text": "雞蛋的表面"
+          "text": "課本封面的角落"
         }
       ],
-      "answer": "b",
+      "answer": "c",
       "explanation": {
         "text": "課本封面是長方形，四個角落都是直角。"
       }
@@ -753,7 +967,7 @@
       "options": [
         {
           "id": "a",
-          "text": "3 個"
+          "text": "1 個"
         },
         {
           "id": "b",
@@ -761,10 +975,10 @@
         },
         {
           "id": "c",
-          "text": "1 個"
+          "text": "3 個"
         }
       ],
-      "answer": "c",
+      "answer": "a",
       "explanation": {
         "text": "每一塊三角板都有 1 個直角，另外 2 個是銳角。"
       }
@@ -781,18 +995,18 @@
       "options": [
         {
           "id": "a",
-          "text": "一樣大"
+          "text": "橡皮擦的比較大"
         },
         {
           "id": "b",
-          "text": "黑板的比較大"
+          "text": "一樣大"
         },
         {
           "id": "c",
-          "text": "橡皮擦的比較大"
+          "text": "黑板的比較大"
         }
       ],
-      "answer": "a",
+      "answer": "b",
       "explanation": {
         "text": "所有的直角都一樣大，和東西的大小沒有關係。"
       }
@@ -813,14 +1027,14 @@
         },
         {
           "id": "b",
-          "text": "銳角、直角、鈍角"
+          "text": "直角、銳角、鈍角"
         },
         {
           "id": "c",
-          "text": "直角、銳角、鈍角"
+          "text": "銳角、直角、鈍角"
         }
       ],
-      "answer": "b",
+      "answer": "c",
       "explanation": {
         "text": "銳角比直角小，鈍角比直角大。"
       }
@@ -866,18 +1080,18 @@
       "options": [
         {
           "id": "a",
-          "text": "直角"
+          "text": "鈍角"
         },
         {
           "id": "b",
-          "text": "銳角"
+          "text": "直角"
         },
         {
           "id": "c",
-          "text": "鈍角"
+          "text": "銳角"
         }
       ],
-      "answer": "c",
+      "answer": "a",
       "explanation": {
         "text": "張得比直角更開，表示比直角大，所以是鈍角。"
       }
@@ -894,18 +1108,18 @@
       "options": [
         {
           "id": "a",
-          "text": "4 個"
+          "text": "1 個"
         },
         {
           "id": "b",
-          "text": "1 個"
+          "text": "4 個"
         },
         {
           "id": "c",
           "text": "2 個"
         }
       ],
-      "answer": "a",
+      "answer": "b",
       "explanation": {
         "text": "正方形的 4 個角都是直角。"
       }
@@ -922,18 +1136,18 @@
       "options": [
         {
           "id": "a",
-          "text": "3 公分"
+          "text": "2 公分"
         },
         {
           "id": "b",
-          "text": "6 公分"
+          "text": "3 公分"
         },
         {
           "id": "c",
-          "text": "2 公分"
+          "text": "6 公分"
         }
       ],
-      "answer": "b",
+      "answer": "c",
       "explanation": {
         "text": "正方形的 4 條邊一樣長，所以每一條邊都是 6 公分。"
       }
@@ -950,18 +1164,18 @@
       "options": [
         {
           "id": "a",
-          "text": "9、9、9、4 公分"
+          "text": "9、4、9、4 公分"
         },
         {
           "id": "b",
-          "text": "9、4、4、4 公分"
+          "text": "9、9、9、4 公分"
         },
         {
           "id": "c",
-          "text": "9、4、9、4 公分"
+          "text": "9、4、4、4 公分"
         }
       ],
-      "answer": "c",
+      "answer": "a",
       "explanation": {
         "text": "長方形有 2 條一樣長的長邊，和 2 條一樣長的短邊。"
       }
@@ -1013,18 +1227,18 @@
         },
         {
           "id": "b",
-          "text": "2 號"
-        },
-        {
-          "id": "c",
           "text": "3 號"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "4 號"
+        },
+        {
+          "id": "d",
+          "text": "2 號"
         }
       ],
-      "answer": "b",
+      "answer": "d",
       "explanation": {
         "text": "2 號的 4 條邊一樣長，4 個角都是直角。斜斜地放，還是正方形。"
       }
@@ -1072,18 +1286,18 @@
       "options": [
         {
           "id": "a",
-          "text": "它的 4 個角不是直角"
+          "text": "它沒有平平地放著"
         },
         {
           "id": "b",
-          "text": "它沒有平平地放著"
+          "text": "它的 4 個角不是直角"
         },
         {
           "id": "c",
           "text": "它的 4 條邊太短了"
         }
       ],
-      "answer": "a",
+      "answer": "b",
       "explanation": {
         "text": "正方形除了 4 條邊一樣長，4 個角也都要是直角。"
       }
@@ -1147,14 +1361,14 @@
         },
         {
           "id": "b",
-          "text": "5、5、5、5 公分"
+          "text": "5、5、8、8 公分"
         },
         {
           "id": "c",
-          "text": "5、5、8、8 公分"
+          "text": "5、5、5、5 公分"
         }
       ],
-      "answer": "b",
+      "answer": "c",
       "explanation": {
         "text": "正方形的 4 條邊一樣長，要選 4 根一樣長的小棒。"
       }
@@ -1172,7 +1386,7 @@
       "options": [
         {
           "id": "a",
-          "text": "3 公分"
+          "text": "7 公分"
         },
         {
           "id": "b",
@@ -1180,10 +1394,10 @@
         },
         {
           "id": "c",
-          "text": "7 公分"
+          "text": "3 公分"
         }
       ],
-      "answer": "c",
+      "answer": "a",
       "explanation": {
         "text": "長方形的 2 條短邊一樣長，所以也是 7 公分。"
       }

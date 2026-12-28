@@ -16,7 +16,8 @@
     "refs": [
       "彰化縣溪州國小 115 學年度第一學期三年級數學課程計畫（翰林版 3 上）：https://curriculum.chc.edu.tw/years/115/plans/1600/views/5-3數學.pdf",
       "彰化縣新民國小 115 學年度第一學期三年級數學課程計畫（翰林版 3 上）：https://www.curriculum.chc.edu.tw/years/115/public-attachments/81574",
-      "屏東縣 114 學年度三年級數學領域教學計畫（翰林版；用來確認三上與三下的範圍界線）：https://www.cp.ptc.edu.tw/storage/134633/134633_114_B-04_3A.pdf"
+      "屏東縣 114 學年度三年級數學領域教學計畫（翰林版；用來確認三上與三下的範圍界線）：https://www.cp.ptc.edu.tw/storage/134633/134633_114_B-04_3A.pdf",
+      "單元、題型與用語和孩子使用的三上數學講義式評量第 18、19、21、22、24、25、27～29、31～33 回重點核對過（家長提供照片，2026-12-28）；只對照知識點，沒有抄錄題目"
     ],
     "verifiedAt": "2026-12-28",
     "status": "verified"
@@ -74,6 +75,23 @@
       }
     },
     {
+      "id": "sx.115-1.hl-g3.u8.k-names",
+      "kind": "card",
+      "tags": [
+        "lesson-8-1"
+      ],
+      "front": {
+        "text": "分母和分子是什麼？",
+        "image": {
+          "emoji": "🏷️",
+          "alt": "分母和分子是什麼？"
+        }
+      },
+      "back": {
+        "text": "橫線下面的數是分母，表示平分成幾份；上面的數是分子，表示有幾份。先讀分母，再讀分子。"
+      }
+    },
+    {
       "id": "sx.115-1.hl-g3.u8.k-whole",
       "kind": "card",
       "tags": [
@@ -114,14 +132,14 @@
         "lesson-8-3"
       ],
       "front": {
-        "text": "平分的份數一樣多時，怎麼比較分數的大小？",
+        "text": "分母一樣的分數，怎麼比較大小？",
         "image": {
           "emoji": "🆚",
-          "alt": "平分的份數一樣多時，怎麼比較分數的大小？"
+          "alt": "分母一樣的分數，怎麼比較大小？"
         }
       },
       "back": {
-        "text": "每一份一樣大，拿的份數越多，分數越大。例如八分之五大於八分之三。"
+        "text": "分子越大，分數越大。因為每一份一樣大，拿的份數越多就越大。例如八分之五大於八分之三。"
       }
     }
   ],
@@ -166,7 +184,7 @@
       "options": [
         {
           "id": "a",
-          "text": "八分之三個"
+          "text": "五分之三個"
         },
         {
           "id": "b",
@@ -174,7 +192,7 @@
         },
         {
           "id": "c",
-          "text": "五分之三個"
+          "text": "八分之三個"
         }
       ],
       "answer": "b",
@@ -194,11 +212,11 @@
       "options": [
         {
           "id": "a",
-          "text": "十二分之五盒"
+          "text": "七分之五盒"
         },
         {
           "id": "b",
-          "text": "七分之五盒"
+          "text": "十二分之五盒"
         },
         {
           "id": "c",
@@ -303,11 +321,11 @@
       "options": [
         {
           "id": "a",
-          "text": "3 號"
+          "text": "1 號"
         },
         {
           "id": "b",
-          "text": "1 號"
+          "text": "3 號"
         },
         {
           "id": "c",
@@ -317,6 +335,161 @@
       "answer": "c",
       "explanation": {
         "text": "2 號平分成 4 份，塗了 1 份。1 號的 4 份不一樣大，3 號只平分成 3 份。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-square-4",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "正方形色紙平分成 4 份，塗色的部分是幾分之幾張？",
+        "image": {
+          "asset": "sx/fraction-square-4.svg",
+          "alt": "正方形用兩條對角線平分成 4 份，塗色 3 份"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "四分之三張"
+        },
+        {
+          "id": "b",
+          "text": "三分之四張"
+        },
+        {
+          "id": "c",
+          "text": "四分之一張"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "平分成 4 份，塗了 3 份，是四分之三張。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-square-8",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "正方形色紙平分成 8 份，塗色的部分是幾分之幾張？",
+        "image": {
+          "asset": "sx/fraction-square-8.svg",
+          "alt": "正方形平分成 8 份，塗色 5 份"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "五分之三張"
+        },
+        {
+          "id": "b",
+          "text": "八分之五張"
+        },
+        {
+          "id": "c",
+          "text": "八分之三張"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "平分成 8 份，塗了 5 份，是八分之五張。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-grid-10",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "長方形平分成 10 格，塗色的部分是全部的幾分之幾？",
+        "image": {
+          "asset": "sx/fraction-grid.svg",
+          "alt": "長方形平分成 10 格，塗色 7 格"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "七分之三"
+        },
+        {
+          "id": "b",
+          "text": "十分之三"
+        },
+        {
+          "id": "c",
+          "text": "十分之七"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "平分成 10 格，塗了 7 格，是十分之七。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-denominator",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-1"
+      ],
+      "prompt": {
+        "text": "十二分之七的分母是多少？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "分母是橫線下面的數，表示平分成 12 份。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-from-parts",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-1"
+      ],
+      "prompt": {
+        "text": "分母是 8，分子是 3，這個分數怎麼讀？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "三分之八"
+        },
+        {
+          "id": "b",
+          "text": "八分之三"
+        },
+        {
+          "id": "c",
+          "text": "八分之五"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "先讀分母，再讀分子，讀作八分之三。"
       }
     },
     {
@@ -360,7 +533,7 @@
       "options": [
         {
           "id": "a",
-          "text": "十分之七盒"
+          "text": "十分之三盒"
         },
         {
           "id": "b",
@@ -368,10 +541,10 @@
         },
         {
           "id": "c",
-          "text": "十分之三盒"
+          "text": "十分之七盒"
         }
       ],
-      "answer": "a",
+      "answer": "c",
       "explanation": {
         "text": "10 − 3 ＝ 7，剩下 7 顆，是十分之七盒。"
       }
@@ -389,18 +562,18 @@
       "options": [
         {
           "id": "a",
-          "text": "六分之九套"
+          "text": "九分之六套"
         },
         {
           "id": "b",
-          "text": "九分之六套"
+          "text": "六分之九套"
         },
         {
           "id": "c",
           "text": "九分之二套"
         }
       ],
-      "answer": "b",
+      "answer": "a",
       "explanation": {
         "text": "2 ＋ 4 ＝ 6，合起來有 6 張，是九分之六套。"
       }
@@ -421,7 +594,35 @@
         },
         {
           "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
           "text": "12"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "平分成 6 份，6 份全部拿，就是 1。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-same-parts",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-2"
+      ],
+      "prompt": {
+        "text": "分子和分母一樣的分數，和哪一個數一樣大？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "0"
         },
         {
           "id": "c",
@@ -430,7 +631,7 @@
       ],
       "answer": "c",
       "explanation": {
-        "text": "平分成 6 份，6 份全部拿，就是 1。"
+        "text": "例如五分之五，就是平分成 5 份，5 份全部拿，等於 1。"
       }
     },
     {
@@ -453,11 +654,11 @@
         },
         {
           "id": "c",
-          "text": "1 個"
+          "text": "10 個"
         },
         {
           "id": "d",
-          "text": "10 個"
+          "text": "1 個"
         }
       ],
       "answer": "a",
@@ -513,11 +714,11 @@
         },
         {
           "id": "b",
-          "text": "八分之七"
+          "text": "七分之一"
         },
         {
           "id": "c",
-          "text": "七分之一"
+          "text": "八分之七"
         }
       ],
       "answer": "a",
@@ -537,7 +738,7 @@
       "options": [
         {
           "id": "a",
-          "text": "六分之六"
+          "text": "五分之五"
         },
         {
           "id": "b",
@@ -545,7 +746,7 @@
         },
         {
           "id": "c",
-          "text": "五分之五"
+          "text": "六分之六"
         }
       ],
       "answer": "b",
@@ -594,11 +795,11 @@
       "options": [
         {
           "id": "a",
-          "text": "五分之三條"
+          "text": "五分之二條"
         },
         {
           "id": "b",
-          "text": "五分之二條"
+          "text": "五分之三條"
         },
         {
           "id": "c",
@@ -627,11 +828,11 @@
         },
         {
           "id": "b",
-          "text": "四分之三幅"
+          "text": "七分之四幅"
         },
         {
           "id": "c",
-          "text": "七分之四幅"
+          "text": "四分之三幅"
         }
       ],
       "answer": "a",
@@ -651,7 +852,7 @@
       "options": [
         {
           "id": "a",
-          "text": "兩個一樣大"
+          "text": "八分之三"
         },
         {
           "id": "b",
@@ -659,7 +860,7 @@
         },
         {
           "id": "c",
-          "text": "八分之三"
+          "text": "兩個一樣大"
         }
       ],
       "answer": "b",
@@ -711,11 +912,11 @@
         },
         {
           "id": "b",
-          "text": "十分之三"
+          "text": "十分之九"
         },
         {
           "id": "c",
-          "text": "十分之九"
+          "text": "十分之三"
         }
       ],
       "answer": "a",
@@ -735,7 +936,7 @@
       "options": [
         {
           "id": "a",
-          "text": "十一分之九"
+          "text": "十一分之五"
         },
         {
           "id": "b",
@@ -743,7 +944,7 @@
         },
         {
           "id": "c",
-          "text": "十一分之五"
+          "text": "十一分之九"
         }
       ],
       "answer": "b",
@@ -763,11 +964,11 @@
       "options": [
         {
           "id": "a",
-          "text": "十二分之五"
+          "text": "十二分之十一"
         },
         {
           "id": "b",
-          "text": "十二分之十一"
+          "text": "十二分之五"
         },
         {
           "id": "c",
@@ -777,6 +978,20 @@
       "answer": "c",
       "explanation": {
         "text": "都是平分成 12 份，1 份最少。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-numerator",
+      "type": "true-false",
+      "tags": [
+        "lesson-8-3"
+      ],
+      "prompt": {
+        "text": "分母一樣時，分子越大，分數就越小。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "分母一樣，分子越大，表示拿的份數越多，分數越大。"
       }
     },
     {
@@ -808,32 +1023,61 @@
       }
     },
     {
-      "id": "sx.115-1.hl-g3.u8.q-honey-cake",
+      "id": "sx.115-1.hl-g3.u8.q-garden",
       "type": "single-choice",
       "tags": [
         "lesson-8-3",
         "situation"
       ],
       "prompt": {
-        "text": "一條蜂蜜蛋糕平分成 10 塊。哥哥吃了十分之四條，弟弟吃了十分之三條。誰吃得比較多？"
+        "text": "一塊菜園平分成 12 格。小安種了十二分之七塊，小樂種了十二分之四塊。誰種的地方比較大？"
       },
       "options": [
         {
           "id": "a",
-          "text": "哥哥"
+          "text": "小安"
         },
         {
           "id": "b",
-          "text": "兩人一樣多"
+          "text": "小樂"
         },
         {
           "id": "c",
-          "text": "弟弟"
+          "text": "兩人一樣大"
         }
       ],
       "answer": "a",
       "explanation": {
-        "text": "都是平分成 10 塊，哥哥吃 4 塊，弟弟吃 3 塊，哥哥吃得比較多。"
+        "text": "都是平分成 12 格，小安種 7 格，小樂種 4 格，小安種的比較大。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-tea",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-3",
+        "situation"
+      ],
+      "prompt": {
+        "text": "一壺茶可以倒滿 9 杯。小安喝了 4 杯，小樂喝了九分之五壺。誰喝得比較多？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "小安"
+        },
+        {
+          "id": "b",
+          "text": "小樂"
+        },
+        {
+          "id": "c",
+          "text": "兩人一樣多"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "4 杯是九分之四壺，比九分之五壺少，所以小樂喝得比較多。"
       }
     },
     {
@@ -853,14 +1097,14 @@
         },
         {
           "id": "b",
-          "text": "小樂"
+          "text": "兩人一樣遠"
         },
         {
           "id": "c",
-          "text": "兩人一樣遠"
+          "text": "小樂"
         }
       ],
-      "answer": "b",
+      "answer": "c",
       "explanation": {
         "text": "1 圈是九分之九圈，比九分之八圈多，所以小樂跑得比較遠。"
       }
@@ -1067,6 +1311,68 @@
       ],
       "explanation": {
         "text": "先讀橫線下面的數，再讀上面的數。例如下面 4、上面 3，讀作四分之三。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g3.u8.q-names-match",
+      "type": "matching",
+      "tags": [
+        "lesson-8-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看看這個分數，把編號和名稱配起來。",
+        "image": {
+          "asset": "sx/fraction-names.svg",
+          "alt": "一個分數，標上 1 和 2 號：1 號是橫線上面的 5，2 號是橫線下面的 9",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.78,
+              "y": 0.317
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.78,
+              "y": 0.707
+            }
+          ]
+        }
+      },
+      "left": [
+        {
+          "id": "h1",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h2",
+          "ref": "hotspot"
+        }
+      ],
+      "right": [
+        {
+          "id": "denominator",
+          "text": "分母"
+        },
+        {
+          "id": "numerator",
+          "text": "分子"
+        }
+      ],
+      "pairs": [
+        [
+          "h1",
+          "numerator"
+        ],
+        [
+          "h2",
+          "denominator"
+        ]
+      ],
+      "explanation": {
+        "text": "橫線上面的 5 是分子，下面的 9 是分母，讀作九分之五。"
       }
     }
   ]
