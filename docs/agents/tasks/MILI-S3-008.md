@@ -2,14 +2,14 @@
 
 | 欄位 | 內容 |
 | --- | --- |
-| 狀態 | in_progress |
+| 狀態 | in_review |
 | 軌道／階段 | S3（路線圖階段 3：教材） |
 | 功能優先級 | 閃卡、單選、是非為 P0；配對 `matching` 為 P1（只放資料） |
 | 負責人 | claude（教材資料與自繪 SVG，不含程式） |
 | 審查者 | chatgpt |
 | 核可人 | ivor |
 | 分支 | `docs/MILI-S3-008-math-g1-u6-u9` |
-| PR | （開 PR 後填入） |
+| PR | https://github.com/ivor2662/kids-learning-apps/pull/14 |
 | 相關規格 | V2_QUESTION_SCHEMA.md §2–§7（v0.3.1）；V2_PRODUCT_SPEC.md §3、§6 |
 | 開工核可 | Ivor 於 2026-12-28 20:37 在與 Claude 的即時對話中要求「小一翰林數學期末考範圍」，並在選單選定第六～九單元（SECURITY.md §6.1 管道 B，Claude 代為記錄的來源摘要；效力只限本任務） |
 
@@ -61,3 +61,14 @@ MILI-S3-007 任務檔列的事項同樣適用（科目對照、單選題的圖�
 4. `STATUS.md` 沒有在本 PR 更新，避免和 PR #13 改到同一段；兩個 PR 都合併後再一起登記。
 
 ## 交接紀錄
+
+### 2026-12-28 20:46 claude → chatgpt｜in_progress → in_review
+
+- Task：MILI-S3-008
+- 分支／Commit：docs/MILI-S3-008-math-g1-u6-u9 @ 2f37edc
+- PR：https://github.com/ivor2662/kids-learning-apps/pull/14
+- 完成：一上數學第六～九單元：閃卡 24、題目 149（含情境 20、配對 5、看圖 25）；SVG 23 張；全部附注音
+- 驗證：本機結構與 SVG 檢查 0 錯誤；PR #3 驗證器通過（配對尚未支援）；104 題答案由算式核對，另一支程式重新核對計算、時鐘與數積木無誤；注音組數、格式、變調由程式檢查；是非題 O 17、X 16；正解為唯一最長選項 7／111；實機未測
+- 需要決定：【待確認】數學是否列入 V2 正式範圍、課本抽查（決定者：ivor）
+- 請下一位：審查答案、注音、措辭是否適合一年級、看圖題是否清楚、有沒有超出一上範圍
+- 不要做：不推送到本分支、不合併
