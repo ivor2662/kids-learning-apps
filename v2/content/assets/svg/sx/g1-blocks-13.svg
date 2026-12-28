@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>積木</title>
+  <rect x="166.2" y="20" width="26" height="26" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="166.2" y="46" width="26" height="26" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="166.2" y="72" width="26" height="26" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="166.2" y="98" width="26" height="26" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="166.2" y="124" width="26" height="26" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="166.2" y="150" width="26" height="26" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="166.2" y="176" width="26" height="26" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="166.2" y="202" width="26" height="26" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="166.2" y="228" width="26" height="26" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="166.2" y="254" width="26" height="26" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="207.8" y="254.0" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="207.8" y="221.5" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="207.8" y="189.0" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

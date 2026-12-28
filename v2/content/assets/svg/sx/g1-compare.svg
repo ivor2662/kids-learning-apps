@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>圓形和三角形</title>
+  <path d="M40,118 V178" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="40" cy="100" r="15" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M40,184 L56,212 L24,212 Z" style="fill:var(--sx-b,#7fb7e6)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M80,118 V178" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="80" cy="100" r="15" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M80,184 L96,212 L64,212 Z" style="fill:var(--sx-b,#7fb7e6)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M120,118 V178" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="120" cy="100" r="15" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M120,184 L136,212 L104,212 Z" style="fill:var(--sx-b,#7fb7e6)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M160,118 V178" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="160" cy="100" r="15" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M160,184 L176,212 L144,212 Z" style="fill:var(--sx-b,#7fb7e6)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M200,118 V178" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="200" cy="100" r="15" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M200,184 L216,212 L184,212 Z" style="fill:var(--sx-b,#7fb7e6)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M240,118 V178" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="240" cy="100" r="15" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M240,184 L256,212 L224,212 Z" style="fill:var(--sx-b,#7fb7e6)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M280,118 V178" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="280" cy="100" r="15" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M280,184 L296,212 L264,212 Z" style="fill:var(--sx-b,#7fb7e6)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M320,184 L336,212 L304,212 Z" style="fill:var(--sx-b,#7fb7e6)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M360,184 L376,212 L344,212 Z" style="fill:var(--sx-b,#7fb7e6)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

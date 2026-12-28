@@ -1,0 +1,1481 @@
+{
+  "schemaVersion": 1,
+  "unitId": "sx.115-1.hl-g1.u8",
+  "subject": "shuxue",
+  "semester": "115-1",
+  "grade": 1,
+  "order": 8,
+  "title": "30以內的數",
+  "titleZhuyin": "- - ㄧˇ ㄋㄟˋ ˙ㄉㄜ ㄕㄨˋ",
+  "note": "範圍依上述課程計畫的學習目標與活動內容；題目、數字、情境與解析自行編寫，未與課本、習作逐頁比對，也未照抄。注音標實際讀音：「一」「不」標變調，輕聲用 ˙；數字與符號標 -；沒有國字的文字不附注音。圖片為自繪 SVG 或 emoji。",
+  "source": {
+    "schoolYear": 115,
+    "term": 1,
+    "publisher": "翰林",
+    "book": "數學 1 上",
+    "lesson": "第八單元 30 以內的數（8-1 數到 20、8-2 數到 30、8-3 數的順序、8-4 數的比較）",
+    "refs": [
+      "臺北市康寧國小 114 學年度第一學期一年級數學課程計畫（翰林版）：https://tten.tp.edu.tw/Login/Downment?grade=1&spid=fa2b81dc-cd56-4994-9f0a-112847ac26ab&subject=AddMathematics",
+      "臺北市龍安國小 111 學年度第一學期一年級數學課程計畫（翰林版第 1 冊；用來確認有沒有教比較型減法與＞＜符號）：https://tten.tp.edu.tw/Login/Downment?grade=1&spid=32eb406a-8f5f-4525-8054-6ba201010e1d&subject=Mathematics",
+      "彰化縣源泉國小、大成國小 115 學年度第一學期一年級數學課程計畫（翰林版 1 上，只查到公開摘要；第九單元節名一致）：https://www.curriculum.chc.edu.tw/",
+      "期末考範圍第六～九單元由家長提供（2026-12-28）",
+      "注音：教育部《重編國語辭典修訂本》讀音（g0v moedict-data），破音字依語詞選讀音"
+    ],
+    "verifiedAt": "2026-12-28",
+    "status": "verified"
+  },
+  "items": [
+    {
+      "id": "sx.115-1.hl-g1.u8.k-ten-first",
+      "kind": "card",
+      "tags": [
+        "lesson-8-1"
+      ],
+      "front": {
+        "text": "東西很多，怎麼數比較快？",
+        "zhuyin": "ㄉㄨㄥ ˙ㄒㄧ ㄏㄣˇ ㄉㄨㄛ - ㄗㄣˇ ˙ㄇㄜ ㄕㄨˇ ㄅㄧˇ ㄐㄧㄠˋ ㄎㄨㄞˋ -",
+        "image": {
+          "emoji": "🔢",
+          "alt": "東西很多，怎麼數比較快？"
+        }
+      },
+      "back": {
+        "text": "先圈出10個，再數剩下的。10個和4個，合起來是14個。",
+        "zhuyin": "ㄒㄧㄢ ㄑㄩㄢ ㄔㄨ - - ㄍㄜˋ - ㄗㄞˋ ㄕㄨˇ ㄕㄥˋ ㄒㄧㄚˋ ˙ㄉㄜ - - - ㄍㄜˋ ㄏㄢˋ - ㄍㄜˋ - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄕˋ - - ㄍㄜˋ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.k-two-tens",
+      "kind": "card",
+      "tags": [
+        "lesson-8-1"
+      ],
+      "front": {
+        "text": "2個十合起來是多少？",
+        "zhuyin": "- ㄍㄜˋ ㄕˊ ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄕˋ ㄉㄨㄛ ㄕㄠˇ -",
+        "image": {
+          "emoji": "🧱",
+          "alt": "2個十合起來是多少？"
+        }
+      },
+      "back": {
+        "text": "是20。",
+        "zhuyin": "ㄕˋ - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.k-n23",
+      "kind": "card",
+      "tags": [
+        "lesson-8-2"
+      ],
+      "front": {
+        "text": "23裡面有幾個十和幾個一？",
+        "zhuyin": "- - ㄌㄧˇ ㄇㄧㄢˋ ㄧㄡˇ ㄐㄧˇ ㄍㄜˋ ㄕˊ ㄏㄢˋ ㄐㄧˇ ㄍㄜˋ ㄧ -",
+        "image": {
+          "emoji": "🧮",
+          "alt": "23裡面有幾個十和幾個一？"
+        }
+      },
+      "back": {
+        "text": "2個十和3個一。",
+        "zhuyin": "- ㄍㄜˋ ㄕˊ ㄏㄢˋ - ㄍㄜˋ ㄧ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.k-n30",
+      "kind": "card",
+      "tags": [
+        "lesson-8-2"
+      ],
+      "front": {
+        "text": "3個十合起來是多少？",
+        "zhuyin": "- ㄍㄜˋ ㄕˊ ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄕˋ ㄉㄨㄛ ㄕㄠˇ -",
+        "image": {
+          "emoji": "🎯",
+          "alt": "3個十合起來是多少？"
+        }
+      },
+      "back": {
+        "text": "是30。",
+        "zhuyin": "ㄕˋ - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.k-fifth",
+      "kind": "card",
+      "tags": [
+        "lesson-8-3"
+      ],
+      "front": {
+        "text": "「第5個」和「5個」一樣嗎？",
+        "zhuyin": "- ㄉㄧˋ - ㄍㄜˋ - ㄏㄢˋ - - ㄍㄜˋ - ㄧˊ ㄧㄤˋ ˙ㄇㄚ -",
+        "image": {
+          "emoji": "🚩",
+          "alt": "「第5個」和「5個」一樣嗎？"
+        }
+      },
+      "back": {
+        "text": "不一樣。「第5個」是位置，「5個」是全部有5個。",
+        "zhuyin": "ㄅㄨˋ ㄧˊ ㄧㄤˋ - - ㄉㄧˋ - ㄍㄜˋ - ㄕˋ ㄨㄟˋ ㄓˋ - - - ㄍㄜˋ - ㄕˋ ㄑㄩㄢˊ ㄅㄨˋ ㄧㄡˇ - ㄍㄜˋ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.k-one-to-one",
+      "kind": "card",
+      "tags": [
+        "lesson-8-4"
+      ],
+      "front": {
+        "text": "怎麼知道哪邊比較多？",
+        "zhuyin": "ㄗㄣˇ ˙ㄇㄜ ㄓ ㄉㄠˋ ㄋㄚˇ ㄅㄧㄢ ㄅㄧˇ ㄐㄧㄠˋ ㄉㄨㄛ -",
+        "image": {
+          "emoji": "🤝",
+          "alt": "怎麼知道哪邊比較多？"
+        }
+      },
+      "back": {
+        "text": "1個對1個連起來，有剩下的比較多。",
+        "zhuyin": "- ㄍㄜˋ ㄉㄨㄟˋ - ㄍㄜˋ ㄌㄧㄢˊ ㄑㄧˇ ㄌㄞˊ - ㄧㄡˇ ㄕㄥˋ ㄒㄧㄚˋ ˙ㄉㄜ ㄅㄧˇ ㄐㄧㄠˋ ㄉㄨㄛ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.k-bigger",
+      "kind": "card",
+      "tags": [
+        "lesson-8-4"
+      ],
+      "front": {
+        "text": "18和15，哪個數比較大？",
+        "zhuyin": "- - ㄏㄢˋ - - - ㄋㄚˇ ㄍㄜˋ ㄕㄨˋ ㄅㄧˇ ㄐㄧㄠˋ ㄉㄚˋ -",
+        "image": {
+          "emoji": "📈",
+          "alt": "18和15，哪個數比較大？"
+        }
+      },
+      "back": {
+        "text": "18比較大。從1數到18，會先數到15。",
+        "zhuyin": "- - ㄅㄧˇ ㄐㄧㄠˋ ㄉㄚˋ - ㄘㄨㄥˊ - ㄕㄨˇ ㄉㄠˋ - - - ㄏㄨㄟˋ ㄒㄧㄢ ㄕㄨˇ ㄉㄠˋ - - -"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "sx.115-1.hl-g1.u8.q-b13",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "1條積木是10個。圖裡有幾個？",
+        "zhuyin": "- ㄊㄧㄠˊ ㄐㄧ ㄇㄨˋ ㄕˋ - - ㄍㄜˋ - ㄊㄨˊ ㄌㄧˇ ㄧㄡˇ ㄐㄧˇ ㄍㄜˋ -",
+        "image": {
+          "asset": "sx/g1-blocks-13.svg",
+          "alt": "1 條十格積木和 3 個單格積木"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "13個",
+          "zhuyin": "- - ㄍㄜˋ"
+        },
+        {
+          "id": "b",
+          "text": "12個",
+          "zhuyin": "- - ㄍㄜˋ"
+        },
+        {
+          "id": "c",
+          "text": "14個",
+          "zhuyin": "- - ㄍㄜˋ"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "1條是10個，再數3個：11、12、13。",
+        "zhuyin": "- ㄊㄧㄠˊ ㄕˋ - - ㄍㄜˋ - ㄗㄞˋ ㄕㄨˇ - ㄍㄜˋ - - - - - - - - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-b16",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "1條積木是10個。看圖，算算有幾個？",
+        "zhuyin": "- ㄊㄧㄠˊ ㄐㄧ ㄇㄨˋ ㄕˋ - - ㄍㄜˋ - ㄎㄢˋ ㄊㄨˊ - ㄙㄨㄢˋ ㄙㄨㄢˋ ㄧㄡˇ ㄐㄧˇ ㄍㄜˋ -",
+        "image": {
+          "asset": "sx/g1-blocks-16.svg",
+          "alt": "1 條十格積木和 6 個單格積木"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "17個",
+          "zhuyin": "- - ㄍㄜˋ"
+        },
+        {
+          "id": "b",
+          "text": "16個",
+          "zhuyin": "- - ㄍㄜˋ"
+        },
+        {
+          "id": "c",
+          "text": "15個",
+          "zhuyin": "- - ㄍㄜˋ"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "1條是10個，還有6個，合起來是16個。",
+        "zhuyin": "- ㄊㄧㄠˊ ㄕˋ - - ㄍㄜˋ - ㄏㄞˊ ㄧㄡˇ - ㄍㄜˋ - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄕˋ - - ㄍㄜˋ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-s18",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "圈起來的星星有10顆。圖裡有幾顆星星？",
+        "zhuyin": "ㄑㄩㄢ ㄑㄧˇ ㄌㄞˊ ˙ㄉㄜ ㄒㄧㄥ ㄒㄧㄥ ㄧㄡˇ - - ㄎㄜ - ㄊㄨˊ ㄌㄧˇ ㄧㄡˇ ㄐㄧˇ ㄎㄜ ㄒㄧㄥ ㄒㄧㄥ -",
+        "image": {
+          "asset": "sx/g1-stars-18.svg",
+          "alt": "10 顆星星圈成一圈，外面還有 8 顆"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "19顆",
+          "zhuyin": "- - ㄎㄜ"
+        },
+        {
+          "id": "b",
+          "text": "17顆",
+          "zhuyin": "- - ㄎㄜ"
+        },
+        {
+          "id": "c",
+          "text": "18顆",
+          "zhuyin": "- - ㄎㄜ"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "10顆和8顆，合起來是18顆。",
+        "zhuyin": "- - ㄎㄜ ㄏㄢˋ - ㄎㄜ - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄕˋ - - ㄎㄜ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-ten-5",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-1"
+      ],
+      "prompt": {
+        "text": "1個十和5個一，合起來是多少？",
+        "zhuyin": "- ㄍㄜˋ ㄕˊ ㄏㄢˋ - ㄍㄜˋ ㄧ - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄕˋ ㄉㄨㄛ ㄕㄠˇ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "10和5合起來是15。",
+        "zhuyin": "- - ㄏㄢˋ - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄕˋ - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-after-19",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-1"
+      ],
+      "prompt": {
+        "text": "19再多1個，是多少？",
+        "zhuyin": "- - ㄗㄞˋ ㄉㄨㄛ - ㄍㄜˋ - ㄕˋ ㄉㄨㄛ ㄕㄠˇ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "21"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "19的後面是20。",
+        "zhuyin": "- - ˙ㄉㄜ ㄏㄡˋ ㄇㄧㄢˋ ㄕˋ - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-less-12",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-1"
+      ],
+      "prompt": {
+        "text": "12少1個，是多少？",
+        "zhuyin": "- - ㄕㄠˇ - ㄍㄜˋ - ㄕˋ ㄉㄨㄛ ㄕㄠˇ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "12的前面是11。",
+        "zhuyin": "- - ˙ㄉㄜ ㄑㄧㄢˊ ㄇㄧㄢˋ ㄕˋ - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-seq-14",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-1"
+      ],
+      "prompt": {
+        "text": "11、12、13、（　）、15，（　）裡是多少？",
+        "zhuyin": "- - - - - - - - - - - - - - - - - - - ㄌㄧˇ ㄕˋ ㄉㄨㄛ ㄕㄠˇ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "13的後面是14。",
+        "zhuyin": "- - ˙ㄉㄜ ㄏㄡˋ ㄇㄧㄢˋ ㄕˋ - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-back-18",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-1"
+      ],
+      "prompt": {
+        "text": "20、19、（　）、17，（　）裡是多少？",
+        "zhuyin": "- - - - - - - - - - - - - - - - ㄌㄧˇ ㄕˋ ㄉㄨㄛ ㄕㄠˇ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "21"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "倒著數，每次少1，19的前面是18。",
+        "zhuyin": "ㄉㄠˋ ˙ㄓㄜ ㄕㄨˇ - ㄇㄟˇ ㄘˋ ㄕㄠˇ - - - - ˙ㄉㄜ ㄑㄧㄢˊ ㄇㄧㄢˋ ㄕˋ - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-t20",
+      "type": "true-false",
+      "tags": [
+        "lesson-8-1"
+      ],
+      "prompt": {
+        "text": "2個十是20。",
+        "zhuyin": "- ㄍㄜˋ ㄕˊ ㄕˋ - - -"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "10和10合起來是20。",
+        "zhuyin": "- - ㄏㄢˋ - - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄕˋ - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-t17",
+      "type": "true-false",
+      "tags": [
+        "lesson-8-1"
+      ],
+      "prompt": {
+        "text": "17是1個十和6個一。",
+        "zhuyin": "- - ㄕˋ - ㄍㄜˋ ㄕˊ ㄏㄢˋ - ㄍㄜˋ ㄧ -"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "17是1個十和7個一。",
+        "zhuyin": "- - ㄕˋ - ㄍㄜˋ ㄕˊ ㄏㄢˋ - ㄍㄜˋ ㄧ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-crayons",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "盒子裡有10枝筆，桌上有3枝筆。合起來有幾枝？",
+        "zhuyin": "ㄏㄜˊ ˙ㄗ ㄌㄧˇ ㄧㄡˇ - - ㄓ ㄅㄧˇ - ㄓㄨㄛ ㄕㄤˋ ㄧㄡˇ - ㄓ ㄅㄧˇ - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄧㄡˇ ㄐㄧˇ ㄓ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "10枝",
+          "zhuyin": "- - ㄓ"
+        },
+        {
+          "id": "b",
+          "text": "12枝",
+          "zhuyin": "- - ㄓ"
+        },
+        {
+          "id": "c",
+          "text": "13枝",
+          "zhuyin": "- - ㄓ"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "10枝和3枝，合起來是13枝。",
+        "zhuyin": "- - ㄓ ㄏㄢˋ - ㄓ - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄕˋ - - ㄓ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-b24",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-2",
+        "picture"
+      ],
+      "prompt": {
+        "text": "1條積木是10個。圖裡的積木有幾個？",
+        "zhuyin": "- ㄊㄧㄠˊ ㄐㄧ ㄇㄨˋ ㄕˋ - - ㄍㄜˋ - ㄊㄨˊ ㄌㄧˇ ˙ㄉㄜ ㄐㄧ ㄇㄨˋ ㄧㄡˇ ㄐㄧˇ ㄍㄜˋ -",
+        "image": {
+          "asset": "sx/g1-blocks-24.svg",
+          "alt": "2 條十格積木和 4 個單格積木"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "24個",
+          "zhuyin": "- - ㄍㄜˋ"
+        },
+        {
+          "id": "b",
+          "text": "14個",
+          "zhuyin": "- - ㄍㄜˋ"
+        },
+        {
+          "id": "c",
+          "text": "23個",
+          "zhuyin": "- - ㄍㄜˋ"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "2條是20個，還有4個，合起來是24個。",
+        "zhuyin": "- ㄊㄧㄠˊ ㄕˋ - - ㄍㄜˋ - ㄏㄞˊ ㄧㄡˇ - ㄍㄜˋ - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄕˋ - - ㄍㄜˋ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-s27",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-2",
+        "picture"
+      ],
+      "prompt": {
+        "text": "每一圈有10顆星星。圖裡有幾顆星星？",
+        "zhuyin": "ㄇㄟˇ ㄧˋ ㄑㄩㄢ ㄧㄡˇ - - ㄎㄜ ㄒㄧㄥ ㄒㄧㄥ - ㄊㄨˊ ㄌㄧˇ ㄧㄡˇ ㄐㄧˇ ㄎㄜ ㄒㄧㄥ ㄒㄧㄥ -",
+        "image": {
+          "asset": "sx/g1-stars-27.svg",
+          "alt": "10 顆星星圈成一圈，共 2 圈，外面還有 7 顆"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "26顆",
+          "zhuyin": "- - ㄎㄜ"
+        },
+        {
+          "id": "b",
+          "text": "27顆",
+          "zhuyin": "- - ㄎㄜ"
+        },
+        {
+          "id": "c",
+          "text": "17顆",
+          "zhuyin": "- - ㄎㄜ"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "2圈是20顆，還有7顆，合起來是27顆。",
+        "zhuyin": "- ㄑㄩㄢ ㄕˋ - - ㄎㄜ - ㄏㄞˊ ㄧㄡˇ - ㄎㄜ - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄕˋ - - ㄎㄜ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-b30",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-2",
+        "picture"
+      ],
+      "prompt": {
+        "text": "1條積木是10個。3條積木有幾個？",
+        "zhuyin": "- ㄊㄧㄠˊ ㄐㄧ ㄇㄨˋ ㄕˋ - - ㄍㄜˋ - - ㄊㄧㄠˊ ㄐㄧ ㄇㄨˋ ㄧㄡˇ ㄐㄧˇ ㄍㄜˋ -",
+        "image": {
+          "asset": "sx/g1-blocks-30.svg",
+          "alt": "3 條十格積木"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "20個",
+          "zhuyin": "- - ㄍㄜˋ"
+        },
+        {
+          "id": "b",
+          "text": "13個",
+          "zhuyin": "- - ㄍㄜˋ"
+        },
+        {
+          "id": "c",
+          "text": "30個",
+          "zhuyin": "- - ㄍㄜˋ"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "10、20、30，3條是30個。",
+        "zhuyin": "- - - - - - - - - - ㄊㄧㄠˊ ㄕˋ - - ㄍㄜˋ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-tens-28",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-2"
+      ],
+      "prompt": {
+        "text": "2個十和8個一，合起來是多少？",
+        "zhuyin": "- ㄍㄜˋ ㄕˊ ㄏㄢˋ - ㄍㄜˋ ㄧ - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄕˋ ㄉㄨㄛ ㄕㄠˇ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "28"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "20和8合起來是28。",
+        "zhuyin": "- - ㄏㄢˋ - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄕˋ - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-after-29",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-2"
+      ],
+      "prompt": {
+        "text": "29再多1個，是多少？",
+        "zhuyin": "- - ㄗㄞˋ ㄉㄨㄛ - ㄍㄜˋ - ㄕˋ ㄉㄨㄛ ㄕㄠˇ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "28"
+        },
+        {
+          "id": "b",
+          "text": "30"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "29的後面是30。",
+        "zhuyin": "- - ˙ㄉㄜ ㄏㄡˋ ㄇㄧㄢˋ ㄕˋ - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-seq-25",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-2"
+      ],
+      "prompt": {
+        "text": "23、24、（　）、26，（　）裡是多少？",
+        "zhuyin": "- - - - - - - - - - - - - - - - ㄌㄧˇ ㄕˋ ㄉㄨㄛ ㄕㄠˇ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "27"
+        },
+        {
+          "id": "c",
+          "text": "25"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "24的後面是25。",
+        "zhuyin": "- - ˙ㄉㄜ ㄏㄡˋ ㄇㄧㄢˋ ㄕˋ - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-back-21",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-2"
+      ],
+      "prompt": {
+        "text": "23、22、（　）、20，（　）裡是多少？",
+        "zhuyin": "- - - - - - - - - - - - - - - - ㄌㄧˇ ㄕˋ ㄉㄨㄛ ㄕㄠˇ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "19"
+        },
+        {
+          "id": "c",
+          "text": "24"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "倒著數，每次少1，22的前面是21。",
+        "zhuyin": "ㄉㄠˋ ˙ㄓㄜ ㄕㄨˇ - ㄇㄟˇ ㄘˋ ㄕㄠˇ - - - - ˙ㄉㄜ ㄑㄧㄢˊ ㄇㄧㄢˋ ㄕˋ - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-t26",
+      "type": "true-false",
+      "tags": [
+        "lesson-8-2"
+      ],
+      "prompt": {
+        "text": "26是2個十和6個一。",
+        "zhuyin": "- - ㄕˋ - ㄍㄜˋ ㄕˊ ㄏㄢˋ - ㄍㄜˋ ㄧ -"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "20和6合起來是26。",
+        "zhuyin": "- - ㄏㄢˋ - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄕˋ - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-t30-28",
+      "type": "true-false",
+      "tags": [
+        "lesson-8-2"
+      ],
+      "prompt": {
+        "text": "從30倒著數，下個數是28。",
+        "zhuyin": "ㄘㄨㄥˊ - - ㄉㄠˋ ˙ㄓㄜ ㄕㄨˇ - ㄒㄧㄚˋ ㄍㄜˋ ㄕㄨˋ ㄕˋ - - -"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "從30倒著數，下個數是29。",
+        "zhuyin": "ㄘㄨㄥˊ - - ㄉㄠˋ ˙ㄓㄜ ㄕㄨˇ - ㄒㄧㄚˋ ㄍㄜˋ ㄕㄨˋ ㄕˋ - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-eggs",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "每盒有10顆蛋。小安家有2盒，還有5顆。合起來有幾顆蛋？",
+        "zhuyin": "ㄇㄟˇ ㄏㄜˊ ㄧㄡˇ - - ㄎㄜ ㄉㄢˋ - ㄒㄧㄠˇ ㄢ ㄐㄧㄚ ㄧㄡˇ - ㄏㄜˊ - ㄏㄞˊ ㄧㄡˇ - ㄎㄜ - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄧㄡˇ ㄐㄧˇ ㄎㄜ ㄉㄢˋ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "20顆",
+          "zhuyin": "- - ㄎㄜ"
+        },
+        {
+          "id": "b",
+          "text": "25顆",
+          "zhuyin": "- - ㄎㄜ"
+        },
+        {
+          "id": "c",
+          "text": "7顆",
+          "zhuyin": "- ㄎㄜ"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "2盒是20顆，還有5顆，合起來是25顆。",
+        "zhuyin": "- ㄏㄜˊ ㄕˋ - - ㄎㄜ - ㄏㄞˊ ㄧㄡˇ - ㄎㄜ - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄕˋ - - ㄎㄜ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-star-car",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-3",
+        "picture"
+      ],
+      "prompt": {
+        "text": "車廂的號碼照順序排。星星在第幾節車廂？",
+        "zhuyin": "ㄔㄜ ㄒㄧㄤ ˙ㄉㄜ ㄏㄠˋ ㄇㄚˇ ㄓㄠˋ ㄕㄨㄣˋ ㄒㄩˋ ㄆㄞˊ - ㄒㄧㄥ ㄒㄧㄥ ㄗㄞˋ ㄉㄧˋ ㄐㄧˇ ㄐㄧㄝˊ ㄔㄜ ㄒㄧㄤ -",
+        "image": {
+          "asset": "sx/g1-train.svg",
+          "alt": "8 節車廂排成一排，號碼從 11 開始，第三節畫星星，第七節畫愛心，這兩節沒有寫號碼"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "第12節",
+          "zhuyin": "ㄉㄧˋ - - ㄐㄧㄝˊ"
+        },
+        {
+          "id": "b",
+          "text": "第14節",
+          "zhuyin": "ㄉㄧˋ - - ㄐㄧㄝˊ"
+        },
+        {
+          "id": "c",
+          "text": "第13節",
+          "zhuyin": "ㄉㄧˋ - - ㄐㄧㄝˊ"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "12的後面是13，星星在第13節。",
+        "zhuyin": "- - ˙ㄉㄜ ㄏㄡˋ ㄇㄧㄢˋ ㄕˋ - - - ㄒㄧㄥ ㄒㄧㄥ ㄗㄞˋ ㄉㄧˋ - - ㄐㄧㄝˊ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-heart-car",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-3",
+        "picture"
+      ],
+      "prompt": {
+        "text": "車廂的號碼照順序排。愛心在第幾節車廂？",
+        "zhuyin": "ㄔㄜ ㄒㄧㄤ ˙ㄉㄜ ㄏㄠˋ ㄇㄚˇ ㄓㄠˋ ㄕㄨㄣˋ ㄒㄩˋ ㄆㄞˊ - ㄞˋ ㄒㄧㄣ ㄗㄞˋ ㄉㄧˋ ㄐㄧˇ ㄐㄧㄝˊ ㄔㄜ ㄒㄧㄤ -",
+        "image": {
+          "asset": "sx/g1-train.svg",
+          "alt": "8 節車廂排成一排，號碼從 11 開始，第三節畫星星，第七節畫愛心，這兩節沒有寫號碼"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "第17節",
+          "zhuyin": "ㄉㄧˋ - - ㄐㄧㄝˊ"
+        },
+        {
+          "id": "b",
+          "text": "第18節",
+          "zhuyin": "ㄉㄧˋ - - ㄐㄧㄝˊ"
+        },
+        {
+          "id": "c",
+          "text": "第16節",
+          "zhuyin": "ㄉㄧˋ - - ㄐㄧㄝˊ"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "16的後面是17，愛心在第17節。",
+        "zhuyin": "- - ˙ㄉㄜ ㄏㄡˋ ㄇㄧㄢˋ ㄕˋ - - - ㄞˋ ㄒㄧㄣ ㄗㄞˋ ㄉㄧˋ - - ㄐㄧㄝˊ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-after-20",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-3"
+      ],
+      "prompt": {
+        "text": "20的後面是哪個數？",
+        "zhuyin": "- - ˙ㄉㄜ ㄏㄡˋ ㄇㄧㄢˋ ㄕˋ ㄋㄚˇ ㄍㄜˋ ㄕㄨˋ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "30"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "20、21、22，20的後面是21。",
+        "zhuyin": "- - - - - - - - - - - ˙ㄉㄜ ㄏㄡˋ ㄇㄧㄢˋ ㄕˋ - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-before-30",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-3"
+      ],
+      "prompt": {
+        "text": "30的前面是哪個數？",
+        "zhuyin": "- - ˙ㄉㄜ ㄑㄧㄢˊ ㄇㄧㄢˋ ㄕˋ ㄋㄚˇ ㄍㄜˋ ㄕㄨˋ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "28"
+        },
+        {
+          "id": "c",
+          "text": "29"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "28、29、30，30的前面是29。",
+        "zhuyin": "- - - - - - - - - - - ˙ㄉㄜ ㄑㄧㄢˊ ㄇㄧㄢˋ ㄕˋ - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-between",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-3"
+      ],
+      "prompt": {
+        "text": "哪個數在14和16的中間？",
+        "zhuyin": "ㄋㄚˇ ㄍㄜˋ ㄕㄨˋ ㄗㄞˋ - - ㄏㄢˋ - - ˙ㄉㄜ ㄓㄨㄥ ㄐㄧㄢ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "14、15、16，中間是15。",
+        "zhuyin": "- - - - - - - - - ㄓㄨㄥ ㄐㄧㄢ ㄕˋ - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-line",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-3"
+      ],
+      "prompt": {
+        "text": "排隊時，小安排第8個。他的前面有幾個人？",
+        "zhuyin": "ㄆㄞˊ ㄉㄨㄟˋ ㄕˊ - ㄒㄧㄠˇ ㄢ ㄆㄞˊ ㄉㄧˋ - ㄍㄜˋ - ㄊㄚ ˙ㄉㄜ ㄑㄧㄢˊ ㄇㄧㄢˋ ㄧㄡˇ ㄐㄧˇ ㄍㄜˋ ㄖㄣˊ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "9個人",
+          "zhuyin": "- ㄍㄜˋ ㄖㄣˊ"
+        },
+        {
+          "id": "b",
+          "text": "7個人",
+          "zhuyin": "- ㄍㄜˋ ㄖㄣˊ"
+        },
+        {
+          "id": "c",
+          "text": "8個人",
+          "zhuyin": "- ㄍㄜˋ ㄖㄣˊ"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "第8個的前面，有第1個到第7個，是7個人。",
+        "zhuyin": "ㄉㄧˋ - ㄍㄜˋ ˙ㄉㄜ ㄑㄧㄢˊ ㄇㄧㄢˋ - ㄧㄡˇ ㄉㄧˋ - ㄍㄜˋ ㄉㄠˋ ㄉㄧˋ - ㄍㄜˋ - ㄕˋ - ㄍㄜˋ ㄖㄣˊ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-order-25",
+      "type": "true-false",
+      "tags": [
+        "lesson-8-3"
+      ],
+      "prompt": {
+        "text": "從1數到30，25在24的後面。",
+        "zhuyin": "ㄘㄨㄥˊ - ㄕㄨˇ ㄉㄠˋ - - - - - ㄗㄞˋ - - ˙ㄉㄜ ㄏㄡˋ ㄇㄧㄢˋ -"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "24、25，25在後面。",
+        "zhuyin": "- - - - - - - - ㄗㄞˋ ㄏㄡˋ ㄇㄧㄢˋ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-order-19",
+      "type": "true-false",
+      "tags": [
+        "lesson-8-3"
+      ],
+      "prompt": {
+        "text": "從1數到30，19在20的後面。",
+        "zhuyin": "ㄘㄨㄥˊ - ㄕㄨˇ ㄉㄠˋ - - - - - ㄗㄞˋ - - ˙ㄉㄜ ㄏㄡˋ ㄇㄧㄢˋ -"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "19、20，19在20的前面。",
+        "zhuyin": "- - - - - - - - ㄗㄞˋ - - ˙ㄉㄜ ㄑㄧㄢˊ ㄇㄧㄢˋ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-page",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-3",
+        "situation"
+      ],
+      "prompt": {
+        "text": "小安今天看到第17頁，明天從下一頁開始看。明天從第幾頁開始？",
+        "zhuyin": "ㄒㄧㄠˇ ㄢ ㄐㄧㄣ ㄊㄧㄢ ㄎㄢˋ ㄉㄠˋ ㄉㄧˋ - - ㄧㄝˋ - ㄇㄧㄥˊ ㄊㄧㄢ ㄘㄨㄥˊ ㄒㄧㄚˋ ㄧˊ ㄧㄝˋ ㄎㄞ ㄕˇ ㄎㄢˋ - ㄇㄧㄥˊ ㄊㄧㄢ ㄘㄨㄥˊ ㄉㄧˋ ㄐㄧˇ ㄧㄝˋ ㄎㄞ ㄕˇ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "第20頁",
+          "zhuyin": "ㄉㄧˋ - - ㄧㄝˋ"
+        },
+        {
+          "id": "b",
+          "text": "第16頁",
+          "zhuyin": "ㄉㄧˋ - - ㄧㄝˋ"
+        },
+        {
+          "id": "c",
+          "text": "第18頁",
+          "zhuyin": "ㄉㄧˋ - - ㄧㄝˋ"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "17的後面是18，從第18頁開始。",
+        "zhuyin": "- - ˙ㄉㄜ ㄏㄡˋ ㄇㄧㄢˋ ㄕˋ - - - ㄘㄨㄥˊ ㄉㄧˋ - - ㄧㄝˋ ㄎㄞ ㄕˇ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-seat",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-3",
+        "situation"
+      ],
+      "prompt": {
+        "text": "照號碼排隊，小樂是21號。他後面的人是幾號？",
+        "zhuyin": "ㄓㄠˋ ㄏㄠˋ ㄇㄚˇ ㄆㄞˊ ㄉㄨㄟˋ - ㄒㄧㄠˇ ㄌㄜˋ ㄕˋ - - ㄏㄠˋ - ㄊㄚ ㄏㄡˋ ㄇㄧㄢˋ ˙ㄉㄜ ㄖㄣˊ ㄕˋ ㄐㄧˇ ㄏㄠˋ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "22號",
+          "zhuyin": "- - ㄏㄠˋ"
+        },
+        {
+          "id": "b",
+          "text": "12號",
+          "zhuyin": "- - ㄏㄠˋ"
+        },
+        {
+          "id": "c",
+          "text": "20號",
+          "zhuyin": "- - ㄏㄠˋ"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "21的後面是22。",
+        "zhuyin": "- - ˙ㄉㄜ ㄏㄡˋ ㄇㄧㄢˋ ㄕˋ - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-more-shape",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-4",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看圖，圓形和三角形，哪個比較多？",
+        "zhuyin": "ㄎㄢˋ ㄊㄨˊ - ㄩㄢˊ ㄒㄧㄥˊ ㄏㄢˋ ㄙㄢ ㄐㄧㄠˇ ㄒㄧㄥˊ - ㄋㄚˇ ㄍㄜˋ ㄅㄧˇ ㄐㄧㄠˋ ㄉㄨㄛ -",
+        "image": {
+          "asset": "sx/g1-compare.svg",
+          "alt": "上排 7 個圓形，下排 9 個三角形，一個對一個連起來"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "圓形",
+          "zhuyin": "ㄩㄢˊ ㄒㄧㄥˊ"
+        },
+        {
+          "id": "b",
+          "text": "三角形",
+          "zhuyin": "ㄙㄢ ㄐㄧㄠˇ ㄒㄧㄥˊ"
+        },
+        {
+          "id": "c",
+          "text": "一樣多",
+          "zhuyin": "ㄧˊ ㄧㄤˋ ㄉㄨㄛ"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "1個對1個連起來，三角形有剩下，所以三角形比較多。",
+        "zhuyin": "- ㄍㄜˋ ㄉㄨㄟˋ - ㄍㄜˋ ㄌㄧㄢˊ ㄑㄧˇ ㄌㄞˊ - ㄙㄢ ㄐㄧㄠˇ ㄒㄧㄥˊ ㄧㄡˇ ㄕㄥˋ ㄒㄧㄚˋ - ㄙㄨㄛˇ ㄧˇ ㄙㄢ ㄐㄧㄠˇ ㄒㄧㄥˊ ㄅㄧˇ ㄐㄧㄠˋ ㄉㄨㄛ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-biggest",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-4"
+      ],
+      "prompt": {
+        "text": "哪個數最大？",
+        "zhuyin": "ㄋㄚˇ ㄍㄜˋ ㄕㄨˋ ㄗㄨㄟˋ ㄉㄚˋ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "28"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "28有2個十和8個一，最大。",
+        "zhuyin": "- - ㄧㄡˇ - ㄍㄜˋ ㄕˊ ㄏㄢˋ - ㄍㄜˋ ㄧ - ㄗㄨㄟˋ ㄉㄚˋ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-smallest",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-4"
+      ],
+      "prompt": {
+        "text": "哪個數最小？",
+        "zhuyin": "ㄋㄚˇ ㄍㄜˋ ㄕㄨˋ ㄗㄨㄟˋ ㄒㄧㄠˇ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "21"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "12只有1個十，最小。",
+        "zhuyin": "- - ㄓˇ ㄧㄡˇ - ㄍㄜˋ ㄕˊ - ㄗㄨㄟˋ ㄒㄧㄠˇ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-more-25",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-4"
+      ],
+      "prompt": {
+        "text": "哪個數比25大？",
+        "zhuyin": "ㄋㄚˇ ㄍㄜˋ ㄕㄨˋ ㄅㄧˇ - - ㄉㄚˋ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "27"
+        },
+        {
+          "id": "c",
+          "text": "24"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "27在25的後面，比25大。",
+        "zhuyin": "- - ㄗㄞˋ - - ˙ㄉㄜ ㄏㄡˋ ㄇㄧㄢˋ - ㄅㄧˇ - - ㄉㄚˋ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-less-13",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-4"
+      ],
+      "prompt": {
+        "text": "哪個數比13小？",
+        "zhuyin": "ㄋㄚˇ ㄍㄜˋ ㄕㄨˋ ㄅㄧˇ - - ㄒㄧㄠˇ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "23"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "11在13的前面，比13小。",
+        "zhuyin": "- - ㄗㄞˋ - - ˙ㄉㄜ ㄑㄧㄢˊ ㄇㄧㄢˋ - ㄅㄧˇ - - ㄒㄧㄠˇ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-sort",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-4"
+      ],
+      "prompt": {
+        "text": "從小排到大，哪個對？",
+        "zhuyin": "ㄘㄨㄥˊ ㄒㄧㄠˇ ㄆㄞˊ ㄉㄠˋ ㄉㄚˋ - ㄋㄚˇ ㄍㄜˋ ㄉㄨㄟˋ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "8、16、24"
+        },
+        {
+          "id": "b",
+          "text": "24、16、8"
+        },
+        {
+          "id": "c",
+          "text": "16、8、24"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "8最小，24最大。",
+        "zhuyin": "- ㄗㄨㄟˋ ㄒㄧㄠˇ - - - ㄗㄨㄟˋ ㄉㄚˋ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-t22",
+      "type": "true-false",
+      "tags": [
+        "lesson-8-4"
+      ],
+      "prompt": {
+        "text": "22比19大。",
+        "zhuyin": "- - ㄅㄧˇ - - ㄉㄚˋ -"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "22有2個十，19只有1個十。",
+        "zhuyin": "- - ㄧㄡˇ - ㄍㄜˋ ㄕˊ - - - ㄓˇ ㄧㄡˇ - ㄍㄜˋ ㄕˊ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-t17-27",
+      "type": "true-false",
+      "tags": [
+        "lesson-8-4"
+      ],
+      "prompt": {
+        "text": "17比27大。",
+        "zhuyin": "- - ㄅㄧˇ - - ㄉㄚˋ -"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "17比27小。",
+        "zhuyin": "- - ㄅㄧˇ - - ㄒㄧㄠˇ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-who-more",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-4",
+        "situation"
+      ],
+      "prompt": {
+        "text": "小安有16張貼紙，小樂有20張貼紙。誰的比較多？",
+        "zhuyin": "ㄒㄧㄠˇ ㄢ ㄧㄡˇ - - ㄓㄤ ㄊㄧㄝ ㄓˇ - ㄒㄧㄠˇ ㄌㄜˋ ㄧㄡˇ - - ㄓㄤ ㄊㄧㄝ ㄓˇ - ㄕㄟˊ ˙ㄉㄜ ㄅㄧˇ ㄐㄧㄠˋ ㄉㄨㄛ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "小安",
+          "zhuyin": "ㄒㄧㄠˇ ㄢ"
+        },
+        {
+          "id": "b",
+          "text": "小樂",
+          "zhuyin": "ㄒㄧㄠˇ ㄌㄜˋ"
+        },
+        {
+          "id": "c",
+          "text": "一樣多",
+          "zhuyin": "ㄧˊ ㄧㄤˋ ㄉㄨㄛ"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "20比16大，小樂的比較多。",
+        "zhuyin": "- - ㄅㄧˇ - - ㄉㄚˋ - ㄒㄧㄠˇ ㄌㄜˋ ˙ㄉㄜ ㄅㄧˇ ㄐㄧㄠˋ ㄉㄨㄛ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-enough",
+      "type": "single-choice",
+      "tags": [
+        "lesson-8-4",
+        "situation"
+      ],
+      "prompt": {
+        "text": "有23個小朋友，每人要拿1個杯子。杯子有20個，夠不夠？",
+        "zhuyin": "ㄧㄡˇ - - ㄍㄜˋ ㄒㄧㄠˇ ㄆㄥˊ ˙ㄧㄡ - ㄇㄟˇ ㄖㄣˊ ㄧㄠˋ ㄋㄚˊ - ㄍㄜˋ ㄅㄟ ˙ㄗ - ㄅㄟ ˙ㄗ ㄧㄡˇ - - ㄍㄜˋ - ㄍㄡˋ ㄅㄨˊ ㄍㄡˋ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "剛剛好",
+          "zhuyin": "ㄍㄤ ㄍㄤ ㄏㄠˇ"
+        },
+        {
+          "id": "b",
+          "text": "還有剩下",
+          "zhuyin": "ㄏㄞˊ ㄧㄡˇ ㄕㄥˋ ㄒㄧㄚˋ"
+        },
+        {
+          "id": "c",
+          "text": "不夠",
+          "zhuyin": "ㄅㄨˊ ㄍㄡˋ"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "23比20大，杯子不夠。",
+        "zhuyin": "- - ㄅㄧˇ - - ㄉㄚˋ - ㄅㄟ ˙ㄗ ㄅㄨˊ ㄍㄡˋ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u8.q-blocks-match",
+      "type": "matching",
+      "tags": [
+        "lesson-8-2",
+        "picture"
+      ],
+      "prompt": {
+        "text": "1條積木是10個。把編號和數字連起來。",
+        "zhuyin": "- ㄊㄧㄠˊ ㄐㄧ ㄇㄨˋ ㄕˋ - - ㄍㄜˋ - ㄅㄚˇ ㄅㄧㄢ ㄏㄠˋ ㄏㄢˋ ㄕㄨˋ ㄗˋ ㄌㄧㄢˊ ㄑㄧˇ ㄌㄞˊ -",
+        "image": {
+          "asset": "sx/g1-blocks-four.svg",
+          "alt": "四組積木，標上 1 到 4 號：1 號 1 條和 2 個，2 號 2 條和 1 個，3 號 1 條和 9 個，4 號 3 條",
+          "hotspots": [
+            {
+              "id": "h1",
+              "label": "1",
+              "x": 0.06,
+              "y": 0.12
+            },
+            {
+              "id": "h2",
+              "label": "2",
+              "x": 0.56,
+              "y": 0.12
+            },
+            {
+              "id": "h3",
+              "label": "3",
+              "x": 0.06,
+              "y": 0.62
+            },
+            {
+              "id": "h4",
+              "label": "4",
+              "x": 0.56,
+              "y": 0.62
+            }
+          ]
+        }
+      },
+      "left": [
+        {
+          "id": "h1",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h2",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h3",
+          "ref": "hotspot"
+        },
+        {
+          "id": "h4",
+          "ref": "hotspot"
+        }
+      ],
+      "right": [
+        {
+          "id": "n19",
+          "text": "19"
+        },
+        {
+          "id": "n12",
+          "text": "12"
+        },
+        {
+          "id": "n30",
+          "text": "30"
+        },
+        {
+          "id": "n21",
+          "text": "21"
+        }
+      ],
+      "pairs": [
+        [
+          "h1",
+          "n12"
+        ],
+        [
+          "h2",
+          "n21"
+        ],
+        [
+          "h3",
+          "n19"
+        ],
+        [
+          "h4",
+          "n30"
+        ]
+      ],
+      "explanation": {
+        "text": "先數有幾條，再數剩下幾個。1條和2個是12，2條和1個是21。",
+        "zhuyin": "ㄒㄧㄢ ㄕㄨˇ ㄧㄡˇ ㄐㄧˇ ㄊㄧㄠˊ - ㄗㄞˋ ㄕㄨˇ ㄕㄥˋ ㄒㄧㄚˋ ㄐㄧˇ ㄍㄜˋ - - ㄊㄧㄠˊ ㄏㄢˋ - ㄍㄜˋ ㄕˋ - - - - ㄊㄧㄠˊ ㄏㄢˋ - ㄍㄜˋ ㄕˋ - - -"
+      }
+    }
+  ]
+}

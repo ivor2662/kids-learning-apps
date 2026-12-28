@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <title>兩邊的圓形</title>
+  <rect x="25" y="70" width="150" height="160" rx="18" fill="none" stroke="currentColor" stroke-width="3"/>
+  <circle cx="65" cy="115" r="17" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="135" cy="115" r="17" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="100" cy="150" r="17" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="65" cy="185" r="17" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="135" cy="185" r="17" style="fill:var(--sx-a,#f2a65a)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="225" y="70" width="150" height="160" rx="18" fill="none" stroke="currentColor" stroke-width="3"/>
+  <circle cx="300" cy="115" r="17" style="fill:var(--sx-b,#7fb7e6)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="265" cy="185" r="17" style="fill:var(--sx-b,#7fb7e6)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="335" cy="185" r="17" style="fill:var(--sx-b,#7fb7e6)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

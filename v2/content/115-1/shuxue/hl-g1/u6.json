@@ -1,0 +1,1030 @@
+{
+  "schemaVersion": 1,
+  "unitId": "sx.115-1.hl-g1.u6",
+  "subject": "shuxue",
+  "semester": "115-1",
+  "grade": 1,
+  "order": 6,
+  "title": "10以內的加法",
+  "titleZhuyin": "- - ㄧˇ ㄋㄟˋ ˙ㄉㄜ ㄐㄧㄚ ㄈㄚˇ",
+  "note": "範圍依上述課程計畫的學習目標與活動內容；題目、數字、情境與解析自行編寫，未與課本、習作逐頁比對，也未照抄。注音標實際讀音：「一」「不」標變調，輕聲用 ˙；數字與符號標 -；沒有國字的文字不附注音。圖片為自繪 SVG 或 emoji。",
+  "source": {
+    "schoolYear": 115,
+    "term": 1,
+    "publisher": "翰林",
+    "book": "數學 1 上",
+    "lesson": "第六單元 10 以內的加法（6-1 加法算式、6-2 0 的加法、6-3 加法練習）",
+    "refs": [
+      "臺北市康寧國小 114 學年度第一學期一年級數學課程計畫（翰林版）：https://tten.tp.edu.tw/Login/Downment?grade=1&spid=fa2b81dc-cd56-4994-9f0a-112847ac26ab&subject=AddMathematics",
+      "臺北市龍安國小 111 學年度第一學期一年級數學課程計畫（翰林版第 1 冊；用來確認有沒有教比較型減法與＞＜符號）：https://tten.tp.edu.tw/Login/Downment?grade=1&spid=32eb406a-8f5f-4525-8054-6ba201010e1d&subject=Mathematics",
+      "彰化縣源泉國小、大成國小 115 學年度第一學期一年級數學課程計畫（翰林版 1 上，只查到公開摘要；第九單元節名一致）：https://www.curriculum.chc.edu.tw/",
+      "期末考範圍第六～九單元由家長提供（2026-12-28）",
+      "注音：教育部《重編國語辭典修訂本》讀音（g0v moedict-data），破音字依語詞選讀音"
+    ],
+    "verifiedAt": "2026-12-28",
+    "status": "verified"
+  },
+  "items": [
+    {
+      "id": "sx.115-1.hl-g1.u6.k-plus",
+      "kind": "card",
+      "tags": [
+        "lesson-6-1"
+      ],
+      "front": {
+        "text": "「＋」是什麼意思？",
+        "zhuyin": "- - - ㄕˋ ㄕㄣˊ ˙ㄇㄜ ㄧˋ ㄙ -",
+        "image": {
+          "emoji": "➕",
+          "alt": "「＋」是什麼意思？"
+        }
+      },
+      "back": {
+        "text": "把兩邊合起來，算算有多少。",
+        "zhuyin": "ㄅㄚˇ ㄌㄧㄤˇ ㄅㄧㄢ ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ - ㄙㄨㄢˋ ㄙㄨㄢˋ ㄧㄡˇ ㄉㄨㄛ ㄕㄠˇ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.k-read-plus",
+      "kind": "card",
+      "tags": [
+        "lesson-6-1"
+      ],
+      "front": {
+        "text": "3＋2＝5，怎麼念？",
+        "zhuyin": "- - - - - - ㄗㄣˇ ˙ㄇㄜ ㄋㄧㄢˋ -",
+        "image": {
+          "emoji": "📖",
+          "alt": "3＋2＝5，怎麼念？"
+        }
+      },
+      "back": {
+        "text": "三加二等於五。",
+        "zhuyin": "ㄙㄢ ㄐㄧㄚ ㄦˋ ㄉㄥˇ ㄩˊ ㄨˇ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.k-plus-zero",
+      "kind": "card",
+      "tags": [
+        "lesson-6-2"
+      ],
+      "front": {
+        "text": "加0以後，答案會怎樣？",
+        "zhuyin": "ㄐㄧㄚ - ㄧˇ ㄏㄡˋ - ㄉㄚˊ ㄢˋ ㄏㄨㄟˋ ㄗㄣˇ ㄧㄤˋ -",
+        "image": {
+          "emoji": "⭕",
+          "alt": "加0以後，答案會怎樣？"
+        }
+      },
+      "back": {
+        "text": "答案和原來的數一樣。6＋0＝6。",
+        "zhuyin": "ㄉㄚˊ ㄢˋ ㄏㄢˋ ㄩㄢˊ ㄌㄞˊ ˙ㄉㄜ ㄕㄨˋ ㄧˊ ㄧㄤˋ - - - - - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.k-make-ten",
+      "kind": "card",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "front": {
+        "text": "哪兩個數合起來是10？",
+        "zhuyin": "ㄋㄚˇ ㄌㄧㄤˇ ㄍㄜˋ ㄕㄨˋ ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄕˋ - - -",
+        "image": {
+          "emoji": "🔟",
+          "alt": "哪兩個數合起來是10？"
+        }
+      },
+      "back": {
+        "text": "1和9、2和8、3和7、4和6、5和5。",
+        "zhuyin": "- ㄏㄢˋ - - - ㄏㄢˋ - - - ㄏㄢˋ - - - ㄏㄢˋ - - - ㄏㄢˋ - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.k-one-more",
+      "kind": "card",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "front": {
+        "text": "多加1，答案會怎樣？",
+        "zhuyin": "ㄉㄨㄛ ㄐㄧㄚ - - ㄉㄚˊ ㄢˋ ㄏㄨㄟˋ ㄗㄣˇ ㄧㄤˋ -",
+        "image": {
+          "emoji": "🆙",
+          "alt": "多加1，答案會怎樣？"
+        }
+      },
+      "back": {
+        "text": "答案也會多1。4＋2＝6，4＋3＝7。",
+        "zhuyin": "ㄉㄚˊ ㄢˋ ㄧㄝˇ ㄏㄨㄟˋ ㄉㄨㄛ - - - - - - - - - - - - - -"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "sx.115-1.hl-g1.u6.q-c2-3",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-1"
+      ],
+      "prompt": {
+        "text": "2＋3＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "從2往上數3個：3、4、5。",
+        "zhuyin": "ㄘㄨㄥˊ - ㄨㄤˇ ㄕㄤˋ ㄕㄨˇ - ㄍㄜˋ - - - - - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-apples",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-1"
+      ],
+      "prompt": {
+        "text": "🍎🍎🍎🍎和🍎🍎，合起來是幾個？",
+        "zhuyin": "- - - - ㄏㄢˋ - - - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄕˋ ㄐㄧˇ ㄍㄜˋ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "7個",
+          "zhuyin": "- ㄍㄜˋ"
+        },
+        {
+          "id": "b",
+          "text": "6個",
+          "zhuyin": "- ㄍㄜˋ"
+        },
+        {
+          "id": "c",
+          "text": "5個",
+          "zhuyin": "- ㄍㄜˋ"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "4＋2＝6，合起來是6個。",
+        "zhuyin": "- - - - - - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄕˋ - ㄍㄜˋ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-circles",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-1",
+        "picture"
+      ],
+      "prompt": {
+        "text": "看圖，兩邊合起來，用哪個算式？",
+        "zhuyin": "ㄎㄢˋ ㄊㄨˊ - ㄌㄧㄤˇ ㄅㄧㄢ ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ - ㄩㄥˋ ㄋㄚˇ ㄍㄜˋ ㄙㄨㄢˋ ㄕˋ -",
+        "image": {
+          "asset": "sx/g1-add-circles.svg",
+          "alt": "兩個框，左邊 5 個圓形，右邊 3 個圓形"
+        }
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "5−3＝2"
+        },
+        {
+          "id": "b",
+          "text": "5＋4＝9"
+        },
+        {
+          "id": "c",
+          "text": "5＋3＝8"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "左邊有5個，右邊有3個，合起來用加法。",
+        "zhuyin": "ㄗㄨㄛˇ ㄅㄧㄢ ㄧㄡˇ - ㄍㄜˋ - ㄧㄡˋ ㄅㄧㄢ ㄧㄡˇ - ㄍㄜˋ - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄩㄥˋ ㄐㄧㄚ ㄈㄚˇ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-pens",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-1"
+      ],
+      "prompt": {
+        "text": "盒子裡有3枝筆，桌上也有3枝筆，合起來有幾枝？",
+        "zhuyin": "ㄏㄜˊ ˙ㄗ ㄌㄧˇ ㄧㄡˇ - ㄓ ㄅㄧˇ - ㄓㄨㄛ ㄕㄤˋ ㄧㄝˇ ㄧㄡˇ - ㄓ ㄅㄧˇ - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄧㄡˇ ㄐㄧˇ ㄓ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "6枝",
+          "zhuyin": "- ㄓ"
+        },
+        {
+          "id": "b",
+          "text": "3枝",
+          "zhuyin": "- ㄓ"
+        },
+        {
+          "id": "c",
+          "text": "5枝",
+          "zhuyin": "- ㄓ"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "3＋3＝6，合起來有6枝。",
+        "zhuyin": "- - - - - - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄧㄡˇ - ㄓ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-which-eq",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-1"
+      ],
+      "prompt": {
+        "text": "有4朵紅花和3朵黃花。要算合起來有幾朵，用哪個算式？",
+        "zhuyin": "ㄧㄡˇ - ㄉㄨㄛˇ ㄏㄨㄥˊ ㄏㄨㄚ ㄏㄢˋ - ㄉㄨㄛˇ ㄏㄨㄤˊ ㄏㄨㄚ - ㄧㄠˋ ㄙㄨㄢˋ ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄧㄡˇ ㄐㄧˇ ㄉㄨㄛˇ - ㄩㄥˋ ㄋㄚˇ ㄍㄜˋ ㄙㄨㄢˋ ㄕˋ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "3＋3"
+        },
+        {
+          "id": "b",
+          "text": "4＋3"
+        },
+        {
+          "id": "c",
+          "text": "4−3"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "合起來，要用加法：4＋3。",
+        "zhuyin": "ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ - ㄧㄠˋ ㄩㄥˋ ㄐㄧㄚ ㄈㄚˇ - - - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-t3-3",
+      "type": "true-false",
+      "tags": [
+        "lesson-6-1"
+      ],
+      "prompt": {
+        "text": "3＋3＝5。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "3＋3＝6。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-t1-6",
+      "type": "true-false",
+      "tags": [
+        "lesson-6-1"
+      ],
+      "prompt": {
+        "text": "1＋6＝7。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "從6往上數1個，是7。",
+        "zhuyin": "ㄘㄨㄥˊ - ㄨㄤˇ ㄕㄤˋ ㄕㄨˇ - ㄍㄜˋ - ㄕˋ - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-birds",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "樹上有5隻小鳥，又飛來2隻。現在有幾隻？",
+        "zhuyin": "ㄕㄨˋ ㄕㄤˋ ㄧㄡˇ - ㄓ ㄒㄧㄠˇ ㄋㄧㄠˇ - ㄧㄡˋ ㄈㄟ ㄌㄞˊ - ㄓ - ㄒㄧㄢˋ ㄗㄞˋ ㄧㄡˇ ㄐㄧˇ ㄓ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "6隻",
+          "zhuyin": "- ㄓ"
+        },
+        {
+          "id": "b",
+          "text": "3隻",
+          "zhuyin": "- ㄓ"
+        },
+        {
+          "id": "c",
+          "text": "7隻",
+          "zhuyin": "- ㄓ"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "5＋2＝7，現在有7隻。",
+        "zhuyin": "- - - - - - ㄒㄧㄢˋ ㄗㄞˋ ㄧㄡˇ - ㄓ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-fish",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-1",
+        "situation"
+      ],
+      "prompt": {
+        "text": "大魚缸有3條魚，小魚缸有6條魚。合起來有幾條？",
+        "zhuyin": "ㄉㄚˋ ㄩˊ ㄍㄤ ㄧㄡˇ - ㄊㄧㄠˊ ㄩˊ - ㄒㄧㄠˇ ㄩˊ ㄍㄤ ㄧㄡˇ - ㄊㄧㄠˊ ㄩˊ - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄧㄡˇ ㄐㄧˇ ㄊㄧㄠˊ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "9條",
+          "zhuyin": "- ㄊㄧㄠˊ"
+        },
+        {
+          "id": "b",
+          "text": "8條",
+          "zhuyin": "- ㄊㄧㄠˊ"
+        },
+        {
+          "id": "c",
+          "text": "3條",
+          "zhuyin": "- ㄊㄧㄠˊ"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "3＋6＝9，合起來有9條。",
+        "zhuyin": "- - - - - - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄧㄡˇ - ㄊㄧㄠˊ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-c6-0",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-2"
+      ],
+      "prompt": {
+        "text": "6＋0＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "加0，就是沒有變多，還是6。",
+        "zhuyin": "ㄐㄧㄚ - - ㄐㄧㄡˋ ㄕˋ ㄇㄟˊ ㄧㄡˇ ㄅㄧㄢˋ ㄉㄨㄛ - ㄏㄞˊ ㄕˋ - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-c0-9",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-2"
+      ],
+      "prompt": {
+        "text": "0＋9＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "0和9合起來，還是9。",
+        "zhuyin": "- ㄏㄢˋ - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ - ㄏㄞˊ ㄕˋ - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-zero-eq",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-2"
+      ],
+      "prompt": {
+        "text": "盤子裡有8顆糖，沒有再放進去。用哪個算式？",
+        "zhuyin": "ㄆㄢˊ ˙ㄗ ㄌㄧˇ ㄧㄡˇ - ㄎㄜ ㄊㄤˊ - ㄇㄟˊ ㄧㄡˇ ㄗㄞˋ ㄈㄤˋ ㄐㄧㄣˋ ㄑㄩˋ - ㄩㄥˋ ㄋㄚˇ ㄍㄜˋ ㄙㄨㄢˋ ㄕˋ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "8＋0＝8"
+        },
+        {
+          "id": "b",
+          "text": "0＋0＝0"
+        },
+        {
+          "id": "c",
+          "text": "8＋1＝9"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "沒有再放進去，就是加0。",
+        "zhuyin": "ㄇㄟˊ ㄧㄡˇ ㄗㄞˋ ㄈㄤˋ ㄐㄧㄣˋ ㄑㄩˋ - ㄐㄧㄡˋ ㄕˋ ㄐㄧㄚ - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-t5-0",
+      "type": "true-false",
+      "tags": [
+        "lesson-6-2"
+      ],
+      "prompt": {
+        "text": "5＋0＝0。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "5＋0＝5。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-t0-4",
+      "type": "true-false",
+      "tags": [
+        "lesson-6-2"
+      ],
+      "prompt": {
+        "text": "0＋4＝4。"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "0和4合起來，還是4。",
+        "zhuyin": "- ㄏㄢˋ - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ - ㄏㄞˊ ㄕˋ - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-berries",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-2",
+        "situation"
+      ],
+      "prompt": {
+        "text": "小安摘了7顆草莓，小樂沒有摘到。兩人合起來有幾顆？",
+        "zhuyin": "ㄒㄧㄠˇ ㄢ ㄓㄞ ˙ㄌㄜ - ㄎㄜ ㄘㄠˇ ㄇㄟˊ - ㄒㄧㄠˇ ㄌㄜˋ ㄇㄟˊ ㄧㄡˇ ㄓㄞ ㄉㄠˋ - ㄌㄧㄤˇ ㄖㄣˊ ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄧㄡˇ ㄐㄧˇ ㄎㄜ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "0顆",
+          "zhuyin": "- ㄎㄜ"
+        },
+        {
+          "id": "b",
+          "text": "7顆",
+          "zhuyin": "- ㄎㄜ"
+        },
+        {
+          "id": "c",
+          "text": "8顆",
+          "zhuyin": "- ㄎㄜ"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "7＋0＝7，合起來有7顆。",
+        "zhuyin": "- - - - - - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄧㄡˇ - ㄎㄜ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-c4-4",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "4＋4＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "4＋4＝8。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-c5-2",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "5＋2＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "從5往上數2個：6、7。",
+        "zhuyin": "ㄘㄨㄥˊ - ㄨㄤˇ ㄕㄤˋ ㄕㄨˇ - ㄍㄜˋ - - - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-c6-3",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "6＋3＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "從6往上數3個：7、8、9。",
+        "zhuyin": "ㄘㄨㄥˊ - ㄨㄤˇ ㄕㄤˋ ㄕㄨˇ - ㄍㄜˋ - - - - - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-c3-4",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "3＋4＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "從4往上數3個：5、6、7。",
+        "zhuyin": "ㄘㄨㄥˊ - ㄨㄤˇ ㄕㄤˋ ㄕㄨˇ - ㄍㄜˋ - - - - - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-c1-8",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "1＋8＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "從8往上數1個，是9。",
+        "zhuyin": "ㄘㄨㄥˊ - ㄨㄤˇ ㄕㄤˋ ㄕㄨˇ - ㄍㄜˋ - ㄕˋ - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-c5-4",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "5＋4＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "從5往上數4個：6、7、8、9。",
+        "zhuyin": "ㄘㄨㄥˊ - ㄨㄤˇ ㄕㄤˋ ㄕㄨˇ - ㄍㄜˋ - - - - - - - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-c6-4",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "6＋4＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "6和4合起來是10。",
+        "zhuyin": "- ㄏㄢˋ - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄕˋ - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-c2-8",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "2＋8＝？"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "2和8合起來是10。",
+        "zhuyin": "- ㄏㄢˋ - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄕˋ - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-ten-7",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "7和多少合起來是10？",
+        "zhuyin": "- ㄏㄢˋ ㄉㄨㄛ ㄕㄠˇ ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄕˋ - - -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "7＋3＝10。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-blank-5",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "5＋（　）＝10，（　）裡是多少？",
+        "zhuyin": "- - - - - - - - - - - - ㄌㄧˇ ㄕˋ ㄉㄨㄛ ㄕㄠˇ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "5和5合起來是10。",
+        "zhuyin": "- ㄏㄢˋ - ㄏㄜˊ ㄑㄧˇ ㄌㄞˊ ㄕˋ - - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-same-sum",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "哪個算式的答案和3＋4一樣？",
+        "zhuyin": "ㄋㄚˇ ㄍㄜˋ ㄙㄨㄢˋ ㄕˋ ˙ㄉㄜ ㄉㄚˊ ㄢˋ ㄏㄢˋ - - - ㄧˊ ㄧㄤˋ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "5＋2"
+        },
+        {
+          "id": "b",
+          "text": "5＋3"
+        },
+        {
+          "id": "c",
+          "text": "4＋4"
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "text": "3＋4＝7，5＋2＝7，答案一樣。",
+        "zhuyin": "- - - - - - - - - - - - ㄉㄚˊ ㄢˋ ㄧˊ ㄧㄤˋ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-sum-9",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "哪個算式的答案是9？",
+        "zhuyin": "ㄋㄚˇ ㄍㄜˋ ㄙㄨㄢˋ ㄕˋ ˙ㄉㄜ ㄉㄚˊ ㄢˋ ㄕˋ - -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "4＋4"
+        },
+        {
+          "id": "b",
+          "text": "4＋5"
+        },
+        {
+          "id": "c",
+          "text": "7＋1"
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "text": "4＋5＝9。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-swap",
+      "type": "true-false",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "2＋5和5＋2的答案一樣。",
+        "zhuyin": "- - - ㄏㄢˋ - - - ˙ㄉㄜ ㄉㄚˊ ㄢˋ ㄧˊ ㄧㄤˋ -"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "2＋5＝7，5＋2＝7。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-t8-2",
+      "type": "true-false",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "8＋2＝9。"
+      },
+      "answer": false,
+      "explanation": {
+        "text": "8＋2＝10。"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-more-1",
+      "type": "true-false",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "4＋3＝7，所以4＋4＝8。",
+        "zhuyin": "- - - - - - ㄙㄨㄛˇ ㄧˇ - - - - - -"
+      },
+      "answer": true,
+      "explanation": {
+        "text": "多加1，答案也多1。",
+        "zhuyin": "ㄉㄨㄛ ㄐㄧㄚ - - ㄉㄚˊ ㄢˋ ㄧㄝˇ ㄉㄨㄛ - -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-stickers",
+      "type": "single-choice",
+      "tags": [
+        "lesson-6-3",
+        "situation"
+      ],
+      "prompt": {
+        "text": "小樂有4張貼紙，媽媽又給他6張。現在有幾張？",
+        "zhuyin": "ㄒㄧㄠˇ ㄌㄜˋ ㄧㄡˇ - ㄓㄤ ㄊㄧㄝ ㄓˇ - ㄇㄚ ˙ㄇㄚ ㄧㄡˋ ㄍㄟˇ ㄊㄚ - ㄓㄤ - ㄒㄧㄢˋ ㄗㄞˋ ㄧㄡˇ ㄐㄧˇ ㄓㄤ -"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "9張",
+          "zhuyin": "- ㄓㄤ"
+        },
+        {
+          "id": "b",
+          "text": "2張",
+          "zhuyin": "- ㄓㄤ"
+        },
+        {
+          "id": "c",
+          "text": "10張",
+          "zhuyin": "- - ㄓㄤ"
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "text": "4＋6＝10，現在有10張。",
+        "zhuyin": "- - - - - - - ㄒㄧㄢˋ ㄗㄞˋ ㄧㄡˇ - - ㄓㄤ -"
+      }
+    },
+    {
+      "id": "sx.115-1.hl-g1.u6.q-sum-match",
+      "type": "matching",
+      "tags": [
+        "lesson-6-3"
+      ],
+      "prompt": {
+        "text": "把加法算式和答案連起來。",
+        "zhuyin": "ㄅㄚˇ ㄐㄧㄚ ㄈㄚˇ ㄙㄨㄢˋ ㄕˋ ㄏㄢˋ ㄉㄚˊ ㄢˋ ㄌㄧㄢˊ ㄑㄧˇ ㄌㄞˊ -"
+      },
+      "left": [
+        {
+          "id": "a",
+          "text": "1＋5"
+        },
+        {
+          "id": "b",
+          "text": "4＋3"
+        },
+        {
+          "id": "c",
+          "text": "2＋7"
+        },
+        {
+          "id": "d",
+          "text": "9＋1"
+        }
+      ],
+      "right": [
+        {
+          "id": "n9",
+          "text": "9"
+        },
+        {
+          "id": "n6",
+          "text": "6"
+        },
+        {
+          "id": "n10",
+          "text": "10"
+        },
+        {
+          "id": "n7",
+          "text": "7"
+        }
+      ],
+      "pairs": [
+        [
+          "a",
+          "n6"
+        ],
+        [
+          "b",
+          "n7"
+        ],
+        [
+          "c",
+          "n9"
+        ],
+        [
+          "d",
+          "n10"
+        ]
+      ],
+      "explanation": {
+        "text": "1＋5＝6，4＋3＝7，2＋7＝9，9＋1＝10。"
+      }
+    }
+  ]
+}
