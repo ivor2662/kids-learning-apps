@@ -9,7 +9,7 @@
 | 審查者 | chatgpt |
 | 核可人 | ivor |
 | 分支 | `docs/MILI-S3-009-ziran-u3-u4-review` |
-| PR | 【待補】 |
+| PR | https://github.com/ivor2662/kids-learning-apps/pull/15 |
 | 相關規格 | V2_QUESTION_SCHEMA.md §2–§7（v0.3.1）；V2_PRODUCT_SPEC.md §6 |
 | 依賴 | MILI-S3-002（已合併） |
 | 開工核可 | Ivor 於 2026-12-28 21:02 在與 Claude 的即時對話中提供「自然三上」第三、四單元重點整理照片 10 頁，比照同日數學題庫的做法核對與補題（SECURITY.md §6.1 管道 B，Claude 代為記錄的來源摘要；效力只限本任務） |
